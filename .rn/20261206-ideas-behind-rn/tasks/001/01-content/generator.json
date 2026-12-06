@@ -1,0 +1,11 @@
+{
+  "result": "made",
+  "files": [
+    ".rn/best-practices/article/best-practice.json",
+    ".rn/best-practices/article/template.md",
+    ".rn/best-practices/article/images/template-overview.svg",
+    ".rn/best-practices/article/images/template-overview.png",
+    ".rn/best-practices/article/images/template-point.svg",
+    ".rn/best-practices/article/images/template-point.png"
+  ]
+}

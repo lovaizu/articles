@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360">
+  <title>Every point at once, and how each brings the reader toward their aim</title>
+  <style>
+    svg { font-family: 'Noto Sans JP', sans-serif; }
+    .bg { fill: #ffffff; }
+    .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+    .point { fill: #ddf4ff; stroke: #0969da; stroke-width: 1.5; }
+    .aim { fill: #dafbe1; stroke: #1a7f37; stroke-width: 1.5; }
+    .name { fill: #1f2328; font-size: 16px; font-weight: 700; text-anchor: middle; }
+    .note { fill: #59636e; font-size: 13px; text-anchor: middle; }
+    .line { fill: none; stroke: #59636e; stroke-width: 1.5; }
+    .head { fill: #59636e; }
+  </style>
+  <rect class="bg" width="960" height="360"/>
+  <rect class="box" x="30" y="130" width="230" height="100" rx="8"/>
+  <text class="name" x="145" y="172">&lt;the reader's work&gt;</text>
+  <text class="note" x="145" y="198">&lt;what goes wrong today&gt;</text>
+  <rect class="point" x="365" y="40" width="230" height="70" rx="8"/>
+  <text class="name" x="480" y="72">&lt;point 1&gt;</text>
+  <text class="note" x="480" y="94">&lt;what it gives&gt;</text>
+  <rect class="point" x="365" y="145" width="230" height="70" rx="8"/>
+  <text class="name" x="480" y="177">&lt;point 2&gt;</text>
+  <text class="note" x="480" y="199">&lt;what it gives&gt;</text>
+  <rect class="point" x="365" y="250" width="230" height="70" rx="8"/>
+  <text class="name" x="480" y="282">&lt;point n&gt;</text>
+  <text class="note" x="480" y="304">&lt;what it gives&gt;</text>
+  <rect class="aim" x="700" y="130" width="230" height="100" rx="8"/>
+  <text class="name" x="815" y="172">&lt;the reader's aim&gt;</text>
+  <text class="note" x="815" y="198">&lt;what they reach&gt;</text>
+  <path class="line" d="M260 180 L310 180 M310 75 L310 285 M310 75 L357 75 M310 180 L357 180 M310 285 L357 285"/>
+  <path class="line" d="M595 75 L650 75 M595 180 L650 180 M595 285 L650 285 M650 75 L650 285 M650 180 L692 180"/>
+  <path class="head" d="M365 75 l-9 -5 v10 z M365 180 l-9 -5 v10 z M365 285 l-9 -5 v10 z M700 180 l-9 -5 v10 z"/>
+</svg>

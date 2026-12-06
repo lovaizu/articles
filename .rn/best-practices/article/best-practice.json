@@ -1,0 +1,144 @@
+{
+ "goal": {
+  "what": "A developer who meets the article in a feed or a shared post decides from its title and opening whether it serves their work, and if it does, puts what it teaches to use in their own work, as the article holds only what brings them to that decision and that use.",
+  "critical_success_factors": [
+   {
+    "what": "The reader tells from the title and the opening that the article is for them and what they take away from it.",
+    "necessary_conditions": [
+     {
+      "id": "N1",
+      "about": "Front matter",
+      "what": "Does the title say what the reader takes away for their work, in the words they use, and does the front matter fill each field that the platform shows beside the title in its feeds and cards?",
+      "why": "A reader meets the article as a line in a feed or a card in a post, and opens it only when that line names something they want for their work. The [editor guide of dev.to](https://dev.to/p/editor_guide) asks for a clear, descriptive title with the keywords readers search for, and Zenn and dev.to both show the topics or tags beside it.",
+      "items": [
+       "To name the reader, take from the readers' aim, as agreed, the people the article is for, by the work they want done, such as `you build an AI agent or the harness that runs it`.",
+       "To name what they take away, take the points that the article teaches, as agreed, and ask what the reader can do in their own work once they hold them, such as `keep an agent's work on track over a long run`.",
+       "Write the title as that takeaway, in the words that the readers use for the subject and search for, such as `agent harness` in place of the name of the author's own product.",
+       "For en.md, write the description as one sentence on whom the article is for and what they take away.",
+       "To pick the topics or the tags, open the platform's page of each candidate, and keep those that the article's readers follow, by the count of articles and followers that the page shows.",
+       "For ja.md, choose one emoji that a reader in the role connects with the subject.",
+       "Read the title alone as a reader in the role, and ask whether they can say what they'd get. Read it as someone outside the role, and ask whether they can tell that it isn't for them. Where either answer is no, name the takeaway more narrowly."
+      ]
+     },
+     {
+      "id": "N2",
+      "about": "the opening",
+      "what": "Does the opening say whom the article is for and what they must already know, what they can do once they've read it, and what its points rest on, before the first point?",
+      "why": "A reader who opened the article reads on only once they see it's for them, it gives them something they can use, and its author can tell it. The [pitch that Smashing Magazine asks](https://www.smashingmagazine.com/write-for-us/) of its authors names the same three: the target audience and their level, what they take away, and why the author can write it, and the [Google technical writing course](https://developers.google.com/tech-writing/two/large-docs) has an introduction state its scope, prerequisites, and exclusions.",
+      "items": [
+       "Take from the readers' aim, as agreed, the readers and the work they want done, and name them as narrowly as N1's title does.",
+       "To set what they must already know, list each term and tool that the points use, and ask whether a reader in the role uses it already. Name each that they don't and that the article doesn't explain, with a link where they can learn it.",
+       "Write what they can do once they've read it, naming each point as an act in their own work, not as a topic, such as `let a second agent judge each result` in place of `evaluation`.",
+       "Take what the points rest on, such as the real system that the author built and the records of its building, and write in one sentence why the author can tell it, with a link to that system.",
+       "Where a reader would expect something that the article doesn't give, such as the author's product being needed or a full tutorial, say in one sentence what the article gives in its place.",
+       "Take out each sentence of the opening in turn, and ask whether the rest still says each thing that this condition names. Where it does, delete that sentence."
+      ]
+     }
+    ]
+   },
+   {
+    "what": "The reader grasps each point at a glance, and the whole in one reading.",
+    "necessary_conditions": [
+     {
+      "id": "N3",
+      "about": "<point>",
+      "what": "Does each point's section open with a heading and a first sentence that state the point itself, as what the reader's system does and what that gives them?",
+      "why": "Most readers scan the headings and the first sentence of each section, so each point reaches them there, and the rest of the section supports it. Each pattern in Anthropic's article [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) opens with one sentence that defines it, before its figure and its use.",
+      "items": [
+       "Take each point as agreed, and write it as one sentence whose subject is the reader's system, and whose verb says what it does and what that gives them, such as `A second agent judges each result, so the first never grades its own work`.",
+       "Write the heading as the short form of that sentence, as a claim, such as `Let a second agent judge the work`.",
+       "To order the points, ask of each which other point a reader needs first to follow it, and put each after the points it rests on.",
+       "Read the headings and the first sentences alone, and check that a reader in the role can say each point back."
+      ]
+     },
+     {
+      "id": "N4",
+      "about": "the opening, <point>",
+      "what": "Does a figure carry each structure, flow, or contrast that the reader needs to grasp a point, so that the text says only what the figure doesn't?",
+      "why": "A reader takes in a figure at a glance, while few read long text, so the article tells what it can by its figures, as the repository's conventions for figures say.",
+      "items": [
+       "For each point, ask what the reader must see to grasp it: the parts and how they connect, the steps in their order, or the work without the point beside the work with it. Where one or two sentences carry it, draw no figure.",
+       "Where the article has several points, draw one figure for the opening that shows every point at once and how each brings the reader toward their aim.",
+       "Choose the form that shows what the reader must see: a before-and-after for a point that changes how a system works, a flow for steps in an order, and a structure for parts that work together.",
+       "Draw only the parts and the arrows that the reader would otherwise get wrong, label each in the words that the text uses, and say in the text beside the figure only what more the reader needs.",
+       "Draw each figure as an SVG file in the article's language, with its PNG file, as the repository's conventions for figures say, and give it alt text that says what it shows.",
+       "Show each figure alone to a reader in the role, and check that they can say the point that it carries."
+      ]
+     },
+     {
+      "id": "N5",
+      "about": "the whole",
+      "what": "Does the text read as written first in the article's language, in the words that its readers use, with each term of the subject's own explained at its first use, and with no paragraph that the reader can do without?",
+      "why": "A reader slows or stops at a sentence that reads as translated, a term they don't know, or a paragraph that doesn't serve them. Julia Evans's [advice on blogging](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) writes for one person, leaves out concepts that they already know, and keeps a post to the few things that it teaches.",
+      "items": [
+       "Picture one reader in the role, such as a developer who builds an agent harness and has never seen the author's product, and write for that reader.",
+       "Write ja.md in Japanese and en.md in English, each from the points and the evidence, not from the other file.",
+       "For each term, ask whether that reader uses it. Where the subject has its own name for a thing that the reader has a word for, use the reader's word. Where the subject's name is needed, such as to find it in the linked records, explain it in a few words at its first use.",
+       "Take out each paragraph in turn, and ask whether the reader still grasps, trusts, and can use each point. Where they can, delete that paragraph.",
+       "Read the article from the top as that reader, and mark each place where they'd stop. Rewrite each mark for that reader."
+      ]
+     }
+    ]
+   },
+   {
+    "what": "The reader trusts each point, as they see why it's needed and see it work in a real system.",
+    "necessary_conditions": [
+     {
+      "id": "N6",
+      "about": "<point>",
+      "what": "Does each point say what goes wrong in a system like the reader's without it, why the usual way doesn't stop that, and how the point does?",
+      "why": "A reader trusts an idea once they see the failure that it answers and why the way they know falls short. The [Diátaxis guide to explanation](https://diataxis.fr/explanation/) asks for the context of a design: its reasons, its constraints, and the alternatives it was chosen over.",
+      "items": [
+       "For each point, take from the evidence of N7 the failure that the point was made to stop, and write it as what the reader would see in their own system, such as `the agent reports a task as done when its tests never ran`.",
+       "Name the way that a reader in the role would try first, such as a stricter prompt, and say from the evidence why it doesn't stop that failure.",
+       "Say how the point stops it, in terms of the point's sentence of N3."
+      ]
+     },
+     {
+      "id": "N7",
+      "about": "<point>",
+      "what": "Does each point show where it works in a real system, by an excerpt of the system or its records that the reader can open, and mark as the author's judgment each claim that nothing shown backs?",
+      "why": "A reader trusts an idea that they see work more than advice, and Smashing Magazine asks for practical advice from real experience in place of a story about a product. Julia Evans marks each statement that she can't back with `I think`, so that a reader tells what's shown from what's judged.",
+      "items": [
+       "For each point, open the real system that it rests on, as agreed, and its records, such as its code, its design notes, and the logs of its runs, and find where the point acts and what it brought.",
+       "Pick the one place that shows the point's gain most directly, such as a run's log where a second agent caught a fault that the first had reported as done.",
+       "Show it as a short excerpt, as a code block, a quote, or a picture, with a link by a URL that names a commit, so that the link shows the same text after the system changes.",
+       "Cut from each excerpt what the reader doesn't need, and any private data, such as a person's name, an address, or a key.",
+       "For each claim in the section, ask what backs it: the excerpt, a linked source, or the author's judgment, and write each judgment as such, such as `I think` in en.md and `と考えています` in ja.md.",
+       "Where a claim that a point needs has nothing to back it and the agreed decisions don't say how to state it, end with `point`, asking the user how the article states it."
+      ]
+     }
+    ]
+   },
+   {
+    "what": "The reader puts a point to use in their own work.",
+    "necessary_conditions": [
+     {
+      "id": "N8",
+      "about": "<point>",
+      "what": "Does each point say when it applies in the reader's own system, what it costs, and the first change that puts it there without the author's product?",
+      "why": "A reader uses an idea only where they can tell that it fits their system and see the first step to take, and an article that needs the author's product to use reads as an advertisement. Each pattern in Anthropic's article Building effective agents says when to use it and what it trades.",
+      "items": [
+       "For each point, take from the evidence of N7 the conditions under which the point worked, such as long runs or several agents, and write them as the reader's situation.",
+       "Take from the same evidence what the point costs, such as more time, more tokens, or one more part to keep, and write it beside those conditions.",
+       "Name the smallest change in a typical system of the readers' kind that carries the point, such as a line in a prompt, one file, or one hook, made with no part of the author's product.",
+       "Where the change is code or a prompt, show it as a short code block that the reader can copy.",
+       "Ask whether a reader in the role could make that change today in their own system. Where they couldn't, name a smaller change."
+      ]
+     },
+     {
+      "id": "N9",
+      "about": "<closing>",
+      "what": "Does the closing name the point to start with and why, and link the source of the whole subject?",
+      "why": "A reader who has read several points starts sooner when they're told which to put in first, and one who wants more goes to the source of the whole.",
+      "items": [
+       "From the costs and the first changes of N8, pick the point whose first change costs the least and brings most readers the most, and say why in one sentence.",
+       "Link the source of the whole subject, such as its repository, as the place where the reader goes for more."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "template": "template.md"
+}
