@@ -1,0 +1,59 @@
+{
+  "ost": {
+    "outcome": "Builders of an AI agent or its harness take the four ideas behind rn into their own agent or harness, without needing rn, so that the owner's name becomes known for this work and brings freelance work.",
+    "opportunities": [
+      {
+        "opportunity": "As a builder of an AI agent or its harness, I want ideas that I can use in my own agent today, shown working in a real one, not more general advice.",
+        "solutions": [
+          {
+            "solution": "A builder reads one article, on Zenn in Japanese or on dev.to in English, that states the four ideas behind rn with figures and grounds each in rn's design and the records of building rn by rn, and finds it from a post on X or LinkedIn.",
+            "target": true,
+            "assumptions": [
+              "After reading, a builder can name the four ideas and use at least one of them in their own agent or harness today.",
+              "Grounding each idea in rn's design and its records makes a builder trust the idea more than general advice.",
+              "The posts on X and LinkedIn make builders open the article."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the best practice of a technical article, from a light search of widely accepted guides and real examples, by the meta best practice, at .rn/best-practices/article/.",
+      "kind": "meta"
+    },
+    {
+      "id": "002",
+      "task": "Put 20261206-ideas-behind-rn/ in place with ja.md, en.md, and social.md in the shape they end in, each part that a later task writes marked TODO(rn@ccpm):, passing the repository's checks.",
+      "kind": "article"
+    },
+    {
+      "id": "003",
+      "task": "Write 20261206-ideas-behind-rn/ja.md and its Japanese figures, stating the four ideas behind rn, each grounded in rn's design and the records of building rn by rn.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "004",
+      "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, stating the same four ideas.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "005",
+      "task": "Write 20261206-ideas-behind-rn/social.md: separate Japanese and English posts for X, each with the key points, a link, and 1–2 hashtags, and an English LinkedIn post with 3–5 hashtags and its link in a comment.",
+      "kind": "general"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; the article is written as ja.md in Japanese and en.md in English, each an original, and the work's records in English, as CLAUDE.md sets.",
+    "The deliverables are 20261206-ideas-behind-rn/ja.md, en.md, social.md, and the figures in images/, each as an SVG file with its PNG file, as Issue #10 and CLAUDE.md set.",
+    "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
+    "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
+    "A technical article gets its best practice first, made by the meta best practice at .rn/best-practices/article/, and the user settles each of its conditions that the aim leaves open before the article is written.",
+    "rn's text doesn't state that the second idea gains from each better model; how the article states that point is the user's to settle before ja.md is written."
+  ],
+  "rn": "0.14.2"
+}
