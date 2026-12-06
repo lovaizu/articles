@@ -15,3 +15,13 @@ pre-commit:
       glob:
         - "**/ja.md"
         - "**/social.md"
+    # Each article uses the PNG file of each of its SVG files, so each
+    # commit stages the PNG file that it makes from each staged SVG file.
+    # npm ci runs only in a worktree with no node_modules. In CI the job
+    # doesn't run: it makes files, and a commit made the files already.
+    - name: png
+      glob: "**/images/*.svg"
+      run: mise exec node -- sh -c 'test -d node_modules || npm ci --silent && node scripts/png.mjs "$@"' png {staged_files}
+      stage_fixed: true
+      skip:
+        - run: test -n "$CI"
