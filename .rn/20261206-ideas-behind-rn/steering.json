@@ -23,9 +23,9 @@
       "id": "001",
       "task": "Make the best practice of a technical article, from a light search of widely accepted guides and real examples, by the meta best practice, at .rn/best-practices/article/.",
       "kind": "meta",
-      "entry": "01-content",
-      "next": "weigh",
-      "evaluated": 1
+      "evaluated": 1,
+      "next": "evaluator",
+      "entry": "02-content"
     },
     {
       "id": "002",
@@ -56,7 +56,8 @@
     "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
     "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
     "A technical article gets its best practice first, made by the meta best practice at .rn/best-practices/article/, and the user settles each of its conditions that the aim leaves open before the article is written.",
-    "rn's text doesn't state that the second idea gains from each better model; how the article states that point is the user's to settle before ja.md is written."
+    "rn's text doesn't state that the second idea gains from each better model; how the article states that point is the user's to settle before ja.md is written.",
+    "The article's best practice opens each item on what it brings the reader before the act, asks only what a maker working alone can do, and picks topics by what Zenn and dev.to show, as the evaluator of its first Round found."
   ],
   "rn": "0.14.2"
 }
