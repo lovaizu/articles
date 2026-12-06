@@ -83,5 +83,7 @@ Neither version is a translation of the other.
 
 ## License
 
-- Article bodies in this repository are licensed under **CC BY 4.0** (see `LICENSE`).
-- If the articles come to hold many code snippets, the code alone may be split out and licensed under the **MIT License** instead. This note only looks ahead: no such split exists today.
+The repository is public, drafts included, as the way that each article is made shows the owner's work too. A license lets others reuse what it shows, which carries the owner's name with each reuse:
+
+- The text of the articles is licensed under **CC BY 4.0** (see `LICENSE`).
+- The code, both the code blocks in the articles and the code files of the repository, is licensed under the **MIT License** (see `LICENSE-CODE`), as Creative Commons advises against its licenses for software.
