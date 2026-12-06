@@ -24,7 +24,8 @@
       "task": "Make the best practice of a technical article, from a light search of widely accepted guides and real examples, by the meta best practice, at .rn/best-practices/article/.",
       "kind": "meta",
       "entry": "01-content",
-      "next": "evaluator"
+      "next": "weigh",
+      "evaluated": 1
     },
     {
       "id": "002",
