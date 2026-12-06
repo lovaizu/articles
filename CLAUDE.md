@@ -26,8 +26,7 @@ This repository exists to help the owner get freelance work under their own name
 - Each article gets its own directory, named `YYYYMMDD-slug`, which is a date prefix plus a title slug. For example, `20260707-my-first-article`.
 - Article directories live directly at the repository root, not nested under an `articles/` subdirectory. The repository itself is already named `articles`, so it uses no extra `articles/` subfolder.
 - The Japanese and English versions of an article live together in the same directory, not split into separate language directories.
-- Each article directory contains three files: `ja.md`, `en.md`, and `social.md`.
-- There is no `assets` directory. In principle, diagrams are managed as Mermaid diagrams embedded in the markdown itself, not as separate image assets.
+- Each article directory contains three files, `ja.md`, `en.md`, and `social.md`, and an `images/` directory for the figures of the article.
 - A `published` flag in each file's front matter tracks its state: draft or published. Files are never moved between draft and published directories. The directory location doesn't encode publication state.
 
 Example directory tree:
@@ -37,12 +36,28 @@ Example directory tree:
 ├── 20260707-my-first-article/
 │   ├── ja.md
 │   ├── en.md
-│   └── social.md
+│   ├── social.md
+│   └── images/
+│       ├── flow.ja.svg
+│       ├── flow.ja.png
+│       ├── flow.en.svg
+│       └── flow.en.png
 └── 20260710-another-article/
     ├── ja.md
     ├── en.md
-    └── social.md
+    ├── social.md
+    └── images/
 ```
+
+## Figures
+
+An article tells what it can by its figures, and its text tells only what the figures don't. Readers take in a figure at a glance, and few of them want to read long text.
+
+- Draw each figure as an SVG file in `images/`, so that the place and the order of each element follow the intent of the figure. Mermaid lays out the elements by itself, and it can't draw as much as SVG can.
+- Each figure has a Japanese SVG file and an English SVG file, as the text in a figure is in the language of its article. Name them by the figure and the language, such as `flow.ja.svg` and `flow.en.svg`.
+- Each SVG file has a PNG file of the same name, which the article uses. Zenn doesn't take an SVG image, and dev.to turns an SVG image into a raster image, so each platform gets a PNG file.
+- Commit each SVG file with its PNG file made from it, so that each commit holds the two files as they match. The PNG file is ready for the editor of each platform, and the repository keeps the figure that each platform shows.
+- Give each figure a background of its own, so that it reads on a light page and on a dark page alike. A PNG file doesn't follow the theme of the page.
 
 ## Per-article deliverable set
 
