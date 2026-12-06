@@ -56,7 +56,7 @@ An article tells what it can by its figures, and its text tells only what the fi
 - Draw each figure as an SVG file in `images/`, so that the place and the order of each element follow the intent of the figure. Mermaid lays out the elements by itself, and it can't draw as much as SVG can.
 - Each figure has a Japanese SVG file and an English SVG file, as the text in a figure is in the language of its article. Name them by the figure and the language, such as `flow.ja.svg` and `flow.en.svg`.
 - Each SVG file has a PNG file of the same name, which the article uses. Zenn doesn't take an SVG image, and dev.to turns an SVG image into a raster image, so each platform gets a PNG file.
-- Commit each SVG file with its PNG file made from it, so that each commit holds the two files as they match. The PNG file is ready for the editor of each platform, and the repository keeps the figure that each platform shows.
+- Commit each SVG file with its PNG file made from it, so that each commit holds the two files as they match. The PNG file is ready for the editor of each platform, and the repository keeps the figure that each platform shows. The job `png` of `lefthook-repo.yml` makes and stages the PNG file of each staged SVG file before each commit.
 - Give each figure a background of its own, so that it reads on a light page and on a dark page alike. A PNG file doesn't follow the theme of the page.
 
 ## Per-article deliverable set
