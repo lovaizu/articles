@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "001",
-      "task": "Make the best practice of a technical article, from a light search of widely accepted guides and real examples, by the meta best practice, at .rn/best-practices/article/.",
-      "kind": "meta",
-      "evaluated": 1,
-      "next": "evaluator",
-      "entry": "02-content"
-    },
-    {
       "id": "002",
       "task": "Put 20261206-ideas-behind-rn/ in place with ja.md, en.md, and social.md in the shape they end in, each part that a later task writes marked TODO(rn@ccpm):, passing the repository's checks.",
       "kind": "article"
