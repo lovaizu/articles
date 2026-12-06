@@ -19,7 +19,6 @@ This repository exists to help the owner get freelance work under their own name
 - **dev.to** is the canonical distribution platform for English content.
 - Japanese and English versions of an article are treated as separate content, not as translations of one another that need a shared canonical, so no canonical conflict arises between the Japanese and English versions.
 - You need to consider canonical URLs only when an article is cross-posted to additional platforms in the *same* language beyond its canonical one: for example, when the same English article is posted to more than one English-language platform.
-- **Medium is excluded** from distribution targets because it doesn't support Mermaid diagrams.
 
 ## Directory structure
 
