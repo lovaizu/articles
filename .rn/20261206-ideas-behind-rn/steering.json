@@ -22,7 +22,9 @@
     {
       "id": "002",
       "task": "Put 20261206-ideas-behind-rn/ in place with ja.md, en.md, and social.md in the shape they end in, each part that a later task writes marked TODO(rn@ccpm):, passing the repository's checks.",
-      "kind": "article"
+      "kind": "article",
+      "entry": "01-content",
+      "next": "evaluator"
     },
     {
       "id": "003",
