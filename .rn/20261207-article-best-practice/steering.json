@@ -31,7 +31,9 @@
     {
       "id": "004",
       "task": "Remake the best practice of a technical article at .rn/best-practices/article/ (best-practice.json and its template), by the meta best practice, so that its conditions are only the qualities that any article needs: a clear intended reader, the reader's own words, relatability through real experience, examples, and stories, one clear message, a message that gets across at once, trust through evidence and fact kept apart from opinion, and figures that make it clear, with being useful and new to the reader, a title that keeps its promise, no marketing, and no clutter inside them; it asks no form, opening, or set of parts, such as prerequisites, steps, tested code, or a word count, and holds nothing that CLAUDE.md says.",
-      "kind": "meta"
+      "kind": "meta",
+      "entry": "01-content",
+      "next": "evaluator"
     }
   ],
   "decisions": [
