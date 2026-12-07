@@ -22,7 +22,9 @@
     {
       "id": "001",
       "task": "Make the best practice of a technical article at .rn/best-practices/article/, by the meta best practice, from a light search of widely accepted guides and real examples of technical articles that readers took up, centered on what a reader gets from the article and how the article gets it across, leaving the article's form to the article.",
-      "kind": "meta"
+      "kind": "meta",
+      "entry": "01-content",
+      "next": "evaluator"
     }
   ],
   "decisions": [
