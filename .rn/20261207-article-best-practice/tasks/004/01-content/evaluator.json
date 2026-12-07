@@ -1,0 +1,63 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N1",
+   "lines": [
+    "A reader who meets the article in a feed, a search, or a shared link tells from its title whether it's for them, and if it is, takes from one quick reading a message that's new and useful in their own work, and trusts it enough to act on it."
+   ]
+  },
+  {
+   "condition": "N2",
+   "lines": [
+    "The reader tells from the title and from the words that the article speaks in that it's written for them.",
+    "The reader takes in at once one message that's new and useful in their own work, and spends no time on anything else.",
+    "The reader sees the message hold in work like their own, and trusts it enough to act on it."
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "title: \"<title>\"",
+    "> - `<title>`: what the article's message gives its intended reader, in the words that the",
+    ">   reader uses and searches for.",
+    "`<body>`",
+    "> - `<body>`: the article, in the form that fits its message, such as a tutorial, a write-up of",
+    ">   a fix, or an essay of several points. It takes the paragraphs, headings, lists, code blocks,"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "So that each passage fits that one reader, read the draft as them, and ask at each term, step, and claim whether it assumes the knowledge that they have. Explain what it assumes that they lack, and cut what they already know well.",
+    "So that the message is worth the reader's time, ask what that reader already knows of the subject from what they read and use, and which part of the message is new to them. Aim the message at that part, such as the author's own case, a recent change in the tools, or what the way the reader knows misses.",
+    "Where the article's form leaves the order of the parts open, rank what supports the message by how much the intended reader needs it, and put the most needed first, so that each later part is one that the reader can skip.",
+    "To find cases that the reader recognizes, open what the article rests on, as agreed, such as the author's own project, a fix, or a measurement, and list the moments in it where the message shows, such as the run where an agent reported work as done that it never did. Ask of each whether a reader in the role meets the same moment in their own work without the author's setup. Take the case from the author's experience where it passes, and else a case from the reader's own work, such as code that sorts records by a field in place of a class named `Bicycle`.",
+    "So that the reader tells a fact from a judgment, ask of each claim what backs it: an excerpt, a source, or the author's judgment, and write each judgment as such, such as `I think`."
+   ]
+  },
+  {
+   "condition": "N6",
+   "lines": [
+    "So that the reader spends their time only on the message, take out each paragraph, figure, and aside in turn, and ask whether the reader still grasps, trusts, and can use the message. Where they can, delete it, and leave a thing worth telling that serves another message for another article.",
+    "Where the article's form leaves the order of the parts open, rank what supports the message by how much the intended reader needs it, and put the most needed first, so that each later part is one that the reader can skip.",
+    "So that the reader takes in the figure at a glance, draw only the elements and the links that the reader would otherwise get wrong, label each in the reader's words, and say in the sentences beside it what more the reader needs."
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "Is the article written for one intended reader, whom someone reading the title and the text alone can name by the work they do and what they already know?",
+    "Does the article carry one message that's new and useful in the intended reader's work, which its title promises and each part of it serves?",
+    "Does the message come with real experience, examples, or a story from work like the intended reader's, at or before each general statement that it shows?",
+    "Does each claim rest on something that the reader can see, such as an excerpt, a run, a measurement, or a linked source, or read as the author's judgment, with no line that sells?"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N3",
+   "good_when": "Someone who judges an article that tells a flow, a structure, or a comparison only in sentences finds a condition that it falls short of, so that each reader gets a figure wherever one would carry part of the message faster than sentences, and not only well-made figures where the author happened to draw some. As N5 stands, an article with no figure meets it by having none to check."
+  }
+ ]
+}
