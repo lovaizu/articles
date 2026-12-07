@@ -21,7 +21,8 @@
               "The best practice fits an article of any form, such as a tutorial, a write-up of a fix, or an article of several points, as each of its conditions is a quality that any article needs and none is a form or a part.",
               "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
               "Built on the qualities that widely accepted guides and real examples agree on, its first form needs little mending by each article."
-            ]
+            ],
+            "stage": "trying"
           }
         ]
       }
