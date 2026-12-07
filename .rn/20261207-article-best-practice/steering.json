@@ -28,7 +28,14 @@
       }
     ]
   },
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "005",
+      "task": "Mend N5 of the article's best practice so that it points to CLAUDE.md's Figures section in place of saying again what that section says.",
+      "kind": "meta",
+      "next": "fixer"
+    }
+  ],
   "decisions": [
     "The user and rn talk in Japanese; the best practice and the work's records are written in English, as the repository is.",
     "The deliverable is the best practice at .rn/best-practices/article/: best-practice.json and its template, at the path that PR #11's best practice has, which this one replaces.",
@@ -39,13 +46,14 @@
     "This pull request holds the best practice alone and is enough once the best practice is made; it's merged before PR #11, which then drops its own best practice.",
     "The article's best practice gives each of what N8 to N11 ask a place in the template's section note, has the opening name the state the reader starts from, which N11's first step starts at, and gives N10's and N6's items the question to think through and the criterion that picks, so that a writer whose evidence doesn't show when a thing fits or what it costs asks it of the reader's work and marks the answer as the author's judgment, as the evaluator of its first Round found; it makes no other change.",
     "The template's section note of the article's best practice reminds its writer of N5, N6, and N7 too, as the evaluator of its second Round found; it's a mend by a fixer, as the task's Rounds are spent. Platform keys of the front matter and social.md stay out of this best practice: the first is the platform's and the repository's, the second another kind's, and PR #11's article meets each where it needs it.",
-    "The article's best practice holds no item on figures, as no condition's question asks about figures and the template's section note already points to the repository's conventions for figures, as the inspector found.",
+    "The article's best practice of task 003 held no item on figures, as none of its conditions asked about figures; the remade one asks for figures in N5, as the user asked for figures that make it clear.",
     "The template's note on the front matter asks for each other key that the repository's conventions or the article's platform ask for, and names no form for them, as CLAUDE.md gives only the published flag, as the inspector found.",
     "The about of N1 (title) and N3 (the body) stays as it is: the template's note names the body so, and a writer finds each place by either name, as the third inspection's finding on the form of about leaves no reader at a loss.",
     "The user found the best practice unlike the one they meant: an article's best practice asks only the qualities that any article needs, such as a clear intended reader, the reader's own words, relatability, one clear message, a message that gets across at once, and figures that make it clear, and asks no form or set of parts. N2's fixed opening, N3's choice of a Diátaxis form, and N8 to N11, which fit a practical how-to, go against that.",
     "A search found no de facto standard for a technical article, but about twenty sources agree on six qualities: a clear intended reader (Zenn's guideline, A List Apart, Julia Evans, swyx, Pinker), the reader's own words (NN/g, Julia Evans, Paul Graham, freeCodeCamp), relatability through real experience, examples, and stories (Zenn, Julia Evans, Made to Stick, Smashing Magazine), one clear message (A List Apart, swyx, Zinsser, 理科系の作文技術, Made to Stick), a message that gets across at once (NN/g, Zenn, Zinsser, 理科系の作文技術), and trust through evidence and fact kept apart from opinion (Qiita, A List Apart, NN/g, Paul Graham); also useful and new to the reader, a title that keeps its promise, no marketing, and no clutter. Prerequisites, steps, tested code, and word counts are a tutorial's or a venue's, not every article's.",
     "The user agreed to remake the best practice on the six qualities and figures that make it clear, with the four other points of agreement (useful and new to the reader, a title that keeps its promise, no marketing, no clutter) inside them, and each form-bound condition out, such as N2's fixed opening, N3's choice of a Diátaxis form, and N8 to N11; the solution that asked for those is no longer the target, as its first assumption failed.",
-    "N5 of the article's best practice asks whether the article shows in a figure each part of its message that the reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, and not only whether each figure it has is clear, as the user asked for figures that make it clear and the evaluator of task 004's first Round found an article with none passes; it makes no other change."
+    "N5 of the article's best practice asks whether the article shows in a figure each part of its message that the reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, and not only whether each figure it has is clear, as the user asked for figures that make it clear and the evaluator of task 004's first Round found an article with none passes; it makes no other change.",
+    "N5 of the article's best practice points to CLAUDE.md's Figures section for what an article tells by its figures and what its text tells beside them, in place of saying it again in its why and items, as the inspector found and issue #12 asks the best practice to hold nothing that CLAUDE.md says; it keeps its question and what CLAUDE.md doesn't say. The sources behind the conditions stay as cited, as the user agreed to them."
   ],
   "rn": "0.14.2"
 }
