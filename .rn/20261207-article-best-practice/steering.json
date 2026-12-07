@@ -13,7 +13,7 @@
               "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
               "Built from widely accepted guides and real examples of technical articles that readers took up, its first form needs little mending by each article."
             ],
-            "stage": "enough"
+            "stage": "inspected"
           }
         ]
       }
@@ -31,7 +31,8 @@
     "The article's best practice gives each of what N8 to N11 ask a place in the template's section note, has the opening name the state the reader starts from, which N11's first step starts at, and gives N10's and N6's items the question to think through and the criterion that picks, so that a writer whose evidence doesn't show when a thing fits or what it costs asks it of the reader's work and marks the answer as the author's judgment, as the evaluator of its first Round found; it makes no other change.",
     "The template's section note of the article's best practice reminds its writer of N5, N6, and N7 too, as the evaluator of its second Round found; it's a mend by a fixer, as the task's Rounds are spent. Platform keys of the front matter and social.md stay out of this best practice: the first is the platform's and the repository's, the second another kind's, and PR #11's article meets each where it needs it.",
     "The article's best practice holds no item on figures, as no condition's question asks about figures and the template's section note already points to the repository's conventions for figures, as the inspector found.",
-    "The template's note on the front matter asks for each other key that the repository's conventions or the article's platform ask for, and names no form for them, as CLAUDE.md gives only the published flag, as the inspector found."
+    "The template's note on the front matter asks for each other key that the repository's conventions or the article's platform ask for, and names no form for them, as CLAUDE.md gives only the published flag, as the inspector found.",
+    "The about of N1 (title) and N3 (the body) stays as it is: the template's note names the body so, and a writer finds each place by either name, as the third inspection's finding on the form of about leaves no reader at a loss."
   ],
   "rn": "0.14.2"
 }
