@@ -33,6 +33,14 @@
       "next": "evaluator",
       "entry": "02-content",
       "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Mend N5 of the article's best practice so that it points to CLAUDE.md's Figures section in place of saying again what that section says.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
