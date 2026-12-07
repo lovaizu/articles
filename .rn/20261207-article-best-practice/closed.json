@@ -8,6 +8,14 @@
       "next": "fixer",
       "entry": "03-fix",
       "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Mend N3's last item of the article's best practice so that it points to the repository's conventions for figures, which say when an article uses a figure and what its text says beside it, in place of saying it again.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
