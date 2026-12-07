@@ -22,7 +22,7 @@
               "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
               "Built on the qualities that widely accepted guides and real examples agree on, its first form needs little mending by each article."
             ],
-            "stage": "enough"
+            "stage": "inspected"
           }
         ]
       }
@@ -44,7 +44,8 @@
     "A search found no de facto standard for a technical article, but about twenty sources agree on six qualities: a clear intended reader (Zenn's guideline, A List Apart, Julia Evans, swyx, Pinker), the reader's own words (NN/g, Julia Evans, Paul Graham, freeCodeCamp), relatability through real experience, examples, and stories (Zenn, Julia Evans, Made to Stick, Smashing Magazine), one clear message (A List Apart, swyx, Zinsser, 理科系の作文技術, Made to Stick), a message that gets across at once (NN/g, Zenn, Zinsser, 理科系の作文技術), and trust through evidence and fact kept apart from opinion (Qiita, A List Apart, NN/g, Paul Graham); also useful and new to the reader, a title that keeps its promise, no marketing, and no clutter. Prerequisites, steps, tested code, and word counts are a tutorial's or a venue's, not every article's.",
     "The user agreed to remake the best practice on the six qualities and figures that make it clear, with the four other points of agreement (useful and new to the reader, a title that keeps its promise, no marketing, no clutter) inside them, and each form-bound condition out, such as N2's fixed opening, N3's choice of a Diátaxis form, and N8 to N11; the solution that asked for those is no longer the target, as its first assumption failed.",
     "N5 of the article's best practice asks whether the article shows in a figure each part of its message that the reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, and not only whether each figure it has is clear, as the user asked for figures that make it clear and the evaluator of task 004's first Round found an article with none passes; it makes no other change.",
-    "N5 of the article's best practice asks for figures that make the message clear in its own general words and with no pointer to CLAUDE.md, as issue #12 asks for nothing that only this repository needs: it drops saying in the sentences beside a figure what more the reader needs, which CLAUDE.md's Figures section says, and stating a figure's point in the sentence before it, which goes against that section, as the inspector found. The sources behind the conditions stay as cited, as the user agreed to them."
+    "N5 of the article's best practice asks for figures that make the message clear in its own general words and with no pointer to CLAUDE.md, as issue #12 asks for nothing that only this repository needs: it drops saying in the sentences beside a figure what more the reader needs, which CLAUDE.md's Figures section says, and stating a figure's point in the sentence before it, which goes against that section, as the inspector found. The sources behind the conditions stay as cited, as the user agreed to them.",
+    "The template's body note keeps pointing to the repository's conventions for figures, as rn's meta best practice asks each note to say where a figure's own files are kept, and it says nothing that CLAUDE.md says, as with the front-matter note; the third inspection found nothing else to mend."
   ],
   "rn": "0.14.2"
 }
