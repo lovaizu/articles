@@ -1,3 +1,0 @@
-Two mends to the article's best practice at .rn/best-practices/article/, and nothing else:
-1. In best-practice.json, N3's last item, on figures, makes nothing in N3's question true, as N3 asks about the body's order and no condition asks about figures, and the section note of template.md already points to the repository's conventions for figures. Remove that item.
-2. In template.md, the note on the front matter gives each other key that the platform reads the form that the repository's conventions give. CLAUDE.md gives the form of no such key; it only says that each file's front matter holds a published flag. Rewrite that point so that the front matter also holds each other key that the repository's conventions or the article's platform ask for, naming no form for them.

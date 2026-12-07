@@ -7,8 +7,8 @@ title: "<title>"
 >
 > - `<title>`: what the reader takes away for their own work, in the words that the readers of the
 >   subject use and search for.
-> - The front matter also holds each other key that the platform of the article reads, in the
->   form that the repository's conventions give.
+> - The front matter also holds each other key that the repository's conventions or the
+>   platform of the article ask for.
 
 `<opening>`
 
