@@ -41,6 +41,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Mend N5 of the article's best practice so that it asks for figures that make the message clear in its own general words, with no pointer to CLAUDE.md and nothing that CLAUDE.md's Figures section says or goes against.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

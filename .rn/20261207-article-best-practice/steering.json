@@ -28,14 +28,7 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "006",
-      "task": "Mend N5 of the article's best practice so that it asks for figures that make the message clear in its own general words, with no pointer to CLAUDE.md and nothing that CLAUDE.md's Figures section says or goes against.",
-      "kind": "meta",
-      "next": "fixer"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; the best practice and the work's records are written in English, as the repository is.",
     "The deliverable is the best practice at .rn/best-practices/article/: best-practice.json and its template, at the path that PR #11's best practice has, which this one replaces.",
