@@ -20,12 +20,13 @@
      {
       "id": "N2",
       "about": "the opening",
-      "what": "Does the opening, before the body begins, name the situation in the reader's work that the article answers, whom it's for and what they must already know, what they can do once they've read it, and what it rests on?",
+      "what": "Does the opening, before the body begins, name the situation in the reader's work that the article answers, whom it's for, what they must already know, the state their work starts from, what they can do once they've read it, and what it rests on?",
       "why": "A reader who opened the article reads on only once they see that it's for them, that it gives them something they can use, and that its author can tell it. The [Documents unit of Google's technical writing course](https://developers.google.com/tech-writing/one/documents) opens a document with its audience, its prerequisites, its scope and non-scope, and its key points, and the [pitch that Smashing Magazine asks of its authors](https://www.smashingmagazine.com/write-for-us/) names the audience and their level, what they take away, and why the author can write it.",
       "items": [
        "So that the reader recognizes their own work at once, open with the moment in that work that the article answers, as the reader meets it, such as `Your agent reports a task as done, and its tests never ran.`",
        "So that the reader sees that the article is for them, name its readers as narrowly as the title does.",
        "So that the reader can follow the body without leaving to look something up, list each term and tool that the body uses, and ask whether a reader in the role uses it already. Name each that they don't and that the body doesn't explain, with a link where they can learn it.",
+       "So that the reader can take the article's first step from where they stand, ask what a reader in the role must already have in their work for that step to run, such as `a repository whose tests run with one command`, and name it as the state the reader starts from. Of the setups that the step runs from, name the most common one among the readers, so that the most readers start without first changing their work.",
        "So that the reader sees what they gain, write what they can do once they've read the article as acts in their own work, not as topics, such as `let a second agent judge each result` in place of `evaluation`.",
        "So that the reader trusts the author to tell it, take from the decisions agreed for the article what it rests on, such as a system that the author built, a measurement, or a fix that the author made, and say it in one sentence, with a link where the reader can see it.",
        "So that no reader reads on for something the article doesn't give, ask what a reader in the role would reasonably expect from the title that the article leaves out, such as a full tutorial or the author's product being needed. Where there's such a thing, say in one sentence what the article gives in its place.",
@@ -78,7 +79,7 @@
       "what": "Does each idea come with a concrete example from real work of the readers' kind, at or before its general statement?",
       "why": "A reader grasps an idea through a case they recognize, and an abstract definition or a made-up example leaves them to work out what it's for. Julia Evans's Patterns in confusing explanations starts out concrete and takes its examples from real code.",
       "items": [
-       "So that each example is one the reader recognizes, take it from the evidence that the article rests on, or from work that a reader in the role does, such as code that sorts records by a field in place of a class named `Bicycle`.",
+       "So that each example is one the reader recognizes, list the cases that show the idea from the evidence that the article rests on and from work that a reader in the role does, such as code that sorts records by a field in place of a class named `Bicycle`, and ask of each whether a reader in the role meets it in their own work without the author's own setup. Take the case from the evidence where it passes, as it also shows the idea hold, and else the case from the readers' work.",
        "So that the reader meets the case before the rule, put the example at or before the general statement that it shows."
       ]
      },
@@ -133,8 +134,8 @@
       "what": "Does the article say when what it teaches fits the reader's situation, and what it costs them?",
       "why": "A reader takes up a way of working only where they can tell that it fits their work and is worth its price. Anthropic's [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) says of each pattern when to use it and what it trades away.",
       "items": [
-       "So that the reader tells whether it fits, take from the evidence the conditions under which the thing worked, such as long runs or several agents, and write them as the reader's situation.",
-       "So that the reader can weigh it before they take it, take from the same evidence what it costs, such as more time, more tokens, or one more part to keep, and write it beside those conditions."
+       "So that the reader tells whether it fits, ask in which of the readers' situations the failure that the thing answers arises, such as long runs or several agents, and write those situations as the reader's own. Where the evidence shows them, take them from it. Where it shows only the one setup that it ran in, ask which part of that setup brings the failure about, write that part as the situation, and mark it as the author's judgment, such as `I think`.",
+       "So that the reader can weigh it before they take it, ask what a reader in the role adds to their work to take it up, such as time for each run, tokens, or one more part to keep, and name the cost that the reader weighs against the failure it answers. Where the evidence measures that cost, give its measure with the excerpt that shows it. Where it doesn't, name the cost without a measure, and mark it as the author's judgment."
       ]
      },
      {
