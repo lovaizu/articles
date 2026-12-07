@@ -1,0 +1,38 @@
+{
+  "ost": {
+    "outcome": "Each article of this repository, on rn, on spot, or on any subject, gives its readers what a good technical article gives, as rn makes and judges each by one best practice, so that the owner's articles bring freelance work under their name.",
+    "opportunities": [
+      {
+        "opportunity": "As the owner, I want each article that rn makes for me to give its readers the same things a good technical article gives, not a measure made up for each article.",
+        "solutions": [
+          {
+            "solution": "rn makes and judges each article of this repository by one best practice for a technical article at .rn/best-practices/article/, which leaves the article's form to the article, and each article's work mends the best practice where the article shows it falls short.",
+            "target": true,
+            "assumptions": [
+              "The best practice fits an article of any form, such as a tutorial, a write-up of a fix, or an article of several points, as it asks for what the reader gets and not for a form.",
+              "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
+              "Built from widely accepted guides and real examples of technical articles that readers took up, its first form needs little mending by each article."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the best practice of a technical article at .rn/best-practices/article/, by the meta best practice, from a light search of widely accepted guides and real examples of technical articles that readers took up, centered on what a reader gets from the article and how the article gets it across, leaving the article's form to the article.",
+      "kind": "meta"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; the best practice and the work's records are written in English, as the repository is.",
+    "The deliverable is the best practice at .rn/best-practices/article/: best-practice.json and its template, at the path that PR #11's best practice has, which this one replaces.",
+    "The best practice fixes no form of an article, such as an article of several points; each article takes the form that fits it, and the best practice asks only for what its readers get.",
+    "The best practice holds nothing that CLAUDE.md says, such as where each file lies, the two languages, the figures' files, or the platforms, and nothing that only this repository needs.",
+    "PR #11's best practice is one source among the guides and examples, not the starting form.",
+    "The user judges the best practice by writing articles with it, not by reading it: the first trial is the article of PR #11, after this pull request is merged, and each article's pull request mends the best practice where the article shows it falls short.",
+    "This pull request holds the best practice alone and is enough once the best practice is made; it's merged before PR #11, which then drops its own best practice."
+  ],
+  "rn": "0.14.2"
+}
