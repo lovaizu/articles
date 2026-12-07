@@ -61,10 +61,10 @@
      {
       "id": "N5",
       "about": "body",
-      "what": "Does each figure show at a glance the part of the message that it carries, with only what the reader needs from it?",
+      "what": "Does the article show in a figure each part of its message that the intended reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, with each figure showing at a glance only what the reader needs from it?",
       "why": "A reader takes in a flow, a structure, or a comparison from a figure faster than from sentences, and looks closely at an image that carries information while passing over one that only decorates, as the Nielsen Norman Group's [eye-tracking studies of images](https://www.nngroup.com/articles/photos-as-web-content/) found.",
       "items": [
-       "To choose what each figure shows, ask which part of the message the reader would otherwise build in their head from sentences, such as a flow, a structure, a before and after, or a comparison, and draw that part.",
+       "To find where the reader needs a figure, ask of each part of the message whether the reader would otherwise build it in their head from sentences, such as a flow, a structure, a before and after, or a comparison, and draw each such part as a figure, whether or not the draft has one there.",
        "So that the reader takes in the figure at a glance, draw only the elements and the links that the reader would otherwise get wrong, label each in the reader's words, and say in the sentences beside it what more the reader needs.",
        "So that the reader sees what the figure is for, state its point in the sentence before it, and give it alt text that says what it shows."
       ]
