@@ -19,7 +19,15 @@
       }
     ]
   },
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "002",
+      "task": "Mend N3's last item of the article's best practice so that it points to the repository's conventions for figures, which say when an article uses a figure and what its text says beside it, in place of saying it again.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix"
+    }
+  ],
   "decisions": [
     "The user and rn talk in Japanese; the best practice and the work's records are written in English, as the repository is.",
     "The deliverable is the best practice at .rn/best-practices/article/: best-practice.json and its template, at the path that PR #11's best practice has, which this one replaces.",
@@ -29,7 +37,8 @@
     "The user judges the best practice by writing articles with it, not by reading it: the first trial is the article of PR #11, after this pull request is merged, and each article's pull request mends the best practice where the article shows it falls short.",
     "This pull request holds the best practice alone and is enough once the best practice is made; it's merged before PR #11, which then drops its own best practice.",
     "The article's best practice gives each of what N8 to N11 ask a place in the template's section note, has the opening name the state the reader starts from, which N11's first step starts at, and gives N10's and N6's items the question to think through and the criterion that picks, so that a writer whose evidence doesn't show when a thing fits or what it costs asks it of the reader's work and marks the answer as the author's judgment, as the evaluator of its first Round found; it makes no other change.",
-    "The template's section note of the article's best practice reminds its writer of N5, N6, and N7 too, as the evaluator of its second Round found; it's a mend by a fixer, as the task's Rounds are spent. Platform keys of the front matter and social.md stay out of this best practice: the first is the platform's and the repository's, the second another kind's, and PR #11's article meets each where it needs it."
+    "The template's section note of the article's best practice reminds its writer of N5, N6, and N7 too, as the evaluator of its second Round found; it's a mend by a fixer, as the task's Rounds are spent. Platform keys of the front matter and social.md stay out of this best practice: the first is the platform's and the repository's, the second another kind's, and PR #11's article meets each where it needs it.",
+    "N3's last item of the article's best practice points to the repository's conventions for figures and says nothing of its own on when to draw a figure or what the text beside it says, as CLAUDE.md says that, as the inspector found."
   ],
   "rn": "0.14.2"
 }
