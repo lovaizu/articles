@@ -18,16 +18,7 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "001",
-      "task": "Make the best practice of a technical article at .rn/best-practices/article/, by the meta best practice, from a light search of widely accepted guides and real examples of technical articles that readers took up, centered on what a reader gets from the article and how the article gets it across, leaving the article's form to the article.",
-      "kind": "meta",
-      "evaluated": 2,
-      "next": "fixer",
-      "entry": "03-fix"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; the best practice and the work's records are written in English, as the repository is.",
     "The deliverable is the best practice at .rn/best-practices/article/: best-practice.json and its template, at the path that PR #11's best practice has, which this one replaces.",

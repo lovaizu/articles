@@ -55,3 +55,9 @@ title: "<title>"
 >     copy where it's code, a command, or a prompt, in the section where the reader has all
 >     that the step needs, such as the last step of a how-to guide or the last section of an
 >     explanation.
+>   - For each idea, a concrete example from real work of the readers' kind that comes at or
+>     before its general statement.
+>   - For each term, tool, and idea that a reader in the role doesn't already know, a few words
+>     that explain it at its first use, one new idea at a time.
+>   - For each paragraph, what it adds to what the opening says the reader takes away. A
+>     paragraph that adds nothing to it comes out.
