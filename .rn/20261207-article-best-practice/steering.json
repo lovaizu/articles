@@ -24,8 +24,8 @@
       "task": "Make the best practice of a technical article at .rn/best-practices/article/, by the meta best practice, from a light search of widely accepted guides and real examples of technical articles that readers took up, centered on what a reader gets from the article and how the article gets it across, leaving the article's form to the article.",
       "kind": "meta",
       "evaluated": 2,
-      "next": "weigh",
-      "entry": "02-content"
+      "next": "fixer",
+      "entry": "03-fix"
     }
   ],
   "decisions": [
@@ -36,7 +36,8 @@
     "PR #11's best practice is one source among the guides and examples, not the starting form.",
     "The user judges the best practice by writing articles with it, not by reading it: the first trial is the article of PR #11, after this pull request is merged, and each article's pull request mends the best practice where the article shows it falls short.",
     "This pull request holds the best practice alone and is enough once the best practice is made; it's merged before PR #11, which then drops its own best practice.",
-    "The article's best practice gives each of what N8 to N11 ask a place in the template's section note, has the opening name the state the reader starts from, which N11's first step starts at, and gives N10's and N6's items the question to think through and the criterion that picks, so that a writer whose evidence doesn't show when a thing fits or what it costs asks it of the reader's work and marks the answer as the author's judgment, as the evaluator of its first Round found; it makes no other change."
+    "The article's best practice gives each of what N8 to N11 ask a place in the template's section note, has the opening name the state the reader starts from, which N11's first step starts at, and gives N10's and N6's items the question to think through and the criterion that picks, so that a writer whose evidence doesn't show when a thing fits or what it costs asks it of the reader's work and marks the answer as the author's judgment, as the evaluator of its first Round found; it makes no other change.",
+    "The template's section note of the article's best practice reminds its writer of N5, N6, and N7 too, as the evaluator of its second Round found; it's a mend by a fixer, as the task's Rounds are spent. Platform keys of the front matter and social.md stay out of this best practice: the first is the platform's and the repository's, the second another kind's, and PR #11's article meets each where it needs it."
   ],
   "rn": "0.14.2"
 }
