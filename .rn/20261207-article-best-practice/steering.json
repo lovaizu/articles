@@ -12,7 +12,8 @@
               "The best practice fits an article of any form, such as a tutorial, a write-up of a fix, or an article of several points, as it asks for what the reader gets and not for a form.",
               "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
               "Built from widely accepted guides and real examples of technical articles that readers took up, its first form needs little mending by each article."
-            ]
+            ],
+            "stage": "enough"
           }
         ]
       }
