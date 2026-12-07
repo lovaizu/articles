@@ -1,0 +1,62 @@
+{
+ "what": "A maker who follows a best practice builds each deliverable up from only what its people need to reach their aim soonest, and cuts everything else.",
+ "critical_success_factors": [
+  {
+   "what": "The best practice names the few states of the deliverable that its people need to reach their aim soonest.",
+   "necessary_conditions": [
+    {
+     "id": "N1",
+     "about": "goal",
+     "what": "Does the goal state, in one sentence, who uses the deliverable and what purpose it serves for them?"
+    },
+    {
+     "id": "N2",
+     "about": "critical_success_factors",
+     "what": "Do the critical success factors name the few things that must all hold for the users to reach the goal?"
+    },
+    {
+     "id": "N3",
+     "about": "necessary_conditions",
+     "what": "Does each necessary condition ask, as a yes-or-no question, whether the deliverable holds a state that its factor needs?"
+    }
+   ]
+  },
+  {
+   "what": "Following the best practice, the maker thinks from the people's aim toward each of those states, and piles up those alone.",
+   "necessary_conditions": [
+    {
+     "id": "N4",
+     "about": "template",
+     "what": "Does the template place each necessary condition in a section, and give each slot a note on what it holds and in what form?"
+    },
+    {
+     "id": "N5",
+     "about": "why, items",
+     "what": "Does each practice lead its maker toward its condition's state from what the people are after, by the steps that practitioners of the kind take on site, each stating what it's for before its act on something at hand, with the question to think through, and, where there are options, the criterion that picks the one bringing the people closer?"
+    },
+    {
+     "id": "N6",
+     "about": "the whole",
+     "what": "Does following the best practice put into the deliverable only the parts without which its users fail their goal or reach it later?"
+    }
+   ]
+  },
+  {
+   "what": "Each deliverable stays consistent with what it rests on and with what rests on it.",
+   "necessary_conditions": [
+    {
+     "id": "N7",
+     "about": "necessary_conditions",
+     "what": "Does a condition ask for each thing that the deliverable rests on and its users need, named as what it is, such as the users' objectives, and never as another kind's document or section that may hold it?"
+    }
+   ]
+  }
+ ],
+ "outcome": "Each article of this repository, on rn, on spot, or on any subject, gives its readers what a good technical article gives, as rn makes and judges each by one best practice, so that the owner's articles bring freelance work under their name.",
+ "solution": "rn makes and judges each article of this repository by one best practice for a technical article at .rn/best-practices/article/, which leaves the article's form to the article, and each article's work mends the best practice where the article shows it falls short.",
+ "assumptions": [
+  "The best practice fits an article of any form, such as a tutorial, a write-up of a fix, or an article of several points, as it asks for what the reader gets and not for a form.",
+  "Writing the article of PR #11 by it shows where it falls short, and the article's pull request mends that.",
+  "Built from widely accepted guides and real examples of technical articles that readers took up, its first form needs little mending by each article."
+ ]
+}
