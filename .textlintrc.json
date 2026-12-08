@@ -6,5 +6,12 @@
       "ja-no-weak-phrase": false
     },
     "ja-no-unneeded-comma": false
+  },
+  "filters": {
+    "allowlist": {
+      "allow": [
+        "/(いただけた|いただいた|している|されている)方/"
+      ]
+    }
   }
 }

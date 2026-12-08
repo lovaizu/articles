@@ -84,4 +84,6 @@ AIはレビューすると、中身の誤りと整頓の指摘を同じ重さで
 
 ここまでの5つを、AIのチームメイトにも守ってほしい。そう思って作ったのが、Claude Codeのプラグインrnです。名前はタイトルにも入れたRight nowの略で、Rightは正しいやり方で作ること、nowは最短でゴールに届くことです。
 
-使ってみたい人は[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をどうぞ。感想を[Issue](https://github.com/lovaizu/ccpm/issues)で聞かせてもらえるとうれしいです。うまくいかなかった話も大歓迎です。
+とはいえ、rnも私自身もまだまだ試行錯誤の途中で、至らないところもたくさんあると思います。もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。使ってみての感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
+
+この記事が、AIをチームに迎えようとしている方の何かのヒントになれば幸いです。
