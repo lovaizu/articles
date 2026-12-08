@@ -1,0 +1,62 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N2",
+   "lines": [
+    "Kent BeckのXP（エクストリーム・プログラミング）は価値、原則、プラクティスを分けて考えます。この分け方で言えば5つは原則です。各節では原則を1文で述べ、その理由とチームの日々のプラクティスの例を示します。各節の終わりにはAIがその原則を守って働いた記録を短く添えます。記録はどれもClaude Codeのプラグインを作る仕事から取りました。Claude CodeはAnthropicが出しているAIのコーディングツールです。",
+    "仕事を進めるときは決まった手順やスクリプトよりも目的を優先します。目的とは誰が何を達成するかです。",
+    "そこで承認の確認を断り、AIに文を返すフックを足しました。返す文は一時期「承認の要らない別のやり方で実行して」というルールでした。プルリクエストを見直すAIはこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。確認が見ない別のツールで同じものを消しても文面に合うからです。今の文は確認が何を防いでいるかという目的を伝えます（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。",
+    "まず使う人の役に立つ中身をその種類の成果物のベストプラクティスどおりに作ります。整理、つまり振る舞いを変えずに形を整えるリファクタリングは動いてからにします。"
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "私は次の5つの原則に沿って判断します。仕事を最短で目的まで届けるためです。",
+    "1. 手順よりも目的を",
+    "2. 些末な多数よりも欠かせない少数を",
+    "3. 手戻りよりも最初の品質を",
+    "4. 完璧よりも速さを",
+    "5. 整理よりも中身を",
+    "5つの原則が仕える先は1つです。雑音を削り、最短で目的に届くことです。迷ったときは「よりも」の後ろに書いたほうを取ります。この「BよりもAを」の形は[アジャイルソフトウェア開発宣言](https://agilemanifesto.org/iso/ja/manifesto.html)にならいました。",
+    "![仕事の流れに沿って5つの原則が並ぶ図。進め方、作るもの、作り方、届け方、仕上げの段階ごとに取るほうを1つ示す。5つの向かう先はどれも最短で目的に届くこと](images/principles.ja.png)"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "![仕事の流れに沿って5つの原則が並ぶ図。進め方、作るもの、作り方、届け方、仕上げの段階ごとに取るほうを1つ示す。5つの向かう先はどれも最短で目的に届くこと](images/principles.ja.png)",
+    "![AIに返す文を比べる図。ルール「別のやり方で実行して」は別のツールで消しても文面に合い、危険が残る。目的「確認が防ぐものを満たすよう書き直して」を受けたAIは空の変数で止まるrmに書き直す](images/goal-and-steps.ja.png)",
+    "![作る前にそろえた基準を作る人と判定する別の人が共有する図。判定で足りない点だけを返し、通ったものを届ける。基準のないまま自分だけで見直すと誤りが残り、手戻りになる](images/first-quality.ja.png)",
+    "![夜間ツールの5つの機能を階段状に積んだ図。どれもテストが通って完成してから次を積んだ。5つ目の評価で出た最大1分の開始遅れは一晩には響かないため見送った](images/stack.ja.png)"
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "ルールだけを渡されたAIはルールの文面を守ったまま目的を外れることがあります。私のプラグインのAIは利用者が見ていない間も作業を続けます。ところが変数を含むパスを`rm`で消すとき、Claude Codeは承認を求めて止まることがあります。変数が空だと思わぬ範囲を消すからです。記録ではAIが承認待ちで57分、夜通しで6時間49分止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。",
+    "この原則をAIに持たせる前、私は作りすぎで失敗しました。私が頼んだのは1つのツールです。AIの作業が利用上限で止まったら、上限が解けたときに再開させます。AIは私が初めて実物で試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。どの追加もそれだけを見れば理由がありました。しかもAIは私が欠かせないと挙げた要望を2つ削り、私が決めることはないと伝えていました。そこで私はこの原則をプラグインの中心に置きました。今は仕事を進めるAIが足すものと残すものの1つずつに次の問いを立てます（[orchestrator.md](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/orchestrator.md#L21-L22)）。",
+    "手戻りは高くつきます。直す箇所だけでなく、それに合わせて作ったものまで直すことになるからです。しかも作った本人は自分の誤りに気づきにくいものです。AIも同じです。外からのフィードバックがないとAIは自分の答えをうまく直せず、直そうとしてかえって悪くなることもあると報告されています（[Huangら](https://arxiv.org/abs/2310.01798)）。",
+    "AIの仕事でも作るAIと判定するAIを分ければ最初の版から誤りを拾えます。私のプラグインは2つのAIに同じ基準を渡しています。夜のうちにAIの作業を進めるツールを作ったとき、判定するAIは最初の版で作るAIの誤りを見つけました。フォルダがない、`claude`コマンドが見つからないといった理由で起動できなかった実行を再試行していなかったのです（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L107)）。",
+    "基準になかったことは逆に手戻りを生みました。作るAIはコードの動きをそのまま言い直すコメントを書いていました。あるプルリクエストではそうしたコメントのせいで、コードの変更1つに7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。そこで「コメントにはコードが言えないことだけを書く」という条件をコードの基準に足しました。今は作るAIが最初の版からこれを守り、判定するAIも同じ条件で判定します。",
+    "AIの仕事も1つずつ完成させて積むと止まらずに進みます。先ほどの夜間ツールでは5つの機能を1つずつ作りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L93)）。各機能はテストが通った時点で完成とし、次の機能に進みました。5つ目の評価では途中で足した作業が始まるまで最大1分かかるという指摘が出ました。一晩の作業に1分は響かないため、これは見送りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L125)）。プラグイン自体も1つの成果物が判定を受ける回数を2回までにしています。残った点は仕事を進めるAIが重みを量り、扱いを決めます（[record.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/steering/record.py#L19-L21)）。",
+    "中身が決まる前の整理は中身が変わるたびにやり直しです。また整理は振る舞いを変えないため、使う人にとっては中身が先です。Martin FowlerはKent Beckの「2つの帽子」のたとえで、機能を足す作業とリファクタリングを同時にしないよう勧めています（[Workflows of Refactoring](https://martinfowler.com/articles/workflowsOfRefactoring/)）。"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N1",
+   "good_when": "An engineer who meets the article in a Zenn feed, a search, or a shared link tells from the title alone that it's written for engineers who make things, and their teams with AI members, and what they'll take from it. Today the title \"Right now\" names neither who the article is for nor what it's about; only the body (\"この記事の読み手はものを作るエンジニアとそのチームです\") says so, after the reader has already chosen to open it."
+  },
+  {
+   "condition": "N3",
+   "good_when": "The title promises the one message that each section serves, five priorities by which work reaches its aim soonest, held by people and AI alike, so that the reader who opens the article finds what the title promised. Today \"Right now\" is explained only in the last section, and from the title the reader can't tell that the article carries five priorities, or that they're grounded in records of an AI working under them."
+  },
+  {
+   "condition": "N6",
+   "good_when": "In each section the reader meets what happened while building rn at or before the reasoning and the team practice that it supports, so each general statement reads as drawn from that case. Today each section opens with the principle, its reasoning, and the team practice in general terms (for example \"手戻りは高くつきます。…\" and \"チームでは作る前に品質の基準をそろえます。…\"), and the record comes only at the section's end, so a reader who skims a section's opening paragraphs takes in claims without the case that shows them."
+  }
+ ]
+}
