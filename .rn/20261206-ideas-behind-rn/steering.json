@@ -33,7 +33,8 @@
       "id": "006",
       "task": "Rewrite 20261206-ideas-behind-rn/ja.md and its Japanese figures whole, on the five priorities by which work reaches its aim soonest, each grounded in the records of holding an AI to it while building rn, ending with rn as the form they took and an invitation to try it.",
       "kind": "article",
-      "refactor": "refactor-doc"
+      "refactor": "refactor-doc",
+      "entry": "01-content"
     },
     {
       "id": "004",
@@ -62,7 +63,7 @@
     "The user found the first article's figures plain and unlike one article; the figures of the new article share one visual style.",
     "The five are principles, not practices, after the values, principles, and practices of Kent Beck's Extreme Programming, in the order work goes: the goal over steps, the few over the many, quality in the first make over rework, then speed over perfection, then substance over tidying. The 6,079 lines of the earlier rn are told as the author's own failure, never set against a later count, as a comparison of one's own two versions reads as rigged.",
     "rn, Right now, names this way of thinking, Right for doing it right and now for reaching the aim soonest, and the plugin rn is its form, revealed at the end with an invitation to try it and tell the owner how it went.",
-    "The title is `Right now` alone, with no count and no subtitle, as the user holds that an article is art and wins its readers by its content, not its title: the opening, the platform's card (Zenn's emoji and topics, dev.to's description), and the posts on X and LinkedIn tell the reader what it is and whom it's for. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
+    "The title of ja.md is `Right now：AIをチームに迎えるために`, as the user chose: the name, then the subtitle that says the article's freshest angle, welcoming an AI to the team with the principles a teammate gets, and no count, as the user holds that an article is art and wins its readers by its content. `前に` lost, as `before` clashes with the `now` of Right now. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
     "The article is one that a lead can hand to their team, human or AI members alike, saying `read this once`, so that the team judges by the same principles and shares their words: each section gives the principle in one sentence as `A over B`, why, what it looks like in a team's daily work, such as settling what done means before starting, review by someone other than the maker, or refactoring once it works, and last, briefly, what holding an AI to it showed. rn shows only in those short records and at the end, and the article reads in about ten minutes.",
     "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now."
   ],
