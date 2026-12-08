@@ -18,6 +18,7 @@
             "target": true,
             "assumptions": [
               "After reading, an engineer can name the five priorities and apply at least one to their own work, with or without AI.",
+              "A lead can hand the article to their team to read once, and the team then judges by the same principles in the same words.",
               "Records of holding an AI to each priority make the priorities more credible than general advice on how to work.",
               "Some readers try rn and tell the owner how it went.",
               "The posts on X and LinkedIn make engineers open the article."
@@ -59,9 +60,11 @@
     "The claim that an AI is poor at rework is stated as what the records and a checked source show, such as that a model is poor at noticing its own errors without outside feedback, and else as the author's judgment.",
     "Figures in the article draw arrowheads that the PNG renderer, resvg, orients as drawn, as it ignores marker orient=\"auto-start-reverse\", which left every arrowhead of the first article's figures pointing right.",
     "The user found the first article's figures plain and unlike one article; the figures of the new article share one visual style.",
-    "The five are principles, not practices, after the values, principles, and practices of Kent Beck's Extreme Programming: each section gives the principle, the practice that rn made of it, and the record, in the order work goes: the goal over steps, the few over the many, quality in the first make over rework, then speed over perfection, then substance over tidying. The 6,079 lines of the earlier rn are told as the author's own failure, never set against a later count, as a comparison of one's own two versions reads as rigged.",
+    "The five are principles, not practices, after the values, principles, and practices of Kent Beck's Extreme Programming, in the order work goes: the goal over steps, the few over the many, quality in the first make over rework, then speed over perfection, then substance over tidying. The 6,079 lines of the earlier rn are told as the author's own failure, never set against a later count, as a comparison of one's own two versions reads as rigged.",
     "rn, Right now, names this way of thinking, Right for doing it right and now for reaching the aim soonest, and the plugin rn is its form, revealed at the end with an invitation to try it and tell the owner how it went.",
-    "The title is `Right now` alone, with no count and no subtitle, as the user holds that an article is art and wins its readers by its content, not its title: the opening, the platform's card (Zenn's emoji and topics, dev.to's description), and the posts on X and LinkedIn tell the reader what it is and whom it's for. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice."
+    "The title is `Right now` alone, with no count and no subtitle, as the user holds that an article is art and wins its readers by its content, not its title: the opening, the platform's card (Zenn's emoji and topics, dev.to's description), and the posts on X and LinkedIn tell the reader what it is and whom it's for. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
+    "The article is one that a lead can hand to their team, human or AI members alike, saying `read this once`, so that the team judges by the same principles and shares their words: each section gives the principle in one sentence as `A over B`, why, what it looks like in a team's daily work, such as settling what done means before starting, review by someone other than the maker, or refactoring once it works, and last, briefly, what holding an AI to it showed. rn shows only in those short records and at the end, and the article reads in about ten minutes.",
+    "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now."
   ],
   "rn": "0.14.2"
 }
