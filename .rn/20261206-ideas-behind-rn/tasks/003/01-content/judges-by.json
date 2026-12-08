@@ -1,0 +1,62 @@
+{
+ "what": "A reader who meets the article in a feed, a search, or a shared link tells from its title whether it's for them, and if it is, takes from one quick reading a message that's new and useful in their own work, and trusts it enough to act on it.",
+ "critical_success_factors": [
+  {
+   "what": "The reader tells from the title and from the words that the article speaks in that it's written for them.",
+   "necessary_conditions": [
+    {
+     "id": "N1",
+     "about": "title, body",
+     "what": "Is the article written for one intended reader, whom someone reading the title and the text alone can name by the work they do and what they already know?"
+    },
+    {
+     "id": "N2",
+     "about": "title, body",
+     "what": "Does the article say each thing in the words that its intended reader uses, with each term that they don't know explained in a few words at its first use?"
+    }
+   ]
+  },
+  {
+   "what": "The reader takes in at once one message that's new and useful in their own work, and spends no time on anything else.",
+   "necessary_conditions": [
+    {
+     "id": "N3",
+     "about": "title, body",
+     "what": "Does the article carry one message that's new and useful in the intended reader's work, which its title promises and each part of it serves?"
+    },
+    {
+     "id": "N4",
+     "about": "body",
+     "what": "Does the message get across at once, so that a reader who stops early or only skims the article takes it away?"
+    },
+    {
+     "id": "N5",
+     "about": "body",
+     "what": "Does the article show in a figure each part of its message that the intended reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, with each figure showing at a glance only what the reader needs from it?"
+    }
+   ]
+  },
+  {
+   "what": "The reader sees the message hold in work like their own, and trusts it enough to act on it.",
+   "necessary_conditions": [
+    {
+     "id": "N6",
+     "about": "body",
+     "what": "Does the message come with real experience, examples, or a story from work like the intended reader's, at or before each general statement that it shows?"
+    },
+    {
+     "id": "N7",
+     "about": "body",
+     "what": "Does each claim rest on something that the reader can see, such as an excerpt, a run, a measurement, or a linked source, or read as the author's judgment, with no line that sells?"
+    }
+   ]
+  }
+ ],
+ "outcome": "Builders of an AI agent or its harness take the four ideas behind rn into their own agent or harness, without needing rn, so that the owner's name becomes known for this work and brings freelance work.",
+ "solution": "A builder reads one article, on Zenn in Japanese or on dev.to in English, that states the four ideas behind rn with figures and grounds each in rn's design and the records of building rn by rn, and finds it from a post on X or LinkedIn.",
+ "assumptions": [
+  "After reading, a builder can name the four ideas and use at least one of them in their own agent or harness today.",
+  "Grounding each idea in rn's design and its records makes a builder trust the idea more than general advice.",
+  "The posts on X and LinkedIn make builders open the article."
+ ]
+}

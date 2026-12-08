@@ -1,0 +1,59 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "N1",
+      "lines": [
+        "title: \"AIエージェントに手順でなく目的を渡す：ハーネスづくりの4つの考え方\"",
+        "この記事はAIエージェントやそのハーネスを作っている人に向けて書きました。ハーネスとはエージェントを動かすプロンプトやツール、フック、サブエージェントの組み合わせです。プロンプトを書いてエージェントに何段階かの仕事を任せた経験があれば読めます。読み終えたら次の4つを自分のエージェントやハーネスに取り入れられます。"
+      ]
+    },
+    {
+      "condition": "N2",
+      "lines": [
+        "この記事はAIエージェントやそのハーネスを作っている人に向けて書きました。ハーネスとはエージェントを動かすプロンプトやツール、フック、サブエージェントの組み合わせです。プロンプトを書いてエージェントに何段階かの仕事を任せた経験があれば読めます。読み終えたら次の4つを自分のエージェントやハーネスに取り入れられます。",
+        "- 成果と要望と解決策を1本の木にした機会解決ツリーを持ち、仕事全体を常に目的に向ける。",
+        "rnの役は利用者が見ていない間もバックグラウンドで動きます。ところが変数を含むパスへの`rm`を実行するとき、Claude Codeは承認を省く`bypassPermissions`モードでも承認を求めて止まる場合があります。変数が空なら思わぬ範囲を消すからです。記録では評価する役が57分、作る役が夜通し6時間49分、この承認待ちで止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。",
+        "rnのベストプラクティスはREADMEやコード、記事など成果物の種類ごとに1つあるJSONファイルです。目的、成功要因、必要条件、手順を持ちます。必要条件は成果物だけを見てYesかNoで答える問いです。各条件にはその条件が要る理由と出典を書きます。"
+      ]
+    },
+    {
+      "condition": "N3",
+      "lines": [
+        "title: \"AIエージェントに手順でなく目的を渡す：ハーネスづくりの4つの考え方\"",
+        "AIエージェントに渡すのは細かな手順ではなく、誰が何を達成するかという目的です。そのうえで、目的から外れないための仕組みを4つ持たせます。するとエージェントは作りすぎず、プロンプトが想定していない場面でも目的に沿って動きます。",
+        "4つの考え方はすべて、私が作っているClaude Codeのプラグイン[rn](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/README.md)の設計に組み込んであります。rnは依頼から成果物を作るプラグインです。作る役や評価する役などのサブエージェントに仕事を分けます。rnの開発もrn自身で進め、その記録は公開リポジトリに残っています。各節ではその記録から抜粋を示します。どの考え方もrnなしで取り入れられます。"
+      ]
+    },
+    {
+      "condition": "N4",
+      "lines": [
+        "AIエージェントに渡すのは細かな手順ではなく、誰が何を達成するかという目的です。そのうえで、目的から外れないための仕組みを4つ持たせます。するとエージェントは作りすぎず、プロンプトが想定していない場面でも目的に沿って動きます。",
+        "- 利用者が目的に届くうえで欠かせない少数だけを作り込み、残りは徹底して削る。",
+        "- プロンプトの各ステップに目的と意図を書き、ルールは最小にする。",
+        "- 他の人が実証したベストプラクティスを丸ごと使い、自分で作り直さない。",
+        "- 成果と要望と解決策を1本の木にした機会解決ツリーを持ち、仕事全体を常に目的に向ける。",
+        "![4つの考え方がそれぞれエージェントを目的に向ける図](images/overview.ja.png)"
+      ]
+    },
+    {
+      "condition": "N6",
+      "lines": [
+        "以前のrnはある依頼を受けました。AIの作業が利用上限で止まったら、上限が解けたときに再開させるという依頼です。rnは利用者が初めて実物を試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました。",
+        "試行では断られた役が返された文のとおりに`rm -- \"$S/$n.png\"`を`rm -- \"${S:?}/${n:?}.png\"`へ書き直しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。`${S:?}`は変数が空ならシェルをそこで止めます。書き直した`rm`は承認なしで動き、消すはずだった2つのファイルを消しました。",
+        "以前、rnが作るコードにはコードの動きをそのまま言い直すコメントが入っていました。あるプルリクエストではモジュール冒頭にあるこうした説明文のせいで、コードを1か所変えるだけで7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。",
+        "先ほど6,079行を作った仕事でrnは利用者の要望を2つ削りました。利用者が最初のコメントで挙げた、4番目と5番目の要望です。利用者はその2つを欠かせない少数に入れていました。それでもrnは利用者に決めてもらうことはないと伝えていました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。1つ目の考え方で削ってよいのは作るものです。利用者の要望ではありません。"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "N5",
+      "good_when": "A reader who skims the second section sees at a glance how a rule and a stated purpose differ: the rule reaches only the case it names and the agent finds a way around it, while the purpose lets the agent rewrite the same rm so that it is safe. Today they build that contrast, and the flow of the hook story (prompt, refusal, returned text, rewritten rm), in their head from four paragraphs, and this is the section the title is named after."
+    },
+    {
+      "condition": "N7",
+      "good_when": "A reader who doubts the numbers in the first section (6,079 lines, 5,173 of them Python, 153 tests; 834 lines with nothing to try after 1 hour 20 minutes; 124 lines and 3 deliverables after 1 hour 17 minutes) can open the record of each run from that section, as they can for every claim in the other sections; and the claim that a maker given the same file as its evaluator meets the evaluated conditions from the start (\"作る役は評価される条件を最初から満たしにいきます\") either shows a run where that happened or reads as the author's judgment."
+    }
+  ]
+}
