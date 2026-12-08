@@ -24,9 +24,8 @@
       "task": "Write 20261206-ideas-behind-rn/ja.md and its Japanese figures, stating the four ideas behind rn, each grounded in rn's design and the records of building rn by rn.",
       "kind": "article",
       "refactor": "refactor-doc",
-      "entry": "01-content",
-      "next": "weigh",
-      "evaluated": 1
+      "evaluated": 1,
+      "next": "generator"
     },
     {
       "id": "004",
@@ -46,7 +45,8 @@
     "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
     "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
     "The article is made and judged by the best practice of a technical article that PR #13 brought to main, which replaces the one that task 001 made, as the user asked; it fixes no form, so task 003 writes ja.md in the form that fits its message and reshapes the marks that task 002 left in the old template's form where that form doesn't fit, and the article's pull request mends the best practice where the article shows it falls short.",
-    "The article states that the second idea gains from each better model as the author's judgment, such as `と考えています` in ja.md and `I think` in en.md, as nothing in rn's design or records backs it and the user chose to keep the claim."
+    "The article states that the second idea gains from each better model as the author's judgment, such as `と考えています` in ja.md and `I think` in en.md, as nothing in rn's design or records backs it and the user chose to keep the claim.",
+    "The second Round of ja.md mends only what the evaluator of its first Round found: the section on purpose and intent gets a figure that sets a rule, which reaches only the cases it names, beside a stated purpose, which let the agent rewrite the same rm safely; each number of the first section links where it shows, at or beside it, including the runs of 834 and 124 lines; and the claim that the maker meets the judged conditions from the start is backed or written as the author's judgment. Nothing else changes, as the rest passed."
   ],
   "rn": "0.14.2"
 }
