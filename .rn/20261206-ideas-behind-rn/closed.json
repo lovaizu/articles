@@ -27,6 +27,16 @@
       "next": "refactorer",
       "entry": "04-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Rewrite 20261206-ideas-behind-rn/ja.md and its Japanese figures whole, on the five priorities by which work reaches its aim soonest, each grounded in the records of holding an AI to it while building rn, ending with rn as the form they took and an invitation to try it.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "evaluated": 2,
+      "next": "refactorer",
+      "entry": "04-refactor",
+      "closed": "completed"
     }
   ]
 }

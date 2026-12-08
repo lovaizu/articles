@@ -18,15 +18,15 @@ published: false
 
 この記事の読み手はものを作るエンジニアとそのチームです。リーダーがチームに「一度読んでおいて」と渡せる記事を目指しました。ねらいは読んだチームの全員が同じ原則と同じ言葉で判断できるようになることです。チームの一員がAIでもかまいません。10分ほどで読めます。
 
-Kent BeckのXP（エクストリーム・プログラミング）は価値、原則、プラクティスを分けて考えます。この分け方で言えば5つは原則です。各節では見出しで原則を述べ、まずAIにその原則を守らせた記録を示します。次にその理由とチームの日々のプラクティスの例を示します。記録はどれもClaude Codeのプラグインを作る仕事から取りました。Claude CodeはAnthropicが出しているAIのコーディングツールです。
+Kent BeckのXP（エクストリーム・プログラミング）は価値、原則、プラクティスを分けて考えます。この分け方で言えば5つは原則です。各節では見出しで原則を述べ、まずAIにその原則を守らせた記録を示します。次にその理由とチームの日々のプラクティスの例を示します。Claude CodeはAnthropicが出しているAIのコーディングツールです。記録はどれもClaude Codeのプラグインを作る仕事から取りました。
 
 ![仕事の流れに沿って5つの原則が並ぶ図。進め方、作るもの、作り方、届け方、仕上げの段階ごとに取るほうを1つ示す。5つの向かう先はどれも最短で目的に届くこと](images/principles.ja.png)
 
 ## 手順よりも目的を
 
-AIに返す文はルールから目的に書き換えました。ルールのままでは文面を守ったまま目的を外れる抜け道が開くと見直し役のAIが指摘したからです。私のプラグインのAIは利用者が見ていない間も作業を続けます。ところが変数を含むパスを`rm`で消すとき、Claude Codeは承認の確認を出して止まることがあります。承認の確認は実行してよいかを利用者に尋ね、答えが来るまで待つ画面です。変数が空だと思わぬ範囲を消すため、Claude Codeはこの確認を出します。記録ではAIが承認待ちで57分、夜通しで6時間49分止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。
+私のプラグインのAIは利用者が見ていない間も作業を続けます。ところが変数を含むパスを`rm`で消すとき、Claude Codeは承認の確認を出して止まることがあります。承認の確認は実行してよいかを利用者に尋ね、答えが来るまで待つ画面です。変数が空だと思わぬ範囲を消すため、Claude Codeはこの確認を出します。記録には承認待ちで止まったAIの例が2つあります。1つは57分、もう1つは夜通しで6時間49分止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。
 
-そこでフックを足しました。フックとは利用者やプラグインが登録するコマンドです。Claude Codeは決まった場面になるとこれを自動で動かします。このフックは承認の確認が出る場面で利用者の代わりに「承認しない」と答え、実行を求めたAIに次にどうするかを伝える文を返します。返す文は一時期「承認の要らない別のやり方で実行して」というルールでした。プルリクエストを見直すAIはこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。確認が見ない別のツールで同じものを消しても文面に合うからです。今の文は確認が何を防いでいるかという目的を伝えます（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
+そこでフックを足しました。フックとは利用者やプラグインが登録するコマンドです。Claude Codeは決まった場面になるとこれを自動で動かします。このフックは承認の確認が出る場面で利用者の代わりに「承認しない」と答え、実行を求めたAIに次にどうするかを伝える文を返します。返す文は一時期「承認の要らない別のやり方で実行して」というルールでした。プルリクエストを見直すAIはこのルールが抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。確認が見ない別のツールで同じものを消すやり方もこのルールの文面に合うからです。そのやり方は文面を守ったまま目的を外れます。この指摘を受けて返す文をルールから目的に書き換えました。今の文は確認が何を防いでいるかという目的を伝えます（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
 
 ```text
 Write the same act so that it meets what the prompt guards against, such as an rm with each path
@@ -45,7 +45,7 @@ wouldn't see.
 
 ## 些末な多数よりも欠かせない少数を
 
-この原則をAIに持たせる前、私は作りすぎで失敗しました。私が頼んだのは1つのツールです。AIの作業が利用上限で止まったら、上限が解けたときに再開させます。AIは私が初めて実物で試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。どの追加もそれだけを見れば理由がありました。しかもAIは私が欠かせないと挙げた要望を2つ削り、私が決めることはないと伝えていました。
+この原則をAIに持たせる前、私は作りすぎで失敗しました。私が頼んだのは1つのツールです。そのツールはAIの作業が利用上限で止まったら、上限が解けたときに作業を再開させます。AIは私が初めて実物で試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。どの追加もそれだけを見れば理由がありました。しかもAIは私が欠かせないと挙げた要望を2つ削り、私が決めることはないと伝えていました。
 
 そこで私はこの原則をプラグインの中心に置きました。今は仕事を進めるAIが足すものと残すものの1つずつに次の問いを立てます（[orchestrator.md](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/orchestrator.md#L21-L22)）。
 
@@ -60,7 +60,7 @@ its people would be at a loss without it.
 
 ## 手戻りよりも最初の品質を
 
-作るAIと判定するAIに同じ基準を渡したところ、判定するAIが最初の版の誤りを拾いました。夜のうちにAIの作業を進めるツールを作ったときのことです。作るAIの最初の版は失敗した実行の一部を再試行していませんでした。フォルダがない、`claude`コマンドが見つからないといった理由で起動できなかった実行です。判定するAIがこれを見つけ、次の版で直りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L107)）。
+作るAIと判定するAIに同じ基準を渡したところ、判定するAIが最初の版の誤りを拾いました。夜間ツール、つまり夜のうちにAIの作業を進めるツールを作ったときのことです。作るAIが最初に作った版は失敗した実行の一部を再試行していませんでした。フォルダがない、`claude`コマンドが見つからないといった理由で起動できなかった実行です。判定するAIがこれを見つけ、次の版で直りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L107)）。
 
 基準になかったことは逆に手戻りを生みました。作るAIはコードの動きをそのまま言い直すコメントを書いていました。あるプルリクエストではそうしたコメントのせいで、コードの変更1つに7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。そこで「コメントにはコードが言えないことだけを書く」という条件をコードの基準に足しました。作るAIと判定するAIはこの条件の入った同じ基準を受け取ります。
 
@@ -72,7 +72,7 @@ its people would be at a loss without it.
 
 ## 完璧よりも速さを
 
-夜間ツールのAIは5つの機能を1つずつ完成させて積みました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L93)）。各機能はテストが通った時点で完成とし、次の機能に進みました。5つ目の評価では途中で足した作業が始まるまで最大1分かかるという指摘が出ました。一晩の作業に1分は響かないため、これは見送りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L125)）。プラグイン自体も1つの成果物が判定を受ける回数を2回までにしています。残った点は仕事を進めるAIが重みを量り、扱いを決めます（[record.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/steering/record.py#L19-L21)）。
+夜間ツールのAIは5つの機能を1つずつ完成させて積みました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L93)）。各機能はテストが通った時点で完成とし、次の機能に進みました。5つ目の機能の評価では途中で足した作業が始まるまで最大1分かかるという指摘が出ました。一晩の作業に1分は響かないため、これは見送りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L125)）。プラグイン自体も1つの成果物が判定を受ける回数を2回までにしています。残った点は仕事を進めるAIが重みを量り、扱いを決めます（[record.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/steering/record.py#L19-L21)）。
 
 ![夜間ツールの5つの機能を階段状に積んだ図。どれもテストが通って完成してから次を積んだ。5つ目の評価で出た最大1分の開始遅れは一晩には響かないため見送った](images/stack.ja.png)
 
