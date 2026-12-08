@@ -23,9 +23,9 @@
   <g fill="#666666" text-anchor="end">
     <text x="380" y="105">手順やスクリプト</text>
     <text x="380" y="165">些末な多数</text>
-    <text x="380" y="225">手戻り</text>
+    <text x="380" y="225">あとの手直し</text>
     <text x="380" y="285">完璧</text>
-    <text x="380" y="345">整理</text>
+    <text x="380" y="345">整頓</text>
   </g>
 
   <g font-size="13" fill="#666666" text-anchor="middle">
@@ -38,10 +38,10 @@
 
   <g fill="#c8361d" font-weight="bold">
     <text x="460" y="105">目的</text>
-    <text x="460" y="165">欠かせない少数</text>
-    <text x="460" y="225">最初の品質</text>
+    <text x="460" y="165">重要な少数</text>
+    <text x="460" y="225">最初の作り込み</text>
     <text x="460" y="285">速さ</text>
-    <text x="460" y="345">中身</text>
+    <text x="460" y="345">使う人への価値</text>
   </g>
 
   <g stroke="#222222" stroke-width="1.2" fill="none">
