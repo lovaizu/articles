@@ -10,7 +10,7 @@
   <g font-size="14">
     <rect x="44" y="72" width="392" height="56" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
     <text x="60" y="96" font-weight="bold" font-size="15">目的</text>
-    <text x="60" y="117">成果物を使う人が、何を達成するか</text>
+    <text x="60" y="117">成果物を使う人が何を達成するか</text>
     <rect x="44" y="146" width="392" height="56" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
     <text x="60" y="170" font-weight="bold" font-size="15">成功要因</text>
     <text x="60" y="191">目的に届くために、すべて成り立つべき少数のこと</text>
@@ -20,7 +20,7 @@
     <text x="60" y="286" fill="#2563eb" font-weight="bold">理由と出典つき（例：Fowler『リファクタリング』）</text>
     <rect x="76" y="310" width="360" height="76" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
     <text x="92" y="333" font-weight="bold" font-size="15">手順（必要条件ごと）</text>
-    <text x="92" y="354">どれも、何をもたらすかから始まる</text>
+    <text x="92" y="354">どれも何をもたらすかから始まる</text>
     <text x="92" y="374">例：So that ..., ...（…するために、…）</text>
   </g>
   <g stroke="#9ca3af" stroke-width="1.5">

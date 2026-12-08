@@ -6,7 +6,7 @@ topics: ["claudecode", "aiagent", "ai", "promptengineering", "claude"]
 published: false
 ---
 
-AIエージェントに渡すのは細かな手順ではなく、誰が何を達成するかという目的です。そのうえで、目的から外れないための仕組みを4つ持たせます。するとエージェントは作りすぎず、プロンプトが想定していない場面でも目的に沿って動きます。
+AIエージェントに渡すのは細かな手順ではなく、誰が何を達成するかという目的です。そのうえで目的から外れないための仕組みを4つ持たせます。するとエージェントは作りすぎず、プロンプトが想定していない場面でも目的に沿って動きます。
 
 この記事はAIエージェントやそのハーネスを作っている人に向けて書きました。ハーネスとはエージェントを動かすプロンプトやツール、フック、サブエージェントの組み合わせです。プロンプトを書いてエージェントに何段階かの仕事を任せた経験があれば読めます。読み終えたら次の4つを自分のエージェントやハーネスに取り入れられます。
 
@@ -15,7 +15,7 @@ AIエージェントに渡すのは細かな手順ではなく、誰が何を達
 - 他の人が実証したベストプラクティスを丸ごと使い、自分で作り直さない。
 - 成果と要望と解決策を1本の木にした機会解決ツリーを持ち、仕事全体を常に目的に向ける。
 
-4つの考え方はすべて、私が作っているClaude Codeのプラグイン[rn](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/README.md)の設計に組み込んであります。rnは依頼から成果物を作るプラグインです。作る役や評価する役などのサブエージェントに仕事を分けます。rnの開発もrn自身で進め、その記録は公開リポジトリに残っています。各節ではその記録から抜粋を示します。どの考え方もrnなしで取り入れられます。
+4つの考え方はすべて私が作っているClaude Codeのプラグイン[rn](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/README.md)の設計に組み込んであります。rnは依頼から成果物を作るプラグインです。作る役や評価する役などのサブエージェントに仕事を分けます。rnの開発もrn自身で進め、その記録は公開リポジトリに残っています。各節ではその記録から抜粋を示します。どの考え方もrnなしで取り入れられます。
 
 ![4つの考え方がそれぞれエージェントを目的に向ける図](images/overview.ja.png)
 
@@ -25,7 +25,7 @@ AIエージェントに渡すのは細かな手順ではなく、誰が何を達
 
 以前のrnはある依頼を受けました。AIの作業が利用上限で止まったら、上限が解けたときに再開させるという依頼です。rnは利用者が初めて実物を試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。
 
-この結果を受けてrnを作り直し、欠かせない少数を作り込んで残りを徹底して削るという考え方を中心に据えました。作り直したrnで同じ依頼を3回試しました。1回目は1時間20分かけて834行を作り、それでも試せるものはありませんでした（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。リポジトリのチェックを通すため、テストやカバレッジの仕組みを次々に呼び込んだからです。3回目は1時間17分、成果物3つと124行で、利用者が試せるところに届きました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。
+この結果を受けて私はrnを作り直し、欠かせない少数を作り込んで残りを徹底して削るという考え方を中心に据えました。作り直したrnで同じ依頼を3回試しました。1回目は1時間20分かけて834行を作り、それでも試せるものはありませんでした（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。リポジトリのチェックを通すため、テストやカバレッジの仕組みを次々に呼び込んだからです。3回目は1時間17分、成果物3つと124行で、利用者が試せるところに届きました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。
 
 ![同じ依頼で利用者が試せるまでに作った行数を比べた棒グラフ。以前のrnは6,079行、作り直したrnの1回目は834行で試せず、3回目は124行で試せた](images/pareto.ja.png)
 
@@ -54,7 +54,7 @@ proves wrong comes back with what shows it. What the user decided stays, as only
 
 rnの役は利用者が見ていない間もバックグラウンドで動きます。ところが変数を含むパスへの`rm`を実行するとき、Claude Codeは承認を省く`bypassPermissions`モードでも承認を求めて止まる場合があります。変数が空なら思わぬ範囲を消すからです。記録では評価する役が57分、作る役が夜通し6時間49分、この承認待ちで止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。
 
-この待ちをなくすため、承認プロンプトを断って理由をエージェントに返すフックをrnに足しました。返す文は一時期`Do the act another way that needs no approval`（承認の要らない別のやり方で実行して）というルールでした。プルリクエストを見直す役はこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。承認プロンプトが見ない別のツールや手段でも同じ削除はできてしまうからです。返す文は書き換え、承認プロンプトが何を防いでいるかという意図を伝えるようにしました（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
+この待ちをなくすため、私は承認プロンプトを断って理由をエージェントに返すフックをrnに足しました。返す文は一時期`Do the act another way that needs no approval`（承認の要らない別のやり方で実行して）というルールでした。プルリクエストを見直す役はこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。承認プロンプトが見ない別のツールや手段でも同じ削除はできてしまうからです。私は返す文を書き換え、承認プロンプトが何を防いでいるかという意図を伝えるようにしました（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
 
 ```python
 TURNED_DOWN = (
@@ -71,7 +71,7 @@ TURNED_DOWN = (
 
 ![返す文がルールのときと目的と意図のときを比べる図。ルールは別の手段での同じ削除を許すと指摘された。目的と意図を返された役はrmを空の変数で止まる形に書き直し、承認なしで2つのファイルを消した](images/rule-and-purpose.ja.png)
 
-ルールは名指しした場面にしか届きません。エージェントは目の前の場面がルールに載っているかどうかで動くため、載っていない場面では手がかりを失います。場面ごとにルールを足していくとプロンプトは膨らみ続けます。目的と意図があればエージェントは名指しされていない場面もそこから判断します。Anthropicの[プロンプトのベストプラクティス](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance)にも`Claude can generalize from the explanation.`とあります。手順を固定したプロンプトやスクリプトはモデルが良くなっても同じ手順をなぞります。一方、目的と意図で書いたプロンプトはモデルが良くなるたびにその恩恵を受けると考えています。
+ルールは名指しした場面にしか届きません。エージェントは目の前の場面がルールに載っているかどうかで動くため、載っていない場面では手がかりを失います。場面ごとにルールを足していくとプロンプトは膨らみ続けます。目的と意図があればエージェントは名指しされていない場面もそこから判断します。Anthropicの[プロンプトのベストプラクティス](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance)にも`Claude can generalize from the explanation.`とあります。手順を固定したプロンプトやスクリプトはモデルが良くなっても同じ手順をなぞります。これに対して目的と意図で書いたプロンプトはモデルが良くなるたびにその恩恵を受けると考えています。
 
 rnの役のプロンプトはどれもステップの前に次の1文を置いています（[generator.md](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/generator.md#L15)）。
 
@@ -103,7 +103,7 @@ So that the maintainer has no comment to change along with the code it says agai
 
 ![ベストプラクティスのファイルが目的、成功要因、必要条件を持ち、各必要条件の手順は何をもたらすかから始まる。作る役と評価する役が同じ必要条件を読む図](images/best-practice.ja.png)
 
-以前、rnが作るコードにはコードの動きをそのまま言い直すコメントが入っていました。あるプルリクエストではモジュール冒頭にあるこうした説明文のせいで、コードを1か所変えるだけで7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。rnは作る役のプロンプトに独自のルールを足してこれを直したのではありません。コードのベストプラクティスに条件を1つ足し、Fowlerの『リファクタリング』にあるコードの臭い「コメント」をその根拠にしました（[code/best-practice.json](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/best-practices/code/best-practice.json#L48-L49)）。
+以前rnが作るコードにはコードの動きをそのまま言い直すコメントが入っていました。あるプルリクエストではモジュール冒頭にあるこうした説明文のせいで、コードを1か所変えるだけで7つのファイルを書き直す必要がありました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。rnは作る役のプロンプトに独自のルールを足してこれを直したのではありません。コードのベストプラクティスに条件を1つ足し、Fowlerの『リファクタリング』にあるコードの臭い「コメント」をその根拠にしました（[code/best-practice.json](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/best-practices/code/best-practice.json#L48-L49)）。
 
 ```json
 "what": "Does each comment in the code say only what the code can't, such as the reason for a choice, a measured fact, or a step to take by hand?",
@@ -135,7 +135,7 @@ So that the maintainer has no comment to change along with the code it says agai
 
 [機会解決ツリー](https://www.producttalk.org/opportunity-solution-trees/)（Opportunity Solution Tree）はTeresa Torresが広めたプロダクト開発の手法です。根には誰が何を得るかという成果を置きます。その下には利用者の言葉で書いた要望や困りごとを枝分かれさせます。この要望や困りごとを機会と呼びます。各機会の下に解決策を置きます。各解決策の下にはそれが成り立つための前提を置きます。
 
-先ほど6,079行を作った仕事でrnは利用者の要望を2つ削りました。利用者が最初のコメントで挙げた、4番目と5番目の要望です。利用者はその2つを欠かせない少数に入れていました。それでもrnは利用者に決めてもらうことはないと伝えていました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。1つ目の考え方で削ってよいのは作るものです。利用者の要望ではありません。
+先ほど6,079行を作った仕事でrnは利用者の要望を2つ削りました。利用者が最初のコメントで挙げた4番目と5番目の要望です。利用者はその2つを欠かせない少数に入れていました。それでもrnは利用者に決めてもらうことはないと伝えていました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。1つ目の考え方で削ってよいのは作るものです。利用者の要望ではありません。
 
 作り直したrnは仕事ごとに機会解決ツリーをファイルに持ちます。利用者が挙げた要望は機会として木に残り、どれを作るかは利用者が選びます。作らなかった機会は仕事の終わりで利用者へ示し、今作るかIssueに残すかを尋ねます。この教訓そのものもrnを作り直す仕事の木に機会として入りました。
 
@@ -178,4 +178,4 @@ So that the maintainer has no comment to change along with the code it says agai
 
 ## まずはルールを1つ、目的と意図に書き換える
 
-最初に取り入れるなら、2つ目の考え方をおすすめします。今あるプロンプトのルールを1つ書き換えるだけで始められ、結果は次の実行で確かめられます。ほかの3つもプロンプトには目的と意図として書きます。rnの設計とrnをrnで作った記録はすべて[lovaizu/ccpm](https://github.com/lovaizu/ccpm)にあります。
+最初に取り入れるなら2つ目の考え方をおすすめします。今あるプロンプトのルールを1つ書き換えるだけで始められ、結果は次の実行で確かめられます。ほかの3つもプロンプトには目的と意図として書きます。rnの設計とrnをrnで作った記録はすべて[lovaizu/ccpm](https://github.com/lovaizu/ccpm)にあります。

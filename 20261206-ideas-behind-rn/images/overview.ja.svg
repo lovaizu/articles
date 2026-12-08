@@ -6,7 +6,7 @@
   </defs>
   <rect width="880" height="400" fill="#ffffff"/>
   <rect x="190" y="28" width="500" height="76" rx="10" fill="#2563eb"/>
-  <text x="440" y="60" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">目的：誰が、何を達成するか</text>
+  <text x="440" y="60" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">目的：誰が何を達成するか</text>
   <text x="440" y="88" text-anchor="middle" font-size="14" fill="#ffffff">エージェントが判断に迷うたびに立ち返るもの</text>
   <g stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow)">
     <path d="M121,220 L300,108"/>

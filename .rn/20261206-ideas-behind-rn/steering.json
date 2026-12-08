@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "003",
-      "task": "Write 20261206-ideas-behind-rn/ja.md and its Japanese figures, stating the four ideas behind rn, each grounded in rn's design and the records of building rn by rn.",
-      "kind": "article",
-      "refactor": "refactor-doc",
-      "evaluated": 2,
-      "next": "refactorer"
-    },
-    {
       "id": "004",
       "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, stating the same four ideas.",
       "kind": "article",

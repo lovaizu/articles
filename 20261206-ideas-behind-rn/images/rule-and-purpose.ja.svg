@@ -37,7 +37,7 @@
     <text x="225" y="229" font-size="15">「承認の要らない別のやり方で</text>
     <text x="225" y="253" font-size="15">実行して」</text>
     <rect x="20" y="300" width="410" height="85" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
-    <text x="225" y="334" font-size="14">承認プロンプトが見ない別のツールや手段でも、</text>
+    <text x="225" y="334" font-size="14">承認プロンプトが見ない別のツールや手段でも</text>
     <text x="225" y="358" font-size="14">同じ削除ができてしまう</text>
     <rect x="20" y="405" width="410" height="75" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
     <text x="225" y="437" font-size="14" font-weight="bold" fill="#dc2626">プルリクエストを見直す役が</text>
@@ -61,7 +61,7 @@
     <rect x="450" y="405" width="410" height="75" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
     <text x="655" y="437" font-size="14" font-weight="bold" fill="#2563eb">承認なしで動き、消すはずだった</text>
     <text x="655" y="461" font-size="14" font-weight="bold" fill="#2563eb">2つのファイルを消した</text>
-    <text x="655" y="520" font-size="16" font-weight="bold">目的と意図から、同じ操作を安全に書き直せる</text>
+    <text x="655" y="520" font-size="16" font-weight="bold">目的と意図から同じ操作を安全に書き直せる</text>
   </g>
   <g stroke="#2563eb" stroke-width="2" fill="none">
     <path d="M655,275 V296" marker-end="url(#arrow-blue)"/>
