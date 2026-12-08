@@ -1,139 +1,102 @@
 {
  "goal": {
-  "what": "A developer who meets the article in a feed or a shared post decides from its title and opening whether it serves their work, and if it does, puts what it teaches to use in their own work, as the article holds only what brings them to that decision and that use.",
+  "what": "A reader who meets the article in a feed, a search, or a shared link tells from its title whether it's for them, and if it is, takes from one quick reading a message that's new and useful in their own work, and trusts it enough to act on it.",
   "critical_success_factors": [
    {
-    "what": "The reader tells from the title and the opening that the article is for them and what they take away from it.",
+    "what": "The reader tells from the title and from the words that the article speaks in that it's written for them.",
     "necessary_conditions": [
      {
       "id": "N1",
-      "about": "Front matter",
-      "what": "Does the title say what the reader takes away for their work, in the words they use, and does the front matter fill each field that the platform shows beside the title in its feeds and cards?",
-      "why": "A reader meets the article as a line in a feed or a card in a post, and opens it only when that line names something they want for their work. The [editor guide of dev.to](https://dev.to/p/editor_guide) asks for a clear, descriptive title with the keywords readers search for, and Zenn and dev.to both show the topics or tags beside it.",
+      "about": "title, body",
+      "what": "Is the article written for one intended reader, whom someone reading the title and the text alone can name by the work they do and what they already know?",
+      "why": "A reader opens an article and reads on only once they see that it's for them, and an article that fits one reader's work and knowledge fits each reader like them, while one written for everyone loses each. Julia Evans's [Patterns in confusing explanations](https://jvns.ca/blog/confusing-explanations/) finds that many explanations assume knowledge that their readers don't have, or expect a different reader from one paragraph to the next.",
       "items": [
-       "So that the title speaks to the people the article is for, take from the readers' aim, as agreed, those people by the work they want done, such as `you build an AI agent or the harness that runs it`.",
-       "So that the title promises what the reader gets, take the points that the article teaches, as agreed, and ask what the reader can do in their own work once they hold them, such as `keep an agent's work on track over a long run`.",
-       "So that the reader who searches or scans a feed sees their own aim, write the title as that takeaway, in the words that the readers use for the subject and search for, such as `agent harness` in place of the name of the author's own product.",
-       "So that a reader who meets the en.md card on dev.to tells whether it's for them, write the description as one sentence on whom the article is for and what they take away.",
-       "So that the article reaches the feeds that its readers watch, open the platform's page of each candidate topic or tag, at `https://zenn.dev/topics/<topic>` or `https://dev.to/t/<tag>`, and ask whether its latest articles are on the same subject for the same readers. Keep those where they are, and, on Zenn, where several remain, prefer the topic with more articles by the count that its page shows.",
-       "So that the ja.md card on Zenn shows the subject at a glance, choose one emoji that a reader in the role connects with the subject.",
-       "So that the title lets the right readers in and the others pass, read it alone as a reader in the role would, and ask whether they can say what they'd get. Read it as someone outside the role, and ask whether they can tell that it isn't for them. Where either answer is no, name the takeaway more narrowly."
+       "To aim the article, take from the decisions agreed for it its intended reader, and write that reader down as one person at a moment of their work: the work they do, what they want done, and what they already know, such as `a developer who builds agents with an LLM API and has never let one run for hours`.",
+       "So that the right readers see that the article is for them, name in the title the reader's work or the moment in it that the article answers, in the words that the reader uses for it.",
+       "So that each passage fits that one reader, read the draft as them, and ask at each term, step, and claim whether it assumes the knowledge that they have. Explain what it assumes that they lack, and cut what they already know well.",
+       "To check that the title lets the right readers in and the others pass, read it alone as someone outside the intended reader's work, and ask whether they can tell that it isn't for them. Where they can't, name the reader's work more narrowly."
       ]
      },
      {
       "id": "N2",
-      "about": "the opening",
-      "what": "Does the opening say whom the article is for and what they must already know, what they can do once they've read it, and what its points rest on, before the first point?",
-      "why": "A reader who opened the article reads on only once they see it's for them, it gives them something they can use, and its author can tell it. The [pitch that Smashing Magazine asks](https://www.smashingmagazine.com/write-for-us/) of its authors names the same three: the target audience and their level, what they take away, and why the author can write it, and the [Google technical writing course](https://developers.google.com/tech-writing/two/large-docs) has an introduction state its scope, prerequisites, and exclusions.",
+      "about": "title, body",
+      "what": "Does the article say each thing in the words that its intended reader uses, with each term that they don't know explained in a few words at its first use?",
+      "why": "A reader finds an article by the words they search for, and reads on only as far as words they know carry them. The Nielsen Norman Group's [match between the system and the real world](https://www.nngroup.com/articles/match-system-real-world/) speaks the users' language in place of the system's own terms, and Paul Graham's [Write Simply](https://paulgraham.com/simply.html) uses ordinary words, so that the reader's energy goes to the ideas.",
       "items": [
-       "So that the reader sees at once that the article is for them, take from the readers' aim, as agreed, the readers and the work they want done, and name them as narrowly as N1's title does.",
-       "So that the reader can follow each point without leaving to look something up, list each term and tool that the points use, and ask whether a reader in the role uses it already. Name each that they don't and that the article doesn't explain, with a link where they can learn it.",
-       "So that the reader sees what they gain for their work, write what they can do once they've read it, naming each point as an act in their own work, not as a topic, such as `let a second agent judge each result` in place of `evaluation`.",
-       "So that the reader trusts the author to tell it, take what the points rest on, such as the real system that the author built and the records of its building, and write in one sentence why the author can tell it, with a link to that system.",
-       "So that no reader reads on for something the article doesn't give, where they would expect such a thing, such as the author's product being needed or a full tutorial, say in one sentence what the article gives in its place.",
-       "So that the reader reaches the first point soonest, take out each sentence of the opening in turn, and ask whether the rest still says each thing that this condition names. Where it does, delete that sentence."
+       "To find the reader's words, list the names that the article uses for its subject and its parts, and ask of each what the intended reader calls that thing when they search for it or talk of it, such as in their issues, their questions, or the docs they use. Take the reader's word over the author's own, such as the name of the author's tool.",
+       "So that the reader meets no word they don't know, where the article needs the subject's own name, such as to let the reader find it in a linked source, explain that name in a few words at its first use.",
+       "So that the reader reads with ease, write each sentence in ordinary words, as you'd say it to that reader, and split each sentence that brings in more than one idea new to them, so that each new idea gets its own sentence."
       ]
      }
     ]
    },
    {
-    "what": "The reader grasps each point at a glance, and the whole in one reading.",
+    "what": "The reader takes in at once one message that's new and useful in their own work, and spends no time on anything else.",
     "necessary_conditions": [
      {
       "id": "N3",
-      "about": "<point>",
-      "what": "Does each point's section open with a heading and a first sentence that state the point itself, as what the reader's system does and what that gives them?",
-      "why": "Most readers scan the headings and the first sentence of each section, so each point reaches them there, and the rest of the section supports it. Each pattern in Anthropic's article [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) opens with one sentence that defines it, before its figure and its use.",
+      "about": "title, body",
+      "what": "Does the article carry one message that's new and useful in the intended reader's work, which its title promises and each part of it serves?",
+      "why": "A reader takes away a point that holds together, while a list of points leaves them with none, and they keep reading only while each part serves that point. A List Apart's [Write for Us](https://alistapart.com/about/contribute/) asks for a thesis and a clear argument, not just a list of tips, Paul Graham's [Writing, Briefly](https://paulgraham.com/writing44.html) tries to tell the reader something new and useful and cuts everything unnecessary, and Chip and Dan Heath's Made to Stick strips an idea to its core.",
       "items": [
-       "So that the reader takes in the point from its first sentence alone, take each point as agreed, and write it as one sentence whose subject is the reader's system, and whose verb says what it does and what that gives them, such as `A second agent judges each result, so the first never grades its own work`.",
-       "So that a reader who scans only the headings still gets each point, write the heading as the short form of that sentence, as a claim, such as `Let a second agent judge the work`.",
-       "So that the reader follows each point in one reading, ask of each which other point a reader needs first to follow it, and put each after the points it rests on.",
-       "So that a scanning reader gets the whole, read the headings and the first sentences alone, and ask whether a reader in the role could say each point back from them. Where they couldn't, rewrite that heading or sentence."
+       "To settle the message, take from the decisions agreed for the article what it teaches, and write it as one sentence that says what the intended reader can do, decide, or see in their own work once they've read it, such as `A second agent that judges each result keeps a long-running agent from reporting work that it never did.`",
+       "So that the message is worth the reader's time, ask what that reader already knows of the subject from what they read and use, and which part of the message is new to them. Aim the message at that part, such as the author's own case, a recent change in the tools, or what the way the reader knows misses.",
+       "Where the article makes several points, so that they add up to one message, ask what the reader gets from them together, write that as the message, and tie each point to it.",
+       "So that the title keeps its promise, write the title as what the message gives the reader. Once the body is written, ask whether it gives what the title promises, no more and no less, and mend whichever of the two drifted from the message.",
+       "So that the reader spends their time only on the message, take out each paragraph, figure, and aside in turn, and ask whether the reader still grasps, trusts, and can use the message. Where they can, delete it, and leave a thing worth telling that serves another message for another article."
       ]
      },
      {
       "id": "N4",
-      "about": "the opening, <point>",
-      "what": "Does a figure carry each structure, flow, or contrast that the reader needs to grasp a point, so that the text says only what the figure doesn't?",
-      "why": "A reader takes in a figure at a glance, while few read long text, so the article tells what it can by its figures, as the repository's conventions for figures say.",
+      "about": "body",
+      "what": "Does the message get across at once, so that a reader who stops early or only skims the article takes it away?",
+      "why": "Readers on the web skim and stop early, and a reader who meets the main point first understands the details that follow it. The Nielsen Norman Group's [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/) starts with the main point and front-loads each heading and each paragraph, and Kinoshita Korekiyo's 理科系の作文技術 puts the point before its grounds.",
       "items": [
-       "So that the reader gets a figure where text alone would slow them, ask of each point what the reader must see to grasp it: the parts and how they connect, the steps in their order, or the work without the point beside the work with it. Where one or two sentences carry it, draw no figure.",
-       "So that the reader sees the whole before its parts, where the article has several points, draw one figure for the opening that shows every point at once and how each brings the reader toward their aim.",
-       "So that the figure shows what the reader must see, choose its form by that: a before-and-after for a point that changes how a system works, a flow for steps in an order, and a structure for parts that work together.",
-       "So that the reader finds the point in the figure at a glance, draw only the parts and the arrows that the reader would otherwise get wrong, label each in the words that the text uses, and say in the text beside the figure only what more the reader needs.",
-       "So that each platform shows the figure and a reader who can't see it still gets it, draw each figure as an SVG file in the article's language, with its PNG file, as the repository's conventions for figures say, and give it alt text that says what it shows.",
-       "So that each figure carries its point alone, open its PNG file by itself, without the text, and ask whether a reader in the role could say the point from what it shows. Where they couldn't, redraw it."
+       "So that the reader has the message wherever they stop, state it where the reader starts reading, such as the title and the first paragraph, before the story and the grounds that support it.",
+       "Where the article's form leaves the order of the parts open, rank what supports the message by how much the intended reader needs it, and put the most needed first, so that each later part is one that the reader can skip.",
+       "So that a reader who skims still gets each part, write each heading and the first sentence of each paragraph as that part's point, such as `Let a second agent judge the work` in place of `Evaluation`.",
+       "To check that the message gets across at once, read only the title, the headings, and the first sentence of each paragraph, and ask whether the intended reader could say the message back. Where they couldn't, rewrite the place where it's lost."
       ]
      },
      {
       "id": "N5",
-      "about": "the whole",
-      "what": "Does the text read as written first in the article's language, in the words that its readers use, with each term of the subject's own explained at its first use, and with no paragraph that the reader can do without?",
-      "why": "A reader slows or stops at a sentence that reads as translated, a term they don't know, or a paragraph that doesn't serve them. Julia Evans's [advice on blogging](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) writes for one person, leaves out concepts that they already know, and keeps a post to the few things that it teaches.",
+      "about": "body",
+      "what": "Does the article show in a figure each part of its message that the intended reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, with each figure showing at a glance only what the reader needs from it?",
+      "why": "A reader looks closely at an image that carries information while passing over one that only decorates, as the Nielsen Norman Group's [eye-tracking studies of images](https://www.nngroup.com/articles/photos-as-web-content/) found, so a figure that shows only what the reader needs gets read.",
       "items": [
-       "So that each sentence fits the reader the article is for, picture one reader in the role, such as a developer who builds an agent harness and has never seen the author's product, and write for that reader.",
-       "So that each version reads as written first in its language, write ja.md in Japanese and en.md in English, each from the points and the evidence, not from the other file.",
-       "So that the reader never stops at a word they don't know, ask of each term whether that reader uses it. Where the subject has its own name for a thing that the reader has a word for, use the reader's word. Where the subject's name is needed, such as to find it in the linked records, explain it in a few words at its first use.",
-       "So that the reader spends their time only on what serves them, take out each paragraph in turn, and ask whether the reader still grasps, trusts, and can use each point. Where they can, delete that paragraph.",
-       "So that the reader gets through in one reading, read the article from the top as that reader would, and mark each place where they'd stop. Rewrite each mark for that reader."
+       "To find where the reader needs a figure, ask of each part of the message whether a figure shows it better than sentences do, such as a flow, a structure, a before and after, or a comparison, and draw each such part as a figure, whether or not the draft has one there.",
+       "So that the figure shows only what the reader needs, draw only the elements and the links that the reader would otherwise get wrong, and label each in the reader's words.",
+       "So that a reader who can't see the image still gets what the figure shows, give it alt text that says what it shows."
       ]
      }
     ]
    },
    {
-    "what": "The reader trusts each point, as they see why it's needed and see it work in a real system.",
+    "what": "The reader sees the message hold in work like their own, and trusts it enough to act on it.",
     "necessary_conditions": [
      {
       "id": "N6",
-      "about": "<point>",
-      "what": "Does each point say what goes wrong in a system like the reader's without it, why the usual way doesn't stop that, and how the point does?",
-      "why": "A reader trusts an idea once they see the failure that it answers and why the way they know falls short. The [Diátaxis guide to explanation](https://diataxis.fr/explanation/) asks for the context of a design: its reasons, its constraints, and the alternatives it was chosen over.",
+      "about": "body",
+      "what": "Does the message come with real experience, examples, or a story from work like the intended reader's, at or before each general statement that it shows?",
+      "why": "A reader grasps and remembers an idea through a case they recognize, while an abstract statement or a made-up example leaves them to work out what it's for. Julia Evans's Patterns in confusing explanations starts out concrete with realistic examples, Made to Stick finds that concrete ideas and stories stick, and Smashing Magazine's [guidelines](https://www.smashingmagazine.com/write-for-us/) ask for practical advice that comes from real experience.",
       "items": [
-       "So that the reader sees the failure in their own system, take from the evidence of N7 the failure that each point was made to stop, and write it as what the reader would see, such as `the agent reports a task as done when its tests never ran`.",
-       "So that the reader sees why what they'd try doesn't suffice, name the way that a reader in the role would try first, such as a stricter prompt, and say from the evidence why it doesn't stop that failure.",
-       "So that the reader sees how the point closes that gap, say how the point stops the failure, in terms of the point's sentence of N3."
+       "To find cases that the reader recognizes, open what the article rests on, as agreed, such as the author's own project, a fix, or a measurement, and list the moments in it where the message shows, such as the run where an agent reported work as done that it never did. Ask of each whether a reader in the role meets the same moment in their own work without the author's setup. Take the case from the author's experience where it passes, and else a case from the reader's own work, such as code that sorts records by a field in place of a class named `Bicycle`.",
+       "So that the reader feels the problem before the answer, tell the case as what happened: the situation, what went wrong or surprised the author, and what the author learned, in the reader's terms.",
+       "So that the reader meets the case before the rule, put each example at or before the general statement that it shows."
       ]
      },
      {
       "id": "N7",
-      "about": "<point>",
-      "what": "Does each point show where it works in a real system, by an excerpt of the system or its records that the reader can open, and mark as the author's judgment each claim that nothing shown backs?",
-      "why": "A reader trusts an idea that they see work more than advice, and Smashing Magazine asks for practical advice from real experience in place of a story about a product. Julia Evans marks each statement that she can't back with `I think`, so that a reader tells what's shown from what's judged.",
+      "about": "body",
+      "what": "Does each claim rest on something that the reader can see, such as an excerpt, a run, a measurement, or a linked source, or read as the author's judgment, with no line that sells?",
+      "why": "A reader trusts what they see hold more than advice, tells a fact from an opinion only when the article marks which is which, and stops trusting an article that sells to them. A List Apart asks for convincing arguments, not just opinions, with sources cited, Julia Evans's [Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) marks each statement that she can't back with `I think`, 理科系の作文技術 keeps facts and opinions apart, and Smashing Magazine turns down content marketing.",
       "items": [
-       "So that each point rests on what happened, not on advice, open the real system that it rests on, as agreed, and its records, such as its code, its design notes, and the logs of its runs, and find where the point acts and what it brought.",
-       "So that the reader sees the point's gain in one place, pick the one place that shows it most directly, such as a run's log where a second agent caught a fault that the first had reported as done.",
-       "So that the reader can check the evidence for themselves, show it as a short excerpt, as a code block, a quote, or a picture, with a link by a URL that names a commit, so that the link shows the same text after the system changes.",
-       "So that the excerpt shows the reader only the gain and exposes no one, cut from it what the reader doesn't need, and any private data, such as a person's name, an address, or a key.",
-       "So that the reader tells what's shown from what's judged, ask of each claim in the section what backs it: the excerpt, a linked source, or the author's judgment, and write each judgment as such, such as `I think` in en.md and `と考えています` in ja.md.",
-       "So that the article states nothing the user hasn't settled, where a claim that a point needs has nothing to back it and the agreed decisions don't say how to state it, end with `point`, asking the user how the article states it."
-      ]
-     }
-    ]
-   },
-   {
-    "what": "The reader puts a point to use in their own work.",
-    "necessary_conditions": [
-     {
-      "id": "N8",
-      "about": "<point>",
-      "what": "Does each point say when it applies in the reader's own system, what it costs, and the first change that puts it there without the author's product?",
-      "why": "A reader uses an idea only where they can tell that it fits their system and see the first step to take, and an article that needs the author's product to use reads as an advertisement. Each pattern in Anthropic's article Building effective agents says when to use it and what it trades.",
-      "items": [
-       "So that the reader tells whether the point fits their system, take from the evidence of N7 the conditions under which the point worked, such as long runs or several agents, and write them as the reader's situation.",
-       "So that the reader can weigh the point before they take it, take from the same evidence what it costs, such as more time, more tokens, or one more part to keep, and write it beside those conditions.",
-       "So that the reader can start without the author's product, name the smallest change in a typical system of the readers' kind that carries the point, such as a line in a prompt, one file, or one hook, made with no part of the author's product.",
-       "So that the reader can make the change as written, where it's code or a prompt, show it as a short code block that they can copy.",
-       "So that the reader can start today, ask whether a reader in the role could make that change in their own system today. Where they couldn't, name a smaller change."
-      ]
-     },
-     {
-      "id": "N9",
-      "about": "<closing>",
-      "what": "Does the closing name the point to start with and why, and link the source of the whole subject?",
-      "why": "A reader who has read several points starts sooner when they're told which to put in first, and one who wants more goes to the source of the whole.",
-      "items": [
-       "So that the reader starts without weighing every point again, pick from the costs and the first changes of N8 the point whose first change costs the least and brings most readers the most, and say why in one sentence.",
-       "So that a reader who wants more finds it, link the source of the whole subject, such as its repository."
+       "To find what backs each claim, open what the article rests on, as agreed, such as a system's code, its records, its runs, or a source, and find where the claim shows.",
+       "So that the reader can check the claim, show the piece that shows it most directly as a short excerpt, a quote, or a picture, with a link that keeps showing the same text, such as a URL that names a commit.",
+       "So that the excerpt shows only what serves the reader and exposes no one, cut from it what the reader doesn't need, and any private data, such as a person's name, an address, or a key.",
+       "So that the reader tells a fact from a judgment, ask of each claim what backs it: an excerpt, a source, or the author's judgment, and write each judgment as such, such as `I think`.",
+       "So that the article reads as help and not as an advertisement, ask of each mention of the author's own product, service, or employer whether the reader needs it to take the message. Keep it only where they do, as a plain fact, such as a link to where the evidence lies.",
+       "So that the article states nothing that the user hasn't settled, where a claim that the article needs has nothing to back it and the decisions agreed for the article don't say how to state it, end with `point`, asking the user how the article states it."
       ]
      }
     ]
