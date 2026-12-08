@@ -1,17 +1,26 @@
 {
   "ost": {
-    "outcome": "Builders of an AI agent or its harness take the four ideas behind rn into their own agent or harness, without needing rn, so that the owner's name becomes known for this work and brings freelance work.",
+    "outcome": "Engineers who make things take five priorities, by which work reaches its aim soonest, into their own work, with or without AI, so that the owner's name becomes known for this way of working and brings freelance work.",
     "opportunities": [
       {
-        "opportunity": "As a builder of an AI agent or its harness, I want ideas that I can use in my own agent today, shown working in a real one, not more general advice.",
+        "opportunity": "As an engineer who makes things, I want priorities that bring my work to its aim soonest, shown holding in real work, not more general advice.",
         "solutions": [
           {
             "solution": "A builder reads one article, on Zenn in Japanese or on dev.to in English, that states the four ideas behind rn with figures and grounds each in rn's design and the records of building rn by rn, and finds it from a post on X or LinkedIn.",
-            "target": true,
             "assumptions": [
               "After reading, a builder can name the four ideas and use at least one of them in their own agent or harness today.",
               "Grounding each idea in rn's design and its records makes a builder trust the idea more than general advice.",
               "The posts on X and LinkedIn make builders open the article."
+            ]
+          },
+          {
+            "solution": "An engineer who makes things reads one article, on Zenn in Japanese or on dev.to in English, that states five priorities by which work reaches its aim soonest, each grounded in the records of having an AI hold to it while building rn, and ends by offering rn as the form those priorities took, for the reader to try and tell the owner how it went; they find it from a post on X or LinkedIn.",
+            "target": true,
+            "assumptions": [
+              "After reading, an engineer can name the five priorities and apply at least one to their own work, with or without AI.",
+              "Records of holding an AI to each priority make the priorities more credible than general advice on how to work.",
+              "Some readers try rn and tell the owner how it went.",
+              "The posts on X and LinkedIn make engineers open the article."
             ]
           }
         ]
@@ -20,8 +29,14 @@
   },
   "tasks": [
     {
+      "id": "006",
+      "task": "Rewrite 20261206-ideas-behind-rn/ja.md and its Japanese figures whole, on the five priorities by which work reaches its aim soonest, each grounded in the records of holding an AI to it while building rn, ending with rn as the form they took and an invitation to try it.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
       "id": "004",
-      "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, stating the same four ideas.",
+      "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, on the same five priorities.",
       "kind": "article",
       "refactor": "refactor-doc"
     },
@@ -37,9 +52,13 @@
     "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
     "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
     "The article is made and judged by the best practice of a technical article that PR #13 brought to main, which replaces the one that task 001 made, as the user asked; it fixes no form, so task 003 writes ja.md in the form that fits its message and reshapes the marks that task 002 left in the old template's form where that form doesn't fit, and the article's pull request mends the best practice where the article shows it falls short.",
-    "The article states that the second idea gains from each better model as the author's judgment, such as `と考えています` in ja.md and `I think` in en.md, as nothing in rn's design or records backs it and the user chose to keep the claim.",
-    "The second Round of ja.md mends only what the evaluator of its first Round found: the section on purpose and intent gets a figure that sets a rule, which reaches only the cases it names, beside a stated purpose, which let the agent rewrite the same rm safely; each number of the first section links where it shows, at or beside it, including the runs of 834 and 124 lines; and the claim that the maker meets the judged conditions from the start is backed or written as the author's judgment. Nothing else changes, as the rest passed.",
-    "A fixer mends ja.md for what the evaluator of its second Round found in the section on proven best practices: its opening says how the shared file keeps the agent on the aim, as the file opens on the aim of the deliverable's people and each condition carries why it's needed, so the maker and the judge aim at the same purpose; and the text and best-practice.ja show the file's steps as rn's best practices hold them, each opening on what it brings, such as `So that ..., ...`, so that a reader doesn't take them for the fixed steps that the title sets aside. Nothing else changes, as the rest passed."
+    "The first article, on the four ideas behind rn, failed its first assumption by the user's reading: it read as a list of rn's features with no one message, and its main claim, purpose over rules, is already in Anthropic's prompting guide. The article is made anew on the new target, and ja.md of task 003 is rewritten whole.",
+    "The article is about a way of thinking, not about AI or a plugin: five priorities by which work reaches its aim soonest, which hold for people as for AI. Its examples come from the records of holding an AI to them while building rn, and rn comes only at the end, as the form these priorities took, with an invitation to try it and tell the owner how it went.",
+    "The five priorities, as the user gave them and agreed to their wording, all serving one aim, to cut the noise and reach the aim soonest: (1) the few that matter over the trivial many: add only the few that the people can't do without, and cut the rest thoroughly; (2) quality in the first make over rework: do it right the first time, as rework costs much and an AI is poor at noticing its own errors; (3) once that base holds, speed over perfection, so that improvements stack up; (4) the goal over steps and scripts in running the work; (5) what serves the people over tidying: the substance first, by the deliverable's best practice, and refactoring after it.",
+    "The article's readers are engineers who make things in general, the bulk of Zenn's and dev.to's readers; the priorities are stated so that they hold in work without AI too.",
+    "The claim that an AI is poor at rework is stated as what the records and a checked source show, such as that a model is poor at noticing its own errors without outside feedback, and else as the author's judgment.",
+    "Figures in the article draw arrowheads that the PNG renderer, resvg, orients as drawn, as it ignores marker orient=\"auto-start-reverse\", which left every arrowhead of the first article's figures pointing right.",
+    "The user found the first article's figures plain and unlike one article; the figures of the new article share one visual style."
   ],
   "rn": "0.14.2"
 }
