@@ -23,9 +23,9 @@ AIエージェントに渡すのは細かな手順ではなく、誰が何を達
 
 何かを足すたび、それがないと利用者が目的に届かないかをエージェントに確かめさせます。すると利用者が最初に試せるものが早く手に入ります。
 
-以前のrnはある依頼を受けました。AIの作業が利用上限で止まったら、上限が解けたときに再開させるという依頼です。rnは利用者が初めて実物を試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました。
+以前のrnはある依頼を受けました。AIの作業が利用上限で止まったら、上限が解けたときに再開させるという依頼です。rnは利用者が初めて実物を試せるまでに6,079行を足しました。そのうち5,173行がPythonのコードです。テストは153件ありました（[Issue #86](https://github.com/lovaizu/ccpm/issues/86)）。
 
-この結果を受けてrnを作り直し、欠かせない少数を作り込んで残りを徹底して削るという考え方を中心に据えました。作り直したrnで同じ依頼を3回試しました。1回目は1時間20分かけて834行を作り、それでも試せるものはありませんでした。リポジトリのチェックを通すため、テストやカバレッジの仕組みを次々に呼び込んだからです。3回目は1時間17分、成果物3つと124行で、利用者が試せるところに届きました。
+この結果を受けてrnを作り直し、欠かせない少数を作り込んで残りを徹底して削るという考え方を中心に据えました。作り直したrnで同じ依頼を3回試しました。1回目は1時間20分かけて834行を作り、それでも試せるものはありませんでした（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。リポジトリのチェックを通すため、テストやカバレッジの仕組みを次々に呼び込んだからです。3回目は1時間17分、成果物3つと124行で、利用者が試せるところに届きました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261126-see-it-work-early/steering.json#L38)）。
 
 ![同じ依頼で利用者が試せるまでに作った行数を比べた棒グラフ。以前のrnは6,079行、作り直したrnの1回目は834行で試せず、3回目は124行で試せた](images/pareto.ja.png)
 
@@ -69,6 +69,8 @@ TURNED_DOWN = (
 
 試行では断られた役が返された文のとおりに`rm -- "$S/$n.png"`を`rm -- "${S:?}/${n:?}.png"`へ書き直しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。`${S:?}`は変数が空ならシェルをそこで止めます。書き直した`rm`は承認なしで動き、消すはずだった2つのファイルを消しました。
 
+![返す文がルールのときと目的と意図のときを比べる図。ルールは別の手段での同じ削除を許すと指摘された。目的と意図を返された役はrmを空の変数で止まる形に書き直し、承認なしで2つのファイルを消した](images/rule-and-purpose.ja.png)
+
 ルールは名指しした場面にしか届きません。エージェントは目の前の場面がルールに載っているかどうかで動くため、載っていない場面では手がかりを失います。場面ごとにルールを足していくとプロンプトは膨らみ続けます。目的と意図があればエージェントは名指しされていない場面もそこから判断します。Anthropicの[プロンプトのベストプラクティス](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance)にも`Claude can generalize from the explanation.`とあります。手順を固定したプロンプトやスクリプトはモデルが良くなっても同じ手順をなぞります。一方、目的と意図で書いたプロンプトはモデルが良くなるたびにその恩恵を受けると考えています。
 
 rnの役のプロンプトはどれもステップの前に次の1文を置いています（[generator.md](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/generator.md#L15)）。
@@ -102,7 +104,7 @@ rnのベストプラクティスはREADMEやコード、記事など成果物の
 "why": "A comment that says again what the code under it does is a second place that the maintainer must change with each change of the code, and misleads them once it no longer matches, while a comment on what the code can't say, such as why it waits before a retry, keeps them from undoing what the code is there for. The items follow the practice of Fowler's smell Comments in Refactoring: say in the code what a comment would explain, and keep a comment for what no code can say."
 ```
 
-「良いコメントを書いて」と頼むだけなら、何が良いかはモデルの記憶任せです。自分で書いたルールは出典や理由を持たないまま増えていきます。作る役と評価する役の基準が別々なら、作る役は評価で差し戻され続けます。実証済みのやり方を出典ごと1つのファイルにして両方に渡すなら、作る役は評価される条件を最初から満たしにいきます。
+「良いコメントを書いて」と頼むだけなら、何が良いかはモデルの記憶任せです。自分で書いたルールは出典や理由を持たないまま増えていきます。作る役と評価する役の基準が別々なら、作る役は評価で差し戻され続けます。実証済みのやり方を出典ごと1つのファイルにして両方に渡すなら、作る役は評価される条件を最初から満たしにいくと考えています。
 
 ベストプラクティスのない種類には作る前にそれを用意します。この記事がその例です。rnは記事を書く前に広く受け入れられた書き方のガイドを調べ、記事のベストプラクティスを作りました。その条件の1つはNielsen Norman Groupの逆ピラミッドを出典とし、結論を冒頭に置くよう求めています（[best-practice.json](https://github.com/lovaizu/articles/blob/7e5dd533c26ee8a270086d9d2799ac2a8ac3439a/.rn/best-practices/article/best-practice.json#L53)）。この記事が冒頭で結論を述べているのはその条件に従ったからです。
 
