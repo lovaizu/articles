@@ -42,9 +42,8 @@
     "The deliverables are 20261206-ideas-behind-rn/ja.md, en.md, social.md, and the figures in images/, each as an SVG file with its PNG file, as Issue #10 and CLAUDE.md set.",
     "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
     "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
-    "A technical article gets its best practice first, made by the meta best practice at .rn/best-practices/article/, and the user settles each of its conditions that the aim leaves open before the article is written.",
-    "rn's text doesn't state that the second idea gains from each better model; how the article states that point is the user's to settle before ja.md is written.",
-    "The article's best practice opens each item on what it brings the reader before the act, asks only what a maker working alone can do, and picks topics by what Zenn and dev.to show, as the evaluator of its first Round found."
+    "The article is made and judged by the best practice of a technical article that PR #13 brought to main, which replaces the one that task 001 made, as the user asked; it fixes no form, so task 003 writes ja.md in the form that fits its message and reshapes the marks that task 002 left in the old template's form where that form doesn't fit, and the article's pull request mends the best practice where the article shows it falls short.",
+    "rn's text doesn't state that the second idea gains from each better model; how the article states that point is the user's to settle before ja.md is written."
   ],
   "rn": "0.14.2"
 }
