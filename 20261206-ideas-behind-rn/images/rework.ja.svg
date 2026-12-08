@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <rect x="200" y="60" width="200" height="44" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <text x="300" y="88" fill="#222222" text-anchor="middle">説明</text>
+  <rect x="200" y="116" width="200" height="44" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <text x="300" y="144" fill="#222222" text-anchor="middle">テスト</text>
+  <rect x="200" y="172" width="200" height="44" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <text x="300" y="200" fill="#222222" text-anchor="middle">画面</text>
+  <rect x="200" y="228" width="200" height="44" stroke="#c8361d" stroke-width="1.6" fill="none"/>
+  <text x="300" y="256" fill="#c8361d" font-weight="bold" text-anchor="middle">土台の設計</text>
+  <text x="420" y="264" fill="#c8361d" font-size="14" font-weight="bold">最初の誤り</text>
+  <path d="M420,60 H436 V218 H420" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <text x="450" y="145" fill="#666666" font-size="14">上に積んだものまで</text>
+  <text x="450" y="167" fill="#666666" font-size="14">やり直し</text>
+</svg>

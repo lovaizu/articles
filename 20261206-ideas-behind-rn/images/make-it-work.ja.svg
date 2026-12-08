@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="600" height="320" fill="#ffffff"/>
+  <path d="M60,270 H220 V200 H380 V130 H540" stroke="#222222" stroke-width="1.4" fill="none"/>
+  <text x="80" y="258" fill="#c8361d" font-size="16" font-weight="bold">1. 動かす</text>
+  <text x="80" y="292" fill="#666666" font-size="13">Make it work</text>
+  <text x="240" y="188" fill="#222222">2. 整える</text>
+  <text x="240" y="222" fill="#666666" font-size="13">Make it right</text>
+  <text x="400" y="118" fill="#222222">3. 速くする</text>
+  <text x="400" y="152" fill="#666666" font-size="13">Make it fast</text>
+</svg>
