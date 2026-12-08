@@ -34,9 +34,8 @@
       "task": "Rewrite 20261206-ideas-behind-rn/ja.md and its Japanese figures whole, on the five priorities by which work reaches its aim soonest, each grounded in the records of holding an AI to it while building rn, ending with rn as the form they took and an invitation to try it.",
       "kind": "article",
       "refactor": "refactor-doc",
-      "entry": "01-content",
-      "next": "weigh",
-      "evaluated": 1
+      "evaluated": 1,
+      "next": "generator"
     },
     {
       "id": "004",
@@ -62,12 +61,13 @@
     "The article's readers are engineers who make things in general, the bulk of Zenn's and dev.to's readers; the priorities are stated so that they hold in work without AI too.",
     "The claim that an AI is poor at rework is stated as what the records and a checked source show, such as that a model is poor at noticing its own errors without outside feedback, and else as the author's judgment.",
     "Figures in the article draw arrowheads that the PNG renderer, resvg, orients as drawn, as it ignores marker orient=\"auto-start-reverse\", which left every arrowhead of the first article's figures pointing right.",
-    "The user found the first article's figures plain and unlike one article; the figures of the new article share one visual style.",
+    "The figures look like those of a well-made technical book, such as O'Reilly's or Martin Fowler's, not like what an AI draws: a white background of their own, black and gray lines of one thin width, no shadow, gradient, or filled rounded box, one accent color only on what each figure most needs the reader to see, such as the A of `A over B`, labels placed beside what they name in place of a legend, one plain typeface in one or two sizes, few elements, and wide margins.",
     "The five are principles, not practices, after the values, principles, and practices of Kent Beck's Extreme Programming, in the order work goes: the goal over steps, the few over the many, quality in the first make over rework, then speed over perfection, then substance over tidying. The 6,079 lines of the earlier rn are told as the author's own failure, never set against a later count, as a comparison of one's own two versions reads as rigged.",
     "rn, Right now, names this way of thinking, Right for doing it right and now for reaching the aim soonest, and the plugin rn is its form, revealed at the end with an invitation to try it and tell the owner how it went.",
     "The title of ja.md is `Right now：チームにAIを迎えるために`, as the user chose: the name, then the subtitle that says the article's freshest angle, welcoming an AI to the team with the principles a teammate gets, and no count, as the user holds that an article is art and wins its readers by its content. The order チームに before AIを puts the reader's team first and the new member last, where Japanese stresses it, and keeps the article about the team, not about bringing in AI; `前に` lost, as `before` clashes with the `now` of Right now. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
     "The article is one that a lead can hand to their team, human or AI members alike, saying `read this once`, so that the team judges by the same principles and shares their words: each section gives the principle in one sentence as `A over B`, why, what it looks like in a team's daily work, such as settling what done means before starting, review by someone other than the maker, or refactoring once it works, and last, briefly, what holding an AI to it showed. rn shows only in those short records and at the end, and the article reads in about ten minutes.",
-    "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now."
+    "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now.",
+    "The second Round of ja.md mends what the evaluator of its first Round found, and nothing else that passed: the title becomes the one the user chose; the opening says what Right and now mean, so that the title reads from the start; and each section, after its heading states the principle, tells its record of holding an AI to it first, then why and what it looks like in a team's work, as a reader meets the case before the rule. Each figure is drawn again in the style the user chose."
   ],
   "rn": "0.14.2"
 }
