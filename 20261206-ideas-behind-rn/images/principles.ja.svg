@@ -1,53 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="880" height="420" fill="#ffffff"/>
-
-  <g font-size="13" fill="#666666">
-    <text x="60" y="56">仕事の流れ</text>
-    <text x="380" y="56" text-anchor="end">こちらより</text>
-    <text x="460" y="56">こちらを取る</text>
-  </g>
-
-  <g stroke="#666666" stroke-width="1.2" fill="none">
-    <line x1="60" y1="80" x2="60" y2="342"/>
-  </g>
-  <polygon points="55,340 65,340 60,350" fill="#666666"/>
-
-  <g font-size="13" fill="#666666">
-    <text x="76" y="105">進め方を決める</text>
-    <text x="76" y="165">作るものを決める</text>
-    <text x="76" y="225">作る</text>
-    <text x="76" y="285">届ける</text>
-    <text x="76" y="345">仕上げる</text>
-  </g>
-
-  <g fill="#666666" text-anchor="end">
-    <text x="380" y="105">手順やスクリプト</text>
-    <text x="380" y="165">些末な多数</text>
-    <text x="380" y="225">あとの手直し</text>
-    <text x="380" y="285">完璧</text>
-    <text x="380" y="345">整頓</text>
-  </g>
-
-  <g font-size="13" fill="#666666" text-anchor="middle">
-    <text x="420" y="104">よりも</text>
-    <text x="420" y="164">よりも</text>
-    <text x="420" y="224">よりも</text>
-    <text x="420" y="284">よりも</text>
-    <text x="420" y="344">よりも</text>
-  </g>
-
-  <g fill="#c8361d" font-weight="bold">
-    <text x="460" y="105">目的</text>
-    <text x="460" y="165">重要な少数</text>
-    <text x="460" y="225">最初の作り込み</text>
-    <text x="460" y="285">速さ</text>
-    <text x="460" y="345">使う人への価値</text>
-  </g>
-
-  <g stroke="#222222" stroke-width="1.2" fill="none">
-    <path d="M590,100 H610 V340 H590"/>
-    <line x1="610" y1="220" x2="650" y2="220"/>
-  </g>
-  <polygon points="648,215 648,225 658,220" fill="#222222"/>
-  <text x="668" y="226">最短で目的に届く</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="380" viewBox="0 0 840 380" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="840" height="380" fill="#ffffff"/>
+  <text x="60" y="80" fill="#666666">1</text>
+  <text x="90" y="80" fill="#222222">重要な少数を継ぎ足し、些末な多数を徹底的に削る</text>
+  <text x="60" y="140" fill="#666666">2</text>
+  <text x="90" y="140" fill="#222222">最初の品質に力を入れる</text>
+  <text x="60" y="200" fill="#666666">3</text>
+  <text x="90" y="200" fill="#222222">最初の品質を得たら、あとは速さを優先する</text>
+  <text x="60" y="260" fill="#666666">4</text>
+  <text x="90" y="260" fill="#222222">進め方は、手順よりもゴールを優先する</text>
+  <text x="60" y="320" fill="#666666">5</text>
+  <text x="90" y="320" fill="#222222">本質的な価値を先に、整頓はそのあとに</text>
+  <path d="M520,75 H540 V315 H520" stroke="#222222" stroke-width="1.2" fill="none"/>
+  <line x1="540" y1="195" x2="580" y2="195" stroke="#222222" stroke-width="1.2"/>
+  <polygon points="580,190 580,200 590,195" fill="#222222"/>
+  <text x="606" y="191" fill="#c8361d" font-size="22" font-weight="bold">Right now</text>
+  <text x="606" y="220" fill="#666666" font-size="14">正しく、最短でゴールへ</text>
 </svg>

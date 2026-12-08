@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="640" height="430" fill="#ffffff"/>
+  <text x="60" y="215" fill="#c8361d" font-weight="bold">機能を1つ足す</text>
+  <line x1="180" y1="210" x2="240" y2="210" stroke="#666666" stroke-width="1.2"/>
+  <line x1="240" y1="130" x2="240" y2="290" stroke="#666666" stroke-width="1.2"/>
+  <line x1="240" y1="130" x2="280" y2="130" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="280,125 280,135 290,130" fill="#666666"/>
+  <line x1="240" y1="290" x2="280" y2="290" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="280,285 280,295 290,290" fill="#666666"/>
+  <text x="302" y="135" fill="#222222">設定</text>
+  <text x="302" y="295" fill="#222222">エラー処理</text>
+  <line x1="346" y1="130" x2="430" y2="130" stroke="#666666" stroke-width="1.2"/>
+  <line x1="394" y1="290" x2="430" y2="290" stroke="#666666" stroke-width="1.2"/>
+  <line x1="430" y1="90" x2="430" y2="170" stroke="#666666" stroke-width="1.2"/>
+  <line x1="430" y1="90" x2="470" y2="90" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="470,85 470,95 480,90" fill="#666666"/>
+  <line x1="430" y1="170" x2="470" y2="170" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="470,165 470,175 480,170" fill="#666666"/>
+  <text x="492" y="95" fill="#222222">説明</text>
+  <text x="492" y="175" fill="#222222">テスト</text>
+  <line x1="430" y1="250" x2="430" y2="330" stroke="#666666" stroke-width="1.2"/>
+  <line x1="430" y1="250" x2="470" y2="250" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="470,245 470,255 480,250" fill="#666666"/>
+  <line x1="430" y1="330" x2="470" y2="330" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="470,325 470,335 480,330" fill="#666666"/>
+  <text x="492" y="255" fill="#222222">説明</text>
+  <text x="492" y="335" fill="#222222">テスト</text>
+  <text x="60" y="390" fill="#666666" font-size="14">1つ足すと、注意を使うものは足し算ではなく掛け算で増える</text>
+</svg>
