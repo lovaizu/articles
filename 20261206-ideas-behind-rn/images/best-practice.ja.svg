@@ -18,14 +18,15 @@
     <text x="60" y="244" font-weight="bold" font-size="15">必要条件</text>
     <text x="60" y="265">成果物だけを見てYesかNoで答える問い</text>
     <text x="60" y="286" fill="#2563eb" font-weight="bold">理由と出典つき（例：Fowler『リファクタリング』）</text>
-    <rect x="44" y="316" width="392" height="56" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
-    <text x="60" y="340" font-weight="bold" font-size="15">手順</text>
-    <text x="60" y="361">その分野の実践者が条件を満たす進め方</text>
+    <rect x="76" y="310" width="360" height="76" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="92" y="333" font-weight="bold" font-size="15">手順（必要条件ごと）</text>
+    <text x="92" y="354">どれも、何をもたらすかから始まる</text>
+    <text x="92" y="374">例：So that ..., ...（…するために、…）</text>
   </g>
   <g stroke="#9ca3af" stroke-width="1.5">
     <line x1="240" y1="128" x2="240" y2="146"/>
     <line x1="240" y1="202" x2="240" y2="220"/>
-    <line x1="240" y1="298" x2="240" y2="316"/>
+    <polyline points="60,298 60,348 76,348" fill="none"/>
   </g>
 
   <rect x="580" y="80" width="280" height="80" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
