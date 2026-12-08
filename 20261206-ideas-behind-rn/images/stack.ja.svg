@@ -1,41 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Noto Sans JP" fill="#1f2937">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="880" height="420" fill="#ffffff"/>
 
-  <g stroke="#2563eb" stroke-width="1.5" fill="#eff6ff">
-    <rect x="30" y="250" width="150" height="80" rx="10"/>
-    <rect x="195" y="200" width="150" height="130" rx="10"/>
-    <rect x="360" y="150" width="150" height="180" rx="10"/>
-    <rect x="525" y="100" width="150" height="230" rx="10"/>
-    <rect x="690" y="50" width="150" height="280" rx="10"/>
+  <g stroke="#222222" stroke-width="1.2" fill="none">
+    <rect x="80" y="270" width="140" height="60"/>
+    <rect x="220" y="230" width="140" height="100"/>
+    <rect x="360" y="190" width="140" height="140"/>
+    <rect x="500" y="150" width="140" height="180"/>
+    <rect x="640" y="110" width="140" height="220"/>
   </g>
-  <g text-anchor="middle" font-size="15">
-    <text x="105" y="274" font-weight="bold" fill="#1d4ed8">1. 止まったら</text>
-    <text x="105" y="296">再開する</text>
-    <text x="270" y="224" font-weight="bold" fill="#1d4ed8">2. 1つ終わったら</text>
-    <text x="270" y="246">次を始める</text>
-    <text x="435" y="174" font-weight="bold" fill="#1d4ed8">3. いくつでも</text>
-    <text x="435" y="196">並べる</text>
-    <text x="600" y="124" font-weight="bold" fill="#1d4ed8">4. 開始時刻を</text>
-    <text x="600" y="146">決める</text>
-    <text x="765" y="74" font-weight="bold" fill="#1d4ed8">5. 同時に動かす</text>
-    <text x="765" y="96">数を決める</text>
-  </g>
-  <g text-anchor="middle" font-size="12" fill="#4b5563">
-    <text x="105" y="320">テストが通って完成</text>
-    <text x="270" y="320">テストが通って完成</text>
-    <text x="435" y="320">テストが通って完成</text>
-    <text x="600" y="320">テストが通って完成</text>
-    <text x="765" y="320">テストが通って完成</text>
+  <g text-anchor="middle">
+    <text x="150" y="294">止まったら</text>
+    <text x="150" y="316">再開する</text>
+    <text x="290" y="254">1つ終わったら</text>
+    <text x="290" y="276">次を始める</text>
+    <text x="430" y="214">いくつでも</text>
+    <text x="430" y="236">並べる</text>
+    <text x="570" y="174">開始時刻を</text>
+    <text x="570" y="196">決める</text>
+    <text x="710" y="134">同時に動かす</text>
+    <text x="710" y="156">数を決める</text>
   </g>
 
-  <rect x="30" y="40" width="440" height="96" rx="12" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <text x="50" y="70" font-size="15" font-weight="bold" fill="#4b5563">5の評価で見送った指摘</text>
-  <text x="50" y="96" font-size="14">途中で足した作業が始まるまで、最大1分かかる</text>
-  <text x="50" y="120" font-size="14">→ 一晩の作業には響かない</text>
-  <line x1="470" y1="70" x2="680" y2="70" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <polygon points="678,64 678,76 688,70" fill="#9ca3af"/>
+  <g stroke="#666666" stroke-width="1.2" fill="none">
+    <line x1="80" y1="350" x2="790" y2="350"/>
+    <line x1="380" y1="120" x2="630" y2="120" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#666666">
+    <polygon points="788,345 788,355 798,350"/>
+    <polygon points="628,115 628,125 638,120"/>
+  </g>
+  <text x="440" y="384" text-anchor="middle" fill="#c8361d" font-weight="bold">テストが通ったら完成とし、その上に次を積む</text>
 
-  <line x1="30" y1="356" x2="836" y2="356" stroke="#2563eb" stroke-width="2"/>
-  <polygon points="834,350 834,362 846,356" fill="#2563eb"/>
-  <text x="440" y="392" font-size="15" text-anchor="middle">1つずつ完成させ、その上に次を積む</text>
+  <g font-size="13" fill="#666666">
+    <text x="80" y="78">5つ目の評価で見送った指摘</text>
+    <text x="80" y="128">一晩の作業には響かない</text>
+  </g>
+  <text x="80" y="104">足した作業の開始が最大1分遅れる</text>
 </svg>

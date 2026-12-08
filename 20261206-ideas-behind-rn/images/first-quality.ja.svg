@@ -1,58 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="Noto Sans JP" fill="#1f2937">
-  <rect width="880" height="500" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="880" height="420" fill="#ffffff"/>
 
   <g text-anchor="middle">
-    <rect x="140" y="20" width="600" height="80" rx="12" fill="#2563eb"/>
-    <text x="440" y="53" font-size="18" font-weight="bold" fill="#ffffff">作る前にそろえる基準：その種類で実証されたやり方</text>
-    <text x="440" y="80" font-size="14" fill="#ffffff">例：コメントにはコードが言えないことだけを書く</text>
+    <text x="440" y="56" fill="#c8361d" font-weight="bold">作る前にそろえる基準</text>
+  </g>
+  <g font-size="13" fill="#666666" text-anchor="middle">
+    <text x="440" y="80">その種類の成果物で実証されたやり方</text>
+    <text x="440" y="100">例：コメントにはコードが言えないことだけを書く</text>
   </g>
 
-  <g stroke="#2563eb" stroke-width="2" fill="none">
-    <path d="M230,100 V138"/>
-    <path d="M650,100 V138"/>
+  <g stroke="#666666" stroke-width="1.2" fill="none">
+    <path d="M440,110 V124 H230 V144"/>
+    <path d="M440,124 H650 V144"/>
   </g>
-  <g fill="#2563eb">
-    <polygon points="224,136 236,136 230,146"/>
-    <polygon points="644,136 656,136 650,146"/>
-  </g>
-  <g font-size="13" fill="#4b5563">
-    <text x="240" y="126">同じ基準</text>
-    <text x="660" y="126">同じ基準</text>
+  <g fill="#666666">
+    <polygon points="225,142 235,142 230,152"/>
+    <polygon points="645,142 655,142 650,152"/>
   </g>
 
   <g text-anchor="middle">
-    <rect x="100" y="146" width="260" height="90" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-    <text x="230" y="185" font-size="18" font-weight="bold">作る人</text>
-    <text x="230" y="212" font-size="14">基準を最初から満たしにいく</text>
-    <rect x="520" y="146" width="260" height="90" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-    <text x="650" y="185" font-size="18" font-weight="bold">別の人</text>
-    <text x="650" y="212" font-size="14">同じ基準で判定する</text>
+    <text x="230" y="180">作る人</text>
+    <text x="650" y="180">判定する別の人</text>
+    <text x="650" y="300">通ったものを使う人に届ける</text>
+  </g>
+  <g font-size="13" fill="#666666" text-anchor="middle">
+    <text x="230" y="204">基準を最初から満たしにいく</text>
+    <text x="650" y="204">同じ基準で見る</text>
+    <text x="440" y="168">作ったもの</text>
+    <text x="440" y="226">足りない点だけを返す</text>
   </g>
 
-  <g stroke="#2563eb" stroke-width="2" fill="none">
-    <line x1="360" y1="172" x2="510" y2="172"/>
-    <line x1="520" y1="212" x2="370" y2="212"/>
-    <path d="M650,236 V280"/>
+  <g stroke="#222222" stroke-width="1.2" fill="none">
+    <line x1="330" y1="178" x2="560" y2="178"/>
+    <line x1="570" y1="208" x2="340" y2="208"/>
+    <line x1="650" y1="218" x2="650" y2="270"/>
   </g>
-  <g fill="#2563eb">
-    <polygon points="508,166 508,178 518,172"/>
-    <polygon points="372,206 372,218 362,212"/>
-    <polygon points="644,278 656,278 650,288"/>
-  </g>
-  <g font-size="13" text-anchor="middle" fill="#4b5563">
-    <text x="440" y="164">作ったもの</text>
-    <text x="440" y="232">足りない点だけ</text>
+  <g fill="#222222">
+    <polygon points="558,173 558,183 568,178"/>
+    <polygon points="342,203 342,213 332,208"/>
+    <polygon points="645,268 655,268 650,278"/>
   </g>
 
+  <line x1="80" y1="334" x2="800" y2="334" stroke="#666666" stroke-width="1.2"/>
   <g text-anchor="middle">
-    <rect x="520" y="288" width="260" height="56" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
-    <text x="650" y="322" font-size="16" font-weight="bold" fill="#1d4ed8">使う人に届ける</text>
+    <text x="440" y="368">基準のないまま作った本人だけで見直すと、誤りが残り手戻りになる</text>
   </g>
-
-  <g text-anchor="middle">
-    <rect x="40" y="372" width="800" height="108" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
-    <text x="440" y="406" font-size="16" font-weight="bold" fill="#dc2626">基準がなく、作った人が自分で見直すだけだと</text>
-    <text x="440" y="438" font-size="15">誤りが残り、あとで手戻りになる</text>
-    <text x="440" y="464" font-size="13" fill="#4b5563">例：コードを言い直すコメントのせいで、コードの変更1つに7ファイルの書き直し</text>
+  <g font-size="13" fill="#666666" text-anchor="middle">
+    <text x="440" y="392">例：コードを言い直すコメントのせいで、コードの変更1つに7ファイルの書き直し</text>
   </g>
 </svg>
