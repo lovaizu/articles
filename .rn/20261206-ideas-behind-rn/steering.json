@@ -35,7 +35,7 @@
       "kind": "article",
       "refactor": "refactor-doc",
       "evaluated": 2,
-      "next": "fixer"
+      "next": "refactorer"
     },
     {
       "id": "004",

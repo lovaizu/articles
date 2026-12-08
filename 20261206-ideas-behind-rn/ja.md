@@ -16,7 +16,7 @@ published: false
 
 5つの原則が仕える先は1つです。雑音を削り、最短で目的に届くことです。迷ったときは「よりも」の後ろに書いたほうを取ります。この「BよりもAを」の形は[アジャイルソフトウェア開発宣言](https://agilemanifesto.org/iso/ja/manifesto.html)にならいました。
 
-この記事の読み手はものを作るエンジニアとそのチームです。リーダーがチームに「一度読んでおいて」と渡せる記事を目指しました。読んだあとはチームの全員が同じ原則と同じ言葉で判断できます。チームの一員がAIでもかまいません。10分ほどで読めます。
+この記事の読み手はものを作るエンジニアとそのチームです。リーダーがチームに「一度読んでおいて」と渡せる記事を目指しました。ねらいは読んだチームの全員が同じ原則と同じ言葉で判断できるようになることです。チームの一員がAIでもかまいません。10分ほどで読めます。
 
 Kent BeckのXP（エクストリーム・プログラミング）は価値、原則、プラクティスを分けて考えます。この分け方で言えば5つは原則です。各節では見出しで原則を述べ、まずAIにその原則を守らせた記録を示します。次にその理由とチームの日々のプラクティスの例を示します。記録はどれもClaude Codeのプラグインを作る仕事から取りました。Claude CodeはAnthropicが出しているAIのコーディングツールです。
 
@@ -24,9 +24,9 @@ Kent BeckのXP（エクストリーム・プログラミング）は価値、原
 
 ## 手順よりも目的を
 
-ルールだけを渡されたAIはルールの文面を守ったまま目的を外れました。私のプラグインのAIは利用者が見ていない間も作業を続けます。ところが変数を含むパスを`rm`で消すとき、Claude Codeは承認を求めて止まることがあります。変数が空だと思わぬ範囲を消すからです。記録ではAIが承認待ちで57分、夜通しで6時間49分止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。
+AIに返す文はルールから目的に書き換えました。ルールのままでは文面を守ったまま目的を外れる抜け道が開くと見直し役のAIが指摘したからです。私のプラグインのAIは利用者が見ていない間も作業を続けます。ところが変数を含むパスを`rm`で消すとき、Claude Codeは承認の確認を出して止まることがあります。承認の確認は実行してよいかを利用者に尋ね、答えが来るまで待つ画面です。変数が空だと思わぬ範囲を消すため、Claude Codeはこの確認を出します。記録ではAIが承認待ちで57分、夜通しで6時間49分止まっていました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L58)）。
 
-そこで承認の確認を断り、AIに文を返すフックを足しました。返す文は一時期「承認の要らない別のやり方で実行して」というルールでした。プルリクエストを見直すAIはこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。確認が見ない別のツールで同じものを消しても文面に合うからです。今の文は確認が何を防いでいるかという目的を伝えます（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
+そこでフックを足しました。フックとは利用者やプラグインが登録するコマンドです。Claude Codeは決まった場面になるとこれを自動で動かします。このフックは承認の確認が出る場面で利用者の代わりに「承認しない」と答え、実行を求めたAIに次にどうするかを伝える文を返します。返す文は一時期「承認の要らない別のやり方で実行して」というルールでした。プルリクエストを見直すAIはこの文が抜け道を勧めていると指摘しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L74)）。確認が見ない別のツールで同じものを消しても文面に合うからです。今の文は確認が何を防いでいるかという目的を伝えます（[command.py](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/plugins/rn/domain/scripts/permission/command.py#L25-L32)）。
 
 ```text
 Write the same act so that it meets what the prompt guards against, such as an rm with each path
@@ -35,9 +35,9 @@ variable is empty, and run it again. Never reach the act by another tool or rout
 wouldn't see.
 ```
 
-試行では`${S:?}`のように変数を守った`rm`が承認を待たずに動き、消すはずのファイルだけを消しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。
+このフックを入れた試行ではAIが`rm`を`${S:?}`のように変数を守る形に書き直しました。書き直した`rm`は承認を待たずに動き、消すはずのファイルだけを消しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。
 
-![AIに返す文を比べる図。ルールを返すとAIは別のツールで同じものを消せるため危険が残る。目的を返すとAIは空の変数で止まるrmに書き直し、消すはずのファイルだけを消す](images/goal-and-steps.ja.png)
+![AIに返す文を比べる図。ルールの文は別のツールで消しても文面に合う抜け道を開くと見直し役のAIが指摘した。目的を返すとAIは空の変数で止まるrmに書き直し、消すはずのファイルだけを消す](images/goal-and-steps.ja.png)
 
 目的は手順が触れていない場面でも判断を導きます。だから仕事を進めるときは決まった手順やスクリプトよりも目的を優先します。目的とは誰が何を達成するかです。手順が想定どおりに働くのは書いた人が思い描いた場面だけです。想定外の場面でも手順に従い続けた仕事は手順を守ったまま目的から外れます。
 
@@ -62,7 +62,7 @@ its people would be at a loss without it.
 
 作るAIと判定するAIに同じ基準を渡したところ、判定するAIが最初の版の誤りを拾いました。夜のうちにAIの作業を進めるツールを作ったときのことです。作るAIの最初の版は失敗した実行の一部を再試行していませんでした。フォルダがない、`claude`コマンドが見つからないといった理由で起動できなかった実行です。判定するAIがこれを見つけ、次の版で直りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261128-overnight/steering.json#L107)）。
 
-基準になかったことは逆に手戻りを生みました。作るAIはコードの動きをそのまま言い直すコメントを書いていました。あるプルリクエストではそうしたコメントのせいで、コードの変更1つに7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。そこで「コメントにはコードが言えないことだけを書く」という条件をコードの基準に足しました。今は作るAIが最初の版からこれを守り、判定するAIも同じ条件で判定します。
+基準になかったことは逆に手戻りを生みました。作るAIはコードの動きをそのまま言い直すコメントを書いていました。あるプルリクエストではそうしたコメントのせいで、コードの変更1つに7つのファイルの書き直しが要りました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261206-comment-what-code-cannot/steering.json#L33)）。そこで「コメントにはコードが言えないことだけを書く」という条件をコードの基準に足しました。作るAIと判定するAIはこの条件の入った同じ基準を受け取ります。
 
 最初に作るときから基準を満たすものを作ります。あとで直せばよいとは考えません。手戻りは高くつきます。直す箇所だけでなく、それに合わせて作ったものまで直すことになるからです。しかも作った本人は自分の誤りに気づきにくいものです。AIも同じです。外からのフィードバックがないとAIは自分の答えをうまく直せず、直そうとしてかえって悪くなることもあると報告されています（[Huangら](https://arxiv.org/abs/2310.01798)）。
 
