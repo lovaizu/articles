@@ -35,8 +35,7 @@
       "kind": "article",
       "refactor": "refactor-doc",
       "evaluated": 2,
-      "next": "weigh",
-      "entry": "02-content"
+      "next": "fixer"
     },
     {
       "id": "004",
@@ -68,7 +67,8 @@
     "The title of ja.md is `Right now：チームにAIを迎えるために`, as the user chose: the name, then the subtitle that says the article's freshest angle, welcoming an AI to the team with the principles a teammate gets, and no count, as the user holds that an article is art and wins its readers by its content. The order チームに before AIを puts the reader's team first and the new member last, where Japanese stresses it, and keeps the article about the team, not about bringing in AI; `前に` lost, as `before` clashes with the `now` of Right now. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
     "The article is one that a lead can hand to their team, human or AI members alike, saying `read this once`, so that the team judges by the same principles and shares their words: each section gives the principle in one sentence as `A over B`, why, what it looks like in a team's daily work, such as settling what done means before starting, review by someone other than the maker, or refactoring once it works, and last, briefly, what holding an AI to it showed. rn shows only in those short records and at the end, and the article reads in about ten minutes.",
     "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now.",
-    "The second Round of ja.md mends what the evaluator of its first Round found, and nothing else that passed: the title becomes the one the user chose; the opening says what Right and now mean, so that the title reads from the start; and each section, after its heading states the principle, tells its record of holding an AI to it first, then why and what it looks like in a team's work, as a reader meets the case before the rule. Each figure is drawn again in the style the user chose."
+    "The second Round of ja.md mends what the evaluator of its first Round found, and nothing else that passed: the title becomes the one the user chose; the opening says what Right and now mean, so that the title reads from the start; and each section, after its heading states the principle, tells its record of holding an AI to it first, then why and what it looks like in a team's work, as a reader meets the case before the rule. Each figure is drawn again in the style the user chose.",
+    "After the second Round of ja.md, N3's finding on the title stays, as the user chose the title; a fixer mends only N2 and N7: the first section says in the reader's words what the hook and the approval prompt are and which trial it tells of; it and its figure claim only what the linked record shows, that a reviewing AI found the rule invited a way round, not that the AI kept the rule's letter and missed its purpose; the claim that the making AI now keeps the principle from its first version goes or is backed; and the opening states what the team can do after reading as the article's aim, not as a promise."
   ],
   "rn": "0.14.2"
 }
