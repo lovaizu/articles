@@ -1,0 +1,54 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the best practice of a technical article at .rn/best-practices/article/, by the meta best practice, from a light search of widely accepted guides and real examples of technical articles that readers took up, centered on what a reader gets from the article and how the article gets it across, leaving the article's form to the article.",
+      "kind": "meta",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Mend N3's last item of the article's best practice so that it points to the repository's conventions for figures, which say when an article uses a figure and what its text says beside it, in place of saying it again.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "Drop N3's item on figures from the article's best practice, and have the template's note on the front matter ask for the other keys that the repository's conventions or the article's platform ask for, in place of a form that the conventions don't give.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "Remake the best practice of a technical article at .rn/best-practices/article/ (best-practice.json and its template), by the meta best practice, so that its conditions are only the qualities that any article needs: a clear intended reader, the reader's own words, relatability through real experience, examples, and stories, one clear message, a message that gets across at once, trust through evidence and fact kept apart from opinion, and figures that make it clear, with being useful and new to the reader, a title that keeps its promise, no marketing, and no clutter inside them; it asks no form, opening, or set of parts, such as prerequisites, steps, tested code, or a word count, and holds nothing that CLAUDE.md says.",
+      "kind": "meta",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Mend N5 of the article's best practice so that it points to CLAUDE.md's Figures section in place of saying again what that section says.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Mend N5 of the article's best practice so that it asks for figures that make the message clear in its own general words, with no pointer to CLAUDE.md and nothing that CLAUDE.md's Figures section says or goes against.",
+      "kind": "meta",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}
