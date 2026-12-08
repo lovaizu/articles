@@ -30,12 +30,6 @@
   },
   "tasks": [
     {
-      "id": "007",
-      "task": "Mend 20261206-ideas-behind-rn/ja.md's first section and images/goal-and-steps.ja so that they don't tie the AI's rewrite of `rm` to the purpose text, as the trial ran with an earlier text.",
-      "kind": "article",
-      "next": "fixer"
-    },
-    {
       "id": "004",
       "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, on the same five priorities.",
       "kind": "article",

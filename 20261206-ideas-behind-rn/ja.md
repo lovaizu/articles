@@ -35,9 +35,9 @@ variable is empty, and run it again. Never reach the act by another tool or rout
 wouldn't see.
 ```
 
-このフックを入れた試行ではAIが`rm`を`${S:?}`のように変数を守る形に書き直しました。書き直した`rm`は承認を待たずに動き、消すはずのファイルだけを消しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。
+目的に書き換える前の文でこのフックを試したとき、AIは`rm`を`${S:?}`のように変数を守る形に書き直しました。書き直した`rm`は承認を待たずに動き、消すはずのファイルだけを消しました（[記録](https://github.com/lovaizu/ccpm/blob/1bb363eb4b3a78f16ac95da65f3a2ffccc1cde47/.rn/20261130-roles-run-without-prompt/steering.json#L56)）。
 
-![AIに返す文を比べる図。ルールの文は別のツールで消しても文面に合う抜け道を開くと見直し役のAIが指摘した。目的を返すとAIは空の変数で止まるrmに書き直し、消すはずのファイルだけを消す](images/goal-and-steps.ja.png)
+![AIに返す文を比べる図。ルールの文は別のツールで消しても文面に合う抜け道を開くと見直し役のAIが指摘した。指摘を受けた今の文は目的を返し、別の経路を使わず確認が防ぐものを満たすよう求める](images/goal-and-steps.ja.png)
 
 目的は手順が触れていない場面でも判断を導きます。だから仕事を進めるときは決まった手順やスクリプトよりも目的を優先します。目的とは誰が何を達成するかです。手順が想定どおりに働くのは書いた人が思い描いた場面だけです。想定外の場面でも手順に従い続けた仕事は手順を守ったまま目的から外れます。
 

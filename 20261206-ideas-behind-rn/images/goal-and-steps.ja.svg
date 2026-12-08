@@ -28,7 +28,7 @@
 
   <g font-size="13" fill="#666666" text-anchor="middle">
     <text x="225" y="166">ルールを返すと</text>
-    <text x="655" y="166">目的を返すと</text>
+    <text x="655" y="166">目的を返す文に書き換え</text>
   </g>
 
   <g text-anchor="middle">
@@ -45,12 +45,12 @@
   <g text-anchor="middle">
     <text x="655" y="202" fill="#c8361d" font-weight="bold">「確認が防ぐものを満たすよう書き直して」</text>
     <text x="655" y="270">rm -- "${S:?}/${n:?}.png"</text>
-    <text x="655" y="340" fill="#c8361d" font-weight="bold">承認を待たずに動き、</text>
-    <text x="655" y="364" fill="#c8361d" font-weight="bold">消すはずのファイルだけを消す</text>
+    <text x="655" y="340" fill="#c8361d" font-weight="bold">別のツールや経路を使わず、</text>
+    <text x="655" y="364" fill="#c8361d" font-weight="bold">確認が防ぐものを満たすよう求める</text>
   </g>
   <g font-size="13" fill="#666666" text-anchor="middle">
-    <text x="655" y="224">別のツールや経路は使わない</text>
-    <text x="655" y="292">変数が空ならシェルがそこで止まる</text>
+    <text x="655" y="224">指摘を受けた今の文</text>
+    <text x="655" y="292">文が挙げる例。変数が空ならシェルが止まる</text>
   </g>
 
   <g stroke="#666666" stroke-width="1.2">
