@@ -40,7 +40,6 @@
       "why": "A reader takes away a point that holds together, while a list of points leaves them with none, and they keep reading only while each part serves that point. A List Apart's [Write for Us](https://alistapart.com/about/contribute/) asks for a thesis and a clear argument, not just a list of tips, Paul Graham's [Writing, Briefly](https://paulgraham.com/writing44.html) tries to tell the reader something new and useful and cuts everything unnecessary, and Chip and Dan Heath's Made to Stick strips an idea to its core.",
       "items": [
        "To settle the message, take from the decisions agreed for the article what it teaches, and write it as one sentence that says what the intended reader can do, decide, or see in their own work once they've read it, such as `A second agent that judges each result keeps a long-running agent from reporting work that it never did.`",
-       "So that the message is worth the reader's time, ask what that reader already knows of the subject from what they read and use, and which part of the message is new to them. Aim the message at that part, such as the author's own case, a recent change in the tools, or what the way the reader knows misses.",
        "Where the article makes several points, so that they add up to one message, ask what the reader gets from them together, write that as the message, and tie each point to it.",
        "So that the title keeps its promise, write the title as what the message gives the reader. Once the body is written, ask whether it gives what the title promises, no more and no less, and mend whichever of the two drifted from the message.",
        "So that the reader spends their time only on the message, take out each paragraph, figure, and aside in turn, and ask whether the reader still grasps, trusts, and can use the message. Where they can, delete it, and leave a thing worth telling that serves another message for another article."
@@ -48,6 +47,17 @@
      },
      {
       "id": "N4",
+      "about": "body",
+      "what": "Does the message stay new against the articles already out on the same subject, in the intended reader's language and in English, with the article making plain what only it brings?",
+      "why": "A reader who has met the message elsewhere gets nothing for their time, and a reader who has read on the subject sees what an article is worth only when it says what it adds. Google Search's [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content provides substantial value when compared to other pages in search results, and whether content that draws on other sources provides substantial additional value and originality, in place of rewriting them.",
+      "items": [
+       "To find what the reader may already have read, search for the article's subject in the words that the intended reader searches with, both on the platforms where readers of the article's language read, such as Zenn and Qiita for Japanese, and on English ones, such as dev.to and a web search in English, and open the articles that come first and the ones that others on the subject link to.",
+       "So that the message is worth the reader's time, compare it with what those articles say, and aim it at the part that none of them gives, such as the author's own case, a recent change in the tools, or what the way the reader knows misses. Where they already give the whole message, end with `point`, asking the user what the article brings.",
+       "So that the reader sees what only this article brings, say it beside the message where the reader starts reading, and link the article that the reader most likely knows where this one builds on it."
+      ]
+     },
+     {
+      "id": "N5",
       "about": "body",
       "what": "Does the message get across at once, so that a reader who stops early or only skims the article takes it away?",
       "why": "Readers on the web skim and stop early, and a reader who meets the main point first understands the details that follow it. The Nielsen Norman Group's [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/) starts with the main point and front-loads each heading and each paragraph, and Kinoshita Korekiyo's 理科系の作文技術 puts the point before its grounds.",
@@ -59,7 +69,7 @@
       ]
      },
      {
-      "id": "N5",
+      "id": "N6",
       "about": "body",
       "what": "Does the article show in a figure each part of its message that the intended reader would otherwise build in their head from sentences, such as a flow, a structure, or a comparison, with each figure showing at a glance only what the reader needs from it?",
       "why": "A reader looks closely at an image that carries information while passing over one that only decorates, as the Nielsen Norman Group's [eye-tracking studies of images](https://www.nngroup.com/articles/photos-as-web-content/) found, so a figure that shows only what the reader needs gets read.",
@@ -75,7 +85,7 @@
     "what": "The reader sees the message hold in work like their own, and trusts it enough to act on it.",
     "necessary_conditions": [
      {
-      "id": "N6",
+      "id": "N7",
       "about": "body",
       "what": "Does the message come with real experience, examples, or a story from work like the intended reader's, at or before each general statement that it shows?",
       "why": "A reader grasps and remembers an idea through a case they recognize, while an abstract statement or a made-up example leaves them to work out what it's for. Julia Evans's Patterns in confusing explanations starts out concrete with realistic examples, Made to Stick finds that concrete ideas and stories stick, and Smashing Magazine's [guidelines](https://www.smashingmagazine.com/write-for-us/) ask for practical advice that comes from real experience.",
@@ -86,7 +96,7 @@
       ]
      },
      {
-      "id": "N7",
+      "id": "N8",
       "about": "body",
       "what": "Does each claim rest on something that the reader can see, such as an excerpt, a run, a measurement, or a linked source, or read as the author's judgment, with no line that sells?",
       "why": "A reader trusts what they see hold more than advice, tells a fact from an opinion only when the article marks which is which, and stops trusting an article that sells to them. A List Apart asks for convincing arguments, not just opinions, with sources cited, Julia Evans's [Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) marks each statement that she can't back with `I think`, 理科系の作文技術 keeps facts and opinions apart, and Smashing Magazine turns down content marketing.",
@@ -97,6 +107,17 @@
        "So that the reader tells a fact from a judgment, ask of each claim what backs it: an excerpt, a source, or the author's judgment, and write each judgment as such, such as `I think`.",
        "So that the article reads as help and not as an advertisement, ask of each mention of the author's own product, service, or employer whether the reader needs it to take the message. Keep it only where they do, as a plain fact, such as a link to where the evidence lies.",
        "So that the article states nothing that the user hasn't settled, where a claim that the article needs has nothing to back it and the decisions agreed for the article don't say how to state it, end with `point`, asking the user how the article states it."
+      ]
+     },
+     {
+      "id": "N9",
+      "about": "body",
+      "what": "Does each source and each common idea that the article leans on, such as a law, a principle, or a known study, read as its field reads it, or does the article say where it departs from that reading and why?",
+      "why": "A reader who knows the field trusts an article less when it gives a known idea a reading that the field doesn't hold, and a reader who doesn't takes the article's reading for the field's. A List Apart asks writers to fact-check and cite sources where appropriate, and Amy Guptill's [Writing in College](https://courses.lumenlearning.com/suny-writingincollege/chapter/listening-to-sources-talking-to-sources/), after Graff and Birkenstein's They Say / I Say, has the writer first report what published authors or prevalent ideas say, and then say whether they agree, and warns that a source quoted apart from its own argument is misrepresented, which harms the writer's credibility.",
+      "items": [
+       "To find what the article leans on, list each source that it cites and each idea that it names or uses without a source, such as Goodhart's law or the theory of constraints.",
+       "So that each reads as its field reads it, open its primary source, such as the paper, the book, or its author's own page, and a reference that states the field's common reading, such as a textbook or a handbook, and ask whether the article's sentence about it says what they say, for the scope that they say it for.",
+       "So that the reader tells the field's reading from the author's, where the article takes an idea beyond or against that reading, such as a law of economics applied to agents, say in the sentence that uses it what the field holds, what the article takes from it, and why."
       ]
      }
     ]
