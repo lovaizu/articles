@@ -1,0 +1,4 @@
+# Terms that the articles quote as their authors named them, which no other
+# word can stand for.
+# Joseph Juran's name for the few causes that bring most of the results.
+vital few
