@@ -1,4 +1,5 @@
 ---
+id: 5223323
 title: "Giving feedback to Claude Code right where it's about"
 published: false
 description: "TODO(rn@ccpm): the opening that a feed shows with the title, which names the same subject"
