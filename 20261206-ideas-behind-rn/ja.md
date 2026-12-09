@@ -100,6 +100,6 @@ AIにレビューを頼むと、目的に影響する誤りとそれ以外の指
 
 rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)をベースにしています。作るものはすべて使う人の目的から枝分かれするこのツリーにぶら下げ、要るかどうかをそこで判断します。
 
-rnも私自身もまだまだ試行錯誤の途中で、至らないところもたくさんあると思います。もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
+もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
 
 この記事が、AIをチームに迎えようとしている方のヒントになれば幸いです。
