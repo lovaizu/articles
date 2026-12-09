@@ -61,13 +61,14 @@
   <text x="22" y="61" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">1</text>
   <text x="39" y="61" fill="#c8361d" font-size="13">重要な少数を継ぎ足し、</text>
   <text x="39" y="79" fill="#c8361d" font-size="13">些末な多数を徹底的に削る</text>
-  <circle cx="886" cy="58" r="11" fill="#c8361d"/>
-  <text x="886" y="63" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">2</text>
-  <text x="903" y="63" fill="#c8361d" font-size="13">初期品質に力を入れる</text>
+  <circle cx="886" cy="62" r="11" fill="#c8361d"/>
+  <text x="886" y="67" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">2</text>
+  <text x="903" y="66" fill="#c8361d" font-size="13">初回作成は</text>
+  <text x="903" y="84" fill="#c8361d" font-size="13">堅実に進める</text>
   <circle cx="898" cy="365" r="11" fill="#c8361d"/>
   <text x="898" y="370" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">3</text>
-  <text x="915" y="370" fill="#c8361d" font-size="13">初期品質を満たしたら、</text>
-  <text x="915" y="388" fill="#c8361d" font-size="13">残りは速く進める</text>
+  <text x="915" y="370" fill="#c8361d" font-size="13">初回作成のあとは</text>
+  <text x="915" y="388" fill="#c8361d" font-size="13">速く進める</text>
   <circle cx="308" cy="275" r="11" fill="#c8361d"/>
   <text x="308" y="280" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">4</text>
   <text x="325" y="280" fill="#c8361d" font-size="13">手順よりも</text>
