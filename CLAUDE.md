@@ -20,6 +20,8 @@ This repository exists to help the owner get freelance work under their own name
 - Japanese and English versions of an article are treated as separate content, not as translations of one another that need a shared canonical, so no canonical conflict arises between the Japanese and English versions.
 - You need to consider canonical URLs only when an article is cross-posted to additional platforms in the *same* language beyond its canonical one: for example, when the same English article is posted to more than one English-language platform.
 
+Each article on Zenn sets `emoji: "🎯"`, the direct hit, in its front matter, so that readers know the owner's articles by it in a list. Few articles on AI use it.
+
 ## Directory structure
 
 - Each article gets its own directory, named `YYYYMMDD-slug`, which is a date prefix plus a title slug. For example, `20260707-my-first-article`.
