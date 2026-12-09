@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="430" viewBox="0 0 1060 430" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="1060" height="430" fill="#f5f5f5"/>
+  <circle cx="60" cy="205" r="11" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M38,248 Q60,212 82,248" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <text x="60" y="275" font-size="14" text-anchor="middle">User</text>
+  <line x1="100" y1="225" x2="188" y2="225" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="188,219 200,225 188,231" fill="#666666"/>
+  <text x="150" y="212" fill="#666666" font-size="13" text-anchor="middle">Goal and intent</text>
+  <rect x="200" y="30" width="180" height="100" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="290" y="52" font-size="14" text-anchor="middle">OST</text>
+  <line x1="290" y1="70" x2="255" y2="96" stroke="#666666" stroke-width="1.2"/>
+  <line x1="290" y1="70" x2="290" y2="96" stroke="#666666" stroke-width="1.2"/>
+  <line x1="290" y1="70" x2="325" y2="96" stroke="#666666" stroke-width="1.2"/>
+  <line x1="325" y1="96" x2="312" y2="118" stroke="#666666" stroke-width="1.2"/>
+  <line x1="325" y1="96" x2="338" y2="118" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="290" cy="70" r="5" fill="#222222"/>
+  <circle cx="255" cy="96" r="4" fill="#666666"/>
+  <circle cx="290" cy="96" r="4" fill="#666666"/>
+  <circle cx="325" cy="96" r="4" fill="#666666"/>
+  <circle cx="312" cy="118" r="4" fill="#666666"/>
+  <circle cx="338" cy="118" r="5" fill="#c8361d"/>
+  <line x1="290" y1="130" x2="290" y2="195" stroke="#666666" stroke-width="1.2"/>
+  <rect x="200" y="195" width="180" height="60" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="290" y="229" text-anchor="middle">Orchestrator</text>
+  <line x1="380" y1="225" x2="458" y2="225" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="458,219 470,225 458,231" fill="#666666"/>
+  <rect x="450" y="40" width="595" height="275" fill="none" stroke="#666666" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <rect x="500" y="60" width="200" height="60" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="600" y="86" text-anchor="middle">Best practice</text>
+  <text x="600" y="106" fill="#666666" font-size="12" text-anchor="middle">for each kind of work</text>
+  <line x1="560" y1="120" x2="530" y2="186" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="524,184 535,186 527,198" fill="#666666"/>
+  <line x1="640" y1="120" x2="670" y2="186" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="665,186 676,184 673,198" fill="#666666"/>
+  <line x1="700" y1="100" x2="958" y2="190" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="954,184 965,198 950,196" fill="#666666"/>
+  <rect x="470" y="200" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="525" y="231" text-anchor="middle">Generator</text>
+  <line x1="580" y1="225" x2="608" y2="225" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="608,219 620,225 608,231" fill="#666666"/>
+  <rect x="620" y="200" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="675" y="231" text-anchor="middle">Evaluator</text>
+  <path d="M675,250 C675,292 525,292 525,262" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <polygon points="519,264 531,264 525,252" fill="#666666"/>
+  <text x="600" y="306" fill="#666666" font-size="13" text-anchor="middle">Twice at most</text>
+  <line x1="730" y1="225" x2="898" y2="225" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="898,219 910,225 898,231" fill="#666666"/>
+  <rect x="910" y="200" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="965" y="231" text-anchor="middle">Refactorer</text>
+  <rect x="770" y="345" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+  <text x="825" y="376" text-anchor="middle">Fixer</text>
+  <polyline points="290,255 290,370 758,370" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="758,364 770,370 758,376" fill="#666666"/>
+  <text x="380" y="362" fill="#666666" font-size="13" text-anchor="middle">Further fixes</text>
+  <circle cx="22" cy="56" r="11" fill="#c8361d"/>
+  <text x="22" y="61" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">1</text>
+  <text x="39" y="61" fill="#c8361d" font-size="13">Add the vital few,</text>
+  <text x="39" y="79" fill="#c8361d" font-size="13">cut the trivial many</text>
+  <circle cx="886" cy="62" r="11" fill="#c8361d"/>
+  <text x="886" y="67" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">2</text>
+  <text x="903" y="66" fill="#c8361d" font-size="13">Take time over</text>
+  <text x="903" y="84" fill="#c8361d" font-size="13">the first build</text>
+  <circle cx="898" cy="365" r="11" fill="#c8361d"/>
+  <text x="898" y="370" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">3</text>
+  <text x="915" y="370" fill="#c8361d" font-size="13">Move fast after</text>
+  <text x="915" y="388" fill="#c8361d" font-size="13">the first build</text>
+  <circle cx="308" cy="275" r="11" fill="#c8361d"/>
+  <text x="308" y="280" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">4</text>
+  <text x="325" y="280" fill="#c8361d" font-size="13">Put the goal</text>
+  <text x="325" y="298" fill="#c8361d" font-size="13">before the steps</text>
+  <circle cx="906" cy="272" r="11" fill="#c8361d"/>
+  <text x="906" y="277" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">5</text>
+  <text x="923" y="277" fill="#c8361d" font-size="13">Deliver value first,</text>
+  <text x="923" y="295" fill="#c8361d" font-size="13">tidy up after</text>
+</svg>

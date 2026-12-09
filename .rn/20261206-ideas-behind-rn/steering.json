@@ -1,0 +1,68 @@
+{
+  "ost": {
+    "outcome": "Engineers who make things take five priorities, by which work reaches its aim soonest, into their own work, with or without AI, so that the owner's name becomes known for this way of working and brings freelance work.",
+    "opportunities": [
+      {
+        "opportunity": "As an engineer who makes things, I want priorities that bring my work to its aim soonest, shown holding in real work, not more general advice.",
+        "solutions": [
+          {
+            "solution": "A builder reads one article, on Zenn in Japanese or on dev.to in English, that states the four ideas behind rn with figures and grounds each in rn's design and the records of building rn by rn, and finds it from a post on X or LinkedIn.",
+            "assumptions": [
+              "After reading, a builder can name the four ideas and use at least one of them in their own agent or harness today.",
+              "Grounding each idea in rn's design and its records makes a builder trust the idea more than general advice.",
+              "The posts on X and LinkedIn make builders open the article."
+            ]
+          },
+          {
+            "solution": "An engineer who makes things reads one article, on Zenn in Japanese or on dev.to in English, that states five priorities by which work reaches its aim soonest, each grounded in the records of having an AI hold to it while building rn, and ends by offering rn as the form those priorities took, for the reader to try and tell the owner how it went; they find it from a post on X or LinkedIn.",
+            "target": true,
+            "assumptions": [
+              "After reading, an engineer can name the five priorities and apply at least one to their own work, with or without AI.",
+              "A lead can hand the article to their team to read once, and the team then judges by the same principles in the same words.",
+              "Records of holding an AI to each priority make the priorities more credible than general advice on how to work.",
+              "Some readers try rn and tell the owner how it went.",
+              "The posts on X and LinkedIn make engineers open the article."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "004",
+      "task": "Write 20261206-ideas-behind-rn/en.md and its English figures, natively in English, on the same five priorities.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "005",
+      "task": "Write 20261206-ideas-behind-rn/social.md: a Japanese post for X with the key points, a link to Zenn, and 1–2 hashtags, and an English LinkedIn post with 3–5 hashtags and its link in a comment.",
+      "kind": "general"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; the article is written as ja.md in Japanese and en.md in English, each an original, and the work's records in English, as CLAUDE.md sets.",
+    "The deliverables are articles/right-now-ai-team.md in Japanese, en/right-now-ai-team.md in English, social/right-now-ai-team.md, and the figures, each as an SVG file in figures/right-now-ai-team/ with its PNG file where its article reads it, as CLAUDE.md sets; the article's pull request moves them there and brings the publishing to Zenn and dev.to that they're laid out for, as the user decided, since the publishing can be tried only with an article.",
+    "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
+    "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
+    "The article is made and judged by the best practice of a technical article that PR #13 brought to main, which replaces the one that task 001 made, as the user asked; it fixes no form, so task 003 writes ja.md in the form that fits its message and reshapes the marks that task 002 left in the old template's form where that form doesn't fit, and the article's pull request mends the best practice where the article shows it falls short.",
+    "The first article, on the four ideas behind rn, failed its first assumption by the user's reading: it read as a list of rn's features with no one message, and its main claim, purpose over rules, is already in Anthropic's prompting guide. The article is made anew on the new target, and ja.md of task 003 is rewritten whole.",
+    "The article is about a way of thinking, not about AI or a plugin: five priorities by which work reaches its aim soonest, which hold for people as for AI. Its examples come from the records of holding an AI to them while building rn, and rn comes only at the end, as the form these priorities took, with an invitation to try it and tell the owner how it went.",
+    "The five priorities, as the user gave them and agreed to their wording, all serving one aim, to cut the noise and reach the aim soonest: (1) the few that matter over the trivial many: add only the few that the people can't do without, and cut the rest thoroughly; (2) quality in the first make over rework: do it right the first time, as rework costs much and an AI is poor at noticing its own errors; (3) once that base holds, speed over perfection, so that improvements stack up; (4) the goal over steps and scripts in running the work; (5) what serves the people over tidying: the substance first, by the deliverable's best practice, and refactoring after it.",
+    "The article's readers are engineers who make things in general, the bulk of Zenn's and dev.to's readers; the priorities are stated so that they hold in work without AI too.",
+    "The claim that an AI is poor at rework is stated as what the records and a checked source show, such as that a model is poor at noticing its own errors without outside feedback, and else as the author's judgment.",
+    "Figures in the article draw arrowheads that the PNG renderer, resvg, orients as drawn, as it ignores marker orient=\"auto-start-reverse\", which left every arrowhead of the first article's figures pointing right.",
+    "The figures look like those of a well-made technical book, such as O'Reilly's or Martin Fowler's, not like what an AI draws: a white background of their own, black and gray lines of one thin width, no shadow, gradient, or filled rounded box, one accent color only on what each figure most needs the reader to see, such as the A of `A over B`, labels placed beside what they name in place of a legend, one plain typeface in one or two sizes, few elements, and wide margins.",
+    "The five are principles, not practices, after the values, principles, and practices of Kent Beck's Extreme Programming, in the order work goes: the goal over steps, the few over the many, quality in the first make over rework, then speed over perfection, then substance over tidying. The 6,079 lines of the earlier rn are told as the author's own failure, never set against a later count, as a comparison of one's own two versions reads as rigged.",
+    "rn, Right now, names this way of thinking, Right for doing it right and now for reaching the aim soonest, and the plugin rn is its form, revealed at the end with an invitation to try it and tell the owner how it went.",
+    "The title of ja.md is `Right now：チームにAIを迎えるために`, as the user chose: the name, then the subtitle that says the article's freshest angle, welcoming an AI to the team with the principles a teammate gets, and no count, as the user holds that an article is art and wins its readers by its content. The order チームに before AIを puts the reader's team first and the new member last, where Japanese stresses it, and keeps the article about the team, not about bringing in AI; `前に` lost, as `before` clashes with the `now` of Right now. Where the article's best practice asks the title to name the reader's work, the article's pull request mends the best practice.",
+    "The article is one that a lead can hand to their team, human or AI members alike, saying `read this once`, so that the team judges by the same principles and shares their words: each section gives the principle in one sentence as `A over B`, why, what it looks like in a team's daily work, such as settling what done means before starting, review by someone other than the maker, or refactoring once it works, and last, briefly, what holding an AI to it showed. rn shows only in those short records and at the end, and the article reads in about ten minutes.",
+    "rn holds these principles because the author treats an AI that works as a member of the team, and wants it to act as a teammate would; the article's end says so: the same principles that a lead hands a person went into rn for an AI, which is the plugin rn, Right now.",
+    "The second Round of ja.md mends what the evaluator of its first Round found, and nothing else that passed: the title becomes the one the user chose; the opening says what Right and now mean, so that the title reads from the start; and each section, after its heading states the principle, tells its record of holding an AI to it first, then why and what it looks like in a team's work, as a reader meets the case before the rule. Each figure is drawn again in the style the user chose.",
+    "After the second Round of ja.md, N3's finding on the title stays, as the user chose the title; a fixer mends only N2 and N7: the first section says in the reader's words what the hook and the approval prompt are and which trial it tells of; it and its figure claim only what the linked record shows, that a reviewing AI found the rule invited a way round, not that the AI kept the rule's letter and missed its purpose; the claim that the making AI now keeps the principle from its first version goes or is backed; and the opening states what the team can do after reading as the article's aim, not as a promise.",
+    "The trial in which an AI rewrote `rm` as `${S:?}` (ccpm's record L56, and the later trials near it) ran before the reviewer's finding of L74, so with an earlier text of the hook's reply, not the one that states the purpose; no record shows an AI acting on the purpose text. ja.md's first section and goal-and-steps.ja claim only what the records show: the rule text, the reviewing AI's finding that it invited a way round, and the rewrite to state the purpose. They don't tie the `rm` rewrite to the purpose text.",
+    "The user said the second principle reads 重要な少数, their own word, not 欠かせない少数: ja.md and its figures say 些末な多数よりも重要な少数を."
+  ],
+  "rn": "0.14.2"
+}

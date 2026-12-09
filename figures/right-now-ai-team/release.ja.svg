@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="680" height="280" fill="#f5f5f5"/>
+  <text x="40" y="84" fill="#666666" font-size="14">完璧を待つ</text>
+  <line x1="160" y1="80" x2="600" y2="80" stroke="#999999" stroke-width="1.2"/>
+  <circle cx="600" cy="80" r="6" fill="#222222"/>
+  <text x="600" y="60" fill="#222222" font-size="13" text-anchor="middle">届ける</text>
+  <text x="40" y="184" fill="#666666" font-size="14">早く届ける</text>
+  <line x1="160" y1="180" x2="600" y2="180" stroke="#999999" stroke-width="1.2"/>
+  <circle cx="200" cy="180" r="6" fill="#c8361d"/>
+  <path d="M200,192 C220,226 280,226 296,192" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <polygon points="291,197 301,197 298,186" fill="#666666"/>
+  <circle cx="300" cy="180" r="6" fill="#c8361d"/>
+  <path d="M300,192 C320,226 380,226 396,192" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <polygon points="391,197 401,197 398,186" fill="#666666"/>
+  <circle cx="400" cy="180" r="6" fill="#c8361d"/>
+  <path d="M400,192 C420,226 480,226 496,192" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <polygon points="491,197 501,197 498,186" fill="#666666"/>
+  <circle cx="500" cy="180" r="6" fill="#c8361d"/>
+  <path d="M500,192 C520,226 580,226 596,192" stroke="#666666" stroke-width="1.2" fill="none"/>
+  <polygon points="591,197 601,197 598,186" fill="#666666"/>
+  <circle cx="600" cy="180" r="6" fill="#c8361d"/>
+  <text x="400" y="250" fill="#666666" font-size="13" text-anchor="middle">届けるたびに、使った声で次を直す</text>
+  <text x="600" y="160" fill="#c8361d" font-size="13" font-weight="bold" text-anchor="middle">届ける</text>
+</svg>

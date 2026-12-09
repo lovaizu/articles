@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the best practice of a technical article, from a light search of widely accepted guides and real examples, by the meta best practice, at .rn/best-practices/article/.",
+      "kind": "meta",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Put 20261206-ideas-behind-rn/ in place with ja.md, en.md, and social.md in the shape they end in, each part that a later task writes marked TODO(rn@ccpm):, passing the repository's checks.",
+      "kind": "article",
+      "entry": "01-content",
+      "next": "evaluator",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "Write 20261206-ideas-behind-rn/ja.md and its Japanese figures, stating the four ideas behind rn, each grounded in rn's design and the records of building rn by rn.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "evaluated": 2,
+      "next": "refactorer",
+      "entry": "04-refactor",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Rewrite 20261206-ideas-behind-rn/ja.md and its Japanese figures whole, on the five priorities by which work reaches its aim soonest, each grounded in the records of holding an AI to it while building rn, ending with rn as the form they took and an invitation to try it.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "evaluated": 2,
+      "next": "refactorer",
+      "entry": "04-refactor",
+      "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Mend 20261206-ideas-behind-rn/ja.md's first section and images/goal-and-steps.ja so that they don't tie the AI's rewrite of `rm` to the purpose text, as the trial ran with an earlier text.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Rename the second principle in 20261206-ideas-behind-rn/ja.md and its Japanese figures from 欠かせない少数 to 重要な少数.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}

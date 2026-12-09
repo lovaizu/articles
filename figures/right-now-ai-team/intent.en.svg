@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="240" viewBox="0 0 700 240" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="700" height="240" fill="#f5f5f5"/>
+  <circle cx="80" cy="160" r="7" fill="#222222"/>
+  <text x="80" y="196" fill="#222222" font-size="14" text-anchor="middle">Start</text>
+  <line x1="88" y1="160" x2="330" y2="160" stroke="#666666" stroke-width="1.2"/>
+  <text x="200" y="148" fill="#666666" font-size="14" text-anchor="middle">Steps</text>
+  <line x1="338" y1="148" x2="362" y2="172" stroke="#222222" stroke-width="2"/>
+  <line x1="362" y1="148" x2="338" y2="172" stroke="#222222" stroke-width="2"/>
+  <text x="350" y="200" fill="#222222" font-size="14" text-anchor="middle">The unexpected</text>
+  <line x1="362" y1="160" x2="600" y2="160" stroke="#999999" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M260,160 C300,60 520,60 586,150" stroke="#c8361d" stroke-width="1.8" fill="none"/>
+  <polygon points="577,146 589,152 583,140" fill="#c8361d"/>
+  <text x="420" y="62" fill="#c8361d" font-size="14" font-weight="bold" text-anchor="middle">Knowing the goal and intent, you can take another way</text>
+  <line x1="600" y1="170" x2="600" y2="110" stroke="#222222" stroke-width="1.6"/>
+  <polygon points="600,110 632,122 600,134" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <text x="600" y="196" fill="#222222" font-size="14" text-anchor="middle">Goal</text>
+</svg>

@@ -1,4 +1,8 @@
-// Writes the PNG file of each SVG file that it gets, next to the SVG file.
+// Writes the PNG file of each SVG file that it gets, where the article of its
+// language reads it, and prints the path of each PNG file that it writes.
+// figures/<slug>/<name>.ja.svg makes images/<slug>/<name>.ja.png, as Zenn
+// reads images/ alone, and figures/<slug>/<name>.en.svg makes
+// en/images/<slug>/<name>.en.png, next to the English article.
 // Usage: node scripts/png.mjs <file.svg>...
 //
 // resvg draws each figure with Noto Sans JP alone, and never with a font of
@@ -10,7 +14,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
-import { join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { Resvg } from "@resvg/resvg-js";
 
 const commit = "523d033d6cb47f4a80c58a35753646f5c3608a78"; // tag Sans2.004
@@ -52,5 +56,10 @@ for (const svg of files) {
     fitTo: { mode: "zoom", value: zoom },
     font: { fontFiles, loadSystemFonts: false, defaultFontFamily: "Noto Sans JP" },
   });
-  await writeFile(svg.replace(/\.svg$/, ".png"), resvg.render().asPng());
+  const name = basename(svg).replace(/\.svg$/, ".png");
+  const slug = basename(dirname(svg));
+  const png = name.endsWith(".en.png") ? join("en", "images", slug, name) : join("images", slug, name);
+  await mkdir(dirname(png), { recursive: true });
+  await writeFile(png, resvg.render().asPng());
+  console.log(png);
 }
