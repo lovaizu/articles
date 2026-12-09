@@ -78,9 +78,11 @@ Each article has these files:
 
 The markdown files in this repository are the single source of truth, and the merge of the pull request of an article publishes it on both platforms, so that what each platform shows is what the repository holds:
 
-- Zenn deploys each article in `articles/` on each push to `main`, through its GitHub integration with this repository, and shows it once its front matter says `published: true`.
-- The workflow `dev.to` runs `scripts/devto.mjs`. The pull request of an article makes its draft on dev.to and commits the `id` that dev.to gives it to the front matter, so that each later run updates the same article. Each push to `main` updates each article on dev.to with `published` of its front matter.
-- The posts of `social/` go out by hand.
+- Zenn deploys each article in `articles/` on each push to `main`, through its GitHub integration with this repository, and shows it once its front matter says `published: true`. The integration deploys a pull request too, as a draft that only the owner sees on Zenn.
+- The workflow `dev.to` runs `scripts/devto.mjs`. The pull request of an article makes its draft on dev.to and commits the `id` that dev.to gives it to the front matter, so that each later run updates the same article. Pull that commit before the next push, or the push is refused. Each push to `main` updates each article on dev.to with `published` of its front matter. Its key is the secret `DEVTO_API_KEY` of the repository.
+- The English article refers to each figure by a path relative to itself, such as `images/<slug>/flow.en.png`, which `scripts/devto.mjs` makes a URL on GitHub, as dev.to takes no image by its API.
+- An article stays `published: false` while its pull request is open, so that the owner checks both drafts. The last commit before the merge sets `published: true` in both articles.
+- The posts of `social/` go out by hand once the articles are out, with the URL of each article in place of its placeholder.
 
 ## Writing-language policy
 
@@ -89,7 +91,7 @@ Public articles that a human reviews are each written as an original in their ow
 - The Japanese version (`articles/<slug>.md`) is written natively in Japanese.
 - The English version (`en/<slug>.md`) is written natively in English.
 
-Neither version is a translation of the other.
+Neither version is a translation of the other. Each holds the same thinking and facts, and fits the culture of its readers in tone, such as a humble close in Japanese, and a plain, confident close with no self-deprecation in English. Neither exaggerates.
 
 ## License
 
