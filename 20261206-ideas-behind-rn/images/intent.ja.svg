@@ -13,5 +13,5 @@
   <text x="420" y="62" fill="#c8361d" font-size="14" font-weight="bold" text-anchor="middle">目的と意図が分かっていれば別の道を選べる</text>
   <line x1="600" y1="170" x2="600" y2="110" stroke="#222222" stroke-width="1.6"/>
   <polygon points="600,110 632,122 600,134" fill="none" stroke="#222222" stroke-width="1.4"/>
-  <text x="600" y="196" fill="#222222" font-size="14" text-anchor="middle">ゴール</text>
+  <text x="600" y="196" fill="#222222" font-size="14" text-anchor="middle">目的</text>
 </svg>
