@@ -98,11 +98,7 @@ AIにレビューを頼むと、目的に影響する誤りとそれ以外の指
 
 ![rnの構造と5つの原則の対応を示す図](images/rn.ja.png)
 
-1. rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)がベース。作るものはすべて使う人の目的から枝分かれするこのツリーにぶら下げ、要るかどうかをそこで判断
-2. 初期品質は作る役・試す役・整える役のラウンドで作る。どの役も成果物の種類ごとのベストプラクティスを使い、試す役は使う人になりきって評価
-3. 評価は2回まで。残りの改善はまとめ役が直す役に渡し、直す役はベストプラクティスを使わずに1つずつ素早く修正
-4. まとめ役は使う人の目的と意図から何をするかを判断し、各役にも手順ではなく目的と意図を渡す
-5. 最後に整える役がまとめて整える
+rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)をベースにしています。作るものはすべて使う人の目的から枝分かれするこのツリーにぶら下げ、要るかどうかをそこで判断します。
 
 とはいえ、rnも私自身もまだまだ試行錯誤の途中で、至らないところもたくさんあると思います。もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
 
