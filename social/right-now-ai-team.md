@@ -27,7 +27,7 @@ I want AI on my team as a teammate, not something I babysit. Working with Claude
 
 Link in the comments.
 
-#ClaudeCode #AIAgents
+#ClaudeCode #AIAgent
 
 ### Comment
 
