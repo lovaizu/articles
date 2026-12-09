@@ -1,6 +1,6 @@
 ---
 title: "Right now：チームにAIを迎えるにあたって"
-emoji: "🎯"
+emoji: "🍷"
 type: "idea"
 topics: ["ai", "claudecode", "aiエージェント", "ai駆動開発", "チーム開発"]
 published: false
