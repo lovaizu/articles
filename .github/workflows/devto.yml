@@ -1,0 +1,50 @@
+# Sends the English articles to dev.to, as scripts/devto.mjs says: the pull
+# request of an article makes its draft and records its id, and the merge
+# publishes it as its front matter says.
+name: dev.to
+
+on:
+  pull_request:
+    paths: ["en/*.md", "en/images/**"]
+  push:
+    branches: [main]
+    paths: ["en/*.md", "en/images/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  # Only a pull request from this repository gets the key, as GitHub gives
+  # no secret to a pull request from a fork.
+  draft:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    # The job commits the id of each new draft to the branch of the pull
+    # request.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.head_ref }}
+      - run: node scripts/devto.mjs draft en/*.md
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          GITHUB_SHA: ${{ github.event.pull_request.head.sha }}
+      # A push by the token of the workflow starts no workflow, so the commit
+      # starts no run of this job again.
+      - run: |
+          git diff --quiet -- en && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record the id that dev.to gave each new draft" -- en
+          git push
+
+  publish:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node scripts/devto.mjs publish en/*.md
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}

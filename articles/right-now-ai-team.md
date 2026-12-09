@@ -26,7 +26,7 @@ Claude Codeと付き合っていくうちに、自分がチームメンバーに
 
 ## 重要な少数を継ぎ足し、些末な多数を徹底的に削る
 
-![得られる価値の80%はやることの20%から生まれる図](images/pareto.ja.png)
+![得られる価値の80%はやることの20%から生まれる図](/images/right-now-ai-team/pareto.ja.png)
 
 もとになっているのは[パレートの法則](https://en.wikipedia.org/wiki/Pareto_principle)です。多くの場合、結果のおよそ80%は原因の20%から生まれるという法則ですね。
 
@@ -42,7 +42,7 @@ AIは頼めばいくらでも足してくれますし、どの追加にももっ
 
 ## 初回作成はじっくり進める
 
-![土台の設計に最初の誤りがあると、上に積んだ画面やテストや説明までやり直しになる図](images/rework.ja.png)
+![土台の設計に最初の誤りがあると、上に積んだ画面やテストや説明までやり直しになる図](/images/right-now-ai-team/rework.ja.png)
 
 品質管理のデミングが掲げた14の原則の3番目はこうです。「品質を得るためにできあがったものを調べることに頼るのをやめよ。最初から製品に品質を作り込み、大量に調べる必要をなくせ」（[The W. Edwards Deming Institute](https://deming.org/explore/fourteen-points/)）。
 
@@ -52,7 +52,7 @@ AIは頼めばいくらでも足してくれますし、どの追加にももっ
 
 ## 初回作成のあとは速く進める
 
-![完璧を待って1度だけ届けるより、早く何度も届けて、使った声で次を直す図](images/release.ja.png)
+![完璧を待って1度だけ届けるより、早く何度も届けて、使った声で次を直す図](/images/right-now-ai-team/release.ja.png)
 
 オープンソースの世界でいう[Release early, release often](https://en.wikipedia.org/wiki/Release_early,_release_often)です。エリック・レイモンドが1997年のエッセイ『伽藍とバザール』で、Linuxの開発のやり方として広めました。早く何度も届けて、使った人の声で直していく考え方です。何度も届けるには、1回ずつの改善が速くないといけません。
 
@@ -62,7 +62,7 @@ AIに見直してもらうのは、初回作成では2回までと決めてい�
 
 ## 手順よりも目的を優先する
 
-![手順の途中で想定外が起きても、目的と意図が分かっていれば別の道を選んで目的を果たす図](images/intent.ja.png)
+![手順の途中で想定外が起きても、目的と意図が分かっていれば別の道を選んで目的を果たす図](/images/right-now-ai-team/intent.ja.png)
 
 軍隊に[ミッション・コマンド](https://en.wikipedia.org/wiki/Mission-type_tactics)という指揮の考え方があります。上官は目的と意図を伝え、やり方は部下に任せます。命令が状況に合わなくなっても、部下が意図に沿って自分で動けるようにするためです。ただし好き勝手にしていいわけではなく、意図には従います。
 
@@ -74,7 +74,7 @@ AIは書かれた手順を、書かれたとおりに守ろうとします。以
 
 ## まず価値を作り、整えるのはそのあと
 
-![動かす、整える、速くするの順に上る階段の図](images/make-it-work.ja.png)
+![動かす、整える、速くするの順に上る階段の図](/images/right-now-ai-team/make-it-work.ja.png)
 
 Kent Beckの言葉とされる[Make it work, make it right, make it fast](https://wiki.c2.com/?MakeItWorkMakeItRightMakeItFast)です。まず動かし、次に正しくし、最後に速くします。
 
@@ -94,7 +94,7 @@ rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www
 
 5つをrnの構造に次のように組み込んでいます。
 
-![rnの構造と5つの原則の対応を示す図](images/rn.ja.png)
+![rnの構造と5つの原則の対応を示す図](/images/right-now-ai-team/rn.ja.png)
 
 もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
 

@@ -24,62 +24,70 @@ Each article on Zenn sets `emoji: "🍷"`, a glass of wine that the owner loves,
 
 ## Directory structure
 
-- Each article gets its own directory, named `YYYYMMDD-slug`, which is a date prefix plus a title slug. For example, `20260707-my-first-article`.
-- Article directories live directly at the repository root, not nested under an `articles/` subdirectory. The repository itself is already named `articles`, so it uses no extra `articles/` subfolder.
-- The Japanese and English versions of an article live together in the same directory, not split into separate language directories.
-- Each article directory contains three files, `ja.md`, `en.md`, and `social.md`, and an `images/` directory for the figures of the article.
-- A `published` flag in each file's front matter tracks its state: draft or published. Files are never moved between draft and published directories. The directory location doesn't encode publication state.
+One slug, a short form of the title of an article, names each of its files, so that each file shows which article it belongs to. For example, the slug of 「Right now：チームにAIを迎えるにあたって」 is `right-now-ai-team`. Zenn takes a slug of 12 to 50 characters of `a-z`, `0-9`, `-`, and `_`. The files of an article lie where each platform reads them:
+
+- `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
+- `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures, which the workflow `dev.to` sends.
+- `social/<slug>.md` holds the posts of the article.
+- `figures/<slug>/` holds the SVG file of each figure, apart from `images/`, as Zenn takes only PNG, JPEG, GIF, and WebP files there.
+
+A `published` flag in the front matter of each article tracks its state: draft or published. The place of a file doesn't encode it.
 
 Example directory tree:
 
 ```
 (repository root)/
-├── 20260707-my-first-article/
-│   ├── ja.md
-│   ├── en.md
-│   ├── social.md
+├── articles/
+│   └── my-first-article.md
+├── images/
+│   └── my-first-article/
+│       └── flow.ja.png
+├── en/
+│   ├── my-first-article.md
 │   └── images/
+│       └── my-first-article/
+│           └── flow.en.png
+├── figures/
+│   └── my-first-article/
 │       ├── flow.ja.svg
-│       ├── flow.ja.png
-│       ├── flow.en.svg
-│       └── flow.en.png
-└── 20260710-another-article/
-    ├── ja.md
-    ├── en.md
-    ├── social.md
-    └── images/
+│       └── flow.en.svg
+└── social/
+    └── my-first-article.md
 ```
 
 ## Figures
 
 An article tells what it can by its figures, and its text tells only what the figures don't. Readers take in a figure at a glance, and few of them want to read long text.
 
-- Draw each figure as an SVG file in `images/`, so that the place and the order of each element follow the intent of the figure. Mermaid lays out the elements by itself, and it can't draw as much as SVG can.
+- Draw each figure as an SVG file in `figures/<slug>/`, so that the place and the order of each element follow the intent of the figure. Mermaid lays out the elements by itself, and it can't draw as much as SVG can.
 - Each figure has a Japanese SVG file and an English SVG file, as the text in a figure is in the language of its article. Name them by the figure and the language, such as `flow.ja.svg` and `flow.en.svg`.
-- Each SVG file has a PNG file of the same name, which the article uses. Zenn doesn't take an SVG image, and dev.to turns an SVG image into a raster image, so each platform gets a PNG file.
+- Each SVG file has a PNG file of the same name in the `images/` of its article, which the article uses. The Japanese article refers to it by the absolute path `/images/<slug>/<name>.ja.png`, as Zenn asks. Zenn doesn't take an SVG image, and dev.to turns an SVG image into a raster image, so each platform gets a PNG file.
 - Commit each SVG file with its PNG file made from it, so that each commit holds the two files as they match. The PNG file is ready for the editor of each platform, and the repository keeps the figure that each platform shows. The job `png` of `lefthook-repo.yml` makes and stages the PNG file of each staged SVG file before each commit.
 - Give each figure a background of its own, so that it reads on a light page and on a dark page alike. A PNG file doesn't follow the theme of the page.
 
 ## Per-article deliverable set
 
-Each article directory must contain these files:
+Each article has these files:
 
-- `ja.md` holds the Japanese article body, and `en.md` holds the English article body. See Writing-language policy.
-- `social.md` holds the social post copy for these platforms:
+- `articles/<slug>.md` holds the Japanese article body, and `en/<slug>.md` holds the English article body. See Writing-language policy.
+- `social/<slug>.md` holds the social post copy for these platforms:
   - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
   - LinkedIn gets an English-language repost or summary of the article body, a link, and 3–5 hashtags. The link goes in a comment rather than in the post body.
 
 ## Publishing flow
 
-- There is no automated publishing. Content is manually copy-pasted into each target platform.
-- The markdown files in this repository are the single source of truth and are managed centrally here.
+The markdown files in this repository are the single source of truth, and the merge of the pull request of an article publishes it on both platforms, so that what each platform shows is what the repository holds:
+
+- Zenn deploys each article in `articles/` on each push to `main`, through its GitHub integration with this repository, and shows it once its front matter says `published: true`.
+- The workflow `dev.to` runs `scripts/devto.mjs`. The pull request of an article makes its draft on dev.to and commits the `id` that dev.to gives it to the front matter, so that each later run updates the same article. Each push to `main` updates each article on dev.to with `published` of its front matter.
+- The posts of `social/` go out by hand.
 
 ## Writing-language policy
 
 Public articles that a human reviews are each written as an original in their own language:
 
-- The Japanese version (`ja.md`) is written natively in Japanese.
-- The English version (`en.md`) is written natively in English.
+- The Japanese version (`articles/<slug>.md`) is written natively in Japanese.
+- The English version (`en/<slug>.md`) is written natively in English.
 
 Neither version is a translation of the other.
 

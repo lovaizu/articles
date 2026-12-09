@@ -43,7 +43,7 @@
   ],
   "decisions": [
     "The user and rn talk in Japanese; the article is written as ja.md in Japanese and en.md in English, each an original, and the work's records in English, as CLAUDE.md sets.",
-    "The deliverables are 20261206-ideas-behind-rn/ja.md, en.md, social.md, and the figures in images/, each as an SVG file with its PNG file, as Issue #10 and CLAUDE.md set.",
+    "The deliverables are articles/right-now-ai-team.md in Japanese, en/right-now-ai-team.md in English, social/right-now-ai-team.md, and the figures, each as an SVG file in figures/right-now-ai-team/ with its PNG file where its article reads it, as CLAUDE.md sets; the article's pull request moves them there and brings the publishing to Zenn and dev.to that they're laid out for, as the user decided, since the publishing can be tried only with an article.",
     "The user sees ja.md with its figures once it's made, and en.md and social.md start on their word.",
     "The user judges the article by their own reading of ja.md; the article's best practice, which the evaluator judges by, holds each detail, so that the user's check holds only the article's aim.",
     "The article is made and judged by the best practice of a technical article that PR #13 brought to main, which replaces the one that task 001 made, as the user asked; it fixes no form, so task 003 writes ja.md in the form that fits its message and reshapes the marks that task 002 left in the old template's form where that form doesn't fit, and the article's pull request mends the best practice where the article shows it falls short.",

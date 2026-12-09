@@ -2,19 +2,19 @@
 # lovaizu/repofiles extends.
 glob_matcher: doublestar
 
-# An article holds ja.md in Japanese, en.md in English, and social.md with
-# posts in both languages, so social.md goes to both jobs. Each other file
+# An article is in Japanese in articles/ and in English in en/, and its posts
+# in social/ are in both languages, so social/ goes to both jobs. Each other file
 # that holds prose, such as the README and the comments of this file, is in
 # English.
 pre-commit:
   jobs:
     - name: english
       exclude:
-        - "**/ja.md"
+        - "articles/*.md"
     - name: japanese
       glob:
-        - "**/ja.md"
-        - "**/social.md"
+        - "articles/*.md"
+        - "social/*.md"
     # Each article uses the PNG file of each of its SVG files, so each
     # commit stages the PNG file that it makes from each staged SVG file.
     # The job stages each PNG file itself, as stage_fixed stages only the
@@ -22,7 +22,7 @@ pre-commit:
     # in a worktree with no node_modules. In CI the job doesn't run: it
     # makes files, and a commit made the files already.
     - name: png
-      glob: "**/images/*.svg"
-      run: mise exec node -- sh -c 'test -d node_modules || npm ci --silent && node scripts/png.mjs "$@" && for svg; do git add "${svg%.svg}.png"; done' png {staged_files}
+      glob: "figures/**/*.svg"
+      run: mise exec node -- sh -c 'test -d node_modules || npm ci --silent && pngs=$(node scripts/png.mjs "$@") && git add $pngs' png {staged_files}
       skip:
         - run: test -n "$CI"

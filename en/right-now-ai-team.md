@@ -23,7 +23,7 @@ None of these is new. Each comes from people who worked it out before me. What I
 
 ## Add the vital few, cut the trivial many
 
-![Diagram where 20% of the effort brings 80% of the value](images/pareto.en.png)
+![Diagram where 20% of the effort brings 80% of the value](images/right-now-ai-team/pareto.en.png)
 
 This comes from the [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle): in many cases, roughly 80% of the results come from 20% of the causes.
 
@@ -39,7 +39,7 @@ AI adds as much as I ask for, and gives a plausible reason for each addition. On
 
 ## Take time over the first build
 
-![Diagram where a first error in the base design means that the screens, tests, and docs built on it are redone](images/rework.en.png)
+![Diagram where a first error in the base design means that the screens, tests, and docs built on it are redone](images/right-now-ai-team/rework.en.png)
 
 Point 3 of W. Edwards Deming's 14 points for management reads: "Cease dependence on inspection to achieve quality. Eliminate the need for inspection on a mass basis by building quality into the product in the first place" ([The W. Edwards Deming Institute](https://deming.org/explore/fourteen-points/)).
 
@@ -49,7 +49,7 @@ Then someone other than the builder reviews the work against the same criteria, 
 
 ## Move fast after the first build
 
-![Diagram that compares waiting for perfect and shipping once with shipping early and often and fixing each next release from what users say](images/release.en.png)
+![Diagram that compares waiting for perfect and shipping once with shipping early and often and fixing each next release from what users say](images/right-now-ai-team/release.en.png)
 
 This is what open source calls [Release early, release often](https://en.wikipedia.org/wiki/Release_early,_release_often). Eric S. Raymond spread it in his 1997 essay *The Cathedral and the Bazaar*, as the way that Linux was developed: ship early and often, and improve from what users say. To ship often, each improvement has to be fast.
 
@@ -59,7 +59,7 @@ I have AI review the first build twice at most. Each time AI reviews, it finds s
 
 ## Put the goal before the steps
 
-![Diagram where something unexpected blocks the steps, and knowing the goal and intent lets you take another way to the goal](images/intent.en.png)
+![Diagram where something unexpected blocks the steps, and knowing the goal and intent lets you take another way to the goal](images/right-now-ai-team/intent.en.png)
 
 Militaries use a style of command called [mission command](https://en.wikipedia.org/wiki/Mission-type_tactics). A commander gives the goal and intent and leaves the how to their subordinates, so that when orders no longer fit the situation, the subordinates can act on the intent by themselves. That isn't license to do as they like: they still follow the intent.
 
@@ -71,7 +71,7 @@ Since then, I give AI the goal and intent, not steps. That's where "give the goa
 
 ## Deliver value first, tidy up after
 
-![Diagram of a staircase that climbs from make it work to make it right to make it fast](images/make-it-work.en.png)
+![Diagram of a staircase that climbs from make it work to make it right to make it fast](images/right-now-ai-team/make-it-work.en.png)
 
 This is [Make it work, make it right, make it fast](https://wiki.c2.com/?MakeItWorkMakeItRightMakeItFast), words attributed to Kent Beck: first make it work, then make it right, and last make it fast.
 
@@ -91,6 +91,6 @@ rn builds on Teresa Torres's [Opportunity Solution Tree (OST)](https://www.produ
 
 Here's how the five fit into the structure of rn:
 
-![Diagram of how the five principles map to the structure of rn](images/rn.en.png)
+![Diagram of how the five principles map to the structure of rn](images/right-now-ai-team/rn.en.png)
 
 If you're curious, start with the [README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md), which explains each role in the figure. rn ships from ccpm, my marketplace of Claude Code plugins. Give rn a try, and tell me how it went in an [issue](https://github.com/lovaizu/ccpm/issues), most of all what didn't work.
