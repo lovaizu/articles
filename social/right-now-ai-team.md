@@ -6,13 +6,13 @@ published: false
 
 ## X
 
-AIを指示待ちの部下ではなく、対等なチームメンバーとして迎えたい。Claude Codeと付き合ううちに分かった、最短で目的を果たすために私が大事にしている5つのことと、それをAIにどう渡しているかを書きました。
+AIをチームに迎えたくて、Claude Codeと付き合ってきました。そこで分かった、私がチームメンバーに求める5つのことを書きました。どれも先人の知恵の組み合わせです。AIにどう渡しているかも。
 
 （Zennの記事のURL）
 
 <!-- textlint-disable ja-technical-writing/ja-no-mixed-period -->
 
-#ClaudeCode #AI駆動開発
+#ClaudeCode #AIエージェント
 
 <!-- textlint-enable ja-technical-writing/ja-no-mixed-period -->
 
@@ -23,19 +23,11 @@ AIを指示待ちの部下ではなく、対等なチームメンバーとして
 
 ### Post
 
-I want AI on my development team as a teammate on equal footing, not as a subordinate who waits for orders. Working with Claude Code, I've come to see what I want from a teammate: five well-known ideas that I hold to so that work reaches its aim the shortest way.
+I want AI on my team as a teammate, not something I babysit. Working with Claude Code showed me what I actually want from a teammate: five old ideas, from Pareto to mission command, and how I spell each one out for AI.
 
-1. Add the vital few, cut the trivial many
-2. Take time over the first build
-3. Move fast after the first build
-4. Put the aim before the steps
-5. Make value first, tidy up after
+Link in the comments.
 
-None of them is new. What changes with AI is that it needs in words what a person would infer. So the article also shows how I put each one to AI, and how the five became rn, a plugin for Claude Code.
-
-The link to the article is in the first comment.
-
-#AI #ClaudeCode #AIAgents #SoftwareEngineering
+#ClaudeCode #AIAgents
 
 ### Comment
 
