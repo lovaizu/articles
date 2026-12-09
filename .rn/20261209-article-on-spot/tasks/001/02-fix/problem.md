@@ -1,0 +1,1 @@
+The front matter of `articles/spot-claude-code-feedback.md` sets `emoji: "📍"`, but CLAUDE.md sets `emoji: "🍷"` for each article on Zenn, so that readers know the owner's articles by it. Set it to `"🍷"`.

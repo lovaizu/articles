@@ -24,8 +24,8 @@
       "task": "Write articles/spot-claude-code-feedback.md, the Japanese article, with its figures where a figure tells more than the text, and put en/spot-claude-code-feedback.md and social/spot-claude-code-feedback.md in place with their front matter and TODO(rn@ccpm): marks; each GIF is a TODO(rn@ccpm): mark that names what it shows, as the user records it once spot's pull requests are merged, and so is the URL of the company's article on spot's mechanism.",
       "kind": "article",
       "refactor": "refactor-doc",
-      "entry": "01-content",
-      "next": "evaluator"
+      "evaluated": 1,
+      "next": "refactorer"
     },
     {
       "id": "002",
@@ -54,7 +54,8 @@
     "The GIFs go in as images in both articles, as the user chose: no YouTube, as YouTube may show ads on any video, and no video link alone.",
     "The article is published once lovaizu/ccpm #175 (a pull request's diff on the page), #178 (Claude Code's choices answered on the page), and #179 (HTML slides and diagrams take feedback as they look) are all merged, and describes spot as main holds it then.",
     "The user judges the article by their own reading of the Japanese article first; the English article and the posts start on their word.",
-    "A search found few articles on tools like spot: most, such as Crit, claude-review, CodeChat, and linemark, launched with a README and a Show HN post alone. The article read most was a third party's story of using Crit; Plannotator's author wrote a blog post with a demo and a short story. In Japanese, difit's articles show the loop of commenting on a diff for an AI to fix, and no article shows comments on any file as it stands, each sent at once with its answer back in its thread."
+    "A search found few articles on tools like spot: most, such as Crit, claude-review, CodeChat, and linemark, launched with a README and a Show HN post alone. The article read most was a third party's story of using Crit; Plannotator's author wrote a blog post with a demo and a short story. In Japanese, difit's articles show the loop of commenting on a diff for an AI to fix, and no article shows comments on any file as it stands, each sent at once with its answer back in its thread.",
+    "Round 1 of the Japanese article passed all eight conditions, but its front matter set emoji to 📍, where CLAUDE.md sets 🍷 for each article on Zenn; a fixer mends that alone. Its claim that the PR feature was finished by reviewing its own pull request on spot's page stays, as lovaizu/ccpm#175 records it."
   ],
   "rn": "0.14.2"
 }

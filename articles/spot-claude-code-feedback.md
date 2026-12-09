@@ -1,6 +1,6 @@
 ---
 title: "Claude Codeへのフィードバックが面倒なので、ブラウザでその場所にコメントできるようにした"
-emoji: "📍"
+emoji: "🍷"
 type: "tech"
 topics: ["claudecode", "ai", "ai駆動開発", "コードレビュー", "markdown"]
 published: false
