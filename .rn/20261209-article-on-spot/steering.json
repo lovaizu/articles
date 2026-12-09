@@ -1,0 +1,58 @@
+{
+  "ost": {
+    "outcome": "Developers who have Claude Code write documents and code and review what it made learn of spot from the owner's article, want to try it in their own work, and see the owner as one who builds the tool that ends a pain of their own work, so that the owner's articles bring freelance work under their name.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who has Claude Code write documents and code, I find giving it feedback hard: telling it where is tedious, a diff tool takes feedback only on the diff, I want to comment on Markdown and figures as they show, and I can't give feedback one after another without waiting.",
+        "solutions": [
+          {
+            "solution": "An article by the author of spot, in Japanese on Zenn and in English on dev.to, opens with these pains as the reader knows them, tells how the author learned that a Claude Code mod can make a page, built spot to comment freely on any file of the repository, and found it easier, then introduces spot's features, each a GIF and a point in a line or so.",
+            "target": true,
+            "assumptions": [
+              "A developer who reviews Claude Code's work in the terminal knows each pain of the opening as their own, and reads on.",
+              "Each GIF shows its feature at a glance, so that a point in a line or so is all the text it needs.",
+              "Told as the author's own story, from the pains to the tool that ended them, the article reads as the author's work and not as an advertisement."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Write articles/spot-claude-code-feedback.md, the Japanese article, with its figures where a figure tells more than the text, and put en/spot-claude-code-feedback.md and social/spot-claude-code-feedback.md in place with their front matter and TODO(rn@ccpm): marks; each GIF is a TODO(rn@ccpm): mark that names what it shows, as the user records it once spot's pull requests are merged, and so is the URL of the company's article on spot's mechanism.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "002",
+      "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "003",
+      "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
+      "kind": "general"
+    },
+    {
+      "id": "004",
+      "task": "Once lovaizu/ccpm #175, #178, and #179 are merged, bring each feature of both articles in line with spot as main holds it, and put in the GIFs that the user recorded and the URL of the company's article.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, and the work's records in English, as CLAUDE.md sets.",
+    "The deliverables are articles/spot-claude-code-feedback.md, en/spot-claude-code-feedback.md, social/spot-claude-code-feedback.md, and each figure's SVG file in figures/spot-claude-code-feedback/ with its PNG file in images/ or en/images/, as Issue #18 and CLAUDE.md set; the slug is rn's choice and changes where the user's title asks.",
+    "The readers are developers who have Claude Code write documents and code and review what it made. The article is the practical one: the company's article on spot's mechanism, published on 2026-12-10, carries how it works, and this article points to it for that.",
+    "The article's story is the user's: giving Claude Code feedback is hard, as telling it where is tedious, a diff tool takes feedback only on the diff, Markdown and figures want feedback as they show, and feedback can't go one after another without waiting; the author learned that a mod can make a page, thought commenting freely on any file of the repository would make it easier, built spot, found it easier, and introduces it.",
+    "The features are introduced each by a GIF and a point in a line or so, not by long text.",
+    "The GIFs go in as images in both articles, as the user chose: no YouTube, as YouTube may show ads on any video, and no video link alone.",
+    "The article is published once lovaizu/ccpm #175 (a pull request's diff on the page), #178 (Claude Code's choices answered on the page), and #179 (HTML slides and diagrams take feedback as they look) are all merged, and describes spot as main holds it then.",
+    "The user judges the article by their own reading of the Japanese article first; the English article and the posts start on their word.",
+    "A search found few articles on tools like spot: most, such as Crit, claude-review, CodeChat, and linemark, launched with a README and a Show HN post alone. The article read most was a third party's story of using Crit; Plannotator's author wrote a blog post with a demo and a short story. In Japanese, difit's articles show the loop of commenting on a diff for an AI to fix, and no article shows comments on any file as it stands, each sent at once with its answer back in its thread."
+  ],
+  "rn": "0.14.2"
+}
