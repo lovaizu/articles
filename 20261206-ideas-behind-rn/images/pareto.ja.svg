@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="720" height="320" fill="#ffffff"/>
+  <rect width="720" height="320" fill="#f5f5f5"/>
   <text x="140" y="104" fill="#666666" font-size="14" text-anchor="end">やること</text>
   <text x="140" y="244" fill="#666666" font-size="14" text-anchor="end">得られる価値</text>
   <rect x="160" y="80" width="96.0" height="36" stroke="#c8361d" stroke-width="1.6" fill="none"/>

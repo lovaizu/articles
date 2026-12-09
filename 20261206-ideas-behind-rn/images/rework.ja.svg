@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="640" height="320" fill="#ffffff"/>
+  <rect width="640" height="320" fill="#f5f5f5"/>
   <rect x="200" y="60" width="200" height="44" stroke="#666666" stroke-width="1.2" fill="none"/>
   <text x="300" y="88" fill="#222222" text-anchor="middle">説明</text>
   <rect x="200" y="116" width="200" height="44" stroke="#666666" stroke-width="1.2" fill="none"/>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="240" viewBox="0 0 700 240" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="700" height="240" fill="#ffffff"/>
+  <rect width="700" height="240" fill="#f5f5f5"/>
   <circle cx="80" cy="160" r="7" fill="#222222"/>
   <text x="80" y="196" fill="#222222" font-size="14" text-anchor="middle">始める</text>
   <line x1="88" y1="160" x2="330" y2="160" stroke="#666666" stroke-width="1.2"/>
