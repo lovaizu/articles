@@ -30,7 +30,7 @@ Claude Codeと付き合っていくうちに、自分がチームメンバーに
 
 もとになっているのは[パレートの法則](https://en.wikipedia.org/wiki/Pareto_principle)です。多くの場合、結果のおよそ80%は原因の20%から生まれるという法則ですね。
 
-始まりは経済学者のパレートが示した偏りです。イタリアでは人口の20%が土地のおよそ80%を持っていました。品質管理のジョゼフ・ジュランは同じ偏りが品質の問題にもあると気づき、パレートの名前をつけて広めました。「重要な少数と些末な多数」という呼び方も、ジュランが作ったものです（[The Non-Pareto Principle; Mea Culpa](https://www.juran.com/wp-content/uploads/2021/03/The-Non-Pareto-Principle-1974.pdf)）。
+始まりは経済学者のパレートが示した、富の分布の偏りです。品質管理のジョゼフ・ジュランは同じ偏りが品質の問題にもあると気づき、パレートの名前をつけて広めました。「重要な少数と些末な多数」という呼び方も、ジュランが作ったものです（[The Non-Pareto Principle; Mea Culpa](https://www.juran.com/wp-content/uploads/2021/03/The-Non-Pareto-Principle-1974.pdf)）。
 
 仕事って放っておくと、多数のほうがどんどん増えますよね。念のための機能、使われるか分からない設定、誰も読まない説明。1つずつ見ればどれにもちゃんと理由があります。実際ジュランものちに「些末な多数」を「役に立つ多数」と言い換えています。呼び名のとおり、どれも役には立つんです。だから「理由があるか」で判断すると、何も削れません。
 
@@ -96,7 +96,7 @@ Kent Beckの言葉とされる[Make it work, make it right, make it fast](https:
 
 この5つをAIのチームメンバーにも守ってほしくて、Claude Codeのプラグインを作りました。名前はRight nowを縮めてrnです。
 
-rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)をベースにしています。このツリーは使う人の目的から枝分かれします。rnは作るものをすべてこのツリーにぶら下げ、要るかどうかをそこで判断します。
+rnはテレサ・トーレスの[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)をベースにしています。OSTは目指す成果を根に置き、そこから使う人のニーズ、解決策へと枝分かれするツリーです。rnでは根に使う人の目的を置き、作るものをすべてこのツリーにぶら下げます。そして要るかどうかをそこで判断します。
 
 5つをrnの構造に次のように組み込んでいます。
 
