@@ -1,17 +1,18 @@
 {
  "goal": {
-  "what": "A reader who meets the article in a feed, a search, or a shared link sees from its title that its subject is one they care about, and when they finish it, they're convinced by the author's thinking and its reasons or want to try it in their own work, and they've learned what kind of person the author is and how the author works.",
+  "what": "A reader who meets the article in a feed, a search, or a post on social media sees from its title and the opening shown with it that its subject is one they care about, and when they finish it, the author's thinking has reached them as the author means it, they want to try it in their own work if they agree with it, and they've learned what kind of person the author is and how the author works.",
   "critical_success_factors": [
    {
-    "what": "The reader sees from the title that the article's subject is one they care about.",
+    "what": "The reader sees from the title and the opening shown with it that the article's subject is one they care about.",
     "necessary_conditions": [
      {
       "id": "N1",
-      "about": "title",
-      "what": "Does the title name the article's subject in words that the readers who care about it use, so that it makes sense on its own in a feed or a search?",
+      "about": "title, body",
+      "what": "Do the title and the opening that a feed or a link preview shows with it, such as a description or the first lines of the body, name the article's subject in words that the readers who care about it use, so that together they make sense on their own in a feed, a search, or a post on social media?",
       "why": "A reader meets the title alone, in a list or in search results, and opens the article only once they see that its subject is theirs. The Nielsen Norman Group's [guidelines for headlines](https://www.nngroup.com/articles/microcontent-how-to-write-headlines-page-titles-and-subject-lines/) say that headline text has to stand on its own and make sense when the rest of the content isn't available, and that it gives a clear idea of the underlying information in place of cute or clever wording.",
       "items": [
        "To aim the article, take from the decisions agreed for it its intended reader, and write that reader down as one person at a moment of their work: the work they do, what they care about in it, and what they already know, such as `a developer who works with an AI agent every day and wants it to finish work without being watched`.",
+       "So that a reader who meets the article away from its page sees the subject, find what each platform that carries it shows with the title, such as a description where the front matter has one or the first lines of the body, and read the title and that opening together as a reader of the feed would.",
        "So that those readers recognize the subject, list the words that they use for it when they search for it or talk of it, and name the subject in the title in those words, ahead of any name that the author coined, such as the name of the author's tool.",
        "Where the subject's words alone would draw many readers who don't care about it, such as `AI` alone, add to the title the reader's work or the moment in it that the article speaks to."
       ]
@@ -19,7 +20,7 @@
     ]
    },
    {
-    "what": "The reader reads the article to its end and takes away the author's thinking.",
+    "what": "The reader reads the article to its end, and the author's thinking reaches them as the author means it.",
     "necessary_conditions": [
      {
       "id": "N2",
@@ -50,7 +51,7 @@
     ]
    },
    {
-    "what": "The reader is convinced by the author's thinking and its reasons, or wants to try it in their own work.",
+    "what": "The reader can weigh the author's thinking and its reasons, and, if they agree with it, wants to try it in their own work.",
     "necessary_conditions": [
      {
       "id": "N4",
