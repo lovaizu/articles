@@ -26,7 +26,7 @@
   <line x1="380" y1="225" x2="458" y2="225" stroke="#666666" stroke-width="1.2"/>
   <polygon points="458,219 470,225 458,231" fill="#666666"/>
   <rect x="450" y="40" width="595" height="275" fill="none" stroke="#666666" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="1031" y="62" fill="#666666" font-size="13" text-anchor="end">初期品質</text>
+  <text x="1031" y="62" fill="#c8361d" font-size="13" text-anchor="end">初期品質に力を入れる</text>
   <rect x="500" y="60" width="200" height="60" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="600" y="86" text-anchor="middle">ベストプラクティス</text>
   <text x="600" y="106" fill="#666666" font-size="12" text-anchor="middle">成果物の種類ごと</text>
@@ -58,6 +58,15 @@
   <polyline points="290,255 290,370 758,370" fill="none" stroke="#666666" stroke-width="1.2"/>
   <polygon points="758,364 770,370 758,376" fill="#666666"/>
   <text x="380" y="362" fill="#666666" font-size="13" text-anchor="middle">残りの改善</text>
+  <g font-size="13" fill="#c8361d">
+    <text x="185" y="60" text-anchor="end">重要な少数を継ぎ足し、</text>
+    <text x="185" y="78" text-anchor="end">些末な多数を徹底的に削る</text>
+    <text x="892" y="364">初期品質を満たしたら、</text>
+    <text x="892" y="382">残りは速く進める</text>
+    <text x="150" y="160" text-anchor="middle">手順よりもゴールを優先する</text>
+    <text x="965" y="272" text-anchor="middle">まず価値を作り、</text>
+    <text x="965" y="290" text-anchor="middle">整えるのはそのあと</text>
+  </g>
   <g font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">
     <circle cx="200" cy="30" r="12" fill="#c8361d"/>
     <text x="200" y="35">1</text>
@@ -65,8 +74,8 @@
     <text x="450" y="45">2</text>
     <circle cx="770" cy="395" r="12" fill="#c8361d"/>
     <text x="770" y="400">3</text>
-    <circle cx="150" cy="180" r="12" fill="#c8361d"/>
-    <text x="150" y="185">4</text>
+    <circle cx="150" cy="184" r="12" fill="#c8361d"/>
+    <text x="150" y="189">4</text>
     <circle cx="910" cy="200" r="12" fill="#c8361d"/>
     <text x="910" y="205">5</text>
   </g>
