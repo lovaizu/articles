@@ -3,10 +3,9 @@
   <circle cx="60" cy="205" r="11" fill="none" stroke="#222222" stroke-width="1.4"/>
   <path d="M38,248 Q60,212 82,248" fill="none" stroke="#222222" stroke-width="1.4"/>
   <text x="60" y="275" font-size="14" text-anchor="middle">使う人</text>
-  <line x1="100" y1="225" x2="188" y2="225" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="188,219 200,225 188,231" fill="#666666"/>
-  <polygon points="112,219 100,225 112,231" fill="#666666"/>
-  <text x="150" y="212" fill="#666666" font-size="13" text-anchor="middle">目的・判断</text>
+  <line x1="100" y1="225" x2="188" y2="225" stroke="#c8361d" stroke-width="1.4"/>
+  <polygon points="188,219 200,225 188,231" fill="#c8361d"/>
+  <text x="150" y="212" fill="#c8361d" font-size="13" text-anchor="middle">目的と意図</text>
   <rect x="200" y="30" width="180" height="100" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="290" y="52" font-size="14" text-anchor="middle">OST</text>
   <line x1="290" y1="70" x2="255" y2="96" stroke="#666666" stroke-width="1.2"/>
@@ -24,11 +23,10 @@
   <rect x="200" y="195" width="180" height="60" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="290" y="221" text-anchor="middle">まとめ役</text>
   <text x="290" y="241" fill="#666666" font-size="12" text-anchor="middle">orchestrator</text>
-  <line x1="380" y1="225" x2="438" y2="225" stroke="#c8361d" stroke-width="1.4"/>
-  <polygon points="438,219 450,225 438,231" fill="#c8361d"/>
-  <text x="415" y="212" fill="#c8361d" font-size="13" text-anchor="middle">目的と意図</text>
+  <line x1="380" y1="225" x2="458" y2="225" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="458,219 470,225 458,231" fill="#666666"/>
   <rect x="450" y="40" width="595" height="275" fill="none" stroke="#666666" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="1031" y="305" fill="#666666" font-size="13" text-anchor="end">初期品質</text>
+  <text x="1031" y="62" fill="#666666" font-size="13" text-anchor="end">初期品質</text>
   <rect x="500" y="60" width="200" height="60" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="600" y="86" text-anchor="middle">ベストプラクティス</text>
   <text x="600" y="106" fill="#666666" font-size="12" text-anchor="middle">成果物の種類ごと</text>
@@ -44,7 +42,7 @@
   <line x1="580" y1="225" x2="608" y2="225" stroke="#666666" stroke-width="1.2"/>
   <polygon points="608,219 620,225 608,231" fill="#666666"/>
   <rect x="620" y="200" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
-  <text x="675" y="223" text-anchor="middle">見る役</text>
+  <text x="675" y="223" text-anchor="middle">試す役</text>
   <text x="675" y="241" fill="#666666" font-size="12" text-anchor="middle">evaluator</text>
   <path d="M675,250 C675,292 525,292 525,262" stroke="#666666" stroke-width="1.2" fill="none"/>
   <polygon points="519,264 531,264 525,252" fill="#666666"/>
@@ -54,17 +52,12 @@
   <rect x="910" y="200" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="965" y="223" text-anchor="middle">整える役</text>
   <text x="965" y="241" fill="#666666" font-size="12" text-anchor="middle">refactorer</text>
-  <line x1="715" y1="250" x2="776" y2="339" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="769,337 782,343 780,330" fill="#666666"/>
-  <text x="752" y="282" fill="#666666" font-size="13">残った指摘</text>
   <rect x="770" y="345" width="110" height="50" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="825" y="368" text-anchor="middle">直す役</text>
   <text x="825" y="386" fill="#666666" font-size="12" text-anchor="middle">fixer</text>
-  <line x1="880" y1="355" x2="944" y2="262" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="939,262 950,252 948,267" fill="#666666"/>
   <polyline points="290,255 290,370 758,370" fill="none" stroke="#666666" stroke-width="1.2"/>
   <polygon points="758,364 770,370 758,376" fill="#666666"/>
-  <text x="380" y="362" fill="#666666" font-size="13" text-anchor="middle">使った人の指摘</text>
+  <text x="380" y="362" fill="#666666" font-size="13" text-anchor="middle">残りの改善</text>
   <g font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">
     <circle cx="200" cy="30" r="12" fill="#c8361d"/>
     <text x="200" y="35">1</text>
@@ -72,8 +65,8 @@
     <text x="450" y="45">2</text>
     <circle cx="770" cy="395" r="12" fill="#c8361d"/>
     <text x="770" y="400">3</text>
-    <circle cx="415" cy="180" r="12" fill="#c8361d"/>
-    <text x="415" y="185">4</text>
+    <circle cx="150" cy="180" r="12" fill="#c8361d"/>
+    <text x="150" y="185">4</text>
     <circle cx="910" cy="200" r="12" fill="#c8361d"/>
     <text x="910" y="205">5</text>
   </g>
