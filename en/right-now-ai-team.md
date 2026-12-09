@@ -1,7 +1,7 @@
 ---
 id: 5221221
 title: "Right now: what I ask of AI on my team"
-published: false
+published: true
 description: "Five well-known ideas that I hold to so that work reaches its goal by the shortest path, and how I spell each of them out for AI in Claude Code."
 tags: ai, claudecode, productivity, softwareengineering
 ---

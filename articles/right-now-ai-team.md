@@ -3,7 +3,7 @@ title: "Right now：チームにAIを迎えるにあたって"
 emoji: "🍷"
 type: "idea"
 topics: ["ai", "claudecode", "aiエージェント", "ai駆動開発", "チーム開発"]
-published: false
+published: true
 ---
 
 AIってほんとうに素晴らしいですよね。知識の量ではまったくかないません。もっとも、私はもともと頭の良いほうではないのですが。
