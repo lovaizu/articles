@@ -94,18 +94,11 @@ AIにレビューを頼むと、中身の誤りと、整えるための指摘が
 
 タイトルのRight nowはこの5つをまとめた言葉です。Rightは正しいやり方で作ること、nowは最短でゴールにたどり着くことです。
 
-この5つをAIのチームメイトにも守ってほしくて、Claude Codeのプラグインを作りました。名前はRight nowを縮めてrnです。rnでは、5つを次のように仕組みにしています。
+この5つをAIのチームメイトにも守ってほしくて、Claude Codeのプラグインを作りました。名前はRight nowを縮めてrnです。rnでは、5つを次のように仕組みにしています。図の番号は冒頭の5つの番号です。
 
-1. 重要な少数を継ぎ足し、些末な多数を徹底的に削る
-    - 作るものをすべて利用者の目的から枝分かれするツリー（[OST](https://www.producttalk.org/opportunity-solution-trees/)）にぶら下げ、要るかどうかをそこで判断
-2. 初期品質に力を入れる
-    - 作る役（generator）が成果物の種類ごとのベストプラクティスにそって作り、見る役（evaluator）が利用者になりきって使って評価
-3. 初期品質を満たしたら、残りは速く進める
-    - 評価は2回まで。そのあとは直す役（fixer）が、ベストプラクティスを使わずに指摘を1つずつ素早く修正
-4. 手順よりもゴールを優先する
-    - どの役にも手順ではなく、目的と意図を渡す
-5. まず価値を作り、整えるのはそのあと
-    - 最後に整える役（refactorer）がまとめて整える
+![rnの役の流れと5つの原則の対応を示す図](images/rn.ja.png)
+
+利用者の目的から枝分かれするツリーは、[OST（Opportunity Solution Tree）](https://www.producttalk.org/opportunity-solution-trees/)です。
 
 とはいえ、rnも私自身もまだまだ試行錯誤の途中で、至らないところもたくさんあると思います。もし少しでも興味を持っていただけた方がいれば、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)をのぞいてみてください。感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけると、とてもうれしいです。うまくいかなかった話こそ、ぜひ聞かせてください。
 
