@@ -71,7 +71,7 @@ Each article has these files:
 
 - `articles/<slug>.md` holds the Japanese article body, and `en/<slug>.md` holds the English article body. See Writing-language policy.
 - `social/<slug>.md` holds the social post copy for these platforms, in the same conversational tone as the article:
-  - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. X advises two hashtags at most. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
+  - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
   - LinkedIn gets an English-language summary of the article body, a link, and 1–2 hashtags. The link goes in a comment rather than in the post body. LinkedIn says that hashtags help viewers see what a post is about, not that they widen its reach, so only the hashtags that name the subject go in.
 
 ## Publishing flow
