@@ -5,7 +5,7 @@
   <text x="60" y="275" font-size="14" text-anchor="middle">User</text>
   <line x1="100" y1="225" x2="188" y2="225" stroke="#666666" stroke-width="1.2"/>
   <polygon points="188,219 200,225 188,231" fill="#666666"/>
-  <text x="150" y="212" fill="#666666" font-size="13" text-anchor="middle">Aim and intent</text>
+  <text x="150" y="212" fill="#666666" font-size="13" text-anchor="middle">Goal and intent</text>
   <rect x="200" y="30" width="180" height="100" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="290" y="52" font-size="14" text-anchor="middle">OST</text>
   <line x1="290" y1="70" x2="255" y2="96" stroke="#666666" stroke-width="1.2"/>
@@ -66,10 +66,10 @@
   <text x="915" y="388" fill="#c8361d" font-size="13">the first build</text>
   <circle cx="308" cy="275" r="11" fill="#c8361d"/>
   <text x="308" y="280" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">4</text>
-  <text x="325" y="280" fill="#c8361d" font-size="13">Put the aim</text>
+  <text x="325" y="280" fill="#c8361d" font-size="13">Put the goal</text>
   <text x="325" y="298" fill="#c8361d" font-size="13">before the steps</text>
   <circle cx="906" cy="272" r="11" fill="#c8361d"/>
   <text x="906" y="277" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">5</text>
-  <text x="923" y="277" fill="#c8361d" font-size="13">Make value first,</text>
+  <text x="923" y="277" fill="#c8361d" font-size="13">Deliver value first,</text>
   <text x="923" y="295" fill="#c8361d" font-size="13">tidy up after</text>
 </svg>

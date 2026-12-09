@@ -19,6 +19,6 @@
   <path d="M500,192 C520,226 580,226 596,192" stroke="#666666" stroke-width="1.2" fill="none"/>
   <polygon points="591,197 601,197 598,186" fill="#666666"/>
   <circle cx="600" cy="180" r="6" fill="#c8361d"/>
-  <text x="400" y="250" fill="#666666" font-size="13" text-anchor="middle">Each time, fix the next from what users say</text>
+  <text x="400" y="250" fill="#666666" font-size="13" text-anchor="middle">Each release improves on what users say</text>
   <text x="600" y="160" fill="#c8361d" font-size="13" font-weight="bold" text-anchor="middle">Ship</text>
 </svg>
