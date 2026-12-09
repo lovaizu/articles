@@ -68,10 +68,11 @@
   <text x="898" y="370" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">3</text>
   <text x="915" y="370" fill="#c8361d" font-size="13">初期品質を満たしたら、</text>
   <text x="915" y="388" fill="#c8361d" font-size="13">残りは速く進める</text>
-  <circle cx="308" cy="275" r="11" fill="#c8361d"/>
-  <text x="308" y="280" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">4</text>
-  <text x="325" y="280" fill="#c8361d" font-size="13">手順よりも</text>
-  <text x="325" y="298" fill="#c8361d" font-size="13">ゴールを優先する</text>
+  <circle cx="380" cy="195" r="11" fill="#c8361d"/>
+  <text x="380" y="200" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">4</text>
+  <text x="372" y="146" fill="#c8361d" font-size="13" text-anchor="end">手順よりも</text>
+  <text x="372" y="163" fill="#c8361d" font-size="13" text-anchor="end">ゴールを</text>
+  <text x="372" y="180" fill="#c8361d" font-size="13" text-anchor="end">優先する</text>
   <circle cx="906" cy="272" r="11" fill="#c8361d"/>
   <text x="906" y="277" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">5</text>
   <text x="923" y="277" fill="#c8361d" font-size="13">まず価値を作り、</text>
