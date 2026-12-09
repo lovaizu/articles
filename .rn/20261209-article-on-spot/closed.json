@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Write articles/spot-claude-code-feedback.md, the Japanese article, with its figures where a figure tells more than the text, and put en/spot-claude-code-feedback.md and social/spot-claude-code-feedback.md in place with their front matter and TODO(rn@ccpm): marks; each GIF is a TODO(rn@ccpm): mark that names what it shows, as the user records it once spot's pull requests are merged, and so is the URL of the company's article on spot's mechanism.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "evaluated": 1,
+      "next": "refactorer",
+      "entry": "03-refactor",
+      "closed": "completed"
+    }
+  ]
+}
