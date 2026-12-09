@@ -8,7 +8,7 @@
   <polygon points="112,219 100,225 112,231" fill="#666666"/>
   <text x="150" y="212" fill="#666666" font-size="13" text-anchor="middle">目的・判断</text>
   <rect x="200" y="30" width="180" height="100" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
-  <text x="290" y="52" font-size="14" text-anchor="middle">ステアリング</text>
+  <text x="290" y="52" font-size="14" text-anchor="middle">OST</text>
   <line x1="290" y1="70" x2="255" y2="96" stroke="#666666" stroke-width="1.2"/>
   <line x1="290" y1="70" x2="290" y2="96" stroke="#666666" stroke-width="1.2"/>
   <line x1="290" y1="70" x2="325" y2="96" stroke="#666666" stroke-width="1.2"/>
