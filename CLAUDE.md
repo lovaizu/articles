@@ -66,7 +66,7 @@ Each article directory must contain these files:
 
 - `ja.md` holds the Japanese article body, and `en.md` holds the English article body. See Writing-language policy.
 - `social.md` holds the social post copy for these platforms:
-  - X (Twitter) gets separate Japanese and English posts. Each post includes the key points, a link, and 1–2 hashtags.
+  - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
   - LinkedIn gets an English-language repost or summary of the article body, a link, and 3–5 hashtags. The link goes in a comment rather than in the post body.
 
 ## Publishing flow
