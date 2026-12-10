@@ -10,7 +10,7 @@ Claude Codeに書いてもらったドキュメントやコードをブラウザ
 
 ターミナルでフィードバックするときは、まずどこの話かを文字で伝えないといけません。返事も届いた順に1つの流れに並びます。差分だけで足りるなら、差分を見るツールが便利です。でも私は、差分にも差分以外にもフィードバックしたいです。MarkdownやMermaidの図はプレビューで見ながらフィードバックしたいです。
 
-そんなときClaude Codeの[mod](https://code.claude.com/docs/ja/plugins/mods/overview)でブラウザにページを出せると知りました。modはプラグインに入れてClaude Codeの中で動かすTypeScriptのフックです。リポジトリのどのファイルにも自由にフィードバックできたら楽になるのでは。そう思って作ったのがspotです。
+そんなときClaude Codeの[mod](https://code.claude.com/docs/ja/plugins/mods/overview)でブラウザにページを出せると知りました。modは、Claude Codeの見た目や動きを自分で変えられるプラグインです。リポジトリのどのファイルにも自由にフィードバックできたら楽になるのでは。そう思って作ったのがspotです。
 
 ![ターミナルでは場所を文字で書き、返事が届いた順に1つの流れに並ぶのに対し、spotではファイルの場所をクリックして一言でフィードバックし、返事がその場所の横のスレッドに返る図](/images/spot-claude-code-feedback/feedback.ja.png)
 

@@ -79,6 +79,30 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "016",
+      "task": "Mend articles/spot-claude-code-feedback.md: make the sentence on Markdown and Mermaid figures read naturally, with no needless comma.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "017",
+      "task": "Mend articles/spot-claude-code-feedback.md: say 「表示された見た目のまま」 in words that aren't redundant and that readers take at once, such as as a preview.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "018",
+      "task": "Mend articles/spot-claude-code-feedback.md: explain mod by what it lets one do, as Claude Code's docs say it, not as a TypeScript hook.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

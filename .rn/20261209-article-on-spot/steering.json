@@ -20,27 +20,6 @@
   },
   "tasks": [
     {
-      "id": "016",
-      "task": "Mend articles/spot-claude-code-feedback.md: make the sentence on Markdown and Mermaid figures read naturally, with no needless comma.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "017",
-      "task": "Mend articles/spot-claude-code-feedback.md: say 「表示された見た目のまま」 in words that aren't redundant and that readers take at once, such as as a preview.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "018",
-      "task": "Mend articles/spot-claude-code-feedback.md: explain mod by what it lets one do, as Claude Code's docs say it, not as a TypeScript hook.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "008",
       "task": "Record each GIF that a TODO(rn@ccpm): mark of articles/spot-claude-code-feedback.md names, by starting spot 0.3.0 in this sandbox and driving its page in a headless browser in the dark scheme with Japanese words, each GIF in images/spot-claude-code-feedback/ and its mark replaced by the image, now, as the user wants to review the article with its GIFs in.",
       "kind": "general",
