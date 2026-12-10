@@ -1,0 +1,73 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "N1",
+      "lines": [
+        "title: \"Claude Codeの書いたものに、ブラウザで気になったところをクリックしてフィードバックする\"",
+        "Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためのClaude Codeのプラグイン、spotを作りました。使ってみると、ターミナルでやりとりするよりはるかに改善しやすいです。"
+      ]
+    },
+    {
+      "condition": "N2",
+      "lines": [
+        "リポジトリのどのファイルにも自由にコメントできたら楽になるのでは。そう思って作ったのがspotです。",
+        "ここからは、私がspotでする1回のレビューをGIFで追います。そのあと、ファイルの種類ごとにフィードバックのしかたを紹介します。",
+        "## クリックした場所ごと届くので、一言で足りる",
+        "## 返事を待たずに、次々に送れる",
+        "## 返事は届いたら表示されるので、あとでResolveで片づける",
+        "## ターミナルに戻っても、話はそのまま続いている",
+        "ターミナルでエージェントに作業してもらい、自分は見たいところを見てフィードバックする。そういう使い方には、spotがいちばん合っていると感じています。"
+      ]
+    },
+    {
+      "condition": "N3",
+      "lines": [
+        "modは、プラグインに入れてClaude Codeの中で動かすTypeScriptのフックです。",
+        "Claude Codeの返事は、フィードバックした場所の横のスレッドに、届いたときに表示されます。",
+        "話を続けたいときはスレッドで返信し、済んだスレッドは**Resolve**を押して次々に片づけます。",
+        "ページのヘッダーで**PR**に切り替えると、ブランチのプルリクエストで変わったファイルが並びます。"
+      ]
+    },
+    {
+      "condition": "N4",
+      "lines": [
+        "[difit](https://github.com/yoshiko-pg/difit)のような差分を見るツールは便利ですが、コメントできるのは差分だけです。MarkdownやMermaidの図には、表示された見た目のままコメントしたいですよね。",
+        "段落やMermaidの図、表のセル1つまで、クリックしてフィードバックできます。",
+        "**Point**を押して要素をクリックすると、その要素にフィードバックできます。",
+        "この機能も、この機能を入れるプルリクエストをspotのページでレビューしながら仕上げました。"
+      ]
+    },
+    {
+      "condition": "N5",
+      "lines": [
+        "ファイルのパスと行番号はプロンプトに入ってClaude Codeに届くので、私が書くのは何がおかしいかの一言だけです。",
+        "ファイルの変更は頼んだ順に1つずつ進むので、変更どうしがぶつかりません。",
+        "この連打が、やっていてとても爽快です。",
+        "私はAIが扱いやすいように、ドキュメントや図をテキストのままリポジトリに置いています。だから見た目のままフィードバックできるのは、とても楽です。"
+      ]
+    },
+    {
+      "condition": "N7",
+      "lines": [
+        "[difit](https://github.com/yoshiko-pg/difit)のような差分を見るツールは便利ですが、コメントできるのは差分だけです。"
+      ]
+    },
+    {
+      "condition": "N8",
+      "lines": [
+        "そんなとき、Claude Codeのmodでブラウザにページを出せると知りました。",
+        "だから私は送るだけ送って、返事はあとで見ます。",
+        "私はAIが扱いやすいように、ドキュメントや図をテキストのままリポジトリに置いています。",
+        "この機能も、この機能を入れるプルリクエストをspotのページでレビューしながら仕上げました。",
+        "作った私自身、いまの使い心地にとても満足しています。"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "N6",
+      "good_when": "A reader who uses Claude Code finds the article's account of the terminal true to what they do every day. Today the opening, \"それに、1つ伝えたら返事を待たないと次を伝えられません。\", and the figure's top row, 場所を文字で伝える -> 返事を待つ -> 次を伝える with 1つずつ, say that the terminal makes them wait for each answer before they send the next. But Claude Code queues a message typed while it works (the docs' section \"Queue messages while Claude works\"), and these readers know that. So they doubt the contrast that the article rests on, and with it the section 「返事を待たずに、次々に送れる」. Once it's good, the reader sees a difference from the terminal that they recognize from their own use, such as each answer coming back beside its own place in its own thread, not in one stream."
+    }
+  ]
+}
