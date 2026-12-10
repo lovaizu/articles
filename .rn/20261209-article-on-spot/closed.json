@@ -39,6 +39,14 @@
       "next": "refactorer",
       "entry": "03-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "009",
+      "task": "Mend articles/spot-claude-code-feedback.md: link spot at its first mention to its README.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

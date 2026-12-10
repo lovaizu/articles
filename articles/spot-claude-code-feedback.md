@@ -6,7 +6,7 @@ topics: ["claudecode", "ai", "ai駆動開発", "コードレビュー", "markdow
 published: false
 ---
 
-Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためのClaude Codeのプラグイン、spotを作りました。使ってみると、書いてもらったものをターミナルでやりとりするよりはるかに改善しやすいです。
+Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためのClaude Codeのプラグイン、[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を作りました。使ってみると、書いてもらったものをターミナルでやりとりするよりはるかに改善しやすいです。
 
 ターミナルでフィードバックするときは、まずどこの話かを文字で伝えないといけません。返事も届いた順に1つの流れに並びます。[difit](https://github.com/yoshiko-pg/difit)のような差分を見るツールは便利ですが、フィードバックできるのは差分だけです。MarkdownやMermaidの図には、表示された見た目のままフィードバックしたいですよね。
 
