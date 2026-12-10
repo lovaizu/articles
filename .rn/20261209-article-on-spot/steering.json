@@ -25,6 +25,27 @@
       "kind": "general"
     },
     {
+      "id": "011",
+      "task": "Mend articles/spot-claude-code-feedback.md: link mod at its first mention to Claude Code's official page on mods.",
+      "kind": "article",
+      "next": "orchestrator",
+      "entry": "01-fix"
+    },
+    {
+      "id": "012",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop 「GIFで」 from the sentence that leads into the review, as the GIFs show themselves.",
+      "kind": "article",
+      "next": "orchestrator",
+      "entry": "01-fix"
+    },
+    {
+      "id": "013",
+      "task": "Mend articles/spot-claude-code-feedback.md: say what follows the review in the reader's terms, not as 「ファイルの種類ごと」.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
