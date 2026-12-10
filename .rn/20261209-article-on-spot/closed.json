@@ -170,6 +170,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "024",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop the opening's sentence that it's far easier to improve documents and code than in the terminal, as the user finds it gives the reader nothing.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
