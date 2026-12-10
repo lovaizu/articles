@@ -154,6 +154,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "022",
+      "task": "Mend articles/spot-claude-code-feedback.md: spell spot in lowercase in its title, 「spot：Claude Codeへのフィードバックをもっと気軽に」, as the body and spot's README spell it.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

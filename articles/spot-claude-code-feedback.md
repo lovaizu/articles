@@ -1,5 +1,5 @@
 ---
-title: "Spot：Claude Codeへのフィードバックをもっと気軽に"
+title: "spot：Claude Codeへのフィードバックをもっと気軽に"
 emoji: "🍷"
 type: "tech"
 topics: ["claudecode", "ai", "ai駆動開発", "コードレビュー", "markdown"]
