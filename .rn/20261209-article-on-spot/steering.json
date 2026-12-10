@@ -61,6 +61,12 @@
       "entry": "01-content"
     },
     {
+      "id": "019",
+      "task": "Revise articles/spot-claude-code-feedback.md as a whole, with its GIFs in, so that every sentence holds to what the user's feedback on the page showed, and hand it to the user complete: the title in the form 「spot：<subtitle>」 as the user's article on rn names itself, 「spot：Claude Codeの書いたものを、クリックして一言で直してもらう」 unless the feedback makes 一言 wrong; the author's own wishes in the first person, never an appeal to the reader such as 〜したいですよね; no other tool named or run down; plain, natural Japanese with no needless comma; no redundant words such as 表示された見た目; each term, such as mod, explained by what it lets the reader do; each part said in the reader's terms, not the maker's, such as 「ファイルの種類ごと」; 一言 only where the user's words give it, else 短いフィードバック; each fact checked against spot 0.3.0.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
       "id": "011",
       "task": "Mend articles/spot-claude-code-feedback.md: link mod at its first mention to Claude Code's official page on mods.",
       "kind": "article",
@@ -111,7 +117,8 @@
     "rn records the GIFs, not the user, as the user chose on 2026-12-10: spot starts in this sandbox and a headless browser (Playwright's Chromium, with ffmpeg) drives its page, in the dark scheme, as engineers take to dark better; the user checks each GIF, and one that fails is recorded again by rn or by the user. Each article's GIFs show the page's words in the article's language.",
     "The article names no other tool, such as difit, as the user feels naming one reads as running it down.",
     "The company's article on spot's mechanism is https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, as the user gave it.",
-    "The user reviews the Japanese article with its GIFs in, so the GIFs are recorded before the user's review, not after it."
+    "The user reviews the Japanese article with its GIFs in, so the GIFs are recorded before the user's review, not after it.",
+    "The user gave feedback on nearly every line of the Japanese article on spot 0.3.0, and asked that the whole article be revised, with every GIF in, and handed to them complete; what their feedback showed: the title takes the form 「spot：<subtitle>」 like the article on rn; the author speaks of their own wishes, not the reader's (no 〜ですよね); no other tool is named, as it reads as running it down; no needless comma; no redundant phrase; a term is explained by what it lets one do; the article speaks in the reader's terms; each link the reader may want, such as spot and mod, is in; the company's tech blog article is named as such."
   ],
   "rn": "0.15.0"
 }
