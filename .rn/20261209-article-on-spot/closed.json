@@ -162,6 +162,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "023",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop the passage on diffs from the paragraph after the opening, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
