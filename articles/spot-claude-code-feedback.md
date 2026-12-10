@@ -14,7 +14,7 @@ Claude Codeに書いてもらったドキュメントやコードをブラウザ
 
 ![ターミナルでは場所を文字で書き、返事が届いた順に1つの流れに並ぶのに対し、spotではファイルの場所をクリックして一言でフィードバックし、返事がその場所の横のスレッドに返る図](/images/spot-claude-code-feedback/feedback.ja.png)
 
-ここからは私がspotでする1回のレビューを追います。そのあと、図の入ったMarkdown、HTMLのスライドや図、プルリクエストの差分にも、表示されたままフィードバックできることを紹介します。spotがどう動いているかは、別の記事「[自作のWeb UIでClaude Codeと会話したくてmodを試してみた](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)」で紹介しています。
+ここからは私がspotでする1回のレビューを追います。そのあと、図の入ったMarkdown、HTMLのスライドや図、プルリクエストの差分にも、表示されたままフィードバックできることを紹介します。spotがどう動いているかは、会社の技術ブログに「[自作のWeb UIでClaude Codeと会話したくてmodを試してみた](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)」として書いています。
 
 ## クリックした場所ごと届くので、一言で足りる
 
