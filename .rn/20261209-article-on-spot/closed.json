@@ -55,6 +55,30 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "014",
+      "task": "Mend articles/spot-claude-code-feedback.md: put the URL of the company's article on spot's mechanism, https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, in place of its TODO(rn@ccpm): mark.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "015",
+      "task": "Mend articles/spot-claude-code-feedback.md: say that the author wrote how spot works on their company's tech blog, not in 「別の記事」.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "013",
+      "task": "Mend articles/spot-claude-code-feedback.md: say what follows the review in the reader's terms, not as 「ファイルの種類ごと」.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

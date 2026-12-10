@@ -20,20 +20,6 @@
   },
   "tasks": [
     {
-      "id": "014",
-      "task": "Mend articles/spot-claude-code-feedback.md: put the URL of the company's article on spot's mechanism, https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, in place of its TODO(rn@ccpm): mark.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "015",
-      "task": "Mend articles/spot-claude-code-feedback.md: say that the author wrote how spot works on their company's tech blog, not in 「別の記事」.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "016",
       "task": "Mend articles/spot-claude-code-feedback.md: make the sentence on Markdown and Mermaid figures read naturally, with no needless comma.",
       "kind": "article",
@@ -58,7 +44,8 @@
       "id": "008",
       "task": "Record each GIF that a TODO(rn@ccpm): mark of articles/spot-claude-code-feedback.md names, by starting spot 0.3.0 in this sandbox and driving its page in a headless browser in the dark scheme with Japanese words, each GIF in images/spot-claude-code-feedback/ and its mark replaced by the image, now, as the user wants to review the article with its GIFs in.",
       "kind": "general",
-      "entry": "01-content"
+      "entry": "01-content",
+      "next": "evaluator"
     },
     {
       "id": "019",
@@ -78,13 +65,6 @@
       "task": "Mend articles/spot-claude-code-feedback.md: drop 「GIFで」 from the sentence that leads into the review, as the GIFs show themselves.",
       "kind": "article",
       "next": "orchestrator",
-      "entry": "01-fix"
-    },
-    {
-      "id": "013",
-      "task": "Mend articles/spot-claude-code-feedback.md: say what follows the review in the reader's terms, not as 「ファイルの種類ごと」.",
-      "kind": "article",
-      "next": "fixer",
       "entry": "01-fix"
     },
     {
