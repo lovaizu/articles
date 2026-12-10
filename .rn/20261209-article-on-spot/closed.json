@@ -128,6 +128,14 @@
       "entry": "01-content",
       "evaluated": 1,
       "closed": "completed"
+    },
+    {
+      "id": "020",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop 「GIFで」 again from the sentence that leads into the review, which the user had dropped and a later mend put back.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
