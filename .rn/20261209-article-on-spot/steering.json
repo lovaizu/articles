@@ -20,9 +20,45 @@
   },
   "tasks": [
     {
+      "id": "014",
+      "task": "Mend articles/spot-claude-code-feedback.md: put the URL of the company's article on spot's mechanism, https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, in place of its TODO(rn@ccpm): mark.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "015",
+      "task": "Mend articles/spot-claude-code-feedback.md: say that the author wrote how spot works on their company's tech blog, not in 「別の記事」.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "016",
+      "task": "Mend articles/spot-claude-code-feedback.md: make the sentence on Markdown and Mermaid figures read naturally, with no needless comma.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "017",
+      "task": "Mend articles/spot-claude-code-feedback.md: say 「表示された見た目のまま」 in words that aren't redundant and that readers take at once, such as as a preview.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "018",
+      "task": "Mend articles/spot-claude-code-feedback.md: explain mod by what it lets one do, as Claude Code's docs say it, not as a TypeScript hook.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "008",
-      "task": "Record each GIF that a TODO(rn@ccpm): mark of articles/spot-claude-code-feedback.md names, by starting spot 0.3.0 in this sandbox and driving its page in a headless browser in the dark scheme with Japanese words, each GIF in images/spot-claude-code-feedback/ and its mark replaced by the image; once the user agrees to the Japanese article.",
-      "kind": "general"
+      "task": "Record each GIF that a TODO(rn@ccpm): mark of articles/spot-claude-code-feedback.md names, by starting spot 0.3.0 in this sandbox and driving its page in a headless browser in the dark scheme with Japanese words, each GIF in images/spot-claude-code-feedback/ and its mark replaced by the image, now, as the user wants to review the article with its GIFs in.",
+      "kind": "general",
+      "entry": "01-content"
     },
     {
       "id": "011",
@@ -73,7 +109,9 @@
     "The user chose the story that opens with the feel of use, follows one review by GIFs, shows how each kind of file takes feedback, and closes with whom it fits, built from the user's words alone; the article describes spot as lovaizu/ccpm main holds it at 0.3.0 (/Users/kiyo/work/lovaizu/ccpm/plugins/spot).",
     "Round 1 of the Japanese article on spot 0.3.0 met all but N6: its opening and figure say that in the terminal the next feedback waits for the answer, where Claude Code queues a message typed while it works, a fact its readers know. The user's impression of 0.3.0 doesn't rest on that claim, so it goes, and the contrast rests on what the user said: picking each element by a click so a short feedback is enough, sending one after another, and each reply showing in its own thread to clear by Resolve.",
     "rn records the GIFs, not the user, as the user chose on 2026-12-10: spot starts in this sandbox and a headless browser (Playwright's Chromium, with ffmpeg) drives its page, in the dark scheme, as engineers take to dark better; the user checks each GIF, and one that fails is recorded again by rn or by the user. Each article's GIFs show the page's words in the article's language.",
-    "The article names no other tool, such as difit, as the user feels naming one reads as running it down."
+    "The article names no other tool, such as difit, as the user feels naming one reads as running it down.",
+    "The company's article on spot's mechanism is https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, as the user gave it.",
+    "The user reviews the Japanese article with its GIFs in, so the GIFs are recorded before the user's review, not after it."
   ],
   "rn": "0.15.0"
 }
