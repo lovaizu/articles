@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "005",
-      "task": "Write articles/spot-claude-code-feedback.md anew, the Japanese article on the target solution, with its figures where a figure tells more than the text, replacing the existing draft and any figure it no longer uses; each GIF is a TODO(rn@ccpm): mark that names what it shows, for the user to record, and so is the URL of the company's article on spot's mechanism where it isn't found.",
-      "kind": "article",
-      "refactor": "refactor-doc",
-      "evaluated": 2,
-      "next": "refactorer"
-    },
-    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article.",
       "kind": "article",
