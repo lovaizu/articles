@@ -1,0 +1,62 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "N1",
+      "lines": [
+        "title: \"spot：Claude Codeの書いたものを、クリックして短いフィードバックで直してもらう\"",
+        "Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためのClaude Codeのプラグイン、[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を作りました。使ってみると、ターミナルでやりとりするよりはるかに改善しやすいと感じています。"
+      ]
+    },
+    {
+      "condition": "N2",
+      "lines": [
+        "## クリックした場所が伝わるので、短いフィードバックで足りる",
+        "## 気になったところを次々にクリックして送れる",
+        "## 返事はスレッドに届くので、あとでまとめて片づける",
+        "## ターミナルに戻っても、話はそのまま続いている",
+        "ターミナルでエージェントに作業してもらい、自分は見たいところを見てフィードバックする。そういう使い方にはspotがいちばん合っていると感じています。"
+      ]
+    },
+    {
+      "condition": "N4",
+      "lines": [
+        "MarkdownはGitHubと同じようにプレビューで開きます。段落やMermaidの図、表のセル1つまで、クリックしてフィードバックできます。英語で書かれたファイルも「翻訳」ボタンを押せば日本語で読めます。",
+        "HTMLファイルはブラウザで見るとおりに開き、スライドも矢印キーでめくれます。「ポイント」ボタンを押してから要素をクリックすると、その要素にフィードバックできます。",
+        "PRの機能は、それを入れるプルリクエストをspotのページでレビューしながら仕上げました。"
+      ]
+    },
+    {
+      "condition": "N6",
+      "lines": [
+        "- Claude Code 2.1.341以降",
+        "- [Bun](https://bun.com/docs/installation) 1.4.5以降",
+        "spotはまだ開発中です。この記事はバージョン0.3.0をもとに書いています。",
+        "フィードバックすると、Claude Codeが直してコミットし、プルリクエストにプッシュします。フィードバックそのものはプルリクエストのコメントにならず、プルリクエストに届くのは直したコミットだけです。",
+        "spotがどう動いているかは、会社の技術ブログに「[自作のWeb UIでClaude Codeと会話したくてmodを試してみた](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)」として書いています。"
+      ]
+    },
+    {
+      "condition": "N8",
+      "lines": [
+        "そんなときClaude Codeの[mod](https://code.claude.com/docs/ja/plugins/mods/overview)でブラウザにページを出せると知りました。modはClaude Codeの見た目や動きを自分で変えられるプラグインです。リポジトリのどのファイルにも自由にフィードバックできたら楽になるのでは。そう思って作ったのがspotです。",
+        "私はAIが扱いやすいように、ドキュメントや図をテキストのままリポジトリに置いています。だから見たままの画面でフィードバックできるのは楽です。",
+        "PRの機能は、それを入れるプルリクエストをspotのページでレビューしながら仕上げました。"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "N3",
+      "good_when": "Read aloud, each sentence sounds like natural Japanese to a developer in Japan, with no stumble. Where it stumbles now: (1) In the opening, 「はるかに改善しやすい」 doesn't say what gets easier to fix (what Claude Code wrote), so the main claim of the article reads vague in a feed. (2) The opening says 「Claude Code」 twice in a row (「Claude Codeに書いてもらった…」「Claude Codeのプラグイン」), and the article uses it 12 times outside the image text. (3) Line 11 uses 「差分」 three times in two sentences. (4) Line 59 uses 「プルリクエスト」 five times in one paragraph, three of them in one sentence, and mixes it with 「PR」. 「それを入れるプルリクエスト」 is the maker's phrasing for \"the pull request that added the feature\". (5) 「私がspotでする1回のレビュー」 reads stiffly. (6) The heading 「ターミナルで任せて、見たいところだけ見る人に合う」 never says whom the work is left to. (7) The doer changes name from Claude Code to 「AI」 (line 53) and then to 「エージェント」 (line 63) for no reason. (8) 「返事は、届いたときに…スレッドに出ます」 says that a reply shows when it arrives, which says nothing."
+    },
+    {
+      "condition": "N5",
+      "good_when": "Each 「おかげで」 and 「だから」 links two things that really are cause and effect, so the reader can weigh the claim. Two links fail now. (1) Line 29: 「変更どうしがぶつかりません。おかげで私は全部を見終えるまでにあまり時間がかかりません」. The reader can't see how changes that don't clash cut the review time. The rapid-feedback GIF shows the real reason: the reader sends the next feedback without waiting for the reply. (2) Line 53: 「テキストのままリポジトリに置いています。だから見たままの画面でフィードバックできるのは楽です」 leaves out the step between the two sentences: the text source is hard to review as it stands."
+    },
+    {
+      "condition": "N7",
+      "good_when": "A reader who follows the mod link finds there what the article says mod lets one do, or the article says that the page is spot's own work on top of mod. Now the article says 「modでブラウザにページを出せると知りました」. The linked Claude Code docs describe mods as plugins that change the look and the behavior of Claude Code, such as panes beside the transcript, and say nothing of a page in a browser. A reader who checks the link can't find that claim there."
+    }
+  ]
+}

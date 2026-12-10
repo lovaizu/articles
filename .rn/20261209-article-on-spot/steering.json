@@ -24,8 +24,8 @@
       "task": "Revise articles/spot-claude-code-feedback.md as a whole, with its GIFs in, so that every sentence holds to what the user's feedback on the page showed, and hand it to the user complete: the title in the form 「spot：<subtitle>」 as the user's article on rn names itself, 「spot：Claude Codeの書いたものを、クリックして一言で直してもらう」 unless the feedback makes 一言 wrong; the author's own wishes in the first person, never an appeal to the reader such as 〜したいですよね; no other tool named or run down; plain, natural Japanese with no needless comma; no redundant words such as 表示された見た目; each term, such as mod, explained by what it lets the reader do; each part said in the reader's terms, not the maker's, such as 「ファイルの種類ごと」; 一言 only where the user's words give it, else 短いフィードバック; each fact checked against spot 0.3.0.",
       "kind": "article",
       "refactor": "refactor-doc",
-      "evaluated": 1,
-      "next": "evaluator",
+      "evaluated": 2,
+      "next": "orchestrator",
       "entry": "02-content"
     },
     {
