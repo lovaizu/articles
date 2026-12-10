@@ -6,12 +6,12 @@
         "opportunity": "As a developer who has Claude Code write documents and code, I find giving it feedback hard: telling it where is tedious, a diff tool takes feedback only on the diff, I want to comment on Markdown and figures as they show, and I can't give feedback one after another without waiting.",
         "solutions": [
           {
-            "solution": "An article by the author of spot, in Japanese on Zenn and in English on dev.to, opens with these pains as the reader knows them, tells how the author learned that a Claude Code mod can make a page, built spot to comment freely on any file of the repository, and found it easier, then introduces spot's features, each a GIF and a point in a line or so.",
+            "solution": "An article by the author of spot, in Japanese on Zenn and in English on dev.to, built from the author's own impression of using spot 0.3.0: it opens with how it feels to use, far easier to improve work on than the console; follows one review by GIFs, from opening a file and clicking each element that catches the eye to sending short feedback one after another, replies showing when they come, clearing threads by Resolve, and the talk going on in the console; then shows how each kind of file takes feedback, Markdown as a preview with its diagrams, HTML by its elements, and a pull request's diff in PR mode; and closes with whom it fits best.",
             "target": true,
             "assumptions": [
-              "A developer who reviews Claude Code's work in the terminal knows each pain of the opening as their own, and reads on.",
-              "Each GIF shows its feature at a glance, so that a point in a line or so is all the text it needs.",
-              "Told as the author's own story, from the pains to the tool that ended them, the article reads as the author's work and not as an advertisement."
+              "A developer who has Claude Code work from the console knows the wish to give feedback on what catches their eye, and reads on.",
+              "Each GIF shows its step at a glance, so that a point in a line or so is all the text it needs.",
+              "Told as the author's own impression of use, the article reads as the author's work and not as an advertisement."
             ]
           }
         ]
@@ -20,21 +20,21 @@
   },
   "tasks": [
     {
-      "id": "002",
+      "id": "005",
+      "task": "Write articles/spot-claude-code-feedback.md anew, the Japanese article on the target solution, with its figures where a figure tells more than the text, replacing the existing draft and any figure it no longer uses; each GIF is a TODO(rn@ccpm): mark that names what it shows, for the user to record, and so is the URL of the company's article on spot's mechanism where it isn't found.",
+      "kind": "article",
+      "refactor": "refactor-doc"
+    },
+    {
+      "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article.",
       "kind": "article",
       "refactor": "refactor-doc"
     },
     {
-      "id": "003",
+      "id": "007",
       "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
       "kind": "general"
-    },
-    {
-      "id": "004",
-      "task": "Once lovaizu/ccpm #175, #178, and #179 are merged, bring each feature of both articles in line with spot as main holds it, and put in the GIFs that the user recorded and the URL of the company's article.",
-      "kind": "article",
-      "refactor": "refactor-doc"
     }
   ],
   "decisions": [
@@ -49,8 +49,8 @@
     "A search found few articles on tools like spot: most, such as Crit, claude-review, CodeChat, and linemark, launched with a README and a Show HN post alone. The article read most was a third party's story of using Crit; Plannotator's author wrote a blog post with a demo and a short story. In Japanese, difit's articles show the loop of commenting on a diff for an AI to fix, and no article shows comments on any file as it stands, each sent at once with its answer back in its thread.",
     "Round 1 of the Japanese article passed all eight conditions, but its front matter set emoji to 📍, where CLAUDE.md sets 🍷 for each article on Zenn; a fixer mends that alone. Its claim that the PR feature was finished by reviewing its own pull request on spot's page stays, as lovaizu/ccpm#175 records it.",
     "The user stopped the work after the first Japanese article was handed to them, to go on once spot's pull requests were merged. lovaizu/ccpm #175, #178, and #179 were merged on 2026-12-09, and spot 0.3.0 was released on 2026-12-10.",
-    "On spot 0.3.0, the user asked to set the existing articles aside and think the article anew from zero, on their own impression of using it: it's far easier to improve work on than the console; they open a file and give feedback on each thing that catches their eye; they pick each element by a click, so its context reaches Claude Code and a short feedback is enough; they send one after another, and checking it all takes no time; Markdown shows as a preview with its diagrams, translated where they need it, an HTML file takes feedback on its elements, which makes it easy where the repository keeps things as text for the AI; PR mode shows the diff and its preview too; giving feedback rapid-fire feels exhilarating; a reply shows when it comes, so they look later and clear threads one after another by Resolve; the talk goes on when they go back to the console; for having an agent work from the console and giving feedback on the points they look at, it's the best fit, and they're satisfied.",
-    "Open, for the user to settle before the solution and its tasks are made anew: the article's story, (1, recommended) opening with the feel of use and showing one review's flow by GIFs, then how each kind of file shows, closing with whom it fits, built from the user's words alone; or (2) opening with the pain of feedback in the console, then how spot changed it, whose pains the user's words don't yet give. The article best practice fixes neither form; it rules out a list of features (N2)."
+    "On spot 0.3.0 (lovaizu/ccpm #175, #178, and #179 merged on 2026-12-09, 0.3.0 released on 2026-12-10), the user set the existing articles aside to think the article anew from zero, on their own impression of using it: it's far easier to improve work on than the console; they open a file and give feedback on each thing that catches their eye; they pick each element by a click, so its context reaches Claude Code and a short feedback is enough; they send one after another, and checking it all takes no time; Markdown shows as a preview with its diagrams, translated where they need it, an HTML file takes feedback on its elements, which makes it easy where the repository keeps things as text for the AI; PR mode shows the diff and its preview too; giving feedback rapid-fire feels exhilarating; a reply shows when it comes, so they look later and clear threads one after another by Resolve; the talk goes on when they go back to the console; for having an agent work from the console and giving feedback on the points they look at, it's the best fit, and they're satisfied.",
+    "The user chose the story that opens with the feel of use, follows one review by GIFs, shows how each kind of file takes feedback, and closes with whom it fits, built from the user's words alone; the article describes spot as lovaizu/ccpm main holds it at 0.3.0 (/Users/kiyo/work/lovaizu/ccpm/plugins/spot)."
   ],
   "rn": "0.15.0"
 }

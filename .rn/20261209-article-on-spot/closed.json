@@ -9,6 +9,26 @@
       "next": "refactorer",
       "entry": "03-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "closed": "canceled"
+    },
+    {
+      "id": "003",
+      "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
+      "kind": "general",
+      "closed": "canceled"
+    },
+    {
+      "id": "004",
+      "task": "Once lovaizu/ccpm #175, #178, and #179 are merged, bring each feature of both articles in line with spot as main holds it, and put in the GIFs that the user recorded and the URL of the company's article.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "closed": "canceled"
     }
   ]
 }
