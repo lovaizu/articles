@@ -103,6 +103,31 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "011",
+      "task": "Mend articles/spot-claude-code-feedback.md: link mod at its first mention to Claude Code's official page on mods.",
+      "kind": "article",
+      "next": "orchestrator",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "012",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop 「GIFで」 from the sentence that leads into the review, as the GIFs show themselves.",
+      "kind": "article",
+      "next": "orchestrator",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Record each GIF that a TODO(rn@ccpm): mark of articles/spot-claude-code-feedback.md names, by starting spot 0.3.0 in this sandbox and driving its page in a headless browser in the dark scheme with Japanese words, each GIF in images/spot-claude-code-feedback/ and its mark replaced by the image, now, as the user wants to review the article with its GIFs in.",
+      "kind": "general",
+      "next": "evaluator",
+      "entry": "01-content",
+      "evaluated": 1,
+      "closed": "completed"
     }
   ]
 }
