@@ -146,6 +146,14 @@
       "evaluated": 2,
       "entry": "04-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "021",
+      "task": "Mend articles/spot-claude-code-feedback.md: make its title 「Spot：Claude Codeへのフィードバックをもっと気軽に」, as the user chose.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
