@@ -27,27 +27,6 @@
       "entry": "01-fix"
     },
     {
-      "id": "032",
-      "task": "Mend articles/spot-claude-code-feedback.md: name whom spot fits in the closing heading as those who don't want to babysit Claude Code, in the user's word 子守り, and let its paragraph follow.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "033",
-      "task": "Mend articles/spot-claude-code-feedback.md: make each section heading the benefit behind its feature, not the means, as the user asked.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "034",
-      "task": "Mend articles/spot-claude-code-feedback.md: drop its 試してみる section of requirements and install steps, and close as the article on rn does, pointing to the README and the Issues.",
-      "kind": "article",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
@@ -88,7 +67,7 @@
     "The article says spot fits those who don't want to babysit Claude Code (子守りしたくない人), in the user's word.",
     "Each heading of the article names the benefit behind its feature, not the means, as the user asked; the same holds for the title.",
     "The article holds no requirements or install steps; like the article on rn, it closes by pointing to the README and the Issues.",
-    "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. Tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) have their problems and were never worked."
+    "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. The orchestrator made tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) itself, as the user asked to have them done quickly."
   ],
   "rn": "0.15.0"
 }

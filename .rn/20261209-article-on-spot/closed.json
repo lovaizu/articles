@@ -226,6 +226,30 @@
       "next": "orchestrator",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "032",
+      "task": "Mend articles/spot-claude-code-feedback.md: name whom spot fits in the closing heading as those who don't want to babysit Claude Code, in the user's word 子守り, and let its paragraph follow.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "033",
+      "task": "Mend articles/spot-claude-code-feedback.md: make each section heading the benefit behind its feature, not the means, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "034",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop its 試してみる section of requirements and install steps, and close as the article on rn does, pointing to the README and the Issues.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
