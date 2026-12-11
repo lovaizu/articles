@@ -20,10 +20,31 @@
   },
   "tasks": [
     {
-      "id": "027",
-      "task": "Mend articles/spot-claude-code-feedback.md: lead into the company blog link by saying this article is told from the user's side, and how spot works, the maker's side, is on the company's tech blog for those who want it.",
+      "id": "031",
+      "task": "Record again each GIF of articles/spot-claude-code-feedback.md at a page size where spot's page lays out as on a usual laptop screen, so that no part of it, such as the hints under the comment box, wraps or breaks, as the user found the page too small.",
+      "kind": "general",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "032",
+      "task": "Mend articles/spot-claude-code-feedback.md: name whom spot fits in the closing heading as those who don't want to babysit Claude Code, in the user's word 子守り, and let its paragraph follow.",
       "kind": "article",
-      "next": "orchestrator",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "033",
+      "task": "Mend articles/spot-claude-code-feedback.md: make each section heading the benefit behind its feature, not the means, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "034",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop its 試してみる section of requirements and install steps, and close as the article on rn does, pointing to the README and the Issues.",
+      "kind": "article",
+      "next": "fixer",
       "entry": "01-fix"
     },
     {
@@ -62,7 +83,12 @@
     "Round 2 of the whole revision fell short where a reader stumbles: the opening doesn't say what gets easier (the user's 改善しやすい is of the work Claude Code made); the doer shifts among Claude Code, AI and エージェント; 「おかげで」 after 「ぶつかりません」 names the wrong cause, as not waiting for each reply is what saves time; 「テキストのまま置いています。だから…楽です」 skips a step; 「それを入れるプルリクエスト」 is the maker's phrasing and プルリクエスト repeats in its paragraph; 「spotでする1回のレビュー」 reads stiffly; 「届いたときに…出ます」 says little. A fixer mends these. The mod sentence stays, as the company's article it links backs a mod making a browser page; a heading that names a figure the GIF doesn't show stays.",
     "The Japanese article's title is 「spot：Claude Codeへのフィードバックをもっと気軽に」, as the user chose on the page: a title says what the reader gains, not the means, and starts with 「spot：」, lowercase as spot's README and the body spell it.",
     "The article says nothing of diffs or diff tools in its opening, as the user dropped that passage.",
-    "The article calls what the author does on spot's page フィードバック, not レビュー."
+    "The article calls what the author does on spot's page フィードバック, not レビュー.",
+    "The GIFs are recorded at a page size where spot's page lays out as on a usual laptop screen, as the user found 960x640 too small: the hints under the comment box broke.",
+    "The article says spot fits those who don't want to babysit Claude Code (子守りしたくない人), in the user's word.",
+    "Each heading of the article names the benefit behind its feature, not the means, as the user asked; the same holds for the title.",
+    "The article holds no requirements or install steps; like the article on rn, it closes by pointing to the README and the Issues.",
+    "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. Tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) have their problems and were never worked."
   ],
   "rn": "0.15.0"
 }
