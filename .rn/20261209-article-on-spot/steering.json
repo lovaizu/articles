@@ -20,6 +20,27 @@
   },
   "tasks": [
     {
+      "id": "025",
+      "task": "Mend articles/spot-claude-code-feedback.md: say 「見ていきます」 for 「追います」 in the sentence that leads into the review, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "026",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop the sentence that previews the later sections, as their headings show them.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "027",
+      "task": "Mend articles/spot-claude-code-feedback.md: lead into the company blog link by saying this article is told from the user's side, and how spot works, the maker's side, is on the company's tech blog for those who want it.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
