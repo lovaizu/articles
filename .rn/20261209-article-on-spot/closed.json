@@ -202,6 +202,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "029",
+      "task": "Mend articles/spot-claude-code-feedback.md: keep a comma only where it's truly needed, in its headings and sentences, rewriting a sentence where dropping the comma alone doesn't read well, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
