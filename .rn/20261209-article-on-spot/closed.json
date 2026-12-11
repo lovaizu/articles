@@ -178,6 +178,22 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "025",
+      "task": "Mend articles/spot-claude-code-feedback.md: say 「見ていきます」 for 「追います」 in the sentence that leads into the review, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "026",
+      "task": "Mend articles/spot-claude-code-feedback.md: drop the sentence that previews the later sections, as their headings show them.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
