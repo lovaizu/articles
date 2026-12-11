@@ -27,6 +27,13 @@
       "entry": "01-fix"
     },
     {
+      "id": "029",
+      "task": "Mend articles/spot-claude-code-feedback.md: keep a comma only where it's truly needed, in its headings and sentences, rewriting a sentence where dropping the comma alone doesn't read well, as the user asked.",
+      "kind": "article",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
@@ -61,7 +68,8 @@
     "The whole revision's title says 短いフィードバック, not 一言, as the user's impression said 短いフィードバックで足りる and the user questioned 一言. Its Round 1 fell short on N2 alone in substance: two sentences in a row end in フィードバックしたいです, 返事を待たずに送れるので repeats the sentence before it, and とても comes four times; 全部を見終えるのに時間がかかりません is the user's own impression, so it stays, said as the author's experience.",
     "Round 2 of the whole revision fell short where a reader stumbles: the opening doesn't say what gets easier (the user's 改善しやすい is of the work Claude Code made); the doer shifts among Claude Code, AI and エージェント; 「おかげで」 after 「ぶつかりません」 names the wrong cause, as not waiting for each reply is what saves time; 「テキストのまま置いています。だから…楽です」 skips a step; 「それを入れるプルリクエスト」 is the maker's phrasing and プルリクエスト repeats in its paragraph; 「spotでする1回のレビュー」 reads stiffly; 「届いたときに…出ます」 says little. A fixer mends these. The mod sentence stays, as the company's article it links backs a mod making a browser page; a heading that names a figure the GIF doesn't show stays.",
     "The Japanese article's title is 「spot：Claude Codeへのフィードバックをもっと気軽に」, as the user chose on the page: a title says what the reader gains, not the means, and starts with 「spot：」, lowercase as spot's README and the body spell it.",
-    "The article says nothing of diffs or diff tools in its opening, as the user dropped that passage."
+    "The article says nothing of diffs or diff tools in its opening, as the user dropped that passage.",
+    "The article calls what the author does on spot's page フィードバック, not レビュー."
   ],
   "rn": "0.15.0"
 }
