@@ -20,8 +20,15 @@
   },
   "tasks": [
     {
+      "id": "035",
+      "task": "Bring the body of articles/spot-claude-code-feedback.md in step with what spot's main holds, as the Unreleased part of /Users/kiyo/work/lovaizu/ccpm/plugins/spot/CHANGELOG.md says to its users, keeping each GIF and its alt text as they are until task 031 records them again.",
+      "kind": "general",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "031",
-      "task": "Once spot's next version is released, after lovaizu/ccpm #198, #227, #233, and the Issue on spot's README are merged, record again each GIF of articles/spot-claude-code-feedback.md on that version at 1440x900, where spot's page lays out as on a usual laptop screen and nothing such as the hints under the comment box wraps or breaks, and change バージョン0.3.0 in the body to that version.",
+      "task": "Once task 035 has brought the body in step, record again each GIF of articles/spot-claude-code-feedback.md on spot as lovaizu/ccpm main holds it at d038a144b or later, at 1440x900, where spot's page lays out as on a usual laptop screen and nothing such as the hints under the comment box wraps or breaks, each GIF and its alt text showing what the body then says.",
       "kind": "general",
       "next": "fixer"
     },
@@ -35,6 +42,12 @@
       "id": "007",
       "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
       "kind": "general"
+    },
+    {
+      "id": "036",
+      "task": "Once spot's next version is released, change バージョン0.3.0 in the body of articles/spot-claude-code-feedback.md to that version.",
+      "kind": "general",
+      "next": "fixer"
     }
   ],
   "decisions": [
@@ -67,7 +80,7 @@
     "Each heading of the article names the benefit behind its feature, not the means, as the user asked; the same holds for the title.",
     "The article holds no requirements or install steps; like the article on rn, it closes by pointing to the README and the Issues.",
     "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. The orchestrator made tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) itself, as the user asked to have them done quickly.",
-    "On 2026-12-12 the user held the article until spot's remaining work (lovaizu/ccpm #198, #227, #233, and an Issue on spot's README still to be opened) is merged and spot's next version is released; nothing is done until then. Once it is out, task 031 records each GIF on that version at 1440x900, and the body's バージョン0.3.0 names that version; the decisions that say the article describes spot at 0.3.0 give way to it."
+    "On 2026-12-12 the user went on with the article: its body is brought in step now with what spot's main holds for its users, as the Unreleased part of spot's CHANGELOG says, above all the words a rewrite changed marked in a Markdown file's rendered diff, Stop and Resolve taking effect at any point, and a comment's work kept across /spot:dn and /spot:up. The GIFs are recorded again now on spot as lovaizu/ccpm main holds it at d038a144b or later, as the user chose: spot's Issues left (#198 the README's video, #227 how its insides are written, #237 types) change nothing its page shows or does. The article is published once spot's next version is out, which the user releases once spot's Issues are all settled, and its body then names that version. The decisions that say the article describes spot at 0.3.0 give way to this."
   ],
   "rn": "0.16.0"
 }
