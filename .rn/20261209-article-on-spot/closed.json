@@ -266,6 +266,16 @@
       "next": "fixer",
       "entry": "02-fix",
       "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
+      "kind": "article",
+      "refactor": "refactor-doc",
+      "evaluated": 2,
+      "next": "refactorer",
+      "entry": "03-refactor",
+      "closed": "completed"
     }
   ]
 }

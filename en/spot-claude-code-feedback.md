@@ -50,13 +50,13 @@ Markdown opens rendered, as on GitHub. Anything from a paragraph or a Mermaid di
 
 ![HTML slides turn with the arrow keys, and after Point, clicking an element of a slide and sending feedback on it gets the slide rewritten.](images/spot-claude-code-feedback/html-point.en.gif)
 
-An HTML file opens as the browser shows it, and slides turn with the arrow keys. Press **Point**, then click an element, and you give feedback on that element. I keep documents and figures in the repository as text, so that Claude Code works on them with ease. Their source doesn't show how they look, which is why giving feedback on the screen as it looks makes my work easy.
+An HTML file opens as the browser shows it, and slides turn with the arrow keys. Press **Point**, then click an element, and you give feedback on that element. I keep documents and figures in the repository as text, so that Claude Code works on them with ease. Their source doesn't show how they look. So giving feedback on the page as it looks makes my work easy.
 
 ## Give feedback on a pull request while you see its changes
 
 ![PR in the header lists the changed files, the rendered README shows a rewritten paragraph once with the parts added and removed marked, and feedback on a line of the diff under Source gets an example added to the diff.](images/spot-claude-code-feedback/pr-diff.en.gif)
 
-When I switch to **PR** in the page's header, the page lists the files that the branch's pull request changes. Markdown opens rendered. A rewritten paragraph or heading shows once, not as an old and a new one side by side, and marks show the parts added and the parts removed. **Source** shows the lines of the diff. When I give feedback, Claude Code makes the fix, then commits and pushes it. Feedback on the page doesn't become comments on the pull request: only the commits with the fixes reach it. I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page.
+When I switch to **PR** in the page's header, the page lists the files that the branch's pull request changes. Markdown opens rendered. A rewritten paragraph or heading shows once, not as an old and a new one side by side, and marks show the parts added and the parts removed. **Source** shows the lines of the diff. When I give feedback, Claude Code makes the fix, then commits and pushes it. Feedback on the page doesn't become comments on the pull request. Only the commits with the fixes reach the pull request. I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page.
 
 ## A fit for anyone who'd rather not babysit Claude Code
 
