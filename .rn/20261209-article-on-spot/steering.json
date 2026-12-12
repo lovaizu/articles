@@ -20,13 +20,6 @@
   },
   "tasks": [
     {
-      "id": "035",
-      "task": "Bring the body of articles/spot-claude-code-feedback.md in step with what spot's main holds, as the Unreleased part of /Users/kiyo/work/lovaizu/ccpm/plugins/spot/CHANGELOG.md says to its users, keeping each GIF and its alt text as they are until task 031 records them again.",
-      "kind": "general",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "031",
       "task": "Once task 035 has brought the body in step, record again each GIF of articles/spot-claude-code-feedback.md on spot as lovaizu/ccpm main holds it at d038a144b or later, at 1440x900, where spot's page lays out as on a usual laptop screen and nothing such as the hints under the comment box wraps or breaks, each GIF and its alt text showing what the body then says.",
       "kind": "general",
