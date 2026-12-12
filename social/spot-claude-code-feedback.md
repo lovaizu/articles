@@ -6,7 +6,15 @@ published: false
 
 ## X
 
-TODO(rn@ccpm): Zennの記事の要点とリンク、ハッシュタグ1〜2個を入れた日本語の投稿。
+Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためにspotを作りました。返事を待たずに次々と送れて、返事はその場所の横のスレッドに届きます。
+
+（Zennの記事のURL）
+
+<!-- textlint-disable ja-technical-writing/ja-no-mixed-period -->
+
+#ClaudeCode #AI駆動開発
+
+<!-- textlint-enable ja-technical-writing/ja-no-mixed-period -->
 
 <!-- The posts on LinkedIn are in English, which the English check reads. -->
 <!-- textlint-disable -->
@@ -15,10 +23,16 @@ TODO(rn@ccpm): Zennの記事の要点とリンク、ハッシュタグ1〜2個�
 
 ### Post
 
-TODO(rn@ccpm): a summary in English of the article with 3–5 hashtags, and no link, as the link goes in the comment.
+Claude Code writes documents and code for me. Giving it feedback in the terminal, I first had to spell out which part I meant. So I built spot, a Claude Code plugin: I open what Claude Code wrote on a page in my browser, click what catches my eye, and send short feedback right there.
+
+I send feedback one after another without waiting, and each answer comes back in a thread beside its part, to read when it suits me. Markdown, HTML slides, and a pull request's changes all take feedback as they look. Back in the terminal, Claude Code knows what I asked on the page. It fits anyone who'd rather not babysit Claude Code.
+
+Link in the comments.
+
+#ClaudeCode
 
 ### Comment
 
-TODO(rn@ccpm): the link to the dev.to article.
+The article: (the URL of the article on dev.to)
 
 <!-- textlint-enable -->
