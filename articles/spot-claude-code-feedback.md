@@ -64,4 +64,4 @@ Claude Codeにある程度まとまった作業をまかせたらターミナル
 
 spotはまだ開発中です。興味がわいたら[README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)をのぞいてみてください。使ってみた感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけるとうれしいです。
 
-この記事が、Claude Codeへのフィードバックを少しでも気軽にするお役に立てば幸いです。
+この記事がClaude Codeを活用する人に少しでもお役に立てば幸いです。
