@@ -1,0 +1,70 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "N1",
+      "lines": [
+        "title: \"spot: easier feedback for Claude Code\"",
+        "description: \"I built spot, a Claude Code plugin: you open what Claude Code wrote on a page in your browser, click what catches your eye, and send short feedback right there.\"",
+        "Claude Code writes documents and code for me. I open them on a page in my browser, click what catches my eye, and give feedback right there. I built [spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md), a plugin for Claude Code, to work that way."
+      ]
+    },
+    {
+      "condition": "N2",
+      "lines": [
+        "When I give feedback in the terminal, I first have to spell out which part I mean. The answers line up in one stream, in the order they come. And I can't give feedback while I look at the rendered Markdown or a Mermaid diagram.",
+        "## Skip explaining which part you mean",
+        "## Send feedback one after another, without waiting",
+        "## Read the answers when it suits you",
+        "## Back in the terminal, the conversation goes on",
+        "## A fit for anyone who'd rather not babysit Claude Code",
+        "Once I hand Claude Code a good chunk of work, I don't need to watch it in the terminal. I look at the result later and give feedback only on what catches my eye. For that way of working, I find spot the best fit."
+      ]
+    },
+    {
+      "condition": "N4",
+      "lines": [
+        "Then I learned that a [mod](https://code.claude.com/docs/en/plugins/mods/overview) of Claude Code can show a page in the browser. A mod is a plugin that changes how Claude Code looks and behaves. I thought that giving feedback freely on any file of the repository would make the work easier, so I built spot.",
+        "I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page."
+      ]
+    },
+    {
+      "condition": "N5",
+      "lines": [
+        "![While Claude Code works, three paragraphs of README.md get feedback one after another, and answers start to come into their threads.](images/spot-claude-code-feedback/rapid-feedback.en.gif)",
+        "![In the terminal, Claude Code answers \"What happened to what I asked on the page?\" with what I asked on the page and what changed, then adds tests when I ask \"Add tests for that behavior too.\"](images/spot-claude-code-feedback/terminal.en.gif)",
+        "I keep documents and figures in the repository as text, so that Claude Code works on them with ease. Their source doesn't show how they look, which is why giving feedback on the screen as it looks makes my work easy."
+      ]
+    },
+    {
+      "condition": "N6",
+      "lines": [
+        "Feedback on different files runs at the same time. Feedback on the same file runs one at a time, in the order that I sent it, so the changes never collide.",
+        "Each thread shows **Waiting**, **Doing**, or **Done**, so I see which ones Claude Code has finished without opening them.",
+        "A file written in Japanese reads in English when you press **Translate**.",
+        "Feedback on the page doesn't become comments on the pull request: only the commits with the fixes reach it."
+      ]
+    },
+    {
+      "condition": "N7",
+      "lines": [
+        "Then I learned that a [mod](https://code.claude.com/docs/en/plugins/mods/overview) of Claude Code can show a page in the browser. A mod is a plugin that changes how Claude Code looks and behaves."
+      ]
+    },
+    {
+      "condition": "N8",
+      "lines": [
+        "I thought that giving feedback freely on any file of the repository would make the work easier, so I built spot.",
+        "So I send all my feedback first and read the answers later.",
+        "I keep documents and figures in the repository as text, so that Claude Code works on them with ease.",
+        "I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page."
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "N3",
+      "good_when": "The GIF under \"Give feedback on HTML slides and diagrams as they look\" (html-point.en.gif) shows the English reader only words they can read and a page that agrees with the GIF before it. Now its first three to four seconds hold design.md with its Mermaid diagram in Japanese (ファイルを一覧にする, 拡張子のルールがある？, はい/いいえ) and a reply in the thread in Japanese (図に --dry-run の分岐を足しました...), on the same thread whose reply the reader just read in English in markdown-translate.en.gif. A reader on dev.to meets text they can't read, at the very start of the step, with nothing in the article saying why, and the same thread seems to answer differently from one GIF to the next."
+    }
+  ]
+}
