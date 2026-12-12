@@ -276,6 +276,15 @@
       "next": "refactorer",
       "entry": "03-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
+      "kind": "general",
+      "entry": "01-content",
+      "next": "evaluator",
+      "evaluated": 1,
+      "closed": "completed"
     }
   ]
 }

@@ -20,13 +20,6 @@
   },
   "tasks": [
     {
-      "id": "007",
-      "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
-      "kind": "general",
-      "entry": "01-content",
-      "next": "evaluator"
-    },
-    {
       "id": "036",
       "task": "Once spot's next version is released, put back in the closing paragraph of articles/spot-claude-code-feedback.md, after 「spotはまだ開発中です。」, the sentence 「この記事はバージョン<that version>をもとに書いています。」 with the version that release takes.",
       "kind": "general",
