@@ -1,0 +1,69 @@
+{
+  "ost": {
+    "outcome": "Developers who have Claude Code write documents and code and review what it made learn of spot from the owner's article, want to try it in their own work, and see the owner as one who builds the tool that ends a pain of their own work, so that the owner's articles bring freelance work under their name.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who has Claude Code write documents and code, I find giving it feedback hard: telling it where is tedious, a diff tool takes feedback only on the diff, I want to comment on Markdown and figures as they show, and I can't give feedback one after another without waiting.",
+        "solutions": [
+          {
+            "solution": "An article by the author of spot, in Japanese on Zenn and in English on dev.to, built from the author's own impression of using spot 0.3.0: it opens with how it feels to use, far easier to improve work on than the console; follows one review by GIFs, from opening a file and clicking each element that catches the eye to sending short feedback one after another, replies showing when they come, clearing threads by Resolve, and the talk going on in the console; then shows how each kind of file takes feedback, Markdown as a preview with its diagrams, HTML by its elements, and a pull request's diff in PR mode; and closes with whom it fits best.",
+            "target": true,
+            "assumptions": [
+              "A developer who has Claude Code work from the console knows the wish to give feedback on what catches their eye, and reads on.",
+              "Each GIF shows its step at a glance, so that a point in a line or so is all the text it needs.",
+              "Told as the author's own impression of use, the article reads as the author's work and not as an advertisement."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "007",
+      "task": "Write social/spot-claude-code-feedback.md: a Japanese post for X that links to the Zenn article, and an English LinkedIn summary with its link in a comment, as CLAUDE.md sets.",
+      "kind": "general"
+    },
+    {
+      "id": "036",
+      "task": "Once spot's next version is released, put back in the closing paragraph of articles/spot-claude-code-feedback.md, after 「spotはまだ開発中です。」, the sentence 「この記事はバージョン<that version>をもとに書いています。」 with the version that release takes.",
+      "kind": "general",
+      "next": "fixer"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, and the work's records in English, as CLAUDE.md sets.",
+    "The deliverables are articles/spot-claude-code-feedback.md, en/spot-claude-code-feedback.md, social/spot-claude-code-feedback.md, and each figure's SVG file in figures/spot-claude-code-feedback/ with its PNG file in images/ or en/images/, as Issue #18 and CLAUDE.md set; the slug is rn's choice and changes where the user's title asks.",
+    "The readers are developers who have Claude Code write documents and code and review what it made. The article is the practical one: the company's article on spot's mechanism, published on 2026-12-10, carries how it works, and this article points to it for that.",
+    "The article's story is the user's: giving Claude Code feedback is hard, as telling it where is tedious, a diff tool takes feedback only on the diff, Markdown and figures want feedback as they show, and feedback can't go one after another without waiting; the author learned that a mod can make a page, thought commenting freely on any file of the repository would make it easier, built spot, found it easier, and introduces it.",
+    "The features are introduced each by a GIF and a point in a line or so, not by long text.",
+    "The GIFs go in as images in both articles, as the user chose: no YouTube, as YouTube may show ads on any video, and no video link alone.",
+    "The article is published once lovaizu/ccpm #175 (a pull request's diff on the page), #178 (Claude Code's choices answered on the page), and #179 (HTML slides and diagrams take feedback as they look) are all merged, and describes spot as main holds it then.",
+    "The user judges the article by their own reading of the Japanese article first; the English article and the posts start on their word.",
+    "A search found few articles on tools like spot: most, such as Crit, claude-review, CodeChat, and linemark, launched with a README and a Show HN post alone. The article read most was a third party's story of using Crit; Plannotator's author wrote a blog post with a demo and a short story. In Japanese, difit's articles show the loop of commenting on a diff for an AI to fix, and no article shows comments on any file as it stands, each sent at once with its answer back in its thread.",
+    "Round 1 of the Japanese article passed all eight conditions, but its front matter set emoji to 📍, where CLAUDE.md sets 🍷 for each article on Zenn; a fixer mends that alone. Its claim that the PR feature was finished by reviewing its own pull request on spot's page stays, as lovaizu/ccpm#175 records it.",
+    "The user stopped the work after the first Japanese article was handed to them, to go on once spot's pull requests were merged. lovaizu/ccpm #175, #178, and #179 were merged on 2026-12-09, and spot 0.3.0 was released on 2026-12-10.",
+    "On spot 0.3.0 (lovaizu/ccpm #175, #178, and #179 merged on 2026-12-09, 0.3.0 released on 2026-12-10), the user set the existing articles aside to think the article anew from zero, on their own impression of using it: it's far easier to improve work on than the console; they open a file and give feedback on each thing that catches their eye; they pick each element by a click, so its context reaches Claude Code and a short feedback is enough; they send one after another, and checking it all takes no time; Markdown shows as a preview with its diagrams, translated where they need it, an HTML file takes feedback on its elements, which makes it easy where the repository keeps things as text for the AI; PR mode shows the diff and its preview too; giving feedback rapid-fire feels exhilarating; a reply shows when it comes, so they look later and clear threads one after another by Resolve; the talk goes on when they go back to the console; for having an agent work from the console and giving feedback on the points they look at, it's the best fit, and they're satisfied.",
+    "The user chose the story that opens with the feel of use, follows one review by GIFs, shows how each kind of file takes feedback, and closes with whom it fits, built from the user's words alone; the article describes spot as lovaizu/ccpm main holds it at 0.3.0 (/Users/kiyo/work/lovaizu/ccpm/plugins/spot).",
+    "Round 1 of the Japanese article on spot 0.3.0 met all but N6: its opening and figure say that in the terminal the next feedback waits for the answer, where Claude Code queues a message typed while it works, a fact its readers know. The user's impression of 0.3.0 doesn't rest on that claim, so it goes, and the contrast rests on what the user said: picking each element by a click so a short feedback is enough, sending one after another, and each reply showing in its own thread to clear by Resolve.",
+    "rn records the GIFs, not the user, as the user chose on 2026-12-10: spot starts in this sandbox and a headless browser (Playwright's Chromium, with ffmpeg) drives its page, in the dark scheme, as engineers take to dark better; the user checks each GIF, and one that fails is recorded again by rn or by the user. Each article's GIFs show the page's words in the article's language.",
+    "The article names no other tool, such as difit, as the user feels naming one reads as running it down.",
+    "The company's article on spot's mechanism is https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/, as the user gave it.",
+    "The user reviews the Japanese article with its GIFs in, so the GIFs are recorded before the user's review, not after it.",
+    "The user gave feedback on nearly every line of the Japanese article on spot 0.3.0, and asked that the whole article be revised, with every GIF in, and handed to them complete; what their feedback showed: the title takes the form 「spot：<subtitle>」 like the article on rn; the author speaks of their own wishes, not the reader's (no 〜ですよね); no other tool is named, as it reads as running it down; no needless comma; no redundant phrase; a term is explained by what it lets one do; the article speaks in the reader's terms; each link the reader may want, such as spot and mod, is in; the company's tech blog article is named as such.",
+    "The whole revision's title says 短いフィードバック, not 一言, as the user's impression said 短いフィードバックで足りる and the user questioned 一言. Its Round 1 fell short on N2 alone in substance: two sentences in a row end in フィードバックしたいです, 返事を待たずに送れるので repeats the sentence before it, and とても comes four times; 全部を見終えるのに時間がかかりません is the user's own impression, so it stays, said as the author's experience.",
+    "Round 2 of the whole revision fell short where a reader stumbles: the opening doesn't say what gets easier (the user's 改善しやすい is of the work Claude Code made); the doer shifts among Claude Code, AI and エージェント; 「おかげで」 after 「ぶつかりません」 names the wrong cause, as not waiting for each reply is what saves time; 「テキストのまま置いています。だから…楽です」 skips a step; 「それを入れるプルリクエスト」 is the maker's phrasing and プルリクエスト repeats in its paragraph; 「spotでする1回のレビュー」 reads stiffly; 「届いたときに…出ます」 says little. A fixer mends these. The mod sentence stays, as the company's article it links backs a mod making a browser page; a heading that names a figure the GIF doesn't show stays.",
+    "The Japanese article's title is 「spot：Claude Codeへのフィードバックをもっと気軽に」, as the user chose on the page: a title says what the reader gains, not the means, and starts with 「spot：」, lowercase as spot's README and the body spell it.",
+    "The article says nothing of diffs or diff tools in its opening, as the user dropped that passage.",
+    "The article calls what the author does on spot's page フィードバック, not レビュー.",
+    "The GIFs are recorded at a page size where spot's page lays out as on a usual laptop screen, as the user found 960x640 too small: the hints under the comment box broke.",
+    "The article says spot fits those who don't want to babysit Claude Code (子守りしたくない人), in the user's word.",
+    "Each heading of the article names the benefit behind its feature, not the means, as the user asked; the same holds for the title.",
+    "The article holds no requirements or install steps; like the article on rn, it closes by pointing to the README and the Issues.",
+    "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. The orchestrator made tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) itself, as the user asked to have them done quickly.",
+    "On 2026-12-12 the user went on with the article: its body is brought in step now with what spot's main holds for its users, as the Unreleased part of spot's CHANGELOG says, above all the words a rewrite changed marked in a Markdown file's rendered diff, Stop and Resolve taking effect at any point, and a comment's work kept across /spot:dn and /spot:up. The GIFs are recorded again now on spot as lovaizu/ccpm main holds it at d038a144b or later, as the user chose: spot's Issues left (#198 the README's video, #227 how its insides are written, #237 types) change nothing its page shows or does. The article is published once spot's next version is out, which the user releases once spot's Issues are all settled, and its body names no version until then: the version comes with that release, and the article and its GIFs describe spot's main after 0.3.0, not 0.3.0. The decisions that say the article describes spot at 0.3.0 give way to this.",
+    "On 2026-12-13 the user accepted the Japanese article (「日本語記事、OKになった」) after giving feedback on spot's page, and asked to go on to the English article. The Japanese article as it stands then is the story and facts the English article holds: feedback from the page is each handled by a subagent and doesn't break into the terminal talk, yet back in the terminal Claude Code knows what was asked and what changed; only 停止 stops a comment's work; the PR view marks the parts added and removed; the article doesn't speak of /spot:dn, as it stops the server; it closes on handing Claude Code a chunk of work and checking the result later, with no line on the author's own satisfaction.",
+    "Round 1 of the English article met all but N3: html-point.en.gif opens for 3 to 4 seconds on design.md with Japanese diagram labels and a Japanese answer in its thread, text a dev.to reader can't read, and the same thread answers in English in the GIF before it. Round 2 records that GIF again to open on the HTML slides, all in English, and changes nothing else; the terminal GIF opening on /spot:up stays, as the Japanese one the user accepted opens the same way."
+  ],
+  "rn": "0.16.0"
+}
