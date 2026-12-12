@@ -1,0 +1,45 @@
+{
+  "result": "evaluated",
+  "good": [
+    {"condition": "N1", "lines": [
+      "title: \"spot: easier feedback for Claude Code\"",
+      "description: \"I built spot, a Claude Code plugin: you open what Claude Code wrote on a page in your browser, click what catches your eye, and send short feedback right there.\""
+    ]},
+    {"condition": "N2", "lines": [
+      "When I give feedback in the terminal, I first have to spell out which part I mean. The answers line up in one stream, in the order they come. And I can't give feedback while I look at the rendered Markdown or a Mermaid diagram.",
+      "## Skip explaining which part you mean",
+      "## Send feedback one after another, without waiting",
+      "## Read the answers when it suits you",
+      "Once I hand Claude Code a good chunk of work, I don't need to watch it in the terminal. I look at the result later and give feedback only on what catches my eye. For that way of working, I find spot the best fit."
+    ]},
+    {"condition": "N3", "lines": [
+      "Then I learned that a [mod](https://code.claude.com/docs/en/plugins/mods/overview) of Claude Code can show a page in the browser. A mod is a plugin that changes how Claude Code looks and behaves.",
+      "Press **Point**, then click an element, and you give feedback on that element."
+    ]},
+    {"condition": "N4", "lines": [
+      "I thought that giving feedback freely on any file of the repository would make the work easier, so I built spot.",
+      "Feedback on the page doesn't become comments on the pull request: only the commits with the fixes reach it. I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page."
+    ]},
+    {"condition": "N5", "lines": [
+      "![On spot's page, README.md opens, clicking a paragraph opens a box beside it, and the feedback \"Also say what happens when the folder is left out\" starts a thread beside that paragraph.](images/spot-claude-code-feedback/click-feedback.en.gif)",
+      "![HTML slides turn with the arrow keys, and after Point, clicking an element of a slide and sending feedback on it gets the slide rewritten.](images/spot-claude-code-feedback/html-point.en.gif)",
+      "I keep documents and figures in the repository as text, so that Claude Code works on them with ease. Their source doesn't show how they look, which is why giving feedback on the screen as it looks makes my work easy."
+    ]},
+    {"condition": "N6", "lines": [
+      "Feedback on different files runs at the same time. Feedback on the same file runs one at a time, in the order that I sent it, so the changes never collide.",
+      "Each thread shows **Waiting**, **Doing**, or **Done**, so I see which ones Claude Code has finished without opening them.",
+      "A file written in Japanese reads in English when you press **Translate**.",
+      "When I give feedback, Claude Code makes the fix, then commits and pushes it. Feedback on the page doesn't become comments on the pull request: only the commits with the fixes reach it."
+    ]},
+    {"condition": "N7", "lines": [
+      "A mod is a plugin that changes how Claude Code looks and behaves.",
+      "How spot works from the builder's side is in a post that I wrote in Japanese on my company's tech blog: [I tried mods because I wanted to talk with Claude Code in my own web UI](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)."
+    ]},
+    {"condition": "N8", "lines": [
+      "Claude Code writes documents and code for me. I open them on a page in my browser, click what catches my eye, and give feedback right there. I built [spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md), a plugin for Claude Code, to work that way.",
+      "So I send all my feedback first and read the answers later.",
+      "I finished spot's own **PR** view this way, giving feedback on its unfinished diff on spot's page."
+    ]}
+  ],
+  "more": []
+}
