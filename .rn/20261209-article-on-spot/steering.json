@@ -23,7 +23,8 @@
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
-      "refactor": "refactor-doc"
+      "refactor": "refactor-doc",
+      "entry": "01-content"
     },
     {
       "id": "007",
@@ -67,7 +68,8 @@
     "Each heading of the article names the benefit behind its feature, not the means, as the user asked; the same holds for the title.",
     "The article holds no requirements or install steps; like the article on rn, it closes by pointing to the README and the Issues.",
     "On 2026-12-11 the user stopped the work to settle spot's Issues first (lovaizu/ccpm #203–#207), and goes on after. The GIFs in images/spot-claude-code-feedback/ are a half-made re-record of task 031, stopped before it was checked; 031 starts again at 1440x900 as the user agreed. The orchestrator made tasks 032 (子守り heading), 033 (headings as benefits) and 034 (drop 試してみる) itself, as the user asked to have them done quickly.",
-    "On 2026-12-12 the user went on with the article: its body is brought in step now with what spot's main holds for its users, as the Unreleased part of spot's CHANGELOG says, above all the words a rewrite changed marked in a Markdown file's rendered diff, Stop and Resolve taking effect at any point, and a comment's work kept across /spot:dn and /spot:up. The GIFs are recorded again now on spot as lovaizu/ccpm main holds it at d038a144b or later, as the user chose: spot's Issues left (#198 the README's video, #227 how its insides are written, #237 types) change nothing its page shows or does. The article is published once spot's next version is out, which the user releases once spot's Issues are all settled, and its body names no version until then: the version comes with that release, and the article and its GIFs describe spot's main after 0.3.0, not 0.3.0. The decisions that say the article describes spot at 0.3.0 give way to this."
+    "On 2026-12-12 the user went on with the article: its body is brought in step now with what spot's main holds for its users, as the Unreleased part of spot's CHANGELOG says, above all the words a rewrite changed marked in a Markdown file's rendered diff, Stop and Resolve taking effect at any point, and a comment's work kept across /spot:dn and /spot:up. The GIFs are recorded again now on spot as lovaizu/ccpm main holds it at d038a144b or later, as the user chose: spot's Issues left (#198 the README's video, #227 how its insides are written, #237 types) change nothing its page shows or does. The article is published once spot's next version is out, which the user releases once spot's Issues are all settled, and its body names no version until then: the version comes with that release, and the article and its GIFs describe spot's main after 0.3.0, not 0.3.0. The decisions that say the article describes spot at 0.3.0 give way to this.",
+    "On 2026-12-13 the user accepted the Japanese article (「日本語記事、OKになった」) after giving feedback on spot's page, and asked to go on to the English article. The Japanese article as it stands then is the story and facts the English article holds: feedback from the page is each handled by a subagent and doesn't break into the terminal talk, yet back in the terminal Claude Code knows what was asked and what changed; only 停止 stops a comment's work; the PR view marks the parts added and removed; the article doesn't speak of /spot:dn, as it stops the server; it closes on handing Claude Code a chunk of work and checking the result later, with no line on the author's own satisfaction."
   ],
   "rn": "0.16.0"
 }
