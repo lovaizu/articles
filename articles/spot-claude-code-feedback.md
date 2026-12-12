@@ -14,7 +14,7 @@ Claude Codeに書いてもらったドキュメントやコードをブラウザ
 
 ![ターミナルでは場所を文字で書き、返事が届いた順に1つの流れに並ぶのに対し、spotでは気になった場所をクリックしてフィードバックを送り、返事がその場所の横のスレッドに返る図](/images/spot-claude-code-feedback/feedback.ja.png)
 
-この記事は使う側の話です。作る側から見たspotの仕組みは会社の技術ブログに「[自作のWeb UIでClaude Codeと会話したくてmodを試してみた](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)」として書きました。気になったらご覧ください。ここからは私がspotでClaude Codeにフィードバックする流れを紹介します。
+この記事は使う側の話です。作る側から見たspotの仕組みは会社の技術ブログに「[自作のWeb UIでClaude Codeと会話したくてmodを試してみた](https://developer.mamezou-tech.com/blogs/2026/12/10/ui-agent/)」として書きました。気になったらご覧ください。ここからは私の使い方に沿ってspotを紹介します。
 
 ## どこの話かを説明しなくていい
 
