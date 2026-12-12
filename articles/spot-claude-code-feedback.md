@@ -60,7 +60,7 @@ HTMLファイルはブラウザで見るとおりに開きます。スライド�
 
 ## Claude Codeの子守りをしたくない人に合う
 
-Claude Codeの作業をターミナルでずっと見守る必要はありません。気になったところだけを見てフィードバックすれば済みます。そういう使い方にはspotがいちばん合っていると感じています。作った私自身もいまの使い心地にとても満足しています。
+Claude Codeの作業をターミナルでずっと見守る必要はありません。気になったところだけを見てフィードバックすれば済みます。そういう使い方にはspotがいちばん合っていると感じています。
 
 spotはまだ開発中です。興味がわいたら[README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)をのぞいてみてください。使ってみた感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけるとうれしいです。
 
