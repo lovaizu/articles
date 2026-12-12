@@ -6,7 +6,9 @@ published: false
 
 ## X
 
-Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためにspotを作りました。返事を待たずに次々と送れて、返事はその場所の横のスレッドに届きます。ページはSolid.jsで作りました。
+<!-- Attach: images/spot-claude-code-feedback/feedback.ja.png -->
+
+Claude Codeにフィードバックするたび、どこの話かを文字で書いていませんか。書いてもらったものをブラウザで開き、気になる場所をクリックして送れるspotを作りました。返事を待たずに次々送れます。ページはSolid.jsで作りました。
 
 （Zennの記事のURL）
 
@@ -23,9 +25,9 @@ Claude Codeに書いてもらったドキュメントやコードをブラウザ
 
 ### Post
 
-Claude Code writes documents and code for me. Giving it feedback in the terminal, I first had to spell out which part I meant. So I built spot, a Claude Code plugin: I open what Claude Code wrote on a page in my browser, click what catches my eye, and send short feedback right there.
+<!-- Attach: en/images/spot-claude-code-feedback/feedback.en.png -->
 
-I send feedback one after another without waiting, and each answer comes back in a thread beside its part, to read when it suits me. Markdown, HTML slides, and a pull request's changes all take feedback as they look. Back in the terminal, Claude Code knows what I asked on the page. It fits anyone who'd rather not babysit Claude Code. I built the page with SolidJS.
+Giving Claude Code feedback in the terminal means first spelling out which part you mean. So I built spot, a Claude Code plugin: open what Claude Code wrote in your browser, click the part that catches your eye, and send a few words. Send the next one without waiting, and each answer comes back in a thread beside its part. I built the page with SolidJS.
 
 Link in the comments.
 
