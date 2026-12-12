@@ -20,7 +20,7 @@ This article is about using spot. How spot works from the builder's side is in a
 
 ![On spot's page, README.md opens, clicking a paragraph opens a box beside it, and the feedback "Also say what happens when the folder is left out" starts a thread beside that paragraph.](images/spot-claude-code-feedback/click-feedback.en.gif)
 
-I run `/spot:up` in Claude Code, open the page, and pick a file from the list on the left. When I click what catches my eye, a box for feedback opens right beside it. The file's path and line numbers go into the prompt that reaches Claude Code, so I write only what I want fixed, in a few words. Once I send it, a thread opens beside that part, and Claude Code writes in it what it's about to do.
+I run `/spot:up` in Claude Code, open the page, and pick a file from the list on the left. When I click what catches my eye, a box for feedback opens right beside it. The file's path and line numbers go into the prompt that reaches Claude Code, so I write only what I want fixed, in a few words. Once I send it, a thread opens beside that part, and Claude Code writes in it right away what it's about to do.
 
 ## Send feedback one after another, without waiting
 
