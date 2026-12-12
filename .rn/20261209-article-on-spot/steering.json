@@ -20,12 +20,6 @@
   },
   "tasks": [
     {
-      "id": "031",
-      "task": "Once task 035 has brought the body in step, record again each GIF of articles/spot-claude-code-feedback.md on spot as lovaizu/ccpm main holds it at d038a144b or later, at 1440x900, where spot's page lays out as on a usual laptop screen and nothing such as the hints under the comment box wraps or breaks, each GIF and its alt text showing what the body then says.",
-      "kind": "general",
-      "next": "fixer"
-    },
-    {
       "id": "006",
       "task": "Write en/spot-claude-code-feedback.md natively in English, with its English figures, on the same story and facts as the Japanese article, and its GIFs recorded the same way with the page's words in English, in en/images/spot-claude-code-feedback/.",
       "kind": "article",
