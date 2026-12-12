@@ -74,12 +74,13 @@ Each article has these files:
   - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
   - LinkedIn gets an English-language summary of the article body, a link, and 1–2 hashtags. The link goes in a comment rather than in the post body. LinkedIn says that hashtags help viewers see what a post is about, not that they widen its reach, so only the hashtags that name the subject go in.
 
-  Readers meet each post among many in a feed, and decide from its first words whether to open the article, so each post follows these:
+  Readers meet each post among many in a feed, and decide from its first words whether to open the article. So each post answers three questions for the readers of its platform:
 
-  - Its first sentence names the trouble that its readers know, or what they gain. X ranks each post by how likely each viewer is to reply to it, repost it, like it, or stay on it, as [the code of its feed](https://github.com/xai-org/x-algorithm) shows.
-  - It carries the one point of the article that makes its readers want to open it, and leaves the rest to the article, as a list of features reads like an ad.
-  - It attaches the figure of the article that shows that point, and `social/<slug>.md` names the file. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page.
-  - The post on X fits in 280 characters, where [X counts](https://docs.x.com/fundamentals/counting-characters) each Japanese character as 2, and each URL as 23. With its link and two hashtags, it holds about 110 Japanese characters.
+  - Do its readers see that it's for them? Its first sentence names the trouble that they know, or what they gain, in their own words. On X they're engineers in Japan who use the tools of the article. On LinkedIn they're engineers around the world and the people who hire them, who judge the owner's work by the post. X ranks each post by how likely each viewer is to reply to it, repost it, like it, or stay on it, as [the code of its feed](https://github.com/xai-org/x-algorithm) shows.
+  - Do they want to open the article? The post carries the one point of the article that makes them curious, and leaves how it works to the article, as a list of features reads like an ad. It attaches the figure of the article that shows that point, and `social/<slug>.md` names the file. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page.
+  - Does its length suit its platform? The post on X fits in one post of 280 characters, where [X counts](https://docs.x.com/fundamentals/counting-characters) each Japanese character as 2, and each URL as 23. With its link and two hashtags, it holds about 110 Japanese characters. The post on LinkedIn puts its point in its first lines, as LinkedIn shows only the first lines of a long post until its reader opens the rest.
+
+  Each post takes the tone that its readers expect on its platform, as the Writing-language policy sets for each article. On X, it speaks in the plain, casual first person of an engineer in Japan, with no hype. On LinkedIn, the owner speaks plainly and with confidence in the first person. They name the trouble that they met, and what they built for it.
 
 ## Publishing flow
 
