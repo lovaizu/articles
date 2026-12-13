@@ -6,9 +6,11 @@ name: dev.to
 on:
   pull_request:
     paths: ["en/*.md", "en/images/**"]
+  # A push that changes only the script or this workflow runs the job too, so
+  # that an article that dev.to refused to publish goes out with it.
   push:
     branches: [main]
-    paths: ["en/*.md", "en/images/**"]
+    paths: ["en/*.md", "en/images/**", "scripts/devto.mjs", ".github/workflows/devto.yml"]
 
 permissions:
   contents: read
@@ -44,7 +46,12 @@ jobs:
     if: github.event_name == 'push'
     runs-on: ubuntu-24.04
     steps:
+      # The script compares the push with the commit before it, so the
+      # checkout takes the whole history.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - run: node scripts/devto.mjs publish en/*.md
+        with:
+          fetch-depth: 0
+      - run: node scripts/devto.mjs publish "$BEFORE" en/*.md
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          BEFORE: ${{ github.event.before }}
