@@ -29,23 +29,15 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "003",
-      "task": "Run scripts/devto.test.mjs by npm test in CI on each pull request and each push to main that changes scripts/devto.mjs, scripts/devto.test.mjs, package.json, or mise.toml, with the Node version of mise.toml, in a workflow of this repository's own rather than lint.yml, which repofiles' setup.sh rewrites.",
-      "kind": "code",
-      "refactor": "refactor-code",
-      "entry": "01-content",
-      "next": "evaluator"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as CLAUDE.md sets.",
     "The user started the fix with ok on Issue #20, and left to rn how the spot article gets published when this pull request doesn't touch it: rn chose that the push sends each article that says published: true but dev.to lists as unpublished, and that a change to the workflow or scripts/devto.mjs runs the job, so the merge publishes the spot article with no step by hand and no edit to the article.",
     "dev.to lists the unpublished articles of the key's user by GET /api/articles/me/unpublished, up to 1000 a page, as developers.forem.com/api/v1 says.",
     "Before rn proposes the merge, the publish job's choice of articles is tried on the repository's real history with a dev.to that a stub plays, as no key for dev.to is here and a real call would publish.",
     "Round 1 of task 001 holds: the tests cover which articles publish sends; tests for the refusals that publish already made before this work and for its log line are left out, as neither keeps the owner from publishing what a push changed.",
-    "Improvements found during the work that lie within this pull request's scope go into it, not into an Issue, without asking the user, as the user's policy says; so CI for the dev.to tests goes in this pull request."
+    "Improvements found during the work that lie within this pull request's scope go into it, not into an Issue, without asking the user, as the user's policy says; so CI for the dev.to tests goes in this pull request.",
+    "test.yml also runs on a change to itself, as devto.yml does, so a change to the workflow is tried; the Test check isn't made required on main, as that is a repository setting outside this pull request and its path filter would block each pull request that doesn't touch those paths."
   ],
   "rn": "0.16.0"
 }
