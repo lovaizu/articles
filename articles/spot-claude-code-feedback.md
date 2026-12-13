@@ -3,7 +3,7 @@ title: "spot：Claude Codeへのフィードバックをもっと気軽に"
 emoji: "🍷"
 type: "tech"
 topics: ["claudecode", "ai", "ai駆動開発", "コードレビュー", "markdown"]
-published: false
+published: true
 ---
 
 Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためにClaude Codeのプラグインとして[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を作りました。

@@ -1,7 +1,7 @@
 ---
 id: 5223323
 title: "spot: easier feedback for Claude Code"
-published: false
+published: true
 description: "I built spot, a Claude Code plugin: you open what Claude Code wrote on a page in your browser, click what catches your eye, and send short feedback right there."
 tags: claudecode, ai, codereview, markdown
 ---
