@@ -23,15 +23,16 @@
       "task": "Make the dev.to workflow's publish job send only the English articles that the push changed, text or images, and each one whose front matter says published: true that dev.to lists as unpublished, and run it on a push that changes the workflow or scripts/devto.mjs too.",
       "kind": "code",
       "refactor": "refactor-code",
-      "entry": "01-content",
-      "next": "evaluator"
+      "evaluated": 1,
+      "next": "refactorer"
     }
   ],
   "decisions": [
     "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as CLAUDE.md sets.",
     "The user started the fix with ok on Issue #20, and left to rn how the spot article gets published when this pull request doesn't touch it: rn chose that the push sends each article that says published: true but dev.to lists as unpublished, and that a change to the workflow or scripts/devto.mjs runs the job, so the merge publishes the spot article with no step by hand and no edit to the article.",
     "dev.to lists the unpublished articles of the key's user by GET /api/articles/me/unpublished, up to 1000 a page, as developers.forem.com/api/v1 says.",
-    "Before rn proposes the merge, the publish job's choice of articles is tried on the repository's real history with a dev.to that a stub plays, as no key for dev.to is here and a real call would publish."
+    "Before rn proposes the merge, the publish job's choice of articles is tried on the repository's real history with a dev.to that a stub plays, as no key for dev.to is here and a real call would publish.",
+    "Round 1 of task 001 holds: the tests cover which articles publish sends; tests for the refusals that publish already made before this work and for its log line are left out, as neither keeps the owner from publishing what a push changed."
   ],
   "rn": "0.16.0"
 }
