@@ -12,7 +12,7 @@
               "dev.to takes one article a push without HTTP 429, as the refusal came only on the second article within a second.",
               "The merge of this pull request runs the publish job and sends dev.to the spot article alone, with the text that main holds."
             ],
-            "stage": "enough"
+            "stage": "inspected"
           }
         ]
       },
