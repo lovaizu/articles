@@ -1,0 +1,32 @@
+# Runs the tests of scripts/devto.mjs, so that a change that breaks which
+# articles a push sends dev.to fails before it reaches main. The tests have a
+# workflow apart from lint.yml, as setup.sh of lovaizu/repofiles rewrites
+# lint.yml.
+name: Test
+
+on:
+  pull_request:
+    paths: ["scripts/devto.mjs", "scripts/devto.test.mjs", "package.json", "mise.toml", ".github/workflows/test.yml"]
+  push:
+    branches: [main]
+    paths: ["scripts/devto.mjs", "scripts/devto.test.mjs", "package.json", "mise.toml", ".github/workflows/test.yml"]
+
+# The tests only read the repository, and a stub plays dev.to, so the job
+# needs no key and the token can change nothing.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The Node version of mise.toml, which the hooks and the owner run too.
+      - uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
+        with:
+          version: 2026.11.3
+        env:
+          MISE_TRUSTED_CONFIG_PATHS: ${{ github.workspace }}/mise.toml
+      # No npm ci: the tests and scripts/devto.mjs use only the modules of
+      # Node itself.
+      - run: npm test

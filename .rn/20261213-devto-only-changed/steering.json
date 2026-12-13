@@ -34,7 +34,9 @@
       "id": "003",
       "task": "Run scripts/devto.test.mjs by npm test in CI on each pull request and each push to main that changes scripts/devto.mjs, scripts/devto.test.mjs, package.json, or mise.toml, with the Node version of mise.toml, in a workflow of this repository's own rather than lint.yml, which repofiles' setup.sh rewrites.",
       "kind": "code",
-      "refactor": "refactor-code"
+      "refactor": "refactor-code",
+      "entry": "01-content",
+      "next": "evaluator"
     }
   ],
   "decisions": [
