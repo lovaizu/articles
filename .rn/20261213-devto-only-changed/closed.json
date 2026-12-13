@@ -27,6 +27,14 @@
       "next": "orchestrator",
       "evaluated": 1,
       "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "Point the header comment of scripts/devto.mjs to the push paths of .github/workflows/devto.yml for which pushes run the job, instead of listing them again.",
+      "kind": "code",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

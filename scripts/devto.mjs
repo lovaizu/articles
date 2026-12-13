@@ -12,9 +12,8 @@
 // text or figures, and each article that says `published: true` while dev.to
 // holds it unpublished, as dev.to refused with HTTP 429 the second of two
 // articles sent within a second, and a publish that dev.to refused then goes
-// out with the next push that runs the job. The workflow runs it only on a
-// push that changes an English article, its figures, this script, or the
-// workflow.
+// out with the next push that runs the job. push.paths of
+// .github/workflows/devto.yml says which pushes run it.
 //
 // dev.to takes no image by the API, so each relative image path becomes the
 // URL of the file on GitHub at the commit, and a new commit gives a new URL
