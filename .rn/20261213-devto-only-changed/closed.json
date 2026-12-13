@@ -9,6 +9,14 @@
       "next": "refactorer",
       "entry": "02-refactor",
       "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Say in the header comment of scripts/devto.mjs that a publish that dev.to refused goes out with the next push that runs the job, as the workflow runs it only on a push that changes an English article, its figures, the script, or the workflow.",
+      "kind": "code",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

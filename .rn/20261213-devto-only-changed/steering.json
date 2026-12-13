@@ -15,6 +15,9 @@
             "stage": "enough"
           }
         ]
+      },
+      {
+        "opportunity": "A later change to scripts/devto.mjs that breaks which articles a push sends reaches main unchecked, as no CI runs scripts/devto.test.mjs (inspector, PR #21)."
       }
     ]
   },
