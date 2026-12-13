@@ -1,6 +1,4 @@
 // Sends English articles to dev.to through the Forem API.
-// Usage: node scripts/devto.mjs draft <en/slug.md>...
-//        node scripts/devto.mjs publish <commit before the push> <en/slug.md>...
 //
 // draft makes a draft on dev.to of each article that has no `id` in its
 // front matter yet, and writes the id that dev.to gives it there, so that
@@ -26,9 +24,8 @@ import { basename, dirname, join } from "node:path";
 
 const usage = `Usage: node scripts/devto.mjs draft <en/slug.md>...
        node scripts/devto.mjs publish <commit before the push> <en/slug.md>...`;
-const [mode, ...args] = process.argv.slice(2);
-const before = mode === "publish" ? args.shift() : undefined;
-const files = args;
+const [mode, ...files] = process.argv.slice(2);
+const before = mode === "publish" ? files.shift() : undefined;
 if (!["draft", "publish"].includes(mode) || files.length === 0) {
   console.error(usage);
   process.exit(2);
@@ -82,7 +79,7 @@ function pushChanged(file) {
   return diff.status === 1;
 }
 
-async function unpublishedIds() {
+async function listUnpublishedIds() {
   const listed = await api("GET", "/articles/me/unpublished?per_page=1000");
   if (!Array.isArray(listed) || !listed.every((article) => Number.isInteger(article?.id))) {
     throw new Error(`devto.mjs: dev.to listed the unpublished articles as no array of articles with an id: ${JSON.stringify(listed)}`);
@@ -90,7 +87,7 @@ async function unpublishedIds() {
   return new Set(listed.map((article) => String(article.id)));
 }
 
-const waitingIds = mode === "publish" ? await unpublishedIds() : undefined;
+const unpublishedIds = mode === "publish" ? await listUnpublishedIds() : undefined;
 
 for (const file of files) {
   const text = await readFile(file, "utf8");
@@ -111,8 +108,8 @@ for (const file of files) {
       console.log(`${file}: dev.to updated the draft ${id}.`);
     }
   } else {
-    const waiting = id !== undefined && publishedTrue.test(keys) && waitingIds.has(id);
-    if (!pushChanged(file) && !waiting) continue;
+    const waitsToBePublished = publishedTrue.test(keys) && unpublishedIds.has(id);
+    if (!pushChanged(file) && !waitsToBePublished) continue;
     if (!id) throw new Error(`devto.mjs: ${file} has no id, so the pull request of the article didn't make its draft.`);
     const sent = await api("PUT", `/articles/${id}`, { body_markdown: body(text, file) });
     console.log(`${file}: dev.to updated ${id}, published: ${sent.published}, ${sent.url}`);

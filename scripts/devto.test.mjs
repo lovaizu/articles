@@ -206,6 +206,18 @@ test("publish refuses an article that the push changed but that has no id", () =
   assert.deepEqual(requests, [listRequest]);
 });
 
+test("publish leaves out an article that the push didn't change and that has no id", () => {
+  write("en/a.md", "---\ntitle: \"A\"\npublished: true\n---\n\nText.\n");
+  const before = commit();
+  write("scripts/devto.mjs", "changed");
+  commit();
+
+  const { status, requests } = publish(before, ["en/a.md"], { unpublished: [1] });
+
+  assert.equal(status, 0);
+  assert.deepEqual(requests, [listRequest]);
+});
+
 test("publish refuses a commit before the push that the repository doesn't hold", () => {
   write("en/a.md", article(1, true));
   commit();

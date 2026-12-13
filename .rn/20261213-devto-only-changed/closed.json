@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the dev.to workflow's publish job send only the English articles that the push changed, text or images, and each one whose front matter says published: true that dev.to lists as unpublished, and run it on a push that changes the workflow or scripts/devto.mjs too.",
+      "kind": "code",
+      "refactor": "refactor-code",
+      "evaluated": 1,
+      "next": "refactorer",
+      "entry": "02-refactor",
+      "closed": "completed"
+    }
+  ]
+}
