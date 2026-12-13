@@ -293,6 +293,22 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "037",
+      "task": "In the closing paragraph of en/spot-claude-code-feedback.md, after \"spot is still in development.\", add \"This article is based on version 0.4.0.\"",
+      "kind": "general",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "038",
+      "task": "In the X post of social/spot-claude-code-feedback.md, keep two hashtags, #ClaudeCode and #AI駆動開発, dropping #SolidJS, as CLAUDE.md sets 1–2 hashtags that name the subject; and spell Solid.js as SolidJS, as the rest of the posts do.",
+      "kind": "general",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

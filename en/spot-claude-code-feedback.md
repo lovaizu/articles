@@ -62,6 +62,6 @@ When I switch to **PR** in the page's header, the page lists the files that the 
 
 Once I hand Claude Code a good chunk of work, I don't need to watch it in the terminal. I look at the result later and give feedback only on what catches my eye. For that way of working, I find spot the best fit.
 
-spot is still in development. If it sounds useful, take a look at its [README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md). I'd welcome your impressions and ideas in the [Issues](https://github.com/lovaizu/ccpm/issues).
+spot is still in development. This article is based on version 0.4.0. If it sounds useful, take a look at its [README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md). I'd welcome your impressions and ideas in the [Issues](https://github.com/lovaizu/ccpm/issues).
 
 I hope this article helps anyone who works with Claude Code.
