@@ -285,6 +285,14 @@
       "next": "evaluator",
       "evaluated": 1,
       "closed": "completed"
+    },
+    {
+      "id": "036",
+      "task": "Once spot's next version is released, put back in the closing paragraph of articles/spot-claude-code-feedback.md, after 「spotはまだ開発中です。」, the sentence 「この記事はバージョン<that version>をもとに書いています。」 with the version that release takes.",
+      "kind": "general",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

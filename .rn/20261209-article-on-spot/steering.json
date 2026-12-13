@@ -18,14 +18,7 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "036",
-      "task": "Once spot's next version is released, put back in the closing paragraph of articles/spot-claude-code-feedback.md, after 「spotはまだ開発中です。」, the sentence 「この記事はバージョン<that version>をもとに書いています。」 with the version that release takes.",
-      "kind": "general",
-      "next": "fixer"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, and the work's records in English, as CLAUDE.md sets.",
     "The deliverables are articles/spot-claude-code-feedback.md, en/spot-claude-code-feedback.md, social/spot-claude-code-feedback.md, and each figure's SVG file in figures/spot-claude-code-feedback/ with its PNG file in images/ or en/images/, as Issue #18 and CLAUDE.md set; the slug is rn's choice and changes where the user's title asks.",

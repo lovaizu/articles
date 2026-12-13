@@ -62,6 +62,6 @@ HTMLファイルはブラウザで見るとおりに開きます。スライド�
 
 Claude Codeにある程度まとまった作業をまかせたらターミナルでずっと見守る必要はありません。あとで結果を見て気になったところだけフィードバックすれば済みます。そういう使い方にはspotがいちばん合っていると感じています。
 
-spotはまだ開発中です。興味がわいたら[README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)をのぞいてみてください。使ってみた感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけるとうれしいです。
+spotはまだ開発中です。この記事はバージョン0.4.0をもとに書いています。興味がわいたら[README](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)をのぞいてみてください。使ってみた感想やご意見を[Issue](https://github.com/lovaizu/ccpm/issues)でいただけるとうれしいです。
 
 この記事がClaude Codeを活用する人に少しでもお役に立てば幸いです。
