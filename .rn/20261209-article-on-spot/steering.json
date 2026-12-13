@@ -12,7 +12,8 @@
               "A developer who has Claude Code work from the console knows the wish to give feedback on what catches their eye, and reads on.",
               "Each GIF shows its step at a glance, so that a point in a line or so is all the text it needs.",
               "Told as the author's own impression of use, the article reads as the author's work and not as an advertisement."
-            ]
+            ],
+            "stage": "enough"
           }
         ]
       }
