@@ -1,0 +1,43 @@
+{
+  "ost": {
+    "outcome": "Each English article of the owner reaches dev.to as its front matter says once its pull request merges, so that the spot article is published with its latest text and no push refuses an article for one it didn't change.",
+    "opportunities": [
+      {
+        "opportunity": "A merge that publishes one English article fails with HTTP 429, as the push sends every English article, so the spot article is still unpublished on dev.to (Issue #20).",
+        "solutions": [
+          {
+            "solution": "Each push to main sends dev.to only the English articles that it changed, text or images, and each article whose front matter says published: true that dev.to still holds unpublished, so the merge of this pull request publishes the spot article and a failed publish goes out with the next push.",
+            "target": true,
+            "assumptions": [
+              "dev.to takes one article a push without HTTP 429, as the refusal came only on the second article within a second.",
+              "The merge of this pull request runs the publish job and sends dev.to the spot article alone, with the text that main holds."
+            ],
+            "stage": "inspected"
+          }
+        ]
+      },
+      {
+        "opportunity": "A later change to scripts/devto.mjs that breaks which articles a push sends reaches main unchecked, as no CI runs scripts/devto.test.mjs (inspector, PR #21).",
+        "solutions": [
+          {
+            "solution": "Each pull request and each push to main that changes the dev.to script or its tests runs scripts/devto.test.mjs in CI.",
+            "assumptions": [
+              "The tests run on GitHub Actions with the Node version of mise.toml, and fail the check when publish sends the wrong articles."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [],
+  "decisions": [
+    "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as CLAUDE.md sets.",
+    "The user started the fix with ok on Issue #20, and left to rn how the spot article gets published when this pull request doesn't touch it: rn chose that the push sends each article that says published: true but dev.to lists as unpublished, and that a change to the workflow or scripts/devto.mjs runs the job, so the merge publishes the spot article with no step by hand and no edit to the article.",
+    "dev.to lists the unpublished articles of the key's user by GET /api/articles/me/unpublished, up to 1000 a page, as developers.forem.com/api/v1 says.",
+    "Before rn proposes the merge, the publish job's choice of articles is tried on the repository's real history with a dev.to that a stub plays, as no key for dev.to is here and a real call would publish.",
+    "Round 1 of task 001 holds: the tests cover which articles publish sends; tests for the refusals that publish already made before this work and for its log line are left out, as neither keeps the owner from publishing what a push changed.",
+    "Improvements found during the work that lie within this pull request's scope go into it, not into an Issue, without asking the user, as the user's policy says; so CI for the dev.to tests goes in this pull request.",
+    "test.yml also runs on a change to itself, as devto.yml does, so a change to the workflow is tried; the Test check isn't made required on main, as that is a repository setting outside this pull request and its path filter would block each pull request that doesn't touch those paths."
+  ],
+  "rn": "0.16.0"
+}

@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the dev.to workflow's publish job send only the English articles that the push changed, text or images, and each one whose front matter says published: true that dev.to lists as unpublished, and run it on a push that changes the workflow or scripts/devto.mjs too.",
+      "kind": "code",
+      "refactor": "refactor-code",
+      "evaluated": 1,
+      "next": "refactorer",
+      "entry": "02-refactor",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Say in the header comment of scripts/devto.mjs that a publish that dev.to refused goes out with the next push that runs the job, as the workflow runs it only on a push that changes an English article, its figures, the script, or the workflow.",
+      "kind": "code",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "Run scripts/devto.test.mjs by npm test in CI on each pull request and each push to main that changes scripts/devto.mjs, scripts/devto.test.mjs, package.json, or mise.toml, with the Node version of mise.toml, in a workflow of this repository's own rather than lint.yml, which repofiles' setup.sh rewrites.",
+      "kind": "code",
+      "refactor": "refactor-code",
+      "entry": "01-content",
+      "next": "orchestrator",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "Point the header comment of scripts/devto.mjs to the push paths of .github/workflows/devto.yml for which pushes run the job, instead of listing them again.",
+      "kind": "code",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}
