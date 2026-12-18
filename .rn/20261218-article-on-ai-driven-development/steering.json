@@ -24,8 +24,9 @@
       "task": "Draw the figure as the infographic (candidate c) that the user chose, holding every element the decisions settle, as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files; until the user accepts the Japanese one, redraw candidate-c.ja.svg, shown in the Japanese article.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "06-content"
+      "next": "orchestrator",
+      "entry": "06-content",
+      "evaluated": 1
     },
     {
       "id": "002",
