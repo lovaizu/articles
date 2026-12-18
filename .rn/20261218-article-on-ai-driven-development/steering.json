@@ -1,4 +1,23 @@
 {
+  "ost": {
+    "outcome": "Project leads, architects, and tech leads who decide the development process in system development, product development included, read the owner's article, take in the thinking of redesigning the work after the requirements, and the onboarding, to be driven by AI, and see the owner as one who can lead that, so that the owner's articles bring freelance work under their name, and the article and its figure serve the owner as a first draft when they join a client's work as support.",
+    "opportunities": [
+      {
+        "opportunity": "As one who decides the development process in system development, I hear of AI-driven development, but what I read is AI taking over each task of the stages, or a Markdown spec that drifts back to the waterfall, and I can't see concretely how my process would change, what people still do, and whether it's safe to start.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn and in English on dev.to, built on one figure that sets the waterfall against AI-driven development: each stage's deliverables with the SSoT among them, the roles of people, AI, and automation, and how each meets a change. The body tells the agreed thinking, why the views exist for people to check and approve the design, and that each mechanism already exists and starts with no risk, and closes with a short list of what to prepare to start; social posts on X and LinkedIn lead to it.",
+            "target": true,
+            "assumptions": [
+              "The figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change.",
+              "A reader who runs a waterfall reads on without feeling their process denied.",
+              "The reader reads that each mechanism already exists and starts with no risk, and wants to try it."
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "tasks": [
     {
       "id": "005",
