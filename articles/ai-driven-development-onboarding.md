@@ -10,6 +10,12 @@ published: false
 
 ![ウォーターフォールは変更で工程を登ってやり直すのに対し、AI駆動開発は設計・実装・UTを一体で磨き、新規参画者はリポジトリで学ぶ図](/images/ai-driven-development-onboarding/flow.ja.png)
 
+<!-- TODO(rn@ccpm): the two candidates of the figure below are for the user to choose from; remove both once one becomes flow.ja.png. -->
+
+![図の案a：全体像スライド](/images/ai-driven-development-onboarding/candidate-a.ja.png)
+
+![図の案c：インフォグラフィック](/images/ai-driven-development-onboarding/candidate-c.ja.png)
+
 <!-- TODO(rn@ccpm): the thinking: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them, and people keep the requirements. Written as the author's judgment, without denying the reader's waterfall. -->
 
 ## 要件は人が持ち、そのあとの仕事を組み直す
