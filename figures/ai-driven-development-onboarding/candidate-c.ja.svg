@@ -39,9 +39,6 @@
 <text x="800.8" y="338" font-size="16" fill="#666b72">ソースコード</text>
 <text x="1051.2" y="338" font-size="16" fill="#666b72">ソースコード</text>
 <text x="1301.6" y="338" font-size="16" fill="#666b72">スクリプト</text>
-<line x1="650.4" y1="332" x2="792.8" y2="332" stroke="#c0392b" stroke-width="1.8"/>
-<polygon points="642.4,332 656.4,325 656.4,339" fill="#c0392b"/>
-<polygon points="794.8,332 780.8,325 780.8,339" fill="#c0392b"/>
 <line x1="176" y1="354" x2="1552" y2="354" stroke="#1f2328" stroke-width="1"/>
 <rect x="176" y="361" width="48" height="26" rx="13" fill="#4a4f57"/>
 <text x="200.0" y="379.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
@@ -125,11 +122,16 @@
 <text x="1051.2" y="818" font-size="16" fill="#1f2328">チェック</text>
 <text x="1301.6" y="818" font-size="16" fill="#1f2328">チェック</text>
 <line x1="176" y1="832" x2="1552" y2="832" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="286" y1="530" x2="286" y2="832" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="536.4" y1="530" x2="536.4" y2="832" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="786.8" y1="530" x2="786.8" y2="832" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1037.2" y1="530" x2="1037.2" y2="832" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1287.6" y1="530" x2="1287.6" y2="832" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="286" y1="530" x2="286" y2="594" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="286" y1="634" x2="286" y2="832" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="536.4" y1="530" x2="536.4" y2="594" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="536.4" y1="634" x2="536.4" y2="832" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="786.8" y1="530" x2="786.8" y2="594" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="786.8" y1="634" x2="786.8" y2="832" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1037.2" y1="530" x2="1037.2" y2="594" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1037.2" y1="634" x2="1037.2" y2="832" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1287.6" y1="530" x2="1287.6" y2="594" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1287.6" y1="634" x2="1287.6" y2="832" stroke="#d4d0c8" stroke-width="1"/>
 <text x="176" y="858" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="300" y="858" font-size="16" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>
 <text x="104.0" y="730" font-size="20" fill="#1d5bb8" font-weight="bold" text-anchor="middle">AI駆動開発</text>
@@ -186,6 +188,5 @@
 <text x="48" y="1302" font-size="15" fill="#666b72">成果物は代表例</text>
 <text x="48" y="1218" font-size="15" fill="#c0392b" font-weight="bold">従来開発では 設計書とコードの食い違いを</text>
 <text x="48" y="1240" font-size="15" fill="#c0392b" font-weight="bold">人が工程ごとに手で突き合わせ続ける</text>
-<rect x="292" y="600" width="1260" height="28" rx="6" fill="#e6eefa" stroke="#1d5bb8" stroke-width="1.2"/>
-<text x="300" y="620" font-size="16" fill="#1f2328" font-weight="bold">1つのリポジトリ</text>
+<text x="300" y="618" font-size="16" fill="#1f2328">リポジトリ</text>
 </svg>
