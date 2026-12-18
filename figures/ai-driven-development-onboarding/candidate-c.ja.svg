@@ -25,8 +25,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 12.5 8 15l2 2.5" /><path d="m14 12.5 2 2.5-2 2.5" /></symbol>
 <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></symbol>
 <symbol id="icon-script" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></symbol>
-<symbol id="icon-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
-<symbol id="icon-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol>
 </defs>
 <rect width="1600" height="1006" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
@@ -55,21 +53,18 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1059.2" y="261" font-size="16" fill="#1f2328">テストコード（E2E）</text>
 <text x="1311.6" y="261" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="323" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<rect x="296" y="305" width="228.4" height="26" rx="13" fill="#efece6"/>
-<use href="#icon-doc" x="308" y="308" width="20" height="20" color="#4a5a70"/>
-<text x="332" y="323" font-size="15" fill="#1f2328">文書</text>
-<rect x="548.4" y="305" width="228.4" height="26" rx="13" fill="#efece6"/>
-<use href="#icon-doc" x="560.4" y="308" width="20" height="20" color="#4a5a70"/>
-<text x="584.4" y="323" font-size="15" fill="#1f2328">文書</text>
-<rect x="800.8" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="812.8" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="841.8" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
-<rect x="1053.2" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="1065.2" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="1094.2" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
-<rect x="1305.6" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="1317.6" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="1346.6" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<path d="M302.0 302H361.0L370.0 311V332H302.0Z" fill="#efece6" stroke="#a8a294" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M361.0 302V311H370.0" fill="none" stroke="#a8a294" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="314.0" y="323" font-size="15" fill="#1f2328">文書</text>
+<path d="M554.4 302H613.4L622.4 311V332H554.4Z" fill="#efece6" stroke="#a8a294" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M613.4 302V311H622.4" fill="none" stroke="#a8a294" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="566.4" y="323" font-size="15" fill="#1f2328">文書</text>
+<path d="M806.8 332V300H834.8L840.8 307H908.8V332Z" fill="#eaf1fb" stroke="#8fb0e0" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="819.8" y="325" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<path d="M1059.2 332V300H1087.2L1093.2 307H1161.2V332Z" fill="#eaf1fb" stroke="#8fb0e0" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1072.2" y="325" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<path d="M1311.6 332V300H1339.6L1345.6 307H1413.6V332Z" fill="#eaf1fb" stroke="#8fb0e0" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1324.6" y="325" font-size="15" fill="#1d5bb8">リポジトリ</text>
 <text x="168" y="363" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-wx" x="302" y="345" width="50" height="24" color="#4a5a70"/>
 <text x="362" y="363" font-size="16" fill="#666b72">Word Excel</text>
@@ -123,9 +118,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1059.2" y="645" font-size="16" fill="#1f2328">テストコード（E2E）</text>
 <text x="1311.6" y="645" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="707" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<rect x="296" y="689" width="1238" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="308" y="692" width="20" height="20" color="#1d5bb8"/>
-<text x="337" y="707" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<path d="M302 716V684H330L336 691H404V716Z" fill="#eaf1fb" stroke="#8fb0e0" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="315.0" y="709" font-size="15" fill="#1d5bb8">リポジトリ</text>
 <text x="168" y="747" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-md" x="302" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="336" y="747" font-size="16" fill="#666b72">Markdown</text>
