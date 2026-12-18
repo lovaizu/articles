@@ -82,11 +82,21 @@ function wait(waitMs) {
   return new Promise((resolve) => setTimeout(resolve, waitMs));
 }
 
-// Retry-After gives either the seconds to wait or the HTTP date to wait for.
+// Retry-After gives either the seconds to wait or the HTTP date to wait for, in
+// one of the forms of RFC 9110: IMF-fixdate, or the obsolete RFC 850 and asctime
+// forms, the last of which is in GMT though it doesn't say so. Only these count
+// as a date, as Date.parse reads values such as "1.5" or "-1" as dates in 2001,
+// and the retry would go at once, inside the window that dev.to throttled.
+const imfFixdate = /^[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$/;
+const rfc850Date = /^[A-Z][a-z]+, \d{2}-[A-Z][a-z]{2}-\d{2} \d{2}:\d{2}:\d{2} GMT$/;
+const asctimeDate = /^[A-Z][a-z]{2} [A-Z][a-z]{2} [ \d]\d \d{2}:\d{2}:\d{2} \d{4}$/;
+
 function retryAfterMs(retryAfter) {
   if (retryAfter === null) return undefined;
   if (/^\d+$/.test(retryAfter)) return Number(retryAfter) * 1000;
-  const date = Date.parse(retryAfter);
+  let date = NaN;
+  if (imfFixdate.test(retryAfter) || rfc850Date.test(retryAfter)) date = Date.parse(retryAfter);
+  if (asctimeDate.test(retryAfter)) date = Date.parse(`${retryAfter} GMT`);
   return Number.isNaN(date) ? undefined : Math.max(0, date - Date.now());
 }
 

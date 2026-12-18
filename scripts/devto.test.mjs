@@ -116,6 +116,9 @@ function run(args, { unpublished = [], list, writeAnswers = [] } = {}) {
     STUB_LOG: log,
     STUB_UNPUBLISHED: JSON.stringify(unpublished),
     STUB_WRITE_ANSWERS: JSON.stringify(writeAnswers),
+    // A zone other than GMT, so that a test fails where the script reads an
+    // HTTP date in local time.
+    TZ: "Asia/Tokyo",
   };
   if (list !== undefined) env.STUB_LIST = list;
   const child = spawnSync(process.execPath, ["--import", join(dir, "stub.mjs"), script, ...args], { cwd: join(dir, "work"), encoding: "utf8", env });
@@ -384,17 +387,37 @@ test("publish retries a write that dev.to refused with HTTP 429 and no Retry-Aft
   assert.deepEqual(requests, [listRequest, sent, { waitMs: 2000 }, sent, { waitMs: 4000 }, sent, { waitMs: 8000 }, sent]);
 });
 
-test("publish retries a write that dev.to refused with HTTP 429 after 2 seconds where it can't read the Retry-After", () => {
+test("publish retries a write that dev.to refused with HTTP 429 at the obsolete HTTP dates of its Retry-After", () => {
+  write("en/a.md", article(1, true));
+  const before = commit();
+  write("en/a.md", article(1, true, "New text."));
+  commit();
+  const sent = putRequest(1, `---\ntitle: "Article 1"\npublished: true\n---\n\nNew text.\n`);
+  // stubNow is Friday, 18 December 2026, 00:00:00 GMT.
+  const rfc850ThreeSecondsAfterNow = "Friday, 18-Dec-26 00:00:03 GMT";
+  const asctimeFiveSecondsAfterNow = "Fri Dec 18 00:00:05 2026";
+
+  const { status, requests } = publish(before, ["en/a.md"], {
+    writeAnswers: [tooManyRequestsRetryAfter(rfc850ThreeSecondsAfterNow), tooManyRequestsRetryAfter(asctimeFiveSecondsAfterNow)],
+  });
+
+  assert.equal(status, 0);
+  assert.deepEqual(requests, [listRequest, sent, { waitMs: 3000 }, sent, { waitMs: 5000 }, sent]);
+});
+
+test("publish retries a write that dev.to refused with HTTP 429 after 2, 4, then 8 seconds where it can't read the Retry-After", () => {
   write("en/a.md", article(1, true));
   const before = commit();
   write("en/a.md", article(1, true, "New text."));
   commit();
   const sent = putRequest(1, `---\ntitle: "Article 1"\npublished: true\n---\n\nNew text.\n`);
 
-  const { status, requests } = publish(before, ["en/a.md"], { writeAnswers: [tooManyRequestsRetryAfter("soon")] });
+  // Neither whole seconds nor an HTTP date, though Date.parse reads each as a date.
+  const unreadable = ["1.5", "-1", "abc 12"].map(tooManyRequestsRetryAfter);
+  const { status, requests } = publish(before, ["en/a.md"], { writeAnswers: unreadable });
 
   assert.equal(status, 0);
-  assert.deepEqual(requests, [listRequest, sent, { waitMs: 2000 }, sent]);
+  assert.deepEqual(requests, [listRequest, sent, { waitMs: 2000 }, sent, { waitMs: 4000 }, sent, { waitMs: 8000 }, sent]);
 });
 
 test("publish fails with the HTTP 429 of dev.to once it refuses the third retry of a write", () => {
