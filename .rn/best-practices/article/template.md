@@ -5,8 +5,8 @@ title: "<title>"
 > [!NOTE]
 > DELETE_TEMPLATE_COMMENT:
 >
-> - `<title>`: a short statement of what the article's subject is and what it gives the readers
->   who care about it, in the words that they search by.
+> - `<title>`: a short statement or noun phrase of what the article's subject is and what it gives
+>   the readers who care about it, in the words that they search by.
 > - The front matter also holds each other key that the repository's conventions or the
 >   platform of the article ask for.
 

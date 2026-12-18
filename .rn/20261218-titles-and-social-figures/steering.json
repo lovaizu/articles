@@ -30,17 +30,7 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "003",
-      "task": "Add to the title's conditions of .rn/best-practices/article/best-practice.json the conditions of a good title that the spot title talk showed, as the decisions list them, each with its why and source.",
-      "kind": "meta",
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "generator",
-      "entry": "02-content"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; each article is written in its own language and CLAUDE.md and the work's records in English, as the user's CLAUDE.md and the repository's CLAUDE.md set.",
     "The user agreed to the work as rn took it: the four titles of the two published articles drop the \"name:\" lead and say what the article gives its reader, with slugs and URLs unchanged; CLAUDE.md gains a rule against the lead, with a new example title for the slug, and a rule that each social post carries a GIF or a figure; the posted social/ files stay as they are.",
