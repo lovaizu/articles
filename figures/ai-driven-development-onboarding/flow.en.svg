@@ -7,7 +7,7 @@
 <text x="64" y="96" font-size="16" fill="#222222" font-weight="bold">Requirements</text>
 <text x="64" y="118" font-size="11" fill="#666666">Deliverables</text>
 <text x="64" y="136" font-size="13" fill="#222222">Business flows, rules,</text>
-<text x="64" y="154" font-size="13" fill="#222222">and terms</text>
+<text x="64" y="154" font-size="13" fill="#222222">and a glossary</text>
 <rect x="64" y="175" width="52" height="18" rx="9" fill="#444444"/>
 <text x="90.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
 <text x="124" y="188" font-size="13" fill="#222222">Decide</text>
@@ -47,7 +47,7 @@
 <text x="64" y="456" font-size="16" fill="#222222" font-weight="bold">Requirements</text>
 <text x="64" y="478" font-size="11" fill="#666666">Deliverables</text>
 <text x="64" y="496" font-size="13" fill="#222222">Business flows, rules,</text>
-<text x="64" y="514" font-size="13" fill="#222222">and terms</text>
+<text x="64" y="514" font-size="13" fill="#222222">and a glossary</text>
 <rect x="64" y="535" width="52" height="18" rx="9" fill="#444444"/>
 <text x="90.0" y="548" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
 <text x="124" y="548" font-size="13" fill="#222222">Decide</text>

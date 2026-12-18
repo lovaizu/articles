@@ -7,7 +7,7 @@
 <text x="64" y="96" font-size="16" fill="#222222" font-weight="bold">要件</text>
 <text x="64" y="118" font-size="11" fill="#666666">成果物</text>
 <text x="64" y="136" font-size="13" fill="#222222">業務フロー、業務ルール、</text>
-<text x="64" y="154" font-size="13" fill="#222222">業務用語</text>
+<text x="64" y="154" font-size="13" fill="#222222">用語集</text>
 <rect x="64" y="175" width="28" height="18" rx="9" fill="#444444"/>
 <text x="78.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
 <text x="100" y="188" font-size="13" fill="#222222">決める</text>
@@ -47,7 +47,7 @@
 <text x="64" y="456" font-size="16" fill="#222222" font-weight="bold">要件</text>
 <text x="64" y="478" font-size="11" fill="#666666">成果物</text>
 <text x="64" y="496" font-size="13" fill="#222222">業務フロー、業務ルール、</text>
-<text x="64" y="514" font-size="13" fill="#222222">業務用語</text>
+<text x="64" y="514" font-size="13" fill="#222222">用語集</text>
 <rect x="64" y="535" width="28" height="18" rx="9" fill="#444444"/>
 <text x="78.0" y="548" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
 <text x="100" y="548" font-size="13" fill="#222222">決める</text>
