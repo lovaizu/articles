@@ -8,6 +8,8 @@
 <rect x="160" y="99" width="56" height="26" rx="13" fill="#2e7d4f"/>
 <text x="188.0" y="117.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
 <text x="228" y="117.5" font-size="15" fill="#666b72">その作業を担う（自動＝コンパイル テスト実行など）　各作業の意味は本文の用語定義で</text>
+<rect x="860" y="100" width="40" height="24" fill="#fbecb8"/>
+<text x="910" y="117.5" font-size="15" fill="#666b72">従来開発から変わるマス</text>
 <line x1="48" y1="166" x2="1552" y2="166" stroke="#1f2328" stroke-width="1.2"/>
 <text x="300" y="196" font-size="16" fill="#1f2328" font-weight="bold">要件定義</text>
 <text x="550.4" y="196" font-size="16" fill="#1f2328" font-weight="bold">設計</text>
@@ -115,6 +117,29 @@
 <text x="104.0" y="431.0" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
 <line x1="48" y1="638" x2="1552" y2="638" stroke="#1f2328" stroke-width="2"/>
 <rect x="48" y="638" width="112" height="450" fill="#e6eefa"/>
+<rect x="286" y="742" width="250.4" height="62" fill="#fbecb8"/>
+<rect x="536.4" y="742" width="250.4" height="62" fill="#fbecb8"/>
+<rect x="536.4" y="804" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="844" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="786.8" y="844" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1037.2" y="844" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1287.6" y="844" width="264.4" height="40" fill="#fbecb8"/>
+<rect x="286" y="884" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="884" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="786.8" y="884" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1037.2" y="884" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1287.6" y="884" width="264.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="924" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="786.8" y="924" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1037.2" y="924" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1287.6" y="924" width="264.4" height="40" fill="#fbecb8"/>
+<rect x="286" y="964" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="964" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="786.8" y="964" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1037.2" y="964" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1287.6" y="964" width="264.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="638" width="250.4" height="64" fill="#fbecb8"/>
+<rect x="286" y="1048" width="1266" height="40" fill="#fbecb8"/>
 <text x="176" y="662" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
 <text x="300" y="662" font-size="16" fill="#1f2328">業務分割 業務フロー</text>
 <text x="300" y="684" font-size="16" fill="#1f2328">業務ルール 用語集</text>
