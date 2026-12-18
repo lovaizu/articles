@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1354" viewBox="0 0 1600 1354" font-family="Noto Sans JP">
-<rect width="1600" height="1354" fill="#f7f6f2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1226" viewBox="0 0 1600 1226" font-family="Noto Sans JP">
+<rect width="1600" height="1226" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
 <rect x="48" y="99" width="48" height="26" rx="13" fill="#4a4f57"/>
 <text x="72.0" y="117.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
@@ -7,9 +7,9 @@
 <text x="128.0" y="117.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
 <rect x="160" y="99" width="56" height="26" rx="13" fill="#2e7d4f"/>
 <text x="188.0" y="117.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<text x="228" y="117.5" font-size="15" fill="#666b72">その作業を担う（自動＝コンパイル テスト実行など）　各作業の意味は本文の用語定義で</text>
-<rect x="860" y="100" width="40" height="24" fill="#fbecb8"/>
-<text x="910" y="117.5" font-size="15" fill="#666b72">従来開発から変わるマス</text>
+<text x="228" y="117.5" font-size="15" fill="#666b72">各行はその担い手の作業（自動＝コンパイル テスト実行など）　各作業の意味は本文の用語定義で</text>
+<rect x="920" y="100" width="40" height="24" fill="#fbecb8"/>
+<text x="970" y="117.5" font-size="15" fill="#666b72">従来開発から変わるマス</text>
 <line x1="48" y1="166" x2="1552" y2="166" stroke="#1f2328" stroke-width="1.2"/>
 <text x="300" y="196" font-size="16" fill="#1f2328" font-weight="bold">要件定義</text>
 <text x="550.4" y="196" font-size="16" fill="#1f2328" font-weight="bold">設計</text>
@@ -45,210 +45,132 @@
 <polygon points="642.4,332 656.4,325 656.4,339" fill="#c0392b"/>
 <polygon points="794.8,332 780.8,325 780.8,339" fill="#c0392b"/>
 <line x1="176" y1="354" x2="1552" y2="354" stroke="#1f2328" stroke-width="1"/>
-<text x="176" y="380" font-size="16" fill="#666b72" font-weight="bold">ヒアリング</text>
-<rect x="300" y="361" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="379.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="550.4" y="361" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="574.4" y="379.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<text x="800.8" y="379.5" font-size="16" fill="#666b72">―</text>
-<text x="1051.2" y="379.5" font-size="16" fill="#666b72">―</text>
-<text x="1301.6" y="379.5" font-size="16" fill="#666b72">―</text>
-<line x1="176" y1="394" x2="1552" y2="394" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="420" font-size="16" fill="#666b72" font-weight="bold">作成</text>
-<rect x="300" y="401" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="419.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="550.4" y="401" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="574.4" y="419.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="800.8" y="401" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="824.8" y="419.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1051.2" y="401" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1075.2" y="419.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1301.6" y="401" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1325.6" y="419.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<line x1="176" y1="434" x2="1552" y2="434" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="460" font-size="16" fill="#666b72" font-weight="bold">チェック</text>
-<rect x="300" y="441" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="550.4" y="441" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="574.4" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="800.8" y="441" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="824.8" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="856.8" y="441" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="884.8" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<rect x="1051.2" y="441" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1075.2" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1107.2" y="441" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="1135.2" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<rect x="1301.6" y="441" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1325.6" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1357.6" y="441" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="1385.6" y="459.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<line x1="176" y1="474" x2="1552" y2="474" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="500" font-size="16" fill="#666b72" font-weight="bold">レビュー</text>
-<rect x="300" y="481" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="499.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="550.4" y="481" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="574.4" y="499.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="800.8" y="481" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="824.8" y="499.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1051.2" y="481" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1075.2" y="499.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1301.6" y="481" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1325.6" y="499.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<line x1="176" y1="514" x2="1552" y2="514" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="540" font-size="16" fill="#666b72" font-weight="bold">結果確認</text>
-<text x="300" y="539.5" font-size="16" fill="#666b72">―</text>
-<text x="550.4" y="539.5" font-size="16" fill="#666b72">―</text>
-<text x="800.8" y="539.5" font-size="16" fill="#666b72">―</text>
-<rect x="1051.2" y="521" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1075.2" y="539.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1301.6" y="521" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1325.6" y="539.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<line x1="176" y1="554" x2="1552" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="286" y1="210" x2="286" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="536.4" y1="210" x2="536.4" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="786.8" y1="210" x2="786.8" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1037.2" y1="210" x2="1037.2" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1287.6" y1="210" x2="1287.6" y2="554" stroke="#d4d0c8" stroke-width="1"/>
-<text x="300" y="582" font-size="17" fill="#c0392b" font-weight="bold">設計書とコードの食い違いを 人が工程ごとに手で突き合わせ続ける</text>
-<line x1="176" y1="598" x2="1552" y2="598" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="624" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
-<text x="300" y="624" font-size="16" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
-<text x="104.0" y="431.0" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
-<line x1="48" y1="638" x2="1552" y2="638" stroke="#1f2328" stroke-width="2"/>
-<rect x="48" y="638" width="112" height="450" fill="#e6eefa"/>
-<rect x="286" y="742" width="250.4" height="62" fill="#fbecb8"/>
-<rect x="536.4" y="742" width="250.4" height="62" fill="#fbecb8"/>
-<rect x="536.4" y="804" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="536.4" y="844" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="786.8" y="844" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1037.2" y="844" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1287.6" y="844" width="264.4" height="40" fill="#fbecb8"/>
-<rect x="286" y="884" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="536.4" y="884" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="786.8" y="884" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1037.2" y="884" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1287.6" y="884" width="264.4" height="40" fill="#fbecb8"/>
-<rect x="536.4" y="924" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="786.8" y="924" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1037.2" y="924" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1287.6" y="924" width="264.4" height="40" fill="#fbecb8"/>
-<rect x="286" y="964" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="536.4" y="964" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="786.8" y="964" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1037.2" y="964" width="250.4" height="40" fill="#fbecb8"/>
-<rect x="1287.6" y="964" width="264.4" height="40" fill="#fbecb8"/>
-<rect x="536.4" y="638" width="250.4" height="64" fill="#fbecb8"/>
-<rect x="286" y="1048" width="1266" height="40" fill="#fbecb8"/>
-<text x="176" y="662" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
-<text x="300" y="662" font-size="16" fill="#1f2328">業務分割 業務フロー</text>
-<text x="300" y="684" font-size="16" fill="#1f2328">業務ルール 用語集</text>
-<text x="550.4" y="662" font-size="16" fill="#1f2328">画面スケルトン OpenAPI DDL</text>
-<text x="550.4" y="684" font-size="16" fill="#1f2328">処理スケルトン＋Javadoc SQL</text>
-<text x="800.8" y="662" font-size="16" fill="#1f2328">ソースコード</text>
-<text x="800.8" y="684" font-size="16" fill="#1f2328">テストコード（UT）</text>
-<text x="1051.2" y="662" font-size="16" fill="#1f2328">テストコード（E2E）</text>
-<text x="1301.6" y="662" font-size="16" fill="#1f2328">テストスクリプト</text>
-<line x1="176" y1="702" x2="1552" y2="702" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="726" font-size="16" fill="#666b72" font-weight="bold">置き場所</text>
-<line x1="176" y1="742" x2="1552" y2="742" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="766" font-size="16" fill="#666b72" font-weight="bold">形式</text>
-<text x="300" y="766" font-size="16" fill="#666b72">Markdown</text>
-<text x="550.4" y="766" font-size="16" fill="#666b72">Markdown YAML</text>
-<text x="550.4" y="788" font-size="16" fill="#666b72">ソースコード SQL</text>
-<text x="800.8" y="766" font-size="16" fill="#666b72">ソースコード</text>
-<text x="1051.2" y="766" font-size="16" fill="#666b72">ソースコード</text>
-<text x="1301.6" y="766" font-size="16" fill="#666b72">スクリプト</text>
-<line x1="176" y1="804" x2="1552" y2="804" stroke="#1f2328" stroke-width="1"/>
-<text x="176" y="830" font-size="16" fill="#666b72" font-weight="bold">ヒアリング</text>
-<rect x="300" y="811" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="829.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<text x="550.4" y="829.5" font-size="16" fill="#666b72">―</text>
-<text x="800.8" y="829.5" font-size="16" fill="#666b72">―</text>
-<text x="1051.2" y="829.5" font-size="16" fill="#666b72">―</text>
-<text x="1301.6" y="829.5" font-size="16" fill="#666b72">―</text>
-<line x1="176" y1="844" x2="1552" y2="844" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="870" font-size="16" fill="#666b72" font-weight="bold">作成</text>
-<rect x="300" y="851" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="869.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<text x="356" y="869.5" font-size="15" fill="#666b72">※</text>
-<rect x="550.4" y="851" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="574.4" y="869.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="800.8" y="851" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="824.8" y="869.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1051.2" y="851" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1075.2" y="869.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1301.6" y="851" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1325.6" y="869.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<line x1="176" y1="884" x2="1552" y2="884" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="910" font-size="16" fill="#666b72" font-weight="bold">チェック</text>
-<text x="300" y="909.5" font-size="15" fill="#666b72">※</text>
-<rect x="550.4" y="891" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="578.4" y="909.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<rect x="800.8" y="891" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="828.8" y="909.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<rect x="1051.2" y="891" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="1079.2" y="909.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<rect x="1301.6" y="891" width="56" height="26" rx="13" fill="#2e7d4f"/>
-<text x="1329.6" y="909.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
-<line x1="176" y1="924" x2="1552" y2="924" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="950" font-size="16" fill="#666b72" font-weight="bold">レビュー</text>
-<rect x="300" y="931" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="324.0" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="550.4" y="931" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="574.4" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="606.4" y="931" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="630.4" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="800.8" y="931" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="824.8" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="856.8" y="931" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="880.8" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1051.2" y="931" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1075.2" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1107.2" y="931" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1131.2" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<rect x="1301.6" y="931" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1325.6" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1357.6" y="931" width="48" height="26" rx="13" fill="#4a4f57"/>
-<text x="1381.6" y="949.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<line x1="176" y1="964" x2="1552" y2="964" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="990" font-size="16" fill="#666b72" font-weight="bold">結果確認</text>
-<text x="300" y="989.5" font-size="15" fill="#666b72">※</text>
-<rect x="550.4" y="971" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="574.4" y="989.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="800.8" y="971" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="824.8" y="989.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1051.2" y="971" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1075.2" y="989.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<rect x="1301.6" y="971" width="48" height="26" rx="13" fill="#1d5bb8"/>
-<text x="1325.6" y="989.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<line x1="176" y1="1004" x2="1552" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="286" y1="638" x2="286" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="536.4" y1="638" x2="536.4" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="786.8" y1="638" x2="786.8" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1037.2" y1="638" x2="1037.2" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<line x1="1287.6" y1="638" x2="1287.6" y2="1004" stroke="#d4d0c8" stroke-width="1"/>
-<text x="300" y="1032" font-size="17" fill="#1d5bb8" font-weight="bold">要件が変わっても 1つの元を直せば 自動化が毎回突き合わせる</text>
-<line x1="176" y1="1048" x2="1552" y2="1048" stroke="#d4d0c8" stroke-width="1"/>
-<text x="176" y="1074" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
-<text x="300" y="1074" font-size="16" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>
-<text x="104.0" y="870.0" font-size="20" fill="#1d5bb8" font-weight="bold" text-anchor="middle">AI駆動開発</text>
-<rect x="292" y="708" width="1260" height="28" rx="6" fill="#e6eefa" stroke="#1d5bb8" stroke-width="1.2"/>
-<text x="300" y="728" font-size="16" fill="#1f2328" font-weight="bold">1つのリポジトリ　<tspan fill="#1d5bb8">SSoT</tspan>　要件から テストまで 検証できる形で書く唯一の元</text>
-<line x1="48" y1="1088" x2="1552" y2="1088" stroke="#1f2328" stroke-width="1.2"/>
-<text x="48" y="1156" font-size="16" fill="#666b72" font-weight="bold">AI駆動開発を支える考え方</text>
-<line x1="48" y1="1168" x2="1552" y2="1168" stroke="#1f2328" stroke-width="1.2"/>
-<text x="48" y="1204" font-size="17" fill="#1f2328" font-weight="bold">SSoT</text>
-<text x="48" y="1232" font-size="16" fill="#666b72">設計を検証できる形で書き</text>
-<text x="48" y="1254" font-size="16" fill="#666b72">人が読むビューをそこから作る</text>
-<text x="448" y="1204" font-size="17" fill="#1f2328" font-weight="bold">リポジトリ完結</text>
-<text x="448" y="1232" font-size="16" fill="#666b72">要件 設計 コード テストを</text>
-<text x="448" y="1254" font-size="16" fill="#666b72">すべて1つのリポジトリに置く</text>
-<line x1="432" y1="1182" x2="432" y2="1262" stroke="#d4d0c8" stroke-width="1"/>
-<text x="848" y="1204" font-size="17" fill="#1f2328" font-weight="bold">Learning by Doing</text>
-<text x="848" y="1232" font-size="16" fill="#666b72">新規参画者はリポジトリをcloneして</text>
-<text x="848" y="1254" font-size="16" fill="#666b72">AIと作りながら学ぶ</text>
-<line x1="832" y1="1182" x2="832" y2="1262" stroke="#d4d0c8" stroke-width="1"/>
-<text x="48" y="1306" font-size="15" fill="#666b72">※ 要件もAIと自動化で回すかは検討中</text>
-<text x="48" y="1328" font-size="15" fill="#666b72">成果物は代表例</text>
+<rect x="176" y="361" width="48" height="26" rx="13" fill="#4a4f57"/>
+<text x="200.0" y="379.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
+<text x="300" y="380" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
+<text x="300" y="402" font-size="16" fill="#1f2328">レビュー</text>
+<text x="550.4" y="380" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
+<text x="550.4" y="402" font-size="16" fill="#1f2328">レビュー</text>
+<text x="800.8" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
+<text x="1051.2" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
+<text x="1051.2" y="402" font-size="16" fill="#1f2328">結果確認</text>
+<text x="1301.6" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
+<text x="1301.6" y="402" font-size="16" fill="#1f2328">結果確認</text>
+<line x1="176" y1="410" x2="1552" y2="410" stroke="#d4d0c8" stroke-width="1"/>
+<rect x="176" y="417" width="48" height="26" rx="13" fill="#1d5bb8"/>
+<text x="200.0" y="435.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
+<text x="300" y="436" font-size="16" fill="#666b72">―</text>
+<text x="550.4" y="436" font-size="16" fill="#666b72">―</text>
+<text x="800.8" y="436" font-size="16" fill="#666b72">―</text>
+<text x="1051.2" y="436" font-size="16" fill="#666b72">―</text>
+<text x="1301.6" y="436" font-size="16" fill="#666b72">―</text>
+<line x1="176" y1="450" x2="1552" y2="450" stroke="#d4d0c8" stroke-width="1"/>
+<rect x="176" y="457" width="56" height="26" rx="13" fill="#2e7d4f"/>
+<text x="204.0" y="475.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
+<text x="300" y="476" font-size="16" fill="#666b72">―</text>
+<text x="550.4" y="476" font-size="16" fill="#666b72">―</text>
+<text x="800.8" y="476" font-size="16" fill="#1f2328">チェック</text>
+<text x="1051.2" y="476" font-size="16" fill="#1f2328">チェック</text>
+<text x="1301.6" y="476" font-size="16" fill="#1f2328">チェック</text>
+<line x1="176" y1="490" x2="1552" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="286" y1="210" x2="286" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="536.4" y1="210" x2="536.4" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="786.8" y1="210" x2="786.8" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1037.2" y1="210" x2="1037.2" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1287.6" y1="210" x2="1287.6" y2="490" stroke="#d4d0c8" stroke-width="1"/>
+<text x="300" y="518" font-size="17" fill="#c0392b" font-weight="bold">設計書とコードの食い違いを 人が工程ごとに手で突き合わせ続ける</text>
+<line x1="176" y1="534" x2="1552" y2="534" stroke="#d4d0c8" stroke-width="1"/>
+<text x="176" y="560" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
+<text x="300" y="560" font-size="16" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
+<text x="104.0" y="399.0" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
+<line x1="48" y1="574" x2="1552" y2="574" stroke="#1f2328" stroke-width="2"/>
+<rect x="48" y="574" width="112" height="386" fill="#e6eefa"/>
+<rect x="286" y="678" width="250.4" height="62" fill="#fbecb8"/>
+<rect x="536.4" y="678" width="250.4" height="62" fill="#fbecb8"/>
+<rect x="536.4" y="574" width="250.4" height="64" fill="#fbecb8"/>
+<rect x="286" y="920" width="1266" height="40" fill="#fbecb8"/>
+<text x="176" y="598" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
+<text x="300" y="598" font-size="16" fill="#1f2328">業務分割 業務フロー</text>
+<text x="300" y="620" font-size="16" fill="#1f2328">業務ルール 用語集</text>
+<text x="550.4" y="598" font-size="16" fill="#1f2328">画面スケルトン OpenAPI DDL</text>
+<text x="550.4" y="620" font-size="16" fill="#1f2328">処理スケルトン＋Javadoc SQL</text>
+<text x="800.8" y="598" font-size="16" fill="#1f2328">ソースコード</text>
+<text x="800.8" y="620" font-size="16" fill="#1f2328">テストコード（UT）</text>
+<text x="1051.2" y="598" font-size="16" fill="#1f2328">テストコード（E2E）</text>
+<text x="1301.6" y="598" font-size="16" fill="#1f2328">テストスクリプト</text>
+<line x1="176" y1="638" x2="1552" y2="638" stroke="#d4d0c8" stroke-width="1"/>
+<text x="176" y="662" font-size="16" fill="#666b72" font-weight="bold">置き場所</text>
+<line x1="176" y1="678" x2="1552" y2="678" stroke="#d4d0c8" stroke-width="1"/>
+<text x="176" y="702" font-size="16" fill="#666b72" font-weight="bold">形式</text>
+<text x="300" y="702" font-size="16" fill="#666b72">Markdown</text>
+<text x="550.4" y="702" font-size="16" fill="#666b72">Markdown YAML</text>
+<text x="550.4" y="724" font-size="16" fill="#666b72">ソースコード SQL</text>
+<text x="800.8" y="702" font-size="16" fill="#666b72">ソースコード</text>
+<text x="1051.2" y="702" font-size="16" fill="#666b72">ソースコード</text>
+<text x="1301.6" y="702" font-size="16" fill="#666b72">スクリプト</text>
+<line x1="176" y1="740" x2="1552" y2="740" stroke="#1f2328" stroke-width="1"/>
+<rect x="286" y="740" width="250.4" height="56" fill="#fbecb8"/>
+<rect x="536.4" y="740" width="250.4" height="56" fill="#fbecb8"/>
+<rect x="786.8" y="740" width="250.4" height="56" fill="#fbecb8"/>
+<rect x="1037.2" y="740" width="250.4" height="56" fill="#fbecb8"/>
+<rect x="1287.6" y="740" width="264.4" height="56" fill="#fbecb8"/>
+<rect x="286" y="796" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="796" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="786.8" y="796" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1037.2" y="796" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="1287.6" y="796" width="264.4" height="40" fill="#fbecb8"/>
+<rect x="286" y="836" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="536.4" y="836" width="250.4" height="40" fill="#fbecb8"/>
+<rect x="176" y="747" width="48" height="26" rx="13" fill="#4a4f57"/>
+<text x="200.0" y="765.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
+<text x="300" y="766" font-size="16" fill="#1f2328">ヒアリング 作成 レビュー</text>
+<text x="550.4" y="766" font-size="16" fill="#1f2328">レビュー</text>
+<text x="800.8" y="766" font-size="16" fill="#1f2328">レビュー</text>
+<text x="1051.2" y="766" font-size="16" fill="#1f2328">レビュー</text>
+<text x="1301.6" y="766" font-size="16" fill="#1f2328">レビュー</text>
+<line x1="176" y1="796" x2="1552" y2="796" stroke="#d4d0c8" stroke-width="1"/>
+<rect x="176" y="803" width="48" height="26" rx="13" fill="#1d5bb8"/>
+<text x="200.0" y="821.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
+<text x="300" y="822" font-size="16" fill="#666b72">※</text>
+<text x="550.4" y="822" font-size="16" fill="#1f2328">作成 レビュー 結果確認</text>
+<text x="800.8" y="822" font-size="16" fill="#1f2328">作成 レビュー 結果確認</text>
+<text x="1051.2" y="822" font-size="16" fill="#1f2328">作成 レビュー 結果確認</text>
+<text x="1301.6" y="822" font-size="16" fill="#1f2328">作成 レビュー 結果確認</text>
+<line x1="176" y1="836" x2="1552" y2="836" stroke="#d4d0c8" stroke-width="1"/>
+<rect x="176" y="843" width="56" height="26" rx="13" fill="#2e7d4f"/>
+<text x="204.0" y="861.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
+<text x="300" y="862" font-size="16" fill="#666b72">※</text>
+<text x="550.4" y="862" font-size="16" fill="#1f2328">チェック</text>
+<text x="800.8" y="862" font-size="16" fill="#1f2328">チェック</text>
+<text x="1051.2" y="862" font-size="16" fill="#1f2328">チェック</text>
+<text x="1301.6" y="862" font-size="16" fill="#1f2328">チェック</text>
+<line x1="176" y1="876" x2="1552" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="286" y1="574" x2="286" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="536.4" y1="574" x2="536.4" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="786.8" y1="574" x2="786.8" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1037.2" y1="574" x2="1037.2" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<line x1="1287.6" y1="574" x2="1287.6" y2="876" stroke="#d4d0c8" stroke-width="1"/>
+<text x="300" y="904" font-size="17" fill="#1d5bb8" font-weight="bold">要件が変わっても 1つの元を直せば 自動化が毎回突き合わせる</text>
+<line x1="176" y1="920" x2="1552" y2="920" stroke="#d4d0c8" stroke-width="1"/>
+<text x="176" y="946" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
+<text x="300" y="946" font-size="16" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>
+<text x="104.0" y="774.0" font-size="20" fill="#1d5bb8" font-weight="bold" text-anchor="middle">AI駆動開発</text>
+<rect x="292" y="644" width="1260" height="28" rx="6" fill="#e6eefa" stroke="#1d5bb8" stroke-width="1.2"/>
+<text x="300" y="664" font-size="16" fill="#1f2328" font-weight="bold">1つのリポジトリ　<tspan fill="#1d5bb8">SSoT</tspan>　要件から テストまで 検証できる形で書く唯一の元</text>
+<line x1="48" y1="960" x2="1552" y2="960" stroke="#1f2328" stroke-width="1.2"/>
+<text x="48" y="1028" font-size="16" fill="#666b72" font-weight="bold">AI駆動開発を支える考え方</text>
+<line x1="48" y1="1040" x2="1552" y2="1040" stroke="#1f2328" stroke-width="1.2"/>
+<text x="48" y="1076" font-size="17" fill="#1f2328" font-weight="bold">SSoT</text>
+<text x="48" y="1104" font-size="16" fill="#666b72">設計を検証できる形で書き</text>
+<text x="48" y="1126" font-size="16" fill="#666b72">人が読むビューをそこから作る</text>
+<text x="448" y="1076" font-size="17" fill="#1f2328" font-weight="bold">リポジトリ完結</text>
+<text x="448" y="1104" font-size="16" fill="#666b72">要件 設計 コード テストを</text>
+<text x="448" y="1126" font-size="16" fill="#666b72">すべて1つのリポジトリに置く</text>
+<line x1="432" y1="1054" x2="432" y2="1134" stroke="#d4d0c8" stroke-width="1"/>
+<text x="848" y="1076" font-size="17" fill="#1f2328" font-weight="bold">Learning by Doing</text>
+<text x="848" y="1104" font-size="16" fill="#666b72">新規参画者はリポジトリをcloneして</text>
+<text x="848" y="1126" font-size="16" fill="#666b72">AIと作りながら学ぶ</text>
+<line x1="832" y1="1054" x2="832" y2="1134" stroke="#d4d0c8" stroke-width="1"/>
+<text x="48" y="1178" font-size="15" fill="#666b72">※ 要件もAIと自動化で回すかは検討中</text>
+<text x="48" y="1200" font-size="15" fill="#666b72">成果物は代表例</text>
 </svg>
