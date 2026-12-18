@@ -1,4 +1,35 @@
 {
+  "ost": {
+    "outcome": "Readers who meet the owner's articles in a feed or a search see from each title what the article gives them, and each later social post is grasped at a glance by its GIF or figure, so the owner's articles reach the readers who'd hire them.",
+    "opportunities": [
+      {
+        "opportunity": "A reader who sees 「Right now：…」 or 「spot：…」 learns nothing from the lead, a name they don't know, and can't tell what the article gives them (Issue #26).",
+        "solutions": [
+          {
+            "solution": "The four titles of the two published articles say what each gives its reader with no \"name:\" lead, the body stays in step with them, and the rules (CLAUDE.md and the article best practice) keep later titles that way.",
+            "target": true,
+            "assumptions": [
+              "Each new title alone tells a reader of Zenn or dev.to what the article gives them, in the words they search by.",
+              "Zenn and dev.to show the new titles on the same URLs once the pull request merges.",
+              "A later article made by the rules gets a title that needs none of the corrections the spot title took."
+            ]
+          }
+        ]
+      },
+      {
+        "opportunity": "A social post with no image isn't grasped at a glance in a feed (Issue #26).",
+        "solutions": [
+          {
+            "solution": "CLAUDE.md asks each later social post to attach a GIF or a figure of the article that shows its point; the posted ones stay.",
+            "target": true,
+            "assumptions": [
+              "Each later post can attach a GIF or a figure on X and LinkedIn as the rule says."
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "tasks": [
     {
       "id": "002",
