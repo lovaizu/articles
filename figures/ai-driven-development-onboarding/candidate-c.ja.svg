@@ -76,15 +76,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1093.2" y="363" font-size="16" fill="#666b72">ソースコード</text>
 <use href="#icon-script" x="1311.6" y="345" width="24" height="24" color="#4a5a70"/>
 <text x="1345.6" y="363" font-size="16" fill="#666b72">スクリプト</text>
-<line x1="164" y1="385" x2="1540" y2="385" stroke="#c9c5bc" stroke-width="1"/>
-<rect x="290" y="395" width="1250" height="56" rx="6" fill="#fbf1e6"/>
-<use href="#icon-person" x="166" y="408" width="30" height="30" color="#d9822b" fill="#d9822b"/>
-<text x="202" y="429.5" font-size="17" fill="#d9822b" font-weight="bold">人</text>
-<text x="302" y="429" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
-<text x="554.4" y="429" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
-<text x="806.8" y="429" font-size="16" fill="#1f2328">レビュー</text>
-<text x="1059.2" y="429" font-size="16" fill="#1f2328">レビュー 結果確認</text>
-<text x="1311.6" y="429" font-size="16" fill="#1f2328">レビュー 結果確認</text>
+<line x1="164" y1="407" x2="1540" y2="407" stroke="#c9c5bc" stroke-width="1"/>
+<rect x="290" y="417" width="1250" height="34" rx="6" fill="#fbf1e6"/>
+<use href="#icon-person" x="166" y="419" width="30" height="30" color="#d9822b" fill="#d9822b"/>
+<text x="202" y="440.5" font-size="17" fill="#d9822b" font-weight="bold">人</text>
+<text x="302" y="439" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="554.4" y="439" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="806.8" y="439" font-size="16" fill="#1f2328">レビュー</text>
+<text x="1059.2" y="439" font-size="16" fill="#1f2328">レビュー 結果確認</text>
+<text x="1311.6" y="439" font-size="16" fill="#1f2328">レビュー 結果確認</text>
 <rect x="290" y="457" width="1250" height="34" rx="6" fill="#eaf1fb"/>
 <use href="#icon-ai" x="166" y="459" width="30" height="30" color="#2f6fdb" fill="#2f6fdb"/>
 <text x="202" y="480.5" font-size="17" fill="#2f6fdb" font-weight="bold">AI</text>
