@@ -25,7 +25,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 12.5 8 15l2 2.5" /><path d="m14 12.5 2 2.5-2 2.5" /></symbol>
 <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></symbol>
 <symbol id="icon-script" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></symbol>
-<symbol id="icon-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
+<symbol id="icon-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol>
 <symbol id="icon-repo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="2" /><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /><path d="M14 13h3" /><path d="M7 13h3" /></symbol>
 </defs>
 <rect width="1600" height="1006" fill="#f7f6f2"/>
@@ -55,10 +55,10 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1059.2" y="261" font-size="16" fill="#1f2328">テストコード（E2E）</text>
 <text x="1311.6" y="261" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="323" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<use href="#icon-doc" x="302" y="305" width="24" height="24" color="#4a5a70"/>
-<text x="336" y="323" font-size="15" fill="#666b72">文書</text>
-<use href="#icon-doc" x="554.4" y="305" width="24" height="24" color="#4a5a70"/>
-<text x="588.4" y="323" font-size="15" fill="#666b72">文書</text>
+<use href="#icon-folder" x="302" y="305" width="24" height="24" color="#4a5a70"/>
+<text x="336" y="323" font-size="15" fill="#666b72">共有フォルダ</text>
+<use href="#icon-folder" x="554.4" y="305" width="24" height="24" color="#4a5a70"/>
+<text x="588.4" y="323" font-size="15" fill="#666b72">共有フォルダ</text>
 <use href="#icon-repo" x="806.8" y="305" width="24" height="24" color="#4a5a70"/>
 <text x="840.8" y="323" font-size="15" fill="#666b72">リポジトリ</text>
 <use href="#icon-repo" x="1059.2" y="305" width="24" height="24" color="#4a5a70"/>
