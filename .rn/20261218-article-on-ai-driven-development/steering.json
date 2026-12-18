@@ -1,15 +1,6 @@
 {
   "tasks": [
     {
-      "id": "001",
-      "task": "Draw the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ai-driven-development-onboarding/ and en/images/ai-driven-development-onboarding/, and put articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, and social/ai-driven-development-onboarding.md in place in their final shape with published: false, each part that a later task writes marked TODO(rn@ccpm):, so that the user judges the figure before the body is written.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "evaluator",
-      "entry": "02-content"
-    },
-    {
       "id": "002",
       "task": "Write the Japanese article articles/ai-driven-development-onboarding.md natively in Japanese on the figure the user accepted.",
       "kind": "article",
@@ -18,7 +9,7 @@
     },
     {
       "id": "003",
-      "task": "Write the English article en/ai-driven-development-onboarding.md natively in English, holding the thinking and facts of the Japanese article the user accepted.",
+      "task": "Write the English article en/ai-driven-development-onboarding.md natively in English, holding the thinking and facts of the Japanese article the user accepted, and say in the English figure's SSoT gloss, as the Japanese one says, that the design is written and verified in it.",
       "kind": "article",
       "stage": "development-and-tests",
       "next": "generator"
@@ -43,7 +34,8 @@
     "The article's thinking, as the user agreed on 2026-12-18: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them. People keep the requirements (business flows, business rules, business terms) as before. The design is made as an SSoT that compiling and running SQL verify (OpenAPI, skeleton code with Javadoc, DDL, SQL), together with the implementation and the unit tests; the repository holds everything, and CI gives feedback. What people need to check and approve the design is drawn from the SSoT as views. Then the design, the implementation, and the unit tests are refined together without climbing back up the stages at each change, and a newcomer clones the repository and learns by making with AI. Each mechanism already exists; only the thinking changes, so it can start with no risk.",
     "Views exist so that people can check and approve the design: what code holds can stay unseen until it's drawn, such as a sequence diagram to judge coupling and cohesion, and SQL, which those who read SQL can read, but which a diagram makes clear. Some views have existing tools and some don't, and AI makes the missing ones quickly. The article doesn't speak of deliverables for delivery (納品), as the user said on 2026-12-18.",
     "So that the article serves as a first draft at a client: the figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change, for a meeting where it's shown alone; the article doesn't deny the client's waterfall, and keeps the requirements with people; and it closes with a short list of what to prepare to start (the repository holding everything, the views, CI) that can be discussed at a client as it is.",
-    "Round 1 of the figure showed every point but two, which Round 2 mends and nothing else: the AI-driven side says nowhere how it meets a change, so a label on its loop says that a change goes round the design, the implementation, and the unit tests as one, in the place of the waterfall's red label; and SSoT, which an SI lead may not know, gets a gloss of a few words in the figure. 「指摘」 on the arrow from the views may say what goes back. UT, CI, and DDL stay unexplained, as SI leads know them, and 「従来の」 stays, as it is the user's own word."
+    "Round 1 of the figure showed every point but two, which Round 2 mends and nothing else: the AI-driven side says nowhere how it meets a change, so a label on its loop says that a change goes round the design, the implementation, and the unit tests as one, in the place of the waterfall's red label; and SSoT, which an SI lead may not know, gets a gloss of a few words in the figure. 「指摘」 on the arrow from the views may say what goes back. UT, CI, and DDL stay unexplained, as SI leads know them, and 「従来の」 stays, as it is the user's own word.",
+    "Round 2 of the figure meets every point; the English figure's SSoT gloss says only 'one source of the design', where the Japanese says it is written and verified in it, and the English article's task mends that. The figure goes to the user now, and the Japanese article starts on their word."
   ],
   "flow": {
     "stages": [

@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Draw the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ai-driven-development-onboarding/ and en/images/ai-driven-development-onboarding/, and put articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, and social/ai-driven-development-onboarding.md in place in their final shape with published: false, each part that a later task writes marked TODO(rn@ccpm):, so that the user judges the figure before the body is written.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "orchestrator",
+      "entry": "02-content",
+      "closed": "completed"
+    }
+  ]
+}
