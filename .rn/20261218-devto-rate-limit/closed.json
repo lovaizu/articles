@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make scripts/devto.mjs wait 2 seconds between one write to dev.to (POST or PUT, in draft and in publish) and the next, and on HTTP 429 retry the write up to three times, waiting for Retry-After when the response gives it (seconds or an HTTP date) and otherwise 2, 4, then 8 seconds, with no jitter, then fail with the error as now; update its header comment, which says why only changed articles are sent; and add tests to scripts/devto.test.mjs with the stub playing dev.to answering 429, checking the waits asked for, the retries, the failure after the third retry, and the 2 seconds between writes, without the tests really waiting.",
+      "kind": "code",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "orchestrator",
+      "entry": "02-content",
+      "closed": "completed"
+    }
+  ]
+}
