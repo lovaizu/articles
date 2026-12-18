@@ -53,8 +53,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="554.4" y="261" font-size="16" fill="#1f2328">画面設計書 API設計書</text>
 <text x="554.4" y="283" font-size="16" fill="#1f2328">DB設計書 詳細設計書</text>
 <text x="806.8" y="261" font-size="16" fill="#1f2328">ソースコード</text>
-<text x="806.8" y="283" font-size="16" fill="#1f2328">テストコード（UT）</text>
-<text x="1059.2" y="261" font-size="16" fill="#1f2328">テストコード（E2E）</text>
+<text x="806.8" y="283" font-size="16" fill="#1f2328">テストコード</text>
+<text x="1059.2" y="261" font-size="16" fill="#1f2328">テストコード</text>
 <text x="1311.6" y="261" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="323" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
 <use href="#icon-folder" x="302" y="305" width="24" height="24" color="#4a5a70"/>
@@ -116,8 +116,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="554.4" y="645" font-size="16" fill="#1f2328">画面スケルトン OpenAPI DDL</text>
 <text x="554.4" y="667" font-size="16" fill="#1f2328">処理スケルトン＋Javadoc SQL</text>
 <text x="806.8" y="645" font-size="16" fill="#1f2328">ソースコード</text>
-<text x="806.8" y="667" font-size="16" fill="#1f2328">テストコード（UT）</text>
-<text x="1059.2" y="645" font-size="16" fill="#1f2328">テストコード（E2E）</text>
+<text x="806.8" y="667" font-size="16" fill="#1f2328">テストコード</text>
+<text x="1059.2" y="645" font-size="16" fill="#1f2328">テストコード</text>
 <text x="1311.6" y="645" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="707" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
 <use href="#icon-repo" x="302" y="689" width="24" height="24" color="#4a5a70"/>
