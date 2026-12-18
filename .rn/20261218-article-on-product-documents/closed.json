@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the article's title and story: put articles/product-docs-why-to-how.md in place with its front matter, title, and each heading as the point of its part, each part's body a TODO(rn@ccpm) mark naming what it says and the figure it takes, and en/product-docs-why-to-how.md and social/product-docs-why-to-how.md in place as marks alone.",
+      "kind": "article",
+      "stage": "design",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write the Japanese article articles/product-docs-why-to-how.md on the story the user accepted, with each figure as an SVG in figures/product-docs-why-to-how/ and its PNG in images/product-docs-why-to-how/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    }
+  ]
+}
