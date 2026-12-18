@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130" font-family="Noto Sans JP">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1082" viewBox="0 0 1600 1082" font-family="Noto Sans JP">
 <!-- The icons are from Lucide (https://lucide.dev), under this license:
 
 ISC License
@@ -28,14 +28,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
 <symbol id="icon-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol>
 </defs>
-<rect width="1600" height="1130" fill="#f7f6f2"/>
+<rect width="1600" height="1082" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
-<use href="#icon-person" x="46" y="97" width="30" height="30" color="#d9822b" fill="#d9822b"/>
-<text x="82" y="118.5" font-size="17" fill="#d9822b" font-weight="bold">人</text>
-<use href="#icon-ai" x="108" y="97" width="30" height="30" color="#2f6fdb" fill="#2f6fdb"/>
-<text x="144" y="118.5" font-size="17" fill="#2f6fdb" font-weight="bold">AI</text>
-<use href="#icon-auto" x="172" y="97" width="30" height="30" color="#14957b" fill="#14957b"/>
-<text x="208" y="118.5" font-size="17" fill="#14957b" font-weight="bold">自動</text>
+<g transform="translate(0,-48)">
 <polygon points="292,170 524.4,170 540.4,192 524.4,214 292,214" fill="#1f2328"/>
 <text x="408.2" y="198" font-size="16" fill="#ffffff" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="544.4,170 776.8,170 792.8,192 776.8,214 544.4,214 560.4,192" fill="#1f2328"/>
@@ -176,4 +171,5 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="48" y1="1046" x2="1552" y2="1046" stroke="#d4d0c8" stroke-width="1"/>
 <text x="48" y="1076" font-size="15" fill="#666b72">※ 要件もAIと自動化で回すかは検討中</text>
 <text x="48" y="1098" font-size="15" fill="#666b72">成果物は代表例　アイコン：Lucide（ISC License）</text>
+</g>
 </svg>
