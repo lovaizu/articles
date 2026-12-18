@@ -1,0 +1,25 @@
+{
+  "tasks": [],
+  "decisions": [
+    "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as the user's CLAUDE.md and the repository's CLAUDE.md set. The user doesn't read English well.",
+    "The user settled with rn what Issue #29 says: scripts/devto.mjs waits 2 seconds between one write to dev.to and the next; on a 429 it retries up to three times, waiting for Retry-After when the response gives it, and otherwise 2, 4, then 8 seconds; after the third retry fails it stops with the error, as now; no jitter."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "awaited"
+      }
+    ],
+    "at": "hearing",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.17.0"
+}
