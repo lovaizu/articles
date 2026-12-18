@@ -22,12 +22,16 @@ This repository exists to help the owner get freelance work under their own name
 
 Each article on Zenn sets `emoji: "🍷"`, a glass of wine that the owner loves, in its front matter, so that readers know the owner's articles by it in a list. Few articles on Zenn use it.
 
+## Titles
+
+The title of an article says what the article gives its reader, with no lead of a name and a colon, such as `rn:`. Readers meet the title before they know the name, so the lead gives them nothing to go on, and it takes the first words that they read. The article best practice, `.rn/best-practices/article/best-practice.json`, holds the other conditions of a good title.
+
 ## Directory structure
 
-One slug, a short form of the title of an article, names each of its files, so that each file shows which article it belongs to. For example, the slug of 「Right now：チームにAIを迎えるにあたって」 is `right-now-ai-team`. Zenn takes a slug of 12 to 50 characters of `a-z`, `0-9`, `-`, and `_`. The files of an article lie where each platform reads them:
+One slug, a short form of the title of an article, names each of its files, so that each file shows which article it belongs to. For example, the slug of 「Gitのコミットを小さく保つ3つの習慣」 is `small-git-commits`. Zenn takes a slug of 12 to 50 characters of `a-z`, `0-9`, `-`, and `_`. The files of an article lie where each platform reads them:
 
-- `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
-- `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures, which the workflow `dev.to` sends.
+- `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures and GIFs, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
+- `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures and GIFs, which the workflow `dev.to` sends.
 - `social/<slug>.md` holds the posts of the article.
 - `figures/<slug>/` holds the SVG file of each figure, apart from `images/`, as Zenn takes only PNG, JPEG, GIF, and WebP files there.
 
@@ -77,7 +81,7 @@ Each article has these files:
   Readers meet each post among many in a feed, and decide from its first words whether to open the article. So each post answers three questions for the readers of its platform:
 
   - Do its readers see that it's for them? Its first sentence names the trouble that they know, or what they gain, in their own words. On X they're engineers in Japan who use the tools of the article. On LinkedIn they're engineers around the world and the people who hire them, who judge the owner's work by the post. X ranks each post by how likely each viewer is to reply to it, repost it, like it, or stay on it, as [the code of its feed](https://github.com/xai-org/x-algorithm) shows.
-  - Do they want to open the article? The post carries the one point of the article that makes them curious, and leaves how it works to the article, as a list of features reads like an ad. It attaches the figure of the article that shows that point, and `social/<slug>.md` names the file. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page.
+  - Do they want to open the article? The post carries the one point of the article that makes them curious, and leaves how it works to the article, as a list of features reads like an ad. It attaches a GIF or a figure of the article that shows that point, so that its readers grasp the point at a glance: a GIF where the point is something moving on a screen, such as a tool in use, and a figure otherwise. `social/<slug>.md` names the file. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page. On X, a GIF goes alone, as [X takes](https://docs.x.com/x-api/media/quickstart/best-practices) one animated GIF a post, with no other image. No official source of LinkedIn says whether it plays an uploaded GIF, so check the preview of the post before it goes out.
   - Does its length suit its platform? The post on X fits in one post of 280 characters, where [X counts](https://docs.x.com/fundamentals/counting-characters) each Japanese character as 2, and each URL as 23. With its link and two hashtags, it holds about 110 Japanese characters. The post on LinkedIn puts its point in its first lines, as LinkedIn shows only the first lines of a long post until its reader opens the rest.
 
   Each post takes the tone that its readers expect on its platform, as the Writing-language policy sets for each article. On X, it speaks in the plain, casual first person of an engineer in Japan, with no hype. On LinkedIn, the owner speaks plainly and with confidence in the first person. They name the trouble that they met, and what they built for it.
