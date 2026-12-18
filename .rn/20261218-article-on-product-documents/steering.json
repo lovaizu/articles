@@ -1,5 +1,53 @@
 {
-  "tasks": [],
+  "ost": {
+    "outcome": "Engineers and tech leads about to build a new product learn from the owner's article how few documents carry a product from its why to its how, want to work that way, and see the owner as one who builds products by that thinking; the user hands the article to a client's engineers as the first draft for sharing how they think about a new build, so that the owner's articles bring freelance work under their name.",
+    "opportunities": [
+      {
+        "opportunity": "As an engineer or tech lead starting a new product, I don't know what to write down, and how much, so that what's built doesn't drift from why we build it, and the documents grow until no one reads them.",
+        "solutions": [
+          {
+            "solution": "An article by the owner, in Japanese on Zenn and in English on dev.to, whose one thinking is that three documents are enough, the product vision (why), the README (what), and the architecture document (how), each written only on the one before it and cutting what can't be traced back, with the architecture's views told as what the third document holds.",
+            "target": true,
+            "assumptions": [
+              "An engineer about to build a new product knows the trouble of documents that drift or grow, and reads on.",
+              "The chain of three documents, each traced to the one before, reads as a way they can take into their own work.",
+              "A client's engineers, handed the article, get from it how the owner thinks about a new build."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the article's title and story: put articles/product-docs-why-to-how.md in place with its front matter, title, and each heading as the point of its part, each part's body a TODO(rn@ccpm) mark naming what it says and the figure it takes, and en/product-docs-why-to-how.md and social/product-docs-why-to-how.md in place as marks alone.",
+      "kind": "article",
+      "stage": "design",
+      "next": "generator"
+    },
+    {
+      "id": "002",
+      "task": "Write the Japanese article articles/product-docs-why-to-how.md on the story the user accepted, with each figure as an SVG in figures/product-docs-why-to-how/ and its PNG in images/product-docs-why-to-how/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "003",
+      "task": "Write the English article en/product-docs-why-to-how.md natively for dev.to readers, on the Japanese article the user accepted, with each figure's English SVG and its PNG in en/images/product-docs-why-to-how/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "004",
+      "task": "Write the social posts social/product-docs-why-to-how.md, X in Japanese and LinkedIn in English, by the rules on posts in CLAUDE.md.",
+      "kind": "general",
+      "stage": "development-and-tests",
+      "next": "generator"
+    }
+  ],
   "decisions": [
     "The work writes the article of Issue #22: the owner's thinking on the least that a product's documents need, from its why to its how, and on the views of its architecture.",
     "As the user asked, each role (generator, evaluator, fixer, refactorer, inspector) runs on Sonnet: the orchestrator starts each with model \"sonnet\" on the Agent tool, and stays on Opus itself.",
@@ -8,16 +56,30 @@
     "The user chose the flow on 2026-12-18: the hearing, then the design, which makes the article's title and story for the user to see before the body is written, then development and tests (the articles, figures, and social posts written and judged), then the inspection; no requirements and no refactoring.",
     "A search of rn 0.17.0 found what the article rests on: domain/best-practices/product-vision, readme, and architecture (best-practice.json and template.md). What's new to readers is the chain PV -> README -> ARCHITECTURE, each tracing to the one before, the PV's one way leading README's How it works and ARCHITECTURE's Principles, and the views (user stories, solution strategy: principles, concept model, components, sequences, deployment, directory structure; test strategy) with their sources. The vital few and trivial many is already told in articles/right-now-ai-team.md, so the new article links to it rather than retelling it.",
     "The readers are engineers and tech leads about to build a new product, AI agents on the team or not, who want to know what to write down, and how much, so that what's built doesn't drift; the user chose them on 2026-12-18, as the article goes to a client's engineers as it stands.",
-    "The article's one thinking, as the user chose on 2026-12-18: three documents are enough, why the product exists (PV), what it does (README), and how it's built (ARCHITECTURE); each is written only on the one before it, and what can't be traced back is cut. The architecture's views are told as what the third document holds."
+    "The article's one thinking, as the user chose on 2026-12-18: three documents are enough, why the product exists (PV), what it does (README), and how it's built (ARCHITECTURE); each is written only on the one before it, and what can't be traced back is cut. The architecture's views are told as what the third document holds.",
+    "The user chose on 2026-12-18 to see the title and the story once the design makes them, then to judge the Japanese article by reading it, and only on its OK are the English article and the social posts made, each then shown to them.",
+    "The deliverables are articles/product-docs-why-to-how.md, en/product-docs-why-to-how.md, social/product-docs-why-to-how.md, and each figure's SVG file in figures/product-docs-why-to-how/ with its PNG file in images/product-docs-why-to-how/ or en/images/product-docs-why-to-how/, as Issue #22 and CLAUDE.md set; the slug is rn's choice and changes where the user's title asks.",
+    "Whether the article shows a case of the author's own, such as a short excerpt of rn's three documents (lovaizu/ccpm dev/rn/product-vision.md, plugins/rn/README.md, dev/rn/architecture.md; spot has no PV), is the design's to propose within the story, as the user said on 2026-12-18: the article is about the thinking, and the story settles what serves it; the user judges it when they see the title and the story."
   ],
   "flow": {
     "stages": [
       {
         "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "design"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "awaited"
+      },
+      {
+        "stage": "inspection",
         "word": "awaited"
       }
     ],
-    "at": "hearing",
+    "at": "design",
     "names": {
       "hearing": "ヒアリング",
       "requirements": "要件定義",
