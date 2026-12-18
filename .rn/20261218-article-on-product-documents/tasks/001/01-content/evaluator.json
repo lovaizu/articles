@@ -1,0 +1,52 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "article N2",
+   "lines": [
+    "## 文書は、1つ前の文書にさかのぼれることだけ書く",
+    "## 3つに収まらないものは、さかのぼれるか問う",
+    "## アーキテクチャ設計書：どう作るかは、READMEの約束を果たす分だけ書く",
+    "### ビューは、設計書が答える問いの数だけある"
+   ]
+  },
+  {
+   "condition": "article N3",
+   "lines": [
+    "中身を「ビュー」、つまり同じプロダクトを見る角度の集まりとして次の小見出しで見せる。"
+   ]
+  },
+  {
+   "condition": "article N4",
+   "lines": [
+    "それぞれは1つ前の文書にさかのぼれることだけを書き、さかのぼれないものは削る。",
+    "取り上げる図: ビジョンの1文がREADMEの約束とアーキテクチャの原則へ枝分かれしてつながる図（trace.ja.svg）。"
+   ]
+  },
+  {
+   "condition": "article N6",
+   "lines": [
+    "事例: rnのREADMEの「やらないこと」と、ビジョンのコンセプトから「どう動くか」へのつながりを短く示す。",
+    "ユーザーストーリー（誰が何を望むか。READMEの約束から）、設計方針の原則（何を大事に作るか。ビジョンの方針から）、概念モデル（扱う言葉と関係）、構成要素（部品と役割。ユーザーストーリーから）、シーケンス（部品どうしがどう動いて約束を果たすか）、配置とディレクトリ構成（どこに置くか）、テスト戦略"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "article N1",
+   "good_when": "The title and the opening name the third document by the word its readers and the user use, アーキテクチャ文書, not アーキテクチャ設計書 or 設計書 (which also reads as the software design that rn keeps as a separate document). A reader who sees the title in a feed finds the subject, three documents, in their own words. The English title, description, and the post's first lines are still marks, so they are still to make."
+  },
+  {
+   "condition": "article N5",
+   "good_when": "Each claim the thinking rests on has a case or source the reader can weigh. Now only the vision, README, and trace parts plan an rn excerpt. The opening trouble (documents drift or grow), the claim that tracing keeps documents from growing and shows which side to fix when they drift, and the architecture and views part plan no case, and the closing order of writing (vision first, README by running, architecture while building) plans no reason or case."
+  },
+  {
+   "condition": "article N7",
+   "good_when": "The article says how its ideas sit against what the field already calls by these names or does for the same trouble, for example what its 'view' means against the usual architecture views, and how tracing each document to the one before relates to requirements traceability and to architecture-documentation approaches such as arc42 or the C4 model. Where it departs, it says where and why. No part plans this."
+  },
+  {
+   "condition": "article N8",
+   "good_when": "The reader can tell from the planned cases what the author decided and did, in the first person: for example, what the author cut from rn's own documents because it could not be traced back, and what followed. Now the cases show what rn's documents hold, and only the last part's mark mentions the author's own way of thinking."
+  }
+ ]
+}
