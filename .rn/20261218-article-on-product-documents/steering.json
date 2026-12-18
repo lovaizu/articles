@@ -3,7 +3,10 @@
   "decisions": [
     "The work writes the article of Issue #22: the owner's thinking on the least that a product's documents need, from its why to its how, and on the views of its architecture.",
     "As the user asked, each role (generator, evaluator, fixer, refactorer, inspector) runs on Sonnet: the orchestrator starts each with model \"sonnet\" on the Agent tool, and stays on Opus itself.",
-    "The article also serves the user's work: when the user joins a client's work to build something new, it is the first draft they hand over to share how they think about it (the user's words: 「rn？アーキテクチャの話＞これも新規に何か作る場合の考え方を伝えるたたき台にしたい」). The reader and the message are settled with that use in view."
+    "The article also serves the user's work: when the user joins a client's work to build something new, it is the first draft they hand over to share how they think about it (the user's words: 「rn？アーキテクチャの話＞これも新規に何か作る場合の考え方を伝えるたたき台にしたい」). The reader and the message are settled with that use in view.",
+    "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, and the work's records in English, as CLAUDE.md sets.",
+    "The user chose the flow on 2026-12-18: the hearing, then the design, which makes the article's title and story for the user to see before the body is written, then development and tests (the articles, figures, and social posts written and judged), then the inspection; no requirements and no refactoring.",
+    "A search of rn 0.17.0 found what the article rests on: domain/best-practices/product-vision, readme, and architecture (best-practice.json and template.md). What's new to readers is the chain PV -> README -> ARCHITECTURE, each tracing to the one before, the PV's one way leading README's How it works and ARCHITECTURE's Principles, and the views (user stories, solution strategy: principles, concept model, components, sequences, deployment, directory structure; test strategy) with their sources. The vital few and trivial many is already told in articles/right-now-ai-team.md, so the new article links to it rather than retelling it."
   ],
   "flow": {
     "stages": [
