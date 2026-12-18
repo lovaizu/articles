@@ -1,107 +1,236 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="915" viewBox="0 0 1280 915" font-family="Noto Sans JP" font-size="13" fill="#222222">
-<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#666666"/></marker><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c8361d"/></marker></defs>
-<rect width="1280" height="915" fill="#f5f5f5"/>
-<rect x="20" y="20" width="1240" height="340" rx="10" fill="#fafafa" stroke="#cccccc" stroke-width="1.2"/>
-<text x="40" y="52" font-size="18" fill="#222222" font-weight="bold">Traditional waterfall</text>
-<rect x="50" y="70" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="64" y="96" font-size="16" fill="#222222" font-weight="bold">Requirements</text>
-<text x="64" y="118" font-size="11" fill="#666666">Deliverables</text>
-<text x="64" y="136" font-size="13" fill="#222222">Business flows, rules,</text>
-<text x="64" y="154" font-size="13" fill="#222222">and a glossary</text>
-<rect x="64" y="175" width="52" height="18" rx="9" fill="#444444"/>
-<text x="90.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="124" y="188" font-size="13" fill="#222222">Decide</text>
-<rect x="355" y="70" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="369" y="96" font-size="16" fill="#222222" font-weight="bold">Design</text>
-<text x="369" y="118" font-size="11" fill="#666666">Deliverables</text>
-<text x="369" y="136" font-size="13" fill="#222222">Design documents</text>
-<rect x="369" y="175" width="52" height="18" rx="9" fill="#444444"/>
-<text x="395.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="429" y="188" font-size="13" fill="#222222">Write and review</text>
-<rect x="660" y="70" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="674" y="96" font-size="16" fill="#222222" font-weight="bold">Implementation &amp; UT</text>
-<text x="674" y="118" font-size="11" fill="#666666">Deliverables</text>
-<text x="674" y="136" font-size="13" fill="#222222">Source code, unit tests</text>
-<rect x="674" y="175" width="52" height="18" rx="9" fill="#444444"/>
-<text x="700.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="734" y="188" font-size="13" fill="#222222">Build from the documents</text>
-<rect x="965" y="70" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="979" y="96" font-size="16" fill="#222222" font-weight="bold">Test</text>
-<text x="979" y="118" font-size="11" fill="#666666">Deliverables</text>
-<text x="979" y="136" font-size="13" fill="#222222">Test results</text>
-<rect x="979" y="175" width="52" height="18" rx="9" fill="#444444"/>
-<text x="1005.0" y="188" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="1039" y="188" font-size="13" fill="#222222">Run and check</text>
-<line x1="319" y1="148.0" x2="351" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="624" y1="148.0" x2="656" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="929" y1="148.0" x2="961" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<path d="M 792.5 226 V 256 H 182.5 V 230" fill="none" stroke="#c8361d" stroke-width="1.6" marker-end="url(#arr)"/>
-<line x1="487.5" y1="256" x2="487.5" y2="230" stroke="#c8361d" stroke-width="1.6" marker-end="url(#ar)"/>
-<text x="640" y="278" font-size="13" fill="#c8361d" text-anchor="middle">A change climbs back up to the affected stages, and each stage is redone</text>
-<rect x="50" y="294" width="1180" height="44" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="64" y="321" font-size="14" fill="#222222" font-weight="bold">Newcomers</text>
-<text x="154" y="321" font-size="13" fill="#222222">Learn from a sample implementation, then join</text>
-<rect x="20" y="380" width="1240" height="515" rx="10" fill="#fafafa" stroke="#cccccc" stroke-width="1.2"/>
-<text x="40" y="412" font-size="18" fill="#222222" font-weight="bold">AI-driven development</text>
-<rect x="50" y="430" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="64" y="456" font-size="16" fill="#222222" font-weight="bold">Requirements</text>
-<text x="64" y="478" font-size="11" fill="#666666">Deliverables</text>
-<text x="64" y="496" font-size="13" fill="#222222">Business flows, rules,</text>
-<text x="64" y="514" font-size="13" fill="#222222">and a glossary</text>
-<rect x="64" y="535" width="52" height="18" rx="9" fill="#444444"/>
-<text x="90.0" y="548" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="124" y="548" font-size="13" fill="#222222">Decide</text>
-<rect x="965" y="430" width="265" height="156" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="979" y="456" font-size="16" fill="#222222" font-weight="bold">Test</text>
-<text x="979" y="478" font-size="11" fill="#666666">Deliverables</text>
-<text x="979" y="496" font-size="13" fill="#222222">Test results</text>
-<rect x="979" y="535" width="52" height="18" rx="9" fill="#444444"/>
-<text x="1005.0" y="548" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="1039" y="548" font-size="13" fill="#222222">Check the results</text>
-<rect x="979" y="559" width="78" height="18" rx="9" fill="#1f6fb2"/>
-<text x="1018.0" y="572" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">Automation</text>
-<text x="1065" y="572" font-size="13" fill="#222222">CI runs them</text>
-<line x1="319" y1="567.5" x2="351" y2="567.5" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="929" y1="567.5" x2="961" y2="567.5" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<rect x="355" y="430" width="570" height="275" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="369" y="456" font-size="16" fill="#222222" font-weight="bold">Design, implementation, and UT, refined together in a loop</text>
-<text x="369" y="481" font-size="13" fill="#1a7f4b" font-weight="bold">A change goes round design, implementation, and UT as one</text>
-<path d="M 847.5 512 V 496 H 500.0 V 510" fill="none" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<rect x="365" y="514" width="270" height="104" rx="6" fill="#fdf1ee" stroke="#c8361d" stroke-width="2"/>
-<rect x="575" y="522" width="50" height="20" rx="10" fill="#c8361d"/>
-<text x="600" y="537" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">SSoT</text>
-<text x="377" y="538" font-size="14" fill="#222222" font-weight="bold">Design</text>
-<text x="429" y="538" font-size="11" fill="#666666">one source of the design</text>
-<text x="377" y="564" font-size="13" fill="#222222">OpenAPI YAML</text>
-<text x="377" y="582" font-size="13" fill="#222222">Skeleton + Javadoc</text>
-<text x="377" y="600" font-size="13" fill="#222222">DDL, SQL</text>
-<rect x="645" y="514" width="125" height="104" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="707.5" y="570" font-size="14" fill="#222222" font-weight="bold" text-anchor="middle">Implementation</text>
-<rect x="780" y="514" width="135" height="104" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="847.5" y="570" font-size="14" fill="#222222" font-weight="bold" text-anchor="middle">Unit tests</text>
-<rect x="369" y="635" width="30" height="18" rx="9" fill="#c8361d"/>
-<text x="384.0" y="648" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<text x="407" y="648" font-size="13" fill="#222222">Make the SSoT, code, and UTs</text>
-<rect x="369" y="659" width="78" height="18" rx="9" fill="#1f6fb2"/>
-<text x="408.0" y="672" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">Automation</text>
-<text x="455" y="672" font-size="13" fill="#222222">Compile and run SQL to verify the design</text>
-<text x="455" y="691" font-size="13" fill="#222222">CI gives feedback</text>
-<rect x="355" y="733" width="570" height="76" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="369" y="759" font-size="14" fill="#222222" font-weight="bold">Views: diagrams of the SSoT for people</text>
-<text x="369" y="779" font-size="13" fill="#222222">e.g. sequence diagram, SQL diagram. AI makes what no tool does</text>
-<line x1="425" y1="705" x2="425" y2="731" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<text x="433" y="724" font-size="12" fill="#666666">draw</text>
-<line x1="840" y1="733" x2="840" y2="709" stroke="#c8361d" stroke-width="1.6" marker-end="url(#ar)"/>
-<text x="832" y="724" font-size="12" fill="#c8361d" text-anchor="end">design feedback</text>
-<rect x="369" y="786" width="52" height="18" rx="9" fill="#444444"/>
-<text x="395.0" y="799" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
-<text x="429" y="799" font-size="13" fill="#222222">People check and approve the design</text>
-<rect x="50" y="733" width="265" height="86" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="64" y="757" font-size="14" fill="#222222" font-weight="bold">Prerequisites</text>
-<text x="64" y="777" font-size="13" fill="#222222">Everything in the repository</text>
-<text x="64" y="794" font-size="13" fill="#222222">SSoT and views</text>
-<text x="64" y="811" font-size="13" fill="#222222">Feedback from CI</text>
-<rect x="50" y="841" width="1180" height="44" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-<text x="64" y="868" font-size="14" fill="#222222" font-weight="bold">Newcomers</text>
-<text x="154" y="868" font-size="13" fill="#222222">Clone the repository and learn by making, with AI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="906" viewBox="0 0 1280 906" font-family="Noto Sans JP" font-size="13" fill="#222222">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c8361d"/></marker><marker id="arg" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a7f4b"/></marker></defs>
+<rect width="1280" height="906" fill="#f5f5f5"/>
+<text x="40.0" y="42.0" font-size="18" fill="#222222" font-weight="bold">Traditional waterfall</text>
+<rect x="40" y="56" width="1200" height="34" fill="#555555"/>
+<text x="242.8" y="78.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Requirements</text>
+<text x="464.4" y="78.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Design</text>
+<text x="686.0" y="78.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Coding and unit testing</text>
+<text x="907.6" y="78.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Integration testing</text>
+<text x="1129.2" y="78.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">System testing</text>
+<rect x="40" y="90" width="1200" height="98" fill="#ffffff"/>
+<rect x="40" y="90" width="92" height="98" fill="#777777"/>
+<text x="86.0" y="144.0" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">Deliverables</text>
+<rect x="142.0" y="100.0" width="131.1" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="207.5" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Business breakdown</text>
+<rect x="142.0" y="128.0" width="97.7" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="190.9" y="143.5" font-size="12" fill="#222222" text-anchor="middle">Business flows</text>
+<rect x="245.7" y="128.0" width="95.5" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="293.5" y="143.5" font-size="12" fill="#222222" text-anchor="middle">Business rules</text>
+<rect x="142.0" y="156.0" width="64.2" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="174.1" y="171.5" font-size="12" fill="#222222" text-anchor="middle">Glossary</text>
+<rect x="363.6" y="100.0" width="117.7" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="422.4" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Screen design doc</text>
+<rect x="363.6" y="128.0" width="97.7" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="412.4" y="143.5" font-size="12" fill="#222222" text-anchor="middle">API design doc</text>
+<rect x="467.3" y="128.0" width="95.4" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="515.0" y="143.5" font-size="12" fill="#222222" text-anchor="middle">DB design doc</text>
+<rect x="363.6" y="156.0" width="125.8" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="426.5" y="171.5" font-size="12" fill="#222222" text-anchor="middle">Detailed design doc</text>
+<rect x="585.2" y="100.0" width="84.6" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="627.5" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Source code</text>
+<rect x="675.8" y="100.0" width="101.9" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="726.8" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Test code (unit)</text>
+<rect x="806.8" y="100.0" width="100.3" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="856.9" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Test code (E2E)</text>
+<rect x="1028.4" y="100.0" width="78.4" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="1067.6" y="115.5" font-size="12" fill="#222222" text-anchor="middle">Test scripts</text>
+<rect x="40" y="188" width="1200" height="98" fill="#ffffff"/>
+<rect x="40" y="188" width="92" height="98" fill="#444444"/>
+<text x="86.0" y="242.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
+<rect x="142.0" y="198.0" width="72.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="178.2" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Elicitation</text>
+<rect x="220.4" y="198.0" width="63.6" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="252.2" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="142.0" y="226.0" width="180.9" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="232.4" y="241.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="142.0" y="254.0" width="56.1" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="170.0" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Review</text>
+<rect x="363.6" y="198.0" width="72.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="399.8" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Elicitation</text>
+<rect x="442.0" y="198.0" width="63.6" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="473.8" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="363.6" y="226.0" width="180.9" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="454.0" y="241.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="363.6" y="254.0" width="56.1" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="391.6" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Review</text>
+<rect x="585.2" y="198.0" width="63.6" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="617.0" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="585.2" y="226.0" width="180.9" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="675.6" y="241.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="585.2" y="254.0" width="56.1" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="613.2" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Review</text>
+<rect x="806.8" y="198.0" width="63.6" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="838.6" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="806.8" y="226.0" width="180.9" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="897.2" y="241.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="806.8" y="254.0" width="56.1" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="834.8" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Review</text>
+<rect x="868.9" y="254.0" width="86.5" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="912.1" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Result check</text>
+<rect x="1028.4" y="198.0" width="63.6" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="1060.2" y="213.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="1028.4" y="226.0" width="180.9" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="1118.8" y="241.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="1028.4" y="254.0" width="56.1" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="1056.4" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Review</text>
+<rect x="1090.5" y="254.0" width="86.5" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="1133.7" y="269.5" font-size="12" fill="#222222" text-anchor="middle">Result check</text>
+<rect x="40" y="286" width="1200" height="70" fill="#ffffff"/>
+<rect x="40" y="286" width="92" height="70" fill="#1f6fb2"/>
+<text x="86.0" y="326.0" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">Automation</text>
+<text x="242.8" y="326.0" font-size="13" fill="#999999" text-anchor="middle">―</text>
+<text x="464.4" y="326.0" font-size="13" fill="#999999" text-anchor="middle">―</text>
+<rect x="585.2" y="296.0" width="45.3" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="607.9" y="311.5" font-size="12" fill="#222222" text-anchor="middle">Build</text>
+<rect x="636.5" y="296.0" width="95.3" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="684.1" y="311.5" font-size="12" fill="#222222" text-anchor="middle">Static analysis</text>
+<rect x="585.2" y="324.0" width="68.8" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="619.6" y="339.5" font-size="12" fill="#222222" text-anchor="middle">Unit tests</text>
+<rect x="806.8" y="296.0" width="65.8" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="839.7" y="311.5" font-size="12" fill="#222222" text-anchor="middle">E2E tests</text>
+<rect x="1028.4" y="296.0" width="100.5" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="1078.6" y="311.5" font-size="12" fill="#222222" text-anchor="middle">Test script runs</text>
+<line x1="132.0" y1="56" x2="132.0" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="353.6" y1="56" x2="353.6" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="575.2" y1="56" x2="575.2" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="796.8" y1="56" x2="796.8" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="1018.4" y1="56" x2="1018.4" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="1240.0" y1="56" x2="1240.0" y2="356" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="90" x2="1240" y2="90" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="188" x2="1240" y2="188" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="286" x2="1240" y2="286" stroke="#cccccc" stroke-width="1"/>
+<rect x="40" y="56" width="1200" height="300" fill="none" stroke="#999999" stroke-width="1.2"/>
+<line x1="907.6" y1="356" x2="907.6" y2="382" stroke="#c8361d" stroke-width="2"/>
+<path d="M 1129.2 356 V 382 H 242.8 V 361" fill="none" stroke="#c8361d" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="464.4" y1="382" x2="464.4" y2="361" stroke="#c8361d" stroke-width="2" marker-end="url(#arr)"/>
+<text x="686.0" y="404.0" font-size="14" fill="#c8361d" font-weight="bold" text-anchor="middle">A change climbs back to each stage that it affects, and each stage is done again</text>
+<text x="40.0" y="456.0" font-size="18" fill="#222222" font-weight="bold">AI-driven development</text>
+<rect x="40" y="470" width="1200" height="34" fill="#555555"/>
+<text x="242.8" y="492.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Requirements</text>
+<text x="464.4" y="492.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Design</text>
+<text x="686.0" y="492.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Coding and unit testing</text>
+<text x="907.6" y="492.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Integration testing</text>
+<text x="1129.2" y="492.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">System testing</text>
+<rect x="40" y="504" width="1200" height="98" fill="#ffffff"/>
+<rect x="40" y="504" width="92" height="98" fill="#777777"/>
+<text x="86.0" y="558.0" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">Deliverables</text>
+<rect x="142.0" y="514.0" width="131.1" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="207.5" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Business breakdown</text>
+<rect x="142.0" y="542.0" width="97.7" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="190.9" y="557.5" font-size="12" fill="#222222" text-anchor="middle">Business flows</text>
+<rect x="245.7" y="542.0" width="95.5" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="293.5" y="557.5" font-size="12" fill="#222222" text-anchor="middle">Business rules</text>
+<rect x="142.0" y="570.0" width="64.2" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="174.1" y="585.5" font-size="12" fill="#222222" text-anchor="middle">Glossary</text>
+<rect x="363.6" y="514.0" width="104.6" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="415.9" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Screen skeleton</text>
+<rect x="474.2" y="514.0" width="64.7" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="506.5" y="529.5" font-size="12" fill="#222222" text-anchor="middle">OpenAPI</text>
+<rect x="363.6" y="542.0" width="39.0" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="383.1" y="557.5" font-size="12" fill="#222222" text-anchor="middle">DDL</text>
+<rect x="408.6" y="542.0" width="154.8" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="486.0" y="557.5" font-size="12" fill="#222222" text-anchor="middle">Logic skeleton + Javadoc</text>
+<rect x="363.6" y="570.0" width="38.6" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="382.9" y="585.5" font-size="12" fill="#222222" text-anchor="middle">SQL</text>
+<rect x="585.2" y="514.0" width="84.6" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="627.5" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Source code</text>
+<rect x="675.8" y="514.0" width="101.9" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="726.8" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Test code (unit)</text>
+<rect x="806.8" y="514.0" width="100.3" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="856.9" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Test code (E2E)</text>
+<rect x="1028.4" y="514.0" width="78.4" height="22" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+<text x="1067.6" y="529.5" font-size="12" fill="#222222" text-anchor="middle">Test scripts</text>
+<rect x="40" y="602" width="1200" height="42" fill="#ffffff"/>
+<rect x="40" y="602" width="92" height="42" fill="#444444"/>
+<text x="86.0" y="628.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
+<rect x="142.0" y="612.0" width="72.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="178.2" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Elicitation</text>
+<rect x="220.4" y="612.0" width="116.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="278.6" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Review (approval)</text>
+<rect x="363.6" y="612.0" width="72.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="399.8" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Elicitation</text>
+<rect x="442.0" y="612.0" width="116.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="500.2" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Review (approval)</text>
+<rect x="585.2" y="612.0" width="116.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="643.4" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Review (approval)</text>
+<rect x="806.8" y="612.0" width="116.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="865.0" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Review (approval)</text>
+<rect x="1028.4" y="612.0" width="116.4" height="22" rx="4" fill="#ececec" stroke="#444444" stroke-width="1"/>
+<text x="1086.6" y="627.5" font-size="12" fill="#222222" text-anchor="middle">Review (approval)</text>
+<rect x="40" y="644" width="1200" height="70" fill="#ffffff"/>
+<rect x="40" y="644" width="92" height="70" fill="#6f42c1"/>
+<text x="86.0" y="684.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
+<rect x="142.0" y="654.0" width="63.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="173.8" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="211.6" y="654.0" width="112.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="267.9" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Review (conduct)</text>
+<rect x="363.6" y="654.0" width="63.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="395.4" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="433.2" y="654.0" width="112.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="489.5" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Review (conduct)</text>
+<rect x="585.2" y="654.0" width="63.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="617.0" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="654.8" y="654.0" width="112.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="711.1" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Review (conduct)</text>
+<rect x="806.8" y="654.0" width="63.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="838.6" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="876.4" y="654.0" width="112.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="932.7" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Review (conduct)</text>
+<rect x="806.8" y="682.0" width="86.5" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="850.0" y="697.5" font-size="12" fill="#222222" text-anchor="middle">Result check</text>
+<rect x="1028.4" y="654.0" width="63.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="1060.2" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Creation</text>
+<rect x="1098.0" y="654.0" width="112.6" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="1154.3" y="669.5" font-size="12" fill="#222222" text-anchor="middle">Review (conduct)</text>
+<rect x="1028.4" y="682.0" width="86.5" height="22" rx="4" fill="#efe8fb" stroke="#6f42c1" stroke-width="1"/>
+<text x="1071.6" y="697.5" font-size="12" fill="#222222" text-anchor="middle">Result check</text>
+<rect x="40" y="714" width="1200" height="98" fill="#ffffff"/>
+<rect x="40" y="714" width="92" height="98" fill="#1f6fb2"/>
+<text x="86.0" y="768.0" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">Automation</text>
+<rect x="142.0" y="724.0" width="180.9" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="232.4" y="739.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="363.6" y="724.0" width="180.9" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="454.0" y="739.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="363.6" y="752.0" width="62.8" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="395.0" y="767.5" font-size="12" fill="#222222" text-anchor="middle">Compile</text>
+<rect x="432.4" y="752.0" width="66.1" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="465.5" y="767.5" font-size="12" fill="#222222" text-anchor="middle">SQL runs</text>
+<rect x="585.2" y="724.0" width="180.9" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="675.6" y="739.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="585.2" y="752.0" width="45.3" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="607.9" y="767.5" font-size="12" fill="#222222" text-anchor="middle">Build</text>
+<rect x="636.5" y="752.0" width="95.3" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="684.1" y="767.5" font-size="12" fill="#222222" text-anchor="middle">Static analysis</text>
+<rect x="585.2" y="780.0" width="68.8" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="619.6" y="795.5" font-size="12" fill="#222222" text-anchor="middle">Unit tests</text>
+<rect x="806.8" y="724.0" width="180.9" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="897.2" y="739.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="806.8" y="752.0" width="65.8" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="839.7" y="767.5" font-size="12" fill="#222222" text-anchor="middle">E2E tests</text>
+<rect x="1028.4" y="724.0" width="180.9" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="1118.8" y="739.5" font-size="12" fill="#222222" text-anchor="middle">Check (consistency/coverage)</text>
+<rect x="1028.4" y="752.0" width="100.5" height="22" rx="4" fill="#e6f0f9" stroke="#1f6fb2" stroke-width="1"/>
+<text x="1078.6" y="767.5" font-size="12" fill="#222222" text-anchor="middle">Test script runs</text>
+<line x1="132.0" y1="470" x2="132.0" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="353.6" y1="470" x2="353.6" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="575.2" y1="470" x2="575.2" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="796.8" y1="470" x2="796.8" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="1018.4" y1="470" x2="1018.4" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="1240.0" y1="470" x2="1240.0" y2="812" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="504" x2="1240" y2="504" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="602" x2="1240" y2="602" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="644" x2="1240" y2="644" stroke="#cccccc" stroke-width="1"/>
+<line x1="40" y1="714" x2="1240" y2="714" stroke="#cccccc" stroke-width="1"/>
+<rect x="40" y="470" width="1200" height="342" fill="none" stroke="#999999" stroke-width="1.2"/>
+<rect x="356.6" y="507" width="215.6" height="92" rx="4" fill="none" stroke="#1a7f4b" stroke-width="2"/>
+<rect x="515.2" y="574" width="52" height="20" rx="10" fill="#1a7f4b"/>
+<text x="541.2" y="588.5" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">SSoT</text>
+<rect x="351.6" y="468" width="447.2" height="346" rx="6" fill="none" stroke="#1a7f4b" stroke-width="3.5"/>
+<path d="M 768.8 814 V 848 H 381.6 V 819" fill="none" stroke="#1a7f4b" stroke-width="2" marker-end="url(#arg)"/>
+<text x="575.2" y="868.0" font-size="14" fill="#1a7f4b" font-weight="bold" text-anchor="middle">A change goes round design, coding, and unit testing as one, without climbing back</text>
+<text x="575.2" y="890.0" font-size="13" fill="#1a7f4b" text-anchor="middle">SSoT: The single source where the design is written and verified</text>
+<rect x="136.0" y="606" width="213.6" height="202" rx="4" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="40.0" y="836.0" font-size="12" fill="#d97706" font-weight="bold">Provisional: whether requirements take the same</text>
+<text x="40.0" y="853.0" font-size="12" fill="#d97706" font-weight="bold">shape is still open</text>
 </svg>
