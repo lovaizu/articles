@@ -36,7 +36,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="144" y="118.5" font-size="17" fill="#2f6fdb" font-weight="bold">AI</text>
 <use href="#icon-auto" x="172" y="97" width="30" height="30" color="#14957b" fill="#14957b"/>
 <text x="208" y="118.5" font-size="17" fill="#14957b" font-weight="bold">自動</text>
-<text x="262" y="117.5" font-size="15" fill="#666b72">各行はその担い手の作業（自動＝コンパイル テスト実行など）　各作業の意味は本文の用語定義で</text>
 <polygon points="292,170 524.4,170 540.4,192 524.4,214 292,214" fill="#1f2328"/>
 <text x="408.2" y="198" font-size="16" fill="#ffffff" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="544.4,170 776.8,170 792.8,192 776.8,214 544.4,214 560.4,192" fill="#1f2328"/>
