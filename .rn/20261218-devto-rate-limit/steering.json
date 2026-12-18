@@ -24,15 +24,16 @@
       "task": "Make scripts/devto.mjs wait 2 seconds between one write to dev.to (POST or PUT, in draft and in publish) and the next, and on HTTP 429 retry the write up to three times, waiting for Retry-After when the response gives it (seconds or an HTTP date) and otherwise 2, 4, then 8 seconds, with no jitter, then fail with the error as now; update its header comment, which says why only changed articles are sent; and add tests to scripts/devto.test.mjs with the stub playing dev.to answering 429, checking the waits asked for, the retries, the failure after the third retry, and the 2 seconds between writes, without the tests really waiting.",
       "kind": "code",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
+      "evaluated": 1,
+      "next": "generator"
     }
   ],
   "decisions": [
     "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as the user's CLAUDE.md and the repository's CLAUDE.md set. The user doesn't read English well.",
     "The user settled with rn what Issue #29 says: scripts/devto.mjs waits 2 seconds between one write to dev.to and the next; on a 429 it retries up to three times, waiting for Retry-After when the response gives it, and otherwise 2, 4, then 8 seconds; after the third retry fails it stops with the error, as now; no jitter.",
     "The flow is development and tests, then the inspection (the user's choice): the behavior is settled in the issue, so no requirements or design, and the change is small, so no refactoring.",
-    "The tests check the behavior with a stub that plays dev.to, as no key is here and a real call would publish; whether dev.to really takes the paced writes shows only when the merge runs the publish job."
+    "The tests check the behavior with a stub that plays dev.to, as no key is here and a real call would publish; whether dev.to really takes the paced writes shows only when the merge runs the publish job.",
+    "Round 1 of task 001 holds but for one thing: a Retry-After that is neither whole seconds nor an HTTP date, such as 1.5, -1, or abc 12, reads as a date in 2001 through Date.parse, so the retry goes at once; Round 2 treats only an HTTP date as a date, so such a value waits 2, 4, then 8 seconds as the test of an unreadable Retry-After says. Tests for the refusals that the script made before this work (usage, unset environment, no front matter) stay out, as they predate it and keep no article from dev.to."
   ],
   "flow": {
     "stages": [

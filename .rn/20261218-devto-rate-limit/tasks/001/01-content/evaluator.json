@@ -1,0 +1,118 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "code N1",
+      "lines": [
+        "// Sends English articles to dev.to through the Forem API.",
+        "// Forem takes one write a second for each IP and each key, in windows of one",
+        "// second, and refused with HTTP 429 the second of two articles sent within a",
+        "// second. So each write waits 2 seconds after the one before it, never two in",
+        "// one window, and a write that dev.to still refuses with HTTP 429 goes again",
+        "// up to three times, after the Retry-After of dev.to where it gives one, so",
+        "// that a push of several articles ends without another run of the job."
+      ]
+    },
+    {
+      "condition": "code N2",
+      "lines": [
+        "const writeSpacingMs = 2000;",
+        "const retryWaitsMs = [2000, 4000, 8000];",
+        "// Retry-After gives either the seconds to wait or the HTTP date to wait for.",
+        "function retryAfterMs(retryAfter) {",
+        "const usage = `Usage: node scripts/devto.mjs draft <en/slug.md>...",
+        "       node scripts/devto.mjs publish <commit before the push> <en/slug.md>...`;"
+      ]
+    },
+    {
+      "condition": "code N4",
+      "lines": [
+        "// text or figures, as each write costs the job the wait below, and each",
+        "// article that says `published: true` while dev.to holds it unpublished, so",
+        "// that a publish that dev.to refused goes out with the next push that runs the",
+        "// job. push.paths of .github/workflows/devto.yml says which pushes run it.",
+        "// dev.to. A stub plays dev.to, as a real call would publish, and the clock, so",
+        "// that no test waits as long as the script asks."
+      ]
+    },
+    {
+      "condition": "code N6",
+      "lines": [
+        "  const child = spawnSync(process.execPath, [\"--import\", join(dir, \"stub.mjs\"), script, ...args], { cwd: join(dir, \"work\"), encoding: \"utf8\", env });",
+        "function publish(before, files, options) {",
+        "function draft(files, options) {"
+      ]
+    },
+    {
+      "condition": "code N7",
+      "lines": [
+        "  assert.deepEqual(requests, [listRequest, sent, { waitMs: 2000 }, sent, { waitMs: 4000 }, sent, { waitMs: 8000 }, sent]);",
+        "  assert.match(stderr, /devto\\.mjs: PUT \\/articles\\/1 failed with HTTP 429: Rate limit reached/);",
+        "    { waitMs: 2000 },",
+        "    putRequest(2, `---\\ntitle: \"Article 2\"\\npublished: false\\n---\\n\\nText.\\n`),"
+      ]
+    },
+    {
+      "condition": "code N8",
+      "lines": [
+        "  dir = mkdtempSync(join(tmpdir(), \"devto-test-\"));",
+        "    GIT_CONFIG_GLOBAL: join(dir, \"gitconfig\"),",
+        "    GIT_CONFIG_NOSYSTEM: \"1\",",
+        "Date.now = () => now;",
+        "  return endAtOnce(callback, 0);"
+      ]
+    },
+    {
+      "condition": "code N9",
+      "lines": [
+        "  if (!response.ok) throw new Error(`devto.mjs: ${method} ${path} failed with HTTP ${response.status}: ${await response.text()}`);",
+        "  console.error(\"devto.mjs: DEVTO_API_KEY, GITHUB_REPOSITORY, and GITHUB_SHA must be set.\");",
+        "  console.error(`devto.mjs: publish takes the commit before the push, and ${before} is no commit of this repository.\\n${usage}`);"
+      ]
+    },
+    {
+      "condition": "test-implementation N1",
+      "lines": [
+        "# Runs the tests of scripts/devto.mjs, so that a change that breaks which",
+        "# articles a push sends dev.to fails before it reaches main. The tests have a",
+        "test(\"publish fails with the HTTP 429 of dev.to once it refuses the third retry of a write\", () => {"
+      ]
+    },
+    {
+      "condition": "test-implementation N2",
+      "lines": [
+        "const log = (entry) => appendFileSync(process.env.STUB_LOG, JSON.stringify(entry) + \"\\\\n\");",
+        "  log({ waitMs });",
+        "  log(request);",
+        "  const requests = readFileSync(log, \"utf8\").split(\"\\n\").filter(Boolean).map((line) => JSON.parse(line));"
+      ]
+    },
+    {
+      "condition": "test-implementation N3",
+      "lines": [
+        "  assert.equal(status, 0);",
+        "  assert.deepEqual(requests, [listRequest, sent, { waitMs: 5000 }, sent]);",
+        "  assert.deepEqual(requests, [listRequest, sent, { waitMs: 3000 }, sent]);"
+      ]
+    },
+    {
+      "condition": "test-implementation N6",
+      "lines": [
+        "// Runs `publish` from the commit before the push to HEAD, and gives what it",
+        "// sent dev.to and each wait it asked for.",
+        "// holds the time at stubNow, and writes each wait that the script asks for to",
+        "// STUB_LOG, and ends the wait at once."
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "code N3",
+      "good_when": "A Retry-After that is neither whole seconds nor an HTTP date, such as \"1.5\", \"-1\", or \"abc 12\", gets the 2, 4, then 8 seconds that the test \"publish retries a write that dev.to refused with HTTP 429 after 2 seconds where it can't read the Retry-After\" promises for a value the script can't read. Now Node's Date.parse reads each of them as a date in 2001, so the script retries at once, with no wait, which traces to no case and spends a retry inside the window that dev.to throttled."
+    },
+    {
+      "condition": "code N5",
+      "good_when": "A maintainer who changes how devto.mjs starts learns from a failing test when it no longer refuses a wrong call: the usage message for a missing mode or no files (exit 2), the message for an unset DEVTO_API_KEY, GITHUB_REPOSITORY, or GITHUB_SHA (exit 2), and the refusal of an article with no front matter. Each is a refusal of the script's specification with no test, so coverage leaves lines 37-39 and 42-44 uncalled. These gaps predate this change."
+    }
+  ]
+}
