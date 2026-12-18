@@ -55,21 +55,16 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1059.2" y="261" font-size="16" fill="#1f2328">テストコード（E2E）</text>
 <text x="1311.6" y="261" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="323" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<rect x="296" y="305" width="228.4" height="26" rx="13" fill="#efece6"/>
-<use href="#icon-doc" x="308" y="308" width="20" height="20" color="#4a5a70"/>
-<text x="332" y="323" font-size="15" fill="#1f2328">文書</text>
-<rect x="548.4" y="305" width="228.4" height="26" rx="13" fill="#efece6"/>
-<use href="#icon-doc" x="560.4" y="308" width="20" height="20" color="#4a5a70"/>
-<text x="584.4" y="323" font-size="15" fill="#1f2328">文書</text>
-<rect x="800.8" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="812.8" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="841.8" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
-<rect x="1053.2" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="1065.2" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="1094.2" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
-<rect x="1305.6" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="1317.6" y="308" width="20" height="20" color="#1d5bb8"/>
-<text x="1346.6" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<use href="#icon-doc" x="302" y="305" width="24" height="24" color="#4a5a70"/>
+<text x="336" y="323" font-size="15" fill="#1f2328">文書</text>
+<use href="#icon-doc" x="554.4" y="305" width="24" height="24" color="#4a5a70"/>
+<text x="588.4" y="323" font-size="15" fill="#1f2328">文書</text>
+<use href="#icon-folder" x="806.8" y="305" width="24" height="24" color="#1d5bb8"/>
+<text x="840.8" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<use href="#icon-folder" x="1059.2" y="305" width="24" height="24" color="#1d5bb8"/>
+<text x="1093.2" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<use href="#icon-folder" x="1311.6" y="305" width="24" height="24" color="#1d5bb8"/>
+<text x="1345.6" y="323" font-size="15" fill="#1d5bb8">リポジトリ</text>
 <text x="168" y="363" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-office" x="302" y="345" width="24" height="24" color="#4a5a70"/>
 <text x="336" y="363" font-size="16" fill="#666b72">Office文書</text>
@@ -123,9 +118,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1059.2" y="645" font-size="16" fill="#1f2328">テストコード（E2E）</text>
 <text x="1311.6" y="645" font-size="16" fill="#1f2328">テストスクリプト</text>
 <text x="168" y="707" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<rect x="296" y="689" width="1238" height="26" rx="13" fill="#eaf1fb"/>
-<use href="#icon-folder" x="308" y="692" width="20" height="20" color="#1d5bb8"/>
-<text x="337" y="707" font-size="15" fill="#1d5bb8">リポジトリ</text>
+<use href="#icon-folder" x="302" y="689" width="24" height="24" color="#1d5bb8"/>
+<text x="336" y="707" font-size="15" fill="#1d5bb8">リポジトリ</text>
 <text x="168" y="747" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-md" x="302" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="336" y="747" font-size="16" fill="#666b72">Markdown</text>
