@@ -1,25 +1,20 @@
 {
   "tasks": [
     {
-      "id": "001",
-      "task": "Change the titles of articles/right-now-ai-team.md, en/right-now-ai-team.md, articles/spot-claude-code-feedback.md and en/spot-claude-code-feedback.md to the ones the user chose, and in each right-now article drop the sentence on the title's \"Right now\" and say Right now as the origin of rn's name, as the decisions give it; change nothing else.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer"
-    },
-    {
       "id": "002",
       "task": "In CLAUDE.md, add the rule that an article's title has no \"name:\" lead and says what it gives its reader, replace the slug's example title with one that follows it, and make each social post attach a GIF or a figure of the article that shows its point, as the decisions say.",
       "kind": "prompt",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     },
     {
       "id": "003",
       "task": "Add to the title's conditions of .rn/best-practices/article/best-practice.json the conditions of a good title that the spot title talk showed, as the decisions list them, each with its why and source.",
       "kind": "meta",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     }
   ],
   "decisions": [

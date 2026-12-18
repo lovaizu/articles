@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Change the titles of articles/right-now-ai-team.md, en/right-now-ai-team.md, articles/spot-claude-code-feedback.md and en/spot-claude-code-feedback.md to the ones the user chose, and in each right-now article drop the sentence on the title's \"Right now\" and say Right now as the origin of rn's name, as the decisions give it; change nothing else.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}
