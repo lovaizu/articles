@@ -17,6 +17,23 @@
       "stage": "development-and-tests",
       "next": "generator",
       "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Mend the title and the slug to the user's choice: the Japanese title becomes 「新しいプロダクトをぶれずに作るための3つの文書」 and the English title \"Three documents that keep a new product on course\"; the slug becomes three-docs-new-product, so articles/, en/, and social/ product-docs-why-to-how.md move to three-docs-new-product.md, keeping en/'s dev.to id; and the marks name the article on rn by its new title 「AIをチームに迎えるにあたって私が求める5つのこと」.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
     }
   ]
 }
