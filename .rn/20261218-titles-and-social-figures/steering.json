@@ -32,15 +32,6 @@
   },
   "tasks": [
     {
-      "id": "002",
-      "task": "In CLAUDE.md, add the rule that an article's title has no \"name:\" lead and says what it gives its reader, replace the slug's example title with one that follows it, and make each social post attach a GIF or a figure of the article that shows its point, as the decisions say.",
-      "kind": "prompt",
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "generator",
-      "entry": "02-content"
-    },
-    {
       "id": "003",
       "task": "Add to the title's conditions of .rn/best-practices/article/best-practice.json the conditions of a good title that the spot title talk showed, as the decisions list them, each with its why and source.",
       "kind": "meta",

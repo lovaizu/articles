@@ -30,8 +30,8 @@ The title of an article says what the article gives its reader, with no lead of 
 
 One slug, a short form of the title of an article, names each of its files, so that each file shows which article it belongs to. For example, the slug of 「Gitのコミットを小さく保つ3つの習慣」 is `small-git-commits`. Zenn takes a slug of 12 to 50 characters of `a-z`, `0-9`, `-`, and `_`. The files of an article lie where each platform reads them:
 
-- `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
-- `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures, which the workflow `dev.to` sends.
+- `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures and GIFs, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
+- `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures and GIFs, which the workflow `dev.to` sends.
 - `social/<slug>.md` holds the posts of the article.
 - `figures/<slug>/` holds the SVG file of each figure, apart from `images/`, as Zenn takes only PNG, JPEG, GIF, and WebP files there.
 
