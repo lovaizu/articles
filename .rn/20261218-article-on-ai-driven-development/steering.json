@@ -5,7 +5,7 @@
       "task": "Draw the figure anew as the matrix that the user settles row by row: the waterfall and AI-driven development each as a table with the V-model's stages as columns and rows for the deliverables, people, and automation (and AI on the AI-driven side), with the change and the SSoT laid over it, as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files, as the decisions say.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "03-content"
     },
     {
