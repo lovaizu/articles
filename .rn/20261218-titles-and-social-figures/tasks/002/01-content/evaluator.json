@@ -1,0 +1,34 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N6",
+   "lines": [
+    "The title of an article says what the article gives its reader, with no lead of a name and a colon, such as `rn:`. Readers meet the title before they know the name, so the lead gives them nothing to go on, and it takes the first words that they read.",
+    "It attaches a GIF or a figure of the article that shows that point, so that its readers grasp the point at a glance: a GIF where the point is something moving on a screen, such as a tool in use, and a figure otherwise."
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "Readers meet the title before they know the name, so the lead gives them nothing to go on, and it takes the first words that they read.",
+    "On X, a GIF goes alone, as [X takes](https://docs.x.com/x-api/media/quickstart/best-practices) one animated GIF a post, with no other image.",
+    "No official source of LinkedIn says whether it plays an uploaded GIF, so check the preview of the post before it goes out."
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "The article best practice, `.rn/best-practices/article/best-practice.json`, holds the other conditions of a good title.",
+    "For example, the slug of 「Gitのコミットを小さく保つ3つの習慣」 is `small-git-commits`.",
+    "`social/<slug>.md` names the file."
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N4",
+   "good_when": "An agent whose post's point is a tool in use knows, from CLAUDE.md alone, where the GIF of an article lies in the repository and who makes it (the owner records it, or the agent may make it, and how), so that it names a real file in social/<slug>.md, or asks the owner for the recording, in place of guessing a folder that only the Figures section's SVG and PNG files are described for."
+  }
+ ]
+}

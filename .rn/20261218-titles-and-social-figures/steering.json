@@ -36,8 +36,9 @@
       "task": "In CLAUDE.md, add the rule that an article's title has no \"name:\" lead and says what it gives its reader, replace the slug's example title with one that follows it, and make each social post attach a GIF or a figure of the article that shows its point, as the decisions say.",
       "kind": "prompt",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
+      "evaluated": 1,
+      "next": "generator",
+      "entry": "02-content"
     },
     {
       "id": "003",
@@ -61,7 +62,8 @@
     "The rule on social posts in CLAUDE.md: each post attaches a GIF or a figure of the article that shows the point the post carries, a GIF where that point is something moving on a screen, such as a tool in use, and a figure otherwise; on X a GIF goes alone, as X takes one GIF a post and no other image with it. social/<slug>.md names the file, as it does now.",
     "CLAUDE.md's example of a slug takes a title that follows the new rule, and a slug that is a short form of that title, as CLAUDE.md defines a slug; the example need not be an article of the repository.",
     "The user's check: the pull request's diff of the four titles, the body sentence and the rules, and the titles shown on the drafts that Zenn and dev.to make for the pull request; the merge changes the titles of the live articles.",
-    "The user agreed to the plan after rn read all four articles: nothing in the bodies rests on the old titles but the sentence on the title's \"Right now\" (articles/right-now-ai-team.md line 89, en/right-now-ai-team.md line 87). It goes, and the next paragraph says Right now only as the origin of rn's name, as the user chose: 「この5つをAIのチームメンバーにも大事にしてほしくて、Claude Codeのプラグインを作りました。名前はrnです。最短で目的を果たすという意味を込めたRight nowを縮めました。」, the English the same; naming the five \"Right now\" anew in the body reads oddly to the user. The social posts don't name the titles."
+    "The user agreed to the plan after rn read all four articles: nothing in the bodies rests on the old titles but the sentence on the title's \"Right now\" (articles/right-now-ai-team.md line 89, en/right-now-ai-team.md line 87). It goes, and the next paragraph says Right now only as the origin of rn's name, as the user chose: 「この5つをAIのチームメンバーにも大事にしてほしくて、Claude Codeのプラグインを作りました。名前はrnです。最短で目的を果たすという意味を込めたRight nowを縮めました。」, the English the same; naming the five \"Right now\" anew in the body reads oddly to the user. The social posts don't name the titles.",
+    "Round 1 of CLAUDE.md (task 002) holds but for one gap: the post rule asks for a GIF of the article, and CLAUDE.md says no place for an article's GIF, where the spot article keeps its GIFs beside its PNG files in images/<slug>/ and en/images/<slug>/. Round 2 says those folders hold the article's GIFs too, and changes nothing else; who records a GIF stays out, as the post takes one that the article already holds. social/spot-claude-code-feedback.md stays as posted, as the user said."
   ],
   "flow": {
     "stages": [
