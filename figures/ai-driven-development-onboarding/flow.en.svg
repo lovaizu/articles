@@ -65,11 +65,13 @@
 <line x1="929" y1="567.5" x2="961" y2="567.5" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
 <rect x="355" y="430" width="570" height="275" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
 <text x="369" y="456" font-size="16" fill="#222222" font-weight="bold">Design, implementation, and UT, refined together in a loop</text>
+<text x="369" y="481" font-size="13" fill="#1a7f4b" font-weight="bold">A change goes round design, implementation, and UT as one</text>
 <path d="M 847.5 512 V 496 H 500.0 V 510" fill="none" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
 <rect x="365" y="514" width="270" height="104" rx="6" fill="#fdf1ee" stroke="#c8361d" stroke-width="2"/>
 <rect x="575" y="522" width="50" height="20" rx="10" fill="#c8361d"/>
 <text x="600" y="537" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">SSoT</text>
 <text x="377" y="538" font-size="14" fill="#222222" font-weight="bold">Design</text>
+<text x="429" y="538" font-size="11" fill="#666666">one source of the design</text>
 <text x="377" y="564" font-size="13" fill="#222222">OpenAPI YAML</text>
 <text x="377" y="582" font-size="13" fill="#222222">Skeleton + Javadoc</text>
 <text x="377" y="600" font-size="13" fill="#222222">DDL, SQL</text>
@@ -90,7 +92,7 @@
 <line x1="425" y1="705" x2="425" y2="731" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
 <text x="433" y="724" font-size="12" fill="#666666">draw</text>
 <line x1="840" y1="733" x2="840" y2="709" stroke="#c8361d" stroke-width="1.6" marker-end="url(#ar)"/>
-<text x="848" y="724" font-size="12" fill="#c8361d">feedback</text>
+<text x="832" y="724" font-size="12" fill="#c8361d" text-anchor="end">design feedback</text>
 <rect x="369" y="786" width="52" height="18" rx="9" fill="#444444"/>
 <text x="395.0" y="799" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">People</text>
 <text x="429" y="799" font-size="13" fill="#222222">People check and approve the design</text>
