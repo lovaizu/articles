@@ -1,93 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="980" viewBox="0 0 1280 980" font-family="Noto Sans JP" font-size="16" fill="#2b2b2b">
-<rect width="1280" height="980" fill="#f7f7f5"/>
-<text x="40" y="56" font-size="22" fill="#2b2b2b" font-weight="bold">Conventional development</text>
-<circle cx="240" cy="91.5" r="6.8" fill="#2b2b2b"/>
-<path d="M227.25,113.6 Q227.25,101.7 240,101.7 Q252.75,101.7 252.75,113.6 Z" fill="#2b2b2b"/>
-<text x="240" y="146" font-size="16" fill="#2b2b2b" text-anchor="middle">Requirements</text>
-<line x1="307.76" y1="141" x2="392.1" y2="141.0" stroke="#9a9a9a" stroke-width="1.2"/>
-<polygon points="399.12,141 392.1,144.5 392.1,137.5" fill="#9a9a9a"/>
-<circle cx="440" cy="91.5" r="6.8" fill="#2b2b2b"/>
-<path d="M427.25,113.6 Q427.25,101.7 440,101.7 Q452.75,101.7 452.75,113.6 Z" fill="#2b2b2b"/>
-<text x="440" y="146" font-size="16" fill="#2b2b2b" text-anchor="middle">Design</text>
-<line x1="480.88" y1="141" x2="544.6" y2="141.0" stroke="#9a9a9a" stroke-width="1.2"/>
-<polygon points="551.6,141 544.6,144.5 544.6,137.5" fill="#9a9a9a"/>
-<circle cx="640" cy="91.5" r="6.8" fill="#2b2b2b"/>
-<path d="M627.25,113.6 Q627.25,101.7 640,101.7 Q652.75,101.7 652.75,113.6 Z" fill="#2b2b2b"/>
-<text x="640" y="146" font-size="16" fill="#2b2b2b" text-anchor="middle">Coding &amp; unit test</text>
-<line x1="728.4" y1="141" x2="749.4" y2="141.0" stroke="#9a9a9a" stroke-width="1.2"/>
-<polygon points="756.4,141 749.4,144.5 749.4,137.5" fill="#9a9a9a"/>
-<circle cx="840" cy="91.5" r="6.8" fill="#2b2b2b"/>
-<path d="M827.25,113.6 Q827.25,101.7 840,101.7 Q852.75,101.7 852.75,113.6 Z" fill="#2b2b2b"/>
-<text x="840" y="146" font-size="16" fill="#2b2b2b" text-anchor="middle">Integration test</text>
-<line x1="923.6" y1="141" x2="971.8" y2="141.0" stroke="#9a9a9a" stroke-width="1.2"/>
-<polygon points="978.8,141 971.8,144.5 971.8,137.5" fill="#9a9a9a"/>
-<circle cx="1040" cy="91.5" r="6.8" fill="#2b2b2b"/>
-<path d="M1027.25,113.6 Q1027.25,101.7 1040,101.7 Q1052.75,101.7 1052.75,113.6 Z" fill="#2b2b2b"/>
-<text x="1040" y="146" font-size="16" fill="#2b2b2b" text-anchor="middle">System test</text>
-<text x="240" y="170" font-size="14" fill="#6e6e6e" text-anchor="middle">Word Excel</text>
-<text x="440" y="170" font-size="14" fill="#6e6e6e" text-anchor="middle">Word Excel</text>
-<path d="M640,160 C640,206 440,206 440,184" fill="none" stroke="#c8361d" stroke-width="1.8"/>
-<polygon points="440,180 435,190 445,190" fill="#c8361d"/>
-<path d="M640,160 C640,228 240,228 240,184" fill="none" stroke="#c8361d" stroke-width="1.8"/>
-<polygon points="240,180 235,190 245,190" fill="#c8361d"/>
-<text x="672" y="214" font-size="15" fill="#c8361d">Each change climbs back upstream and redoes each stage</text>
-<line x1="40" y1="268" x2="1240" y2="268" stroke="#dedede" stroke-width="1"/>
-<text x="40" y="314" font-size="22" fill="#2b2b2b" font-weight="bold">AI-driven development</text>
-<rect x="250" y="354" width="780" height="496" rx="56" fill="none" stroke="#c47f17" stroke-width="2.2"/>
-<polygon points="1030,680.0 1023,666.0 1037,666.0" fill="#c47f17"/>
-<polygon points="250,664.0 243,678.0 257,678.0" fill="#c47f17"/>
-<rect x="489" y="340" width="302" height="28" fill="#f7f7f5"/>
-<text x="640" y="360" font-size="16" fill="#3557a8" text-anchor="middle"><tspan font-weight="bold" font-size="17">AI</tspan>　Write Review Check results</text>
-<rect x="435" y="836" width="410" height="28" fill="#f7f7f5"/>
-<text x="640" y="856" font-size="16" fill="#23806e" text-anchor="middle"><tspan font-weight="bold" font-size="17">Automation</tspan>　Check consistency and coverage</text>
-<text x="640" y="884" font-size="14" fill="#23806e" text-anchor="middle">Compile Run SQL Build Static analysis Unit tests E2E tests Run test scripts</text>
-<text x="640" y="926" font-size="16" fill="#c47f17" text-anchor="middle" font-weight="bold">A change goes round this loop too, never back upstream</text>
-<rect x="310" y="400" width="660" height="404" rx="10" fill="#ffffff" stroke="#cfcfcf" stroke-width="1"/>
-<text x="332" y="432" font-size="16" fill="#2b2b2b" font-weight="bold">Repository</text>
-<text x="500" y="432" font-size="14" fill="#6e6e6e">Deliverables</text>
-<text x="808" y="432" font-size="14" fill="#6e6e6e">Format</text>
-<line x1="328" y1="448" x2="952" y2="448" stroke="#dedede"/>
-<text x="332" y="488" font-size="16" fill="#2b2b2b" font-weight="bold">Requirements*</text>
-<text x="500" y="488" font-size="15" fill="#2b2b2b">Business areas Business flows</text>
-<text x="500" y="512" font-size="15" fill="#2b2b2b">Business rules Glossary</text>
-<text x="808" y="488" font-size="14" fill="#6e6e6e">Markdown</text>
-<rect x="311" y="534" width="658" height="100" fill="#fbf1dd"/>
-<rect x="311" y="534" width="4" height="100" fill="#c47f17"/>
-<text x="332" y="564" font-size="16" fill="#2b2b2b" font-weight="bold">Design</text>
-<text x="332" y="588" font-size="15" fill="#c47f17" font-weight="bold">SSoT</text>
-<text x="500" y="564" font-size="15" fill="#2b2b2b">Screen skeleton OpenAPI DDL</text>
-<text x="500" y="588" font-size="15" fill="#2b2b2b">Logic skeleton + Javadoc SQL</text>
-<text x="808" y="564" font-size="14" fill="#6e6e6e">Markdown YAML</text>
-<text x="808" y="588" font-size="14" fill="#6e6e6e">Source code SQL</text>
-<text x="500" y="614" font-size="14" fill="#c47f17">The design is written and verified here</text>
-<line x1="328" y1="634" x2="952" y2="634" stroke="#dedede"/>
-<text x="332" y="664" font-size="16" fill="#2b2b2b" font-weight="bold">Coding &amp; unit test</text>
-<text x="500" y="664" font-size="15" fill="#2b2b2b">Source code Unit test code</text>
-<text x="808" y="664" font-size="14" fill="#6e6e6e">Source code</text>
-<line x1="328" y1="686" x2="952" y2="686" stroke="#dedede"/>
-<text x="332" y="716" font-size="16" fill="#2b2b2b" font-weight="bold">Integration test</text>
-<text x="500" y="716" font-size="15" fill="#2b2b2b">E2E test code</text>
-<text x="808" y="716" font-size="14" fill="#6e6e6e">Source code</text>
-<line x1="328" y1="738" x2="952" y2="738" stroke="#dedede"/>
-<text x="332" y="768" font-size="16" fill="#2b2b2b" font-weight="bold">System test</text>
-<text x="500" y="768" font-size="15" fill="#2b2b2b">Test scripts</text>
-<text x="808" y="768" font-size="14" fill="#6e6e6e">Scripts</text>
-<circle cx="135" cy="514.5" r="9.2" fill="#2b2b2b"/>
-<path d="M117.75,544.4 Q117.75,528.3 135,528.3 Q152.25,528.3 152.25,544.4 Z" fill="#2b2b2b"/>
-<text x="135" y="572" font-size="15" fill="#2b2b2b" text-anchor="middle">Interviews</text>
-<line x1="176" y1="534" x2="298.0" y2="534.0" stroke="#2b2b2b" stroke-width="1.4"/>
-<polygon points="306,534 298.0,538.0 298.0,530.0" fill="#2b2b2b"/>
-<rect x="1062" y="526" width="178" height="116" rx="8" fill="#ffffff" stroke="#cfcfcf"/>
-<text x="1151" y="552" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold">Views</text>
-<text x="1151" y="572" font-size="13" fill="#c47f17" text-anchor="middle">drawn from the SSoT</text>
-<text x="1151" y="600" font-size="15" fill="#2b2b2b" text-anchor="middle">Running screens</text>
-<text x="1151" y="622" font-size="15" fill="#2b2b2b" text-anchor="middle">Sequence diagrams</text>
-<line x1="974" y1="584" x2="1050.0" y2="584.0" stroke="#c47f17" stroke-width="1.6"/>
-<polygon points="1058,584 1050.0,588.0 1050.0,580.0" fill="#c47f17"/>
-<line x1="1151" y1="646" x2="1151.0" y2="674.0" stroke="#2b2b2b" stroke-width="1.4"/>
-<polygon points="1151,682 1147.0,674.0 1155.0,674.0" fill="#2b2b2b"/>
-<circle cx="1151" cy="702.5" r="9.2" fill="#2b2b2b"/>
-<path d="M1133.75,732.4 Q1133.75,716.3 1151,716.3 Q1168.25,716.3 1168.25,732.4 Z" fill="#2b2b2b"/>
-<text x="1151" y="760" font-size="15" fill="#2b2b2b" text-anchor="middle">Approval</text>
-<text x="40" y="958" font-size="14" fill="#6e6e6e">* Whether the requirements also run through AI and automation is still open</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="780" viewBox="0 0 840 780" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="840" height="780" fill="#f5f5f5"/>
+  <text x="28" y="40" fill="#666666" font-size="14">Conventional development</text>
+  <circle cx="100.0" cy="71.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M82.0,106.0 Q100.0,78.0 118.0,106.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <rect x="28.0" y="116" width="144" height="56" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="100.0" y="141" fill="#222222" text-anchor="middle">Requirements</text>
+  <text x="100.0" y="161" fill="#666666" font-size="13" text-anchor="middle">Word Excel</text>
+  <line x1="172.0" y1="144.0" x2="178.0" y2="144.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="178.0,139.0 188.0,144.0 178.0,149.0" fill="#666666"/>
+  <circle cx="260.0" cy="71.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M242.0,106.0 Q260.0,78.0 278.0,106.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <rect x="188.0" y="116" width="144" height="56" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="260.0" y="141" fill="#222222" text-anchor="middle">Design</text>
+  <text x="260.0" y="161" fill="#666666" font-size="13" text-anchor="middle">Word Excel</text>
+  <line x1="332.0" y1="144.0" x2="338.0" y2="144.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="338.0,139.0 348.0,144.0 338.0,149.0" fill="#666666"/>
+  <circle cx="420.0" cy="71.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M402.0,106.0 Q420.0,78.0 438.0,106.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <rect x="348.0" y="116" width="144" height="56" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="420.0" y="150" fill="#222222" text-anchor="middle">Coding &amp; unit test</text>
+  <line x1="492.0" y1="144.0" x2="498.0" y2="144.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="498.0,139.0 508.0,144.0 498.0,149.0" fill="#666666"/>
+  <circle cx="580.0" cy="71.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M562.0,106.0 Q580.0,78.0 598.0,106.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <rect x="508.0" y="116" width="144" height="56" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="580.0" y="150" fill="#222222" text-anchor="middle">Integration test</text>
+  <line x1="652.0" y1="144.0" x2="658.0" y2="144.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="658.0,139.0 668.0,144.0 658.0,149.0" fill="#666666"/>
+  <circle cx="740.0" cy="71.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M722.0,106.0 Q740.0,78.0 758.0,106.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <rect x="668.0" y="116" width="144" height="56" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="740.0" y="150" fill="#222222" text-anchor="middle">System test</text>
+  <path d="M420.0,172 C420.0,206 260.0,206 260.0,184" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="255.0,185 260.0,173 265.0,185" fill="#c8361d"/>
+  <path d="M420.0,172 C420.0,230 100.0,230 100.0,184" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="95.0,185 100.0,173 105.0,185" fill="#c8361d"/>
+  <text x="450.0" y="220" fill="#c8361d" font-size="14" font-weight="bold">Each change climbs back and redoes the stages</text>
+  <line x1="28" y1="262" x2="812" y2="262" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="300" fill="#666666" font-size="14">AI-driven development</text>
+  <rect x="190.0" y="316" width="460.0" height="388" rx="40" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="184.0,516.0 190.0,504.0 196.0,516.0" fill="#c8361d"/>
+  <polygon points="644.0,504.0 650.0,516.0 656.0,504.0" fill="#c8361d"/>
+  <rect x="250.0" y="360" width="340" height="300" fill="none" stroke="#999999" stroke-width="1.2"/>
+  <text x="266.0" y="386" fill="#666666" font-size="14">Repository</text>
+  <rect x="270.0" y="400" width="300" height="40" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="284.0" y="426" fill="#222222">Requirements</text>
+  <text x="556.0" y="426" fill="#666666" font-size="13" text-anchor="end">Markdown</text>
+  <rect x="270.0" y="450" width="300" height="40" fill="#ffffff" stroke="#222222" stroke-width="1.6"/>
+  <text x="284.0" y="476" fill="#222222">Design</text>
+  <text x="556.0" y="476" fill="#666666" font-size="13" text-anchor="end">Source code</text>
+  <text x="351.68" y="476" fill="#222222" font-size="14" font-weight="bold">SSoT</text>
+  <rect x="270.0" y="500" width="300" height="40" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="284.0" y="526" fill="#222222">Coding &amp; unit test</text>
+  <text x="556.0" y="526" fill="#666666" font-size="13" text-anchor="end">Source code</text>
+  <rect x="270.0" y="550" width="300" height="40" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="284.0" y="576" fill="#222222">Integration test</text>
+  <text x="556.0" y="576" fill="#666666" font-size="13" text-anchor="end">Source code</text>
+  <rect x="270.0" y="600" width="300" height="40" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <text x="284.0" y="626" fill="#222222">System test</text>
+  <text x="556.0" y="626" fill="#666666" font-size="13" text-anchor="end">Source code</text>
+  <rect x="330" y="302" width="180" height="28" fill="#f5f5f5"/>
+  <text x="420.0" y="322" text-anchor="middle">AI<tspan fill="#666666" font-size="14" dx="12">Write</tspan><tspan fill="#666666" font-size="14" dx="10">Review</tspan></text>
+  <rect x="331" y="690" width="177" height="28" fill="#f5f5f5"/>
+  <text x="420.0" y="710" text-anchor="middle">Automation<tspan fill="#666666" font-size="14" dx="12">Check</tspan></text>
+  <circle cx="80" cy="445.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M62.0,480.0 Q80,452.0 98.0,480.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <text x="80" y="504.0" fill="#222222" font-size="14" text-anchor="middle">Interviews</text>
+  <line x1="116" y1="470.0" x2="240.0" y2="470.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="240.0,465.0 250.0,470.0 240.0,475.0" fill="#666666"/>
+  <circle cx="760" cy="445.0" r="9.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M742.0,480.0 Q760,452.0 778.0,480.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <text x="760" y="504.0" fill="#222222" font-size="14" text-anchor="middle">Approval</text>
+  <line x1="590.0" y1="470.0" x2="714" y2="470.0" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="714,465.0 724,470.0 714,475.0" fill="#666666"/>
+  <text x="420.0" y="750" fill="#c8361d" font-size="14" font-weight="bold" text-anchor="middle">A change goes round this loop too, never back up the stages</text>
 </svg>
