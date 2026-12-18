@@ -153,19 +153,19 @@
 <text x="460.4" y="1014" font-size="16" fill="#1d5bb8" font-weight="bold">要件が変わっても 1つの元を直せば 自動化が毎回突き合わせる</text>
 <text x="48" y="1052" font-size="15" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="184" y="1052" font-size="15" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>
-<text x="48" y="1120" font-size="15" fill="#666b72" font-weight="bold">AI駆動開発が立つ土台</text>
+<text x="48" y="1120" font-size="15" fill="#666b72" font-weight="bold">AI駆動開発を支える考え方</text>
 <line x1="48" y1="1132" x2="1552" y2="1132" stroke="#1f2328" stroke-width="1.2"/>
-<text x="48" y="1168" font-size="16" fill="#1f2328" font-weight="bold">リポジトリ完結</text>
-<text x="48" y="1194" font-size="15" fill="#666b72">要件 設計 コード テストを</text>
-<text x="48" y="1215" font-size="15" fill="#666b72">すべて1つのリポジトリに置く</text>
+<text x="48" y="1168" font-size="16" fill="#1f2328" font-weight="bold">SSoT</text>
+<text x="48" y="1194" font-size="15" fill="#666b72">設計を検証できる形で書き</text>
+<text x="48" y="1215" font-size="15" fill="#666b72">人が読むビューをそこから作る</text>
 <line x1="432" y1="1146" x2="432" y2="1224" stroke="#d4d0c8" stroke-width="1"/>
-<text x="448" y="1168" font-size="16" fill="#1f2328" font-weight="bold">SSoTとビューの仕組み</text>
-<text x="448" y="1194" font-size="15" fill="#666b72">設計を検証できる形で書き</text>
-<text x="448" y="1215" font-size="15" fill="#666b72">人が読むビューをそこから作る</text>
+<text x="448" y="1168" font-size="16" fill="#1f2328" font-weight="bold">リポジトリ完結</text>
+<text x="448" y="1194" font-size="15" fill="#666b72">要件 設計 コード テストを</text>
+<text x="448" y="1215" font-size="15" fill="#666b72">すべて1つのリポジトリに置く</text>
 <line x1="832" y1="1146" x2="832" y2="1224" stroke="#d4d0c8" stroke-width="1"/>
-<text x="848" y="1168" font-size="16" fill="#1f2328" font-weight="bold">CIによるフィードバック</text>
-<text x="848" y="1194" font-size="15" fill="#666b72">コンパイルとテストの結果を</text>
-<text x="848" y="1215" font-size="15" fill="#666b72">すぐAIに返す</text>
+<text x="848" y="1168" font-size="16" fill="#1f2328" font-weight="bold">Learning by Doing</text>
+<text x="848" y="1194" font-size="15" fill="#666b72">新規参画者はリポジトリをcloneして</text>
+<text x="848" y="1215" font-size="15" fill="#666b72">AIと作りながら学ぶ</text>
 <text x="48" y="1270" font-size="15" fill="#666b72">※ 要件もAIと自動化で回すかは検討中</text>
 <text x="48" y="1292" font-size="15" fill="#666b72">成果物とツールは代表例</text>
 </svg>
