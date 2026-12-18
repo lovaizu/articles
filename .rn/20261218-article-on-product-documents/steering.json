@@ -2,7 +2,8 @@
   "tasks": [],
   "decisions": [
     "The work writes the article of Issue #22: the owner's thinking on the least that a product's documents need, from its why to its how, and on the views of its architecture.",
-    "As the user asked, each role (generator, evaluator, fixer, refactorer, inspector) runs on Sonnet: the orchestrator starts each with model \"sonnet\" on the Agent tool, and stays on Opus itself."
+    "As the user asked, each role (generator, evaluator, fixer, refactorer, inspector) runs on Sonnet: the orchestrator starts each with model \"sonnet\" on the Agent tool, and stays on Opus itself.",
+    "The article also serves the user's work: when the user joins a client's work to build something new, it is the first draft they hand over to share how they think about it (the user's words: 「rn？アーキテクチャの話＞これも新規に何か作る場合の考え方を伝えるたたき台にしたい」). The reader and the message are settled with that use in view."
   ],
   "flow": {
     "stages": [
