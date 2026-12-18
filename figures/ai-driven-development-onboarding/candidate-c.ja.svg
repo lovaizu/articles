@@ -27,6 +27,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-script" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></symbol>
 <symbol id="icon-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol>
 <symbol id="icon-repo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol>
+<symbol id="icon-yaml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1" /><path d="M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1" /></symbol>
+<symbol id="icon-sql" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol>
 </defs>
 <rect width="1600" height="1006" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
@@ -124,9 +126,13 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-md" x="302" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="336" y="747" font-size="16" fill="#666b72">Markdown</text>
 <use href="#icon-md" x="554.4" y="729" width="24" height="24" color="#4a5a70"/>
-<text x="588.4" y="747" font-size="16" fill="#666b72">Markdown YAML</text>
+<text x="588.4" y="747" font-size="16" fill="#666b72">Markdown</text>
+<use href="#icon-yaml" x="687" y="729" width="24" height="24" color="#4a5a70"/>
+<text x="721" y="747" font-size="16" fill="#666b72">YAML</text>
 <use href="#icon-code" x="554.4" y="763" width="24" height="24" color="#4a5a70"/>
-<text x="588.4" y="781" font-size="16" fill="#666b72">ソースコード SQL</text>
+<text x="588.4" y="781" font-size="16" fill="#666b72">ソースコード</text>
+<use href="#icon-sql" x="701" y="763" width="24" height="24" color="#4a5a70"/>
+<text x="735" y="781" font-size="16" fill="#666b72">SQL</text>
 <use href="#icon-code" x="806.8" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="840.8" y="747" font-size="16" fill="#666b72">ソースコード</text>
 <use href="#icon-code" x="1059.2" y="729" width="24" height="24" color="#4a5a70"/>
