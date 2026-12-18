@@ -8,8 +8,6 @@ published: false
 
 <!-- TODO(rn@ccpm): the opening lines, which a feed shows with the title: the trouble of a lead who runs a waterfall and hears of AI-driven development, and what this article shows, in the words of those readers. -->
 
-![ウォーターフォールは変更で工程を登ってやり直すのに対し、AI駆動開発は設計・実装・UTを一体で磨き、新規参画者はリポジトリで学ぶ図](/images/ai-driven-development-onboarding/flow.ja.png)
-
 <!-- TODO(rn@ccpm): the two candidates of the figure below are for the user to choose from; remove both once one becomes flow.ja.png. -->
 
 ![図の案a：全体像スライド](/images/ai-driven-development-onboarding/candidate-a.ja.png)
