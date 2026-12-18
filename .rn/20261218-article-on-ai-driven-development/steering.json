@@ -1,5 +1,53 @@
 {
-  "tasks": [],
+  "ost": {
+    "outcome": "Project leads, architects, and tech leads who decide the development process in contracted or SI waterfall work read the owner's article, take in the thinking of redesigning the work after the requirements, and the onboarding, to be driven by AI, and see the owner as one who can lead that, so that the owner's articles bring freelance work under their name, and the article and its figure serve the owner as a first draft when they join a client's work as support.",
+    "opportunities": [
+      {
+        "opportunity": "As one who decides the development process in SI waterfall work, I hear of AI-driven development, but what I read is AI taking over each task of the stages, or a Markdown spec that drifts back to the waterfall, and I can't see concretely how my process would change, what people still do, and whether it's safe to start.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn and in English on dev.to, built on one figure that sets the waterfall against AI-driven development: each stage's deliverables with the SSoT among them, the roles of people, AI, and automation, and how each meets a change. The body tells the agreed thinking, why the views exist for people to check and approve the design, and that each mechanism already exists and starts with no risk, and closes with a short list of what to prepare to start; social posts on X and LinkedIn lead to it.",
+            "target": true,
+            "assumptions": [
+              "The figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change.",
+              "A reader who runs a waterfall reads on without feeling their process denied.",
+              "The reader reads that each mechanism already exists and starts with no risk, and wants to try it."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Draw the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ai-driven-development-onboarding/ and en/images/ai-driven-development-onboarding/, and put articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, and social/ai-driven-development-onboarding.md in place in their final shape with published: false, each part that a later task writes marked TODO(rn@ccpm):, so that the user judges the figure before the body is written.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "002",
+      "task": "Write the Japanese article articles/ai-driven-development-onboarding.md natively in Japanese on the figure the user accepted.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "003",
+      "task": "Write the English article en/ai-driven-development-onboarding.md natively in English, holding the thinking and facts of the Japanese article the user accepted.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "004",
+      "task": "Write the posts of social/ai-driven-development-onboarding.md for X and LinkedIn by the rules of CLAUDE.md, from the articles the user accepted.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    }
+  ],
   "decisions": [
     "The request is Issue #24: an article of the owner's thinking on why development and onboarding are redesigned to be driven by AI, rather than AI taking over the tasks of the waterfall, with one figure that carries every point.",
     "A search on 2026-12-18 found no article that combines a design verified by compiling a skeleton with Javadoc and running SQL, the skeleton with Javadoc as the design deliverable, onboarding of human newcomers by making from a repository that holds everything, and one figure that sets the waterfall against AI-driven development with the roles of people, AI, and automation. The sharpest contrasts: the Digital Agency's 「AI駆動開発実践ガイドブック」 DS-930 (v1.0, 2026-12-17) keeps the seven stages common to waterfall and agile, each as AI use, verification, and a log (1.7.1, p.40), adds AI-Ready artifacts to the DS-100 deliverables (1.7.2, p.41), and names neither Javadoc, skeleton, DDL, nor compiling; spec-driven development (Spec Kit, Kiro) keeps a Markdown spec as the master and code as its output, which critics such as Marmelab's 'The Waterfall Strikes Back' call waterfall again; note.dev1x.org/tech/item/7580 (2026-06-23) packages waterfall documents as agent skills and itself concludes skills alone aren't enough; Qiita shouheitakai 2fa8fadb7ec7758c1890 (2026-12-08) makes acceptance criteria in Jira the single source of truth.",
@@ -17,10 +65,18 @@
     "stages": [
       {
         "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "awaited"
+      },
+      {
+        "stage": "inspection",
         "word": "awaited"
       }
     ],
-    "at": "hearing",
+    "at": "development-and-tests",
     "names": {
       "hearing": "ヒアリング",
       "requirements": "要件",
