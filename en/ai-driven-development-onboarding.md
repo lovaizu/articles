@@ -1,0 +1,36 @@
+---
+title: "AI-driven development redesigns the work after the requirements, and onboarding"
+published: false
+description: "TODO(rn@ccpm): one or two sentences that name the subject in the words of leads who run a waterfall."
+tags: ai, softwaredevelopment, architecture, onboarding
+---
+
+<!-- TODO(rn@ccpm): the opening lines, which a feed shows with the title: the trouble of a lead who runs a waterfall and hears of AI-driven development, and what this article shows, in the words of those readers. -->
+
+![Waterfall and AI-driven development side by side. In the waterfall, work goes from requirements to design, implementation and unit tests, and test; a change climbs back up to the affected stages and each stage is redone; a newcomer learns from a sample implementation and then joins. In AI-driven development, people decide the requirements; AI makes the SSoT (OpenAPI YAML, skeleton code with Javadoc, DDL, SQL), the implementation, and the unit tests together and refines them in a loop, while compiling, running SQL, and CI verify them; people check and approve the design in views drawn from the SSoT; a newcomer clones the repository and learns by making with AI.](images/ai-driven-development-onboarding/flow.en.png)
+
+<!-- TODO(rn@ccpm): the thinking: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them, and people keep the requirements. Written as the author's judgment, without denying the reader's waterfall. -->
+
+## People keep the requirements, and the work after them is redesigned
+
+<!-- TODO(rn@ccpm): what the figure shows, stage by stage: the deliverables, the roles of people, AI, and automation, and how each process meets a change. Only what the figure doesn't say. -->
+
+## Make the SSoT a design that a machine can verify
+
+<!-- TODO(rn@ccpm): real examples of the SSoT as short excerpts of a fictional business: OpenAPI YAML, skeleton code with Javadoc, DDL, and SQL, and how compiling and running SQL verify the design. -->
+
+## Draw views so that people can check and approve the design
+
+<!-- TODO(rn@ccpm): why the views exist (what code holds stays unseen until it's drawn, such as a sequence diagram to judge coupling and cohesion, and a diagram of SQL), that some have existing tools and AI makes the missing ones. No mention of delivery. -->
+
+## Newcomers learn by making
+
+<!-- TODO(rn@ccpm): onboarding by cloning the repository that holds the architecture and the development process, and learning by making with AI. -->
+
+## Each mechanism already exists, and starting carries no risk
+
+<!-- TODO(rn@ccpm): that each mechanism already exists and starts with no risk, as the author's judgment, with no case from the author's work. -->
+
+## What to prepare to start
+
+<!-- TODO(rn@ccpm): a short list to discuss at a client as it is: the repository that holds everything, the SSoT and the views, and feedback from CI. -->
