@@ -20,6 +20,13 @@
   },
   "tasks": [
     {
+      "id": "008",
+      "task": "Design the article anew, its title and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on what rn grasped of the elements and their links and on the comparison with the field's best practices and similar articles, as the decisions say.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
       "id": "007",
       "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
       "kind": "article",
@@ -52,11 +59,11 @@
     "The article's one thinking, as the user chose on 2026-12-18: three documents are enough, why the product exists (PV), what it does (README), and how it's built (ARCHITECTURE); each is written only on the one before it, and what can't be traced back is cut. The architecture's views are told as what the third document holds.",
     "The user chose on 2026-12-18 to see the title and the story once the design makes them, then to judge the Japanese article by reading it, and only on its OK are the English article and the social posts made, each then shown to them.",
     "The deliverables are articles/three-docs-new-product.md, en/three-docs-new-product.md, social/three-docs-new-product.md, and each figure's SVG file in figures/three-docs-new-product/ with its PNG file in images/three-docs-new-product/ or en/images/three-docs-new-product/, as Issue #22 and CLAUDE.md set; the slug is rn's choice and changes where the user's title asks.",
-    "Whether the article shows a case of the author's own, such as a short excerpt of rn's three documents (lovaizu/ccpm dev/rn/product-vision.md, plugins/rn/README.md, dev/rn/architecture.md; spot has no PV), is the design's to propose within the story, as the user said on 2026-12-18: the article is about the thinking, and the story settles what serves it; the user judges it when they see the title and the story.",
     "Round 1 of the title and story was made again, as the orchestrator weighed it: the Japanese text calls the third document アーキテクチャ文書, never 設計書; the placeholders in en/ and social/ pass the repository's pre-commit checks (Vale, textlint) so the Round can be committed; each part that makes a claim plans the reason it rests on, the author's own decision told in the first person where no source holds it (N5, N8); the architecture part says in a line where its views come from (arc42's solution strategy, C4, UML) (N7); the link to the article on rn is its full Zenn URL.",
-    "On 2026-12-19, after main took #28 (a title says what it gives its reader, with no lead of a name and a colon), the user chose the Japanese title 「新しいプロダクトをぶれずに作るための3つの文書」, as it says both what the reader gains and what the article holds; the English title is rn's, \"Three documents that keep a new product on course\", and the slug follows the title as three-docs-new-product. The story stands as Round 2 of task 001 made it, as its parts and headings hold under the new rule.",
-    "The body needs the author's own experience in two places, which only the user can give: in the opening, a moment in their own new build when a document drifted from the code or grew until no one read it; and in the close, how writing in the order vision, README, architecture went for them. The Japanese article's task asks the user for these before its first Round.",
-    "rn 0.17.0's steering closed the Japanese article's task as completed, unmade, each time the orchestrator closed the task before it (002 with 001, 006 with 005); the Japanese article is given again as a new task, and the user is told so the fault reaches rn's writer."
+    "rn 0.17.0's steering closed the Japanese article's task as completed, unmade, each time the orchestrator closed the task before it (002 with 001, 006 with 005); the Japanese article is given again as a new task, and the user is told so the fault reaches rn's writer.",
+    "On 2026-12-19 the user set the following, replacing the title and story of task 001 and the title they chose that day: the article holds no story of the author's experience, as it is an article of thinking; 'product' reads as a big product, but the thinking holds for any small thing built from zero, and the article says so; the title says not the number of documents but what the least elements and their links let the reader do, what they aim at, and what they prevent, and is settled anew in the design.",
+    "Before the story is designed, rn grasps the elements (the product vision, the README, the architecture document, and the parts each holds), how each links to the others, each one's aim, purpose, and intent, and what they make up for in each other, from rn 0.17.0's best practices and rn's own documents; then compares that with the field's best practices and with similar articles and thinking, in Japanese and in English; then designs the article on what that comparison shows, as the user wants no shallow article. The design is the title and story, shown to the user before any body is written.",
+    "The user opens a separate pull request that adds to the article rules that the article's design takes the most effort, and says when it's merged; rn then merges main in. Until then, the design goes on."
   ],
   "flow": {
     "stages": [
