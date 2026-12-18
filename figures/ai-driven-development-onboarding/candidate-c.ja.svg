@@ -9,7 +9,7 @@
 <text x="188.0" y="117.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
 <text x="228" y="117.5" font-size="15" fill="#666b72">各行はその担い手の作業（自動＝コンパイル テスト実行など）　各作業の意味は本文の用語定義で</text>
 <rect x="920" y="100" width="40" height="24" fill="#fbecb8"/>
-<text x="970" y="117.5" font-size="15" fill="#666b72">従来開発から変わるマス</text>
+<text x="970" y="117.5" font-size="15" fill="#666b72">上の表から変わるマス</text>
 <line x1="48" y1="166" x2="1552" y2="166" stroke="#1f2328" stroke-width="1.2"/>
 <text x="300" y="196" font-size="16" fill="#1f2328" font-weight="bold">要件定義</text>
 <text x="550.4" y="196" font-size="16" fill="#1f2328" font-weight="bold">設計</text>
@@ -47,23 +47,19 @@
 <line x1="176" y1="354" x2="1552" y2="354" stroke="#1f2328" stroke-width="1"/>
 <rect x="176" y="361" width="48" height="26" rx="13" fill="#4a4f57"/>
 <text x="200.0" y="379.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<text x="300" y="380" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
-<text x="300" y="402" font-size="16" fill="#1f2328">レビュー</text>
-<text x="550.4" y="380" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
-<text x="550.4" y="402" font-size="16" fill="#1f2328">レビュー</text>
-<text x="800.8" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1051.2" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1051.2" y="402" font-size="16" fill="#1f2328">結果確認</text>
-<text x="1301.6" y="380" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1301.6" y="402" font-size="16" fill="#1f2328">結果確認</text>
+<text x="300" y="380" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="550.4" y="380" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="800.8" y="380" font-size="16" fill="#1f2328">レビュー</text>
+<text x="1051.2" y="380" font-size="16" fill="#1f2328">レビュー 結果確認</text>
+<text x="1301.6" y="380" font-size="16" fill="#1f2328">レビュー 結果確認</text>
 <line x1="176" y1="410" x2="1552" y2="410" stroke="#d4d0c8" stroke-width="1"/>
 <rect x="176" y="417" width="48" height="26" rx="13" fill="#1d5bb8"/>
 <text x="200.0" y="435.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<text x="300" y="436" font-size="16" fill="#666b72">―</text>
-<text x="550.4" y="436" font-size="16" fill="#666b72">―</text>
-<text x="800.8" y="436" font-size="16" fill="#666b72">―</text>
-<text x="1051.2" y="436" font-size="16" fill="#666b72">―</text>
-<text x="1301.6" y="436" font-size="16" fill="#666b72">―</text>
+<text x="300" y="436" font-size="16" fill="#1f2328">文書をMD化 作成 チェック</text>
+<text x="550.4" y="436" font-size="16" fill="#1f2328">文書をMD化 作成 チェック</text>
+<text x="800.8" y="436" font-size="16" fill="#1f2328">作成 チェック</text>
+<text x="1051.2" y="436" font-size="16" fill="#1f2328">作成 チェック</text>
+<text x="1301.6" y="436" font-size="16" fill="#1f2328">作成 チェック</text>
 <line x1="176" y1="450" x2="1552" y2="450" stroke="#d4d0c8" stroke-width="1"/>
 <rect x="176" y="457" width="56" height="26" rx="13" fill="#2e7d4f"/>
 <text x="204.0" y="475.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
@@ -78,11 +74,13 @@
 <line x1="786.8" y1="210" x2="786.8" y2="490" stroke="#d4d0c8" stroke-width="1"/>
 <line x1="1037.2" y1="210" x2="1037.2" y2="490" stroke="#d4d0c8" stroke-width="1"/>
 <line x1="1287.6" y1="210" x2="1287.6" y2="490" stroke="#d4d0c8" stroke-width="1"/>
-<text x="300" y="518" font-size="17" fill="#c0392b" font-weight="bold">設計書とコードの食い違いを 人が工程ごとに手で突き合わせ続ける</text>
+<text x="300" y="518" font-size="17" fill="#c0392b" font-weight="bold">設計書とコードの食い違いを 工程ごとにAIと人が突き合わせ続ける</text>
 <line x1="176" y1="534" x2="1552" y2="534" stroke="#d4d0c8" stroke-width="1"/>
 <text x="176" y="560" font-size="16" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="300" y="560" font-size="16" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
-<text x="104.0" y="399.0" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
+<text x="104.0" y="376.0" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発を</text>
+<text x="104.0" y="400.0" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">そのまま</text>
+<text x="104.0" y="424.0" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">AIで回す</text>
 <line x1="48" y1="574" x2="1552" y2="574" stroke="#1f2328" stroke-width="2"/>
 <rect x="48" y="574" width="112" height="386" fill="#e6eefa"/>
 <rect x="286" y="678" width="250.4" height="62" fill="#fbecb8"/>
@@ -111,7 +109,6 @@
 <line x1="176" y1="740" x2="1552" y2="740" stroke="#1f2328" stroke-width="1"/>
 <rect x="286" y="740" width="250.4" height="56" fill="#fbecb8"/>
 <rect x="536.4" y="740" width="250.4" height="56" fill="#fbecb8"/>
-<rect x="786.8" y="740" width="250.4" height="56" fill="#fbecb8"/>
 <rect x="1037.2" y="740" width="250.4" height="56" fill="#fbecb8"/>
 <rect x="1287.6" y="740" width="264.4" height="56" fill="#fbecb8"/>
 <rect x="286" y="796" width="250.4" height="40" fill="#fbecb8"/>
