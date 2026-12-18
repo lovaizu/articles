@@ -1,0 +1,15 @@
+{
+ "result": "evaluated",
+ "good": [
+  {"condition": "N4", "lines": ["各文書は新しくないが、つなぎ方（1つの方針、さかのぼれないものは削る規則、各文書が書く水準）が新しい、と一言で答え、各部分への道案内にする。", "調べた範囲で、3つの最小限の文書の関係を答える記事は見つからなかった、と調べた事実として述べる"]},
+  {"condition": "N5", "lines": ["根拠: rn 0.17.0のproduct-visionのbest-practice.jsonとtemplate.md、rn自身のdev/rn/product-vision.md", "規則の根拠は、私の判断（出典なし）と、rnで実際に削った例1つを、実際のrnの記録から選んで示す"]},
+  {"condition": "N6", "lines": ["Böckelerの記事（martinfowler.com、sdd-3-tools）は、小さなバグが4つのユーザーストーリーと16の受け入れ基準になり「ハンマーでナッツを割る」ようだったこと", "執筆前に各引用を原文で再確認する。記事の日付は2025年秋で、道具は変わりうるので、「当時」と添える"]},
+  {"condition": "N8", "lines": ["この記事全体の考えは私の判断として一人称で述べ（出典はない）、各部分でその理由を見せる。", "rnで実際に削った例1つを、実際のrnの記録から選んで示す（削ったもの、削ったときの理由、削ったあとに起きたこと。"]}
+ ],
+ "more": [
+  {"condition": "N1", "good_when": "A reader sees a title that reads one way and claims only what the article can show. Now 「ずれない」「増えず」 read as absolutes (the article's own section says drift is only prevented for content written at the unchanging level, and the code can still diverge), and 「1つの方針」 and 「つなげば」 leave the reader unsure what is linked and by what. The title names, in the readers' search words, what they get (fewer documents that stay true to the implementation, or a softer 「ずれにくい」) and what the link is, and the opening in the feed makes sense with it. The third candidate is rejected for missing search words, yet the chosen one also carries no search word for the three document kinds."},
+  {"condition": "N2", "good_when": "A reader who finishes can say the one thinking back in two sentences, and each section is needed for it. Now the opening plus eight sections is a lot: 「さかのぼれないものは削るので増えず…」 restates the center section's consequence and the opening's claim, and 「使い始めるときは…」 and 「小さなものには…」 both do the job of showing the thinking in use. Each part that a reader could skip without losing the thinking is merged into the part it repeats or left out."},
+  {"condition": "N3", "good_when": "A reader who is an engineer about to build a new product meets each term explained in a few words at first use. Now 「1つの方針」, 「成果指標」, 「コンセプト」, 「歩く骨組み」, Goodhart, OKR, ISO 42010 and 「トレーサビリティ」 are planned without a stated first-use explanation, and 「1つの方針」 is used in the title before it is defined."},
+  {"condition": "N7", "good_when": "A reader who knows Spec Kit finds it described as the field reads it. Now the plan says the Spec Kit constitution is 「プロダクトごとの方針ではなく汎用の規則」, but the constitution is written per project as its governing principles, so it is the closest thing in the field to the planned 1つの方針 and the claim of newness must rest on what differs (it is not carried into README and architecture as a traced chain), not on it being generic. The same check holds for the claims on ADR (「親を持たず」), Pichler and Moore (「1文の宣言で止まる」), and Goodhart as the reason for no target values, each to be confirmed against its primary source."}
+ ]
+}
