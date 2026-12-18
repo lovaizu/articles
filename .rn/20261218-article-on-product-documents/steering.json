@@ -24,7 +24,8 @@
       "task": "Design the article anew, its title and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on what rn grasped of the elements and their links and on the comparison with the field's best practices and similar articles, as the decisions say.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "007",
