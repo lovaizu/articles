@@ -67,9 +67,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1324.6" y="325" font-size="15" fill="#1d5bb8">リポジトリ</text>
 <text x="168" y="363" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-wx" x="302" y="345" width="50" height="24" color="#4a5a70"/>
-<text x="362" y="363" font-size="16" fill="#666b72">Word Excel</text>
+<text x="362" y="363" font-size="16" fill="#666b72">Office</text>
 <use href="#icon-wx" x="554.4" y="345" width="50" height="24" color="#4a5a70"/>
-<text x="614.4" y="363" font-size="16" fill="#666b72">Word Excel</text>
+<text x="614.4" y="363" font-size="16" fill="#666b72">Office</text>
 <use href="#icon-code" x="806.8" y="345" width="24" height="24" color="#4a5a70"/>
 <text x="840.8" y="363" font-size="16" fill="#666b72">ソースコード</text>
 <use href="#icon-code" x="1059.2" y="345" width="24" height="24" color="#4a5a70"/>
