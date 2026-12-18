@@ -1,0 +1,7 @@
+{
+  "result": "made",
+  "files": [
+    "scripts/devto.mjs",
+    "scripts/devto.test.mjs"
+  ]
+}
