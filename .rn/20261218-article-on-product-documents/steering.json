@@ -1,0 +1,25 @@
+{
+  "tasks": [],
+  "decisions": [
+    "The work writes the article of Issue #22: the owner's thinking on the least that a product's documents need, from its why to its how, and on the views of its architecture.",
+    "As the user asked, each role (generator, evaluator, fixer, refactorer, inspector) runs on Sonnet: the orchestrator starts each with model \"sonnet\" on the Agent tool, and stays on Opus itself."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "awaited"
+      }
+    ],
+    "at": "hearing",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.17.0"
+}
