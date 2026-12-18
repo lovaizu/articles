@@ -10,8 +10,6 @@ published: false
 
 <!-- TODO(rn@ccpm): the two candidates of the figure below are for the user to choose from; remove both once one becomes flow.ja.png. -->
 
-![図の案a：全体像スライド](/images/ai-driven-development-onboarding/candidate-a.ja.png)
-
 ![図の案c：インフォグラフィック](/images/ai-driven-development-onboarding/candidate-c.ja.png)
 
 <!-- TODO(rn@ccpm): a glossary of the terms that the figure marks only by who does them: ヒアリング, 作成, チェック (consistency and coverage, by compiling, running SQL, building, static analysis, and tests), レビュー (AI does it, and people approve it on the views), 結果確認, and the three marks 人, AI, and 自動. -->
