@@ -50,9 +50,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <rect x="48" y="228" width="1504" height="368" rx="12" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <rect x="48" y="228" width="104" height="368" rx="12" fill="#ecebe6"/>
 <rect x="140" y="228" width="12" height="368" rx="0" fill="#ecebe6"/>
-<text x="100" y="395" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発を</text>
-<text x="100" y="419" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">そのまま</text>
-<text x="100" y="443" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">AIで回す</text>
+<text x="100" y="419" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
 <text x="168" y="261" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
 <text x="302" y="261" font-size="16" fill="#1f2328" font-weight="bold">業務分割 業務フロー</text>
 <text x="302" y="283" font-size="16" fill="#1f2328" font-weight="bold">業務ルール 用語集</text>
