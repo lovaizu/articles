@@ -1,4 +1,5 @@
 ---
+id: 5298456
 title: "AI-driven development redesigns the work after the requirements, and onboarding"
 published: false
 description: "TODO(rn@ccpm): one or two sentences that name the subject in the words of leads who run a waterfall."
