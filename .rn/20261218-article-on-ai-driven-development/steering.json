@@ -1,0 +1,24 @@
+{
+  "tasks": [],
+  "decisions": [
+    "The request is Issue #24: an article of the owner's thinking on why development and onboarding are redesigned to be driven by AI, rather than AI taking over the tasks of the waterfall, with one figure that carries every point."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "awaited"
+      }
+    ],
+    "at": "hearing",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "点検"
+    }
+  },
+  "rn": "0.17.0"
+}
