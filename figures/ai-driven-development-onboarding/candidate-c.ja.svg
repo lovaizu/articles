@@ -97,12 +97,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1311.6" y="479" font-size="16" fill="#1f2328">作成 チェック</text>
 <rect x="290" y="497" width="1250" height="34" rx="6" fill="#e4f4f0"/>
 <use href="#icon-auto" x="166" y="499" width="30" height="30" color="#14957b" fill="#14957b"/>
-<text x="202" y="520.5" font-size="17" fill="#14957b" font-weight="bold">自動</text>
+<text x="202" y="520.5" font-size="17" fill="#14957b" font-weight="bold">自動化</text>
 <text x="302" y="519" font-size="16" fill="#666b72">―</text>
 <text x="554.4" y="519" font-size="16" fill="#666b72">―</text>
-<text x="806.8" y="519" font-size="16" fill="#1f2328">チェック</text>
-<text x="1059.2" y="519" font-size="16" fill="#1f2328">チェック</text>
-<text x="1311.6" y="519" font-size="16" fill="#1f2328">チェック</text>
+<text x="806.8" y="519" font-size="16" fill="#1f2328">ユニットテスト</text>
+<text x="1059.2" y="519" font-size="16" fill="#1f2328">E2Eテスト</text>
+<text x="1311.6" y="519" font-size="16" fill="#1f2328">スクリプト実行</text>
 <line x1="164" y1="541" x2="1540" y2="541" stroke="#c9c5bc" stroke-width="1"/>
 <text x="168" y="573" font-size="15" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="302" y="573" font-size="16" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
@@ -157,11 +157,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1311.6" y="863" font-size="16" fill="#1f2328">作成 レビュー 結果確認</text>
 <rect x="290" y="881" width="1250" height="34" rx="6" fill="#e4f4f0"/>
 <use href="#icon-auto" x="166" y="883" width="30" height="30" color="#14957b" fill="#14957b"/>
-<text x="202" y="904.5" font-size="17" fill="#14957b" font-weight="bold">自動</text>
-<text x="554.4" y="903" font-size="16" fill="#1f2328">チェック</text>
-<text x="806.8" y="903" font-size="16" fill="#1f2328">チェック</text>
-<text x="1059.2" y="903" font-size="16" fill="#1f2328">チェック</text>
-<text x="1311.6" y="903" font-size="16" fill="#1f2328">チェック</text>
+<text x="202" y="904.5" font-size="17" fill="#14957b" font-weight="bold">自動化</text>
+<text x="554.4" y="903" font-size="16" fill="#1f2328">コンパイル SQL実行</text>
+<text x="806.8" y="903" font-size="16" fill="#1f2328">ユニットテスト</text>
+<text x="1059.2" y="903" font-size="16" fill="#1f2328">E2Eテスト</text>
+<text x="1311.6" y="903" font-size="16" fill="#1f2328">スクリプト実行</text>
 <line x1="164" y1="925" x2="1540" y2="925" stroke="#c9c5bc" stroke-width="1"/>
 <text x="168" y="957" font-size="15" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="302" y="957" font-size="16" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>

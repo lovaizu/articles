@@ -56,9 +56,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="1148" y1="200" x2="1226" y2="200" stroke="#1f2328" stroke-width="2"/>
 <polygon points="1236,200 1224,194 1224,206" fill="#1f2328"/>
 <use href="#icon-auto" x="1246" y="185" width="30" height="30" color="#14957b" fill="#14957b"/>
-<text x="1282" y="206.5" font-size="17" fill="#14957b" font-weight="bold">自動</text>
-<text x="1328" y="197" font-size="16" fill="#1f2328">コンパイル・テストで</text>
-<text x="1328" y="219" font-size="16" fill="#1f2328">毎回突き合わせる</text>
+<text x="1282" y="206.5" font-size="17" fill="#14957b" font-weight="bold">自動化</text>
+<text x="1345" y="197" font-size="16" fill="#1f2328">コンパイル・テストで</text>
+<text x="1345" y="219" font-size="16" fill="#1f2328">毎回突き合わせる</text>
 <line x1="1148" y1="272" x2="1226" y2="272" stroke="#1f2328" stroke-width="2"/>
 <polygon points="1236,272 1224,266 1224,278" fill="#1f2328"/>
 <text x="1248" y="266" font-size="16" fill="#1f2328">人が読むビューを描き</text>
