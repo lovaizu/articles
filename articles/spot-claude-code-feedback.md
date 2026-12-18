@@ -1,5 +1,5 @@
 ---
-title: "spot：Claude Codeへのフィードバックをもっと気軽に"
+title: "Claude Codeが作ったものをその場でレビューできるプラグイン"
 emoji: "🍷"
 type: "tech"
 topics: ["claudecode", "ai", "ai駆動開発", "コードレビュー", "markdown"]
