@@ -1,0 +1,66 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Change the titles of articles/right-now-ai-team.md, en/right-now-ai-team.md, articles/spot-claude-code-feedback.md and en/spot-claude-code-feedback.md to the ones the user chose, and in each right-now article drop the sentence on the title's \"Right now\" and say Right now as the origin of rn's name, as the decisions give it; change nothing else.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer"
+    },
+    {
+      "id": "002",
+      "task": "In CLAUDE.md, add the rule that an article's title has no \"name:\" lead and says what it gives its reader, replace the slug's example title with one that follows it, and make each social post attach a GIF or a figure of the article that shows its point, as the decisions say.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "003",
+      "task": "Add to the title's conditions of .rn/best-practices/article/best-practice.json the conditions of a good title that the spot title talk showed, as the decisions list them, each with its why and source.",
+      "kind": "meta",
+      "stage": "development-and-tests",
+      "next": "generator"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; each article is written in its own language and CLAUDE.md and the work's records in English, as the user's CLAUDE.md and the repository's CLAUDE.md set.",
+    "The user agreed to the work as rn took it: the four titles of the two published articles drop the \"name:\" lead and say what the article gives its reader, with slugs and URLs unchanged; CLAUDE.md gains a rule against the lead, with a new example title for the slug, and a rule that each social post carries a GIF or a figure; the posted social/ files stay as they are.",
+    "X takes one GIF a post, never with other images; Zenn takes a GIF of up to 3 MB in images/; no official source says whether LinkedIn plays an uploaded GIF (rn's search, 2026-12-18).",
+    "The Japanese title of right-now-ai-team becomes 「AIをチームに迎えるにあたって私が求める5つのこと」 and its English title \"Five things I ask of AI on my team\" (the user's choice).",
+    "The user doesn't read English well: rn takes each English title that says what the chosen Japanese title says, without asking.",
+    "The Japanese title of spot-claude-code-feedback becomes 「Claude Codeが作ったものをその場でレビューできるプラグイン」, its English title \"A plugin to review what Claude Code made, right in place\" (the user's choice); the bodies keep フィードバック/feedback for the author's act, as the article on spot decided.",
+    "What the spot title talk showed of a good title, by the user's words and rn's search: it says what the reader gains, not the means (\"それは手段\"); it tells what the thing is once no \"name:\" lead does (\"spotとは？\"); its words read one way only (\"Claude Codeへのフィードバック\" reads as feedback on the product); it holds what only this subject has, not what other tools already do (a browser chat exists as claude.ai/code); it's short and reads naturally; it uses the words its readers search by (レビュー/review lead in Zenn, Qiita and Show HN titles, 2025-2026); it states, not asks (Fang & Wheeler 2026 found question titles reduce engagement).",
+    "The rule against the \"name:\" lead goes in CLAUDE.md; the other conditions of a good title that the spot title talk showed go into the title's conditions of the article best practice (.rn/best-practices/article/), which already holds the title's rules, so no rule stands in two places (the user's choice).",
+    "The flow is development and tests, then the inspection: the titles and the rules are settled in the hearing, so no requirements or design; no refactoring, as each change is a few lines in place.",
+    "The rule on social posts in CLAUDE.md: each post attaches a GIF or a figure of the article that shows the point the post carries, a GIF where that point is something moving on a screen, such as a tool in use, and a figure otherwise; on X a GIF goes alone, as X takes one GIF a post and no other image with it. social/<slug>.md names the file, as it does now.",
+    "CLAUDE.md's example of a slug takes a title that follows the new rule, and a slug that is a short form of that title, as CLAUDE.md defines a slug; the example need not be an article of the repository.",
+    "The user's check: the pull request's diff of the four titles, the body sentence and the rules, and the titles shown on the drafts that Zenn and dev.to make for the pull request; the merge changes the titles of the live articles.",
+    "The user agreed to the plan after rn read all four articles: nothing in the bodies rests on the old titles but the sentence on the title's \"Right now\" (articles/right-now-ai-team.md line 89, en/right-now-ai-team.md line 87). It goes, and the next paragraph says Right now only as the origin of rn's name, as the user chose: 「この5つをAIのチームメンバーにも大事にしてほしくて、Claude Codeのプラグインを作りました。名前はrnです。最短で目的を果たすという意味を込めたRight nowを縮めました。」, the English the same; naming the five \"Right now\" anew in the body reads oddly to the user. The social posts don't name the titles."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "awaited"
+      },
+      {
+        "stage": "inspection",
+        "word": "awaited"
+      }
+    ],
+    "at": "development-and-tests",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "検査"
+    }
+  },
+  "rn": "0.17.0"
+}
