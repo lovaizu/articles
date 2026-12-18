@@ -159,7 +159,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="164" y1="925" x2="1540" y2="925" stroke="#c9c5bc" stroke-width="1"/>
 <text x="168" y="957" font-size="15" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="302" y="957" font-size="16" fill="#1f2328">リポジトリをcloneして AIと作りながら学ぶ</text>
-<text x="48" y="1022" font-size="15" fill="#666b72">成果物は代表例</text>
 <text x="1552" y="1022" font-size="15" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
 </g>
 </svg>
