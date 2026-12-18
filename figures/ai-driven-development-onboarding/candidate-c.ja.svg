@@ -125,14 +125,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="168" y="747" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-md" x="302" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="336" y="747" font-size="16" fill="#666b72">Markdown</text>
-<use href="#icon-md" x="554.4" y="729" width="24" height="24" color="#4a5a70"/>
-<text x="588.4" y="747" font-size="16" fill="#666b72">Markdown</text>
-<use href="#icon-yaml" x="687" y="729" width="24" height="24" color="#4a5a70"/>
-<text x="721" y="747" font-size="16" fill="#666b72">YAML</text>
-<use href="#icon-code" x="554.4" y="763" width="24" height="24" color="#4a5a70"/>
-<text x="588.4" y="781" font-size="16" fill="#666b72">ソースコード</text>
-<use href="#icon-sql" x="701" y="763" width="24" height="24" color="#4a5a70"/>
-<text x="735" y="781" font-size="16" fill="#666b72">SQL</text>
+<use href="#icon-code" x="554.4" y="729" width="24" height="24" color="#4a5a70"/>
+<text x="588.4" y="747" font-size="16" fill="#666b72">ソースコード</text>
+<use href="#icon-yaml" x="554.4" y="763" width="24" height="24" color="#4a5a70"/>
+<text x="588.4" y="781" font-size="16" fill="#666b72">YAML</text>
+<use href="#icon-sql" x="667" y="763" width="24" height="24" color="#4a5a70"/>
+<text x="701" y="781" font-size="16" fill="#666b72">SQL</text>
 <use href="#icon-code" x="806.8" y="729" width="24" height="24" color="#4a5a70"/>
 <text x="840.8" y="747" font-size="16" fill="#666b72">ソースコード</text>
 <use href="#icon-code" x="1059.2" y="729" width="24" height="24" color="#4a5a70"/>
