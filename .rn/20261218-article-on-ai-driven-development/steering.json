@@ -1,31 +1,12 @@
 {
-  "ost": {
-    "outcome": "Project leads, architects, and tech leads who decide the development process in contracted or SI waterfall work read the owner's article, take in the thinking of redesigning the work after the requirements, and the onboarding, to be driven by AI, and see the owner as one who can lead that, so that the owner's articles bring freelance work under their name, and the article and its figure serve the owner as a first draft when they join a client's work as support.",
-    "opportunities": [
-      {
-        "opportunity": "As one who decides the development process in SI waterfall work, I hear of AI-driven development, but what I read is AI taking over each task of the stages, or a Markdown spec that drifts back to the waterfall, and I can't see concretely how my process would change, what people still do, and whether it's safe to start.",
-        "solutions": [
-          {
-            "solution": "An article in Japanese on Zenn and in English on dev.to, built on one figure that sets the waterfall against AI-driven development: each stage's deliverables with the SSoT among them, the roles of people, AI, and automation, and how each meets a change. The body tells the agreed thinking, why the views exist for people to check and approve the design, and that each mechanism already exists and starts with no risk, and closes with a short list of what to prepare to start; social posts on X and LinkedIn lead to it.",
-            "target": true,
-            "assumptions": [
-              "The figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change.",
-              "A reader who runs a waterfall reads on without feeling their process denied.",
-              "The reader reads that each mechanism already exists and starts with no risk, and wants to try it."
-            ]
-          }
-        ]
-      }
-    ]
-  },
   "tasks": [
     {
       "id": "001",
       "task": "Draw the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ai-driven-development-onboarding/ and en/images/ai-driven-development-onboarding/, and put articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, and social/ai-driven-development-onboarding.md in place in their final shape with published: false, each part that a later task writes marked TODO(rn@ccpm):, so that the user judges the figure before the body is written.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
+      "evaluated": 1,
+      "next": "generator"
     },
     {
       "id": "002",
@@ -60,7 +41,8 @@
     "The article is also the owner's first draft for passing the thinking on to a client's project leads and architects when the owner joins their work as support, in the user's words of 2026-12-18 「AIDD＞仕事で支援入る際に考え方を伝えるたたき台にしたい」.",
     "The article's thinking, as the user agreed on 2026-12-18: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them. People keep the requirements (business flows, business rules, business terms) as before. The design is made as an SSoT that compiling and running SQL verify (OpenAPI, skeleton code with Javadoc, DDL, SQL), together with the implementation and the unit tests; the repository holds everything, and CI gives feedback. What people need to check and approve the design is drawn from the SSoT as views. Then the design, the implementation, and the unit tests are refined together without climbing back up the stages at each change, and a newcomer clones the repository and learns by making with AI. Each mechanism already exists; only the thinking changes, so it can start with no risk.",
     "Views exist so that people can check and approve the design: what code holds can stay unseen until it's drawn, such as a sequence diagram to judge coupling and cohesion, and SQL, which those who read SQL can read, but which a diagram makes clear. Some views have existing tools and some don't, and AI makes the missing ones quickly. The article doesn't speak of deliverables for delivery (納品), as the user said on 2026-12-18.",
-    "So that the article serves as a first draft at a client: the figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change, for a meeting where it's shown alone; the article doesn't deny the client's waterfall, and keeps the requirements with people; and it closes with a short list of what to prepare to start (the repository holding everything, the views, CI) that can be discussed at a client as it is."
+    "So that the article serves as a first draft at a client: the figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change, for a meeting where it's shown alone; the article doesn't deny the client's waterfall, and keeps the requirements with people; and it closes with a short list of what to prepare to start (the repository holding everything, the views, CI) that can be discussed at a client as it is.",
+    "Round 1 of the figure showed every point but two, which Round 2 mends and nothing else: the AI-driven side says nowhere how it meets a change, so a label on its loop says that a change goes round the design, the implementation, and the unit tests as one, in the place of the waterfall's red label; and SSoT, which an SI lead may not know, gets a gloss of a few words in the figure. 「指摘」 on the arrow from the views may say what goes back. UT, CI, and DDL stay unexplained, as SI leads know them, and 「従来の」 stays, as it is the user's own word."
   ],
   "flow": {
     "stages": [
