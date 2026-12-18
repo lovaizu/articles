@@ -44,7 +44,7 @@
       "task": "Add to the title's conditions of .rn/best-practices/article/best-practice.json the conditions of a good title that the spot title talk showed, as the decisions list them, each with its why and source.",
       "kind": "meta",
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "01-content"
     }
   ],
