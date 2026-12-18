@@ -35,7 +35,7 @@
 <line x1="319" y1="148.0" x2="351" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
 <line x1="624" y1="148.0" x2="656" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
 <line x1="929" y1="148.0" x2="961" y2="148.0" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
-<path d="M 1097.5 226 V 256 H 182.5 V 230" fill="none" stroke="#c8361d" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 792.5 226 V 256 H 182.5 V 230" fill="none" stroke="#c8361d" stroke-width="1.6" marker-end="url(#arr)"/>
 <line x1="487.5" y1="256" x2="487.5" y2="230" stroke="#c8361d" stroke-width="1.6" marker-end="url(#ar)"/>
 <text x="640" y="278" font-size="13" fill="#c8361d" text-anchor="middle">変更が入ると、影響する工程まで登り、各工程をやり直す</text>
 <rect x="50" y="294" width="1180" height="44" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
