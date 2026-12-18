@@ -6,7 +6,8 @@
     "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, and the work's records in English, as CLAUDE.md sets.",
     "The readers are those who decide the development process and how the design is made in contracted or SI waterfall development: project leads, architects, and tech leads. The implementer's view goes in as real examples of the SSoT, as the user chose on 2026-12-18.",
     "The user chose the stages hearing, development and tests, and inspection on 2026-12-18. The figure is shown to the user first, and the article body starts on their word; then the Japanese article, the English article, and the social posts, each shown to the user in turn.",
-    "The deliverables are articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, social/ai-driven-development-onboarding.md, and the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ and en/images/, as CLAUDE.md sets. The slug is rn's choice and changes where the user's title asks."
+    "The deliverables are articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, social/ai-driven-development-onboarding.md, and the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ and en/images/, as CLAUDE.md sets. The slug is rn's choice and changes where the user's title asks.",
+    "The article tells no case from the owner's work and rests on its thinking and the figure, as the user chose on 2026-12-18 in their words 「ポイントは考え方を変えるであって、仕組み自体は何か新しいものを発明するわけでなく、どれもリスクなくできるよね」: it convinces by showing that each mechanism it uses already exists and can be started with no risk. Its claims are written as the author's judgment. An SSoT example, where one goes in, is a short excerpt of a fictional business."
   ],
   "flow": {
     "stages": [
