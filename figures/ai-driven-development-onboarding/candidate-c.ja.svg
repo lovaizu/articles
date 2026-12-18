@@ -21,7 +21,9 @@
 <rect x="48" y="228" width="1504" height="368" rx="12" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <rect x="48" y="228" width="104" height="368" rx="12" fill="#ecebe6"/>
 <rect x="140" y="228" width="12" height="368" rx="0" fill="#ecebe6"/>
-<text x="100" y="419" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
+<text x="100" y="395" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発を</text>
+<text x="100" y="419" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">そのまま</text>
+<text x="100" y="443" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">AIで回す</text>
 <text x="168" y="261" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
 <text x="302" y="261" font-size="16" fill="#1f2328" font-weight="bold">業務分割 業務フロー</text>
 <text x="302" y="283" font-size="16" fill="#1f2328" font-weight="bold">業務ルール 用語集</text>
@@ -52,23 +54,19 @@
 <rect x="290" y="395" width="1250" height="56" rx="6" fill="#efeeeb"/>
 <rect x="168" y="410" width="48" height="26" rx="13" fill="#4a4f57"/>
 <text x="192" y="428.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">人</text>
-<text x="302" y="417" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
-<text x="302" y="439" font-size="16" fill="#1f2328">レビュー</text>
-<text x="554.4" y="417" font-size="16" fill="#1f2328">ヒアリング 作成 チェック</text>
-<text x="554.4" y="439" font-size="16" fill="#1f2328">レビュー</text>
-<text x="806.8" y="417" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1059.2" y="417" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1059.2" y="439" font-size="16" fill="#1f2328">結果確認</text>
-<text x="1311.6" y="417" font-size="16" fill="#1f2328">作成 チェック レビュー</text>
-<text x="1311.6" y="439" font-size="16" fill="#1f2328">結果確認</text>
+<text x="302" y="429" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="554.4" y="429" font-size="16" fill="#1f2328">ヒアリング レビュー</text>
+<text x="806.8" y="429" font-size="16" fill="#1f2328">レビュー</text>
+<text x="1059.2" y="429" font-size="16" fill="#1f2328">レビュー 結果確認</text>
+<text x="1311.6" y="429" font-size="16" fill="#1f2328">レビュー 結果確認</text>
 <rect x="290" y="457" width="1250" height="34" rx="6" fill="#eaf1fb"/>
 <rect x="168" y="461" width="48" height="26" rx="13" fill="#1d5bb8"/>
 <text x="192" y="479.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">AI</text>
-<text x="302" y="479" font-size="16" fill="#666b72">―</text>
-<text x="554.4" y="479" font-size="16" fill="#666b72">―</text>
-<text x="806.8" y="479" font-size="16" fill="#666b72">―</text>
-<text x="1059.2" y="479" font-size="16" fill="#666b72">―</text>
-<text x="1311.6" y="479" font-size="16" fill="#666b72">―</text>
+<text x="302" y="479" font-size="16" fill="#1f2328">文書をMD化 作成 チェック</text>
+<text x="554.4" y="479" font-size="16" fill="#1f2328">文書をMD化 作成 チェック</text>
+<text x="806.8" y="479" font-size="16" fill="#1f2328">作成 チェック</text>
+<text x="1059.2" y="479" font-size="16" fill="#1f2328">作成 チェック</text>
+<text x="1311.6" y="479" font-size="16" fill="#1f2328">作成 チェック</text>
 <rect x="290" y="497" width="1250" height="34" rx="6" fill="#e8f3ec"/>
 <rect x="168" y="501" width="56" height="26" rx="13" fill="#2e7d4f"/>
 <text x="196" y="519.5" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">自動</text>
@@ -181,6 +179,6 @@
 <line x1="48" y1="1378" x2="1552" y2="1378" stroke="#d4d0c8" stroke-width="1"/>
 <text x="48" y="1408" font-size="15" fill="#666b72">※ 要件もAIと自動化で回すかは検討中</text>
 <text x="48" y="1430" font-size="15" fill="#666b72">成果物は代表例</text>
-<text x="48" y="1346" font-size="15" fill="#c0392b" font-weight="bold">従来開発では 設計書とコードの食い違いを</text>
-<text x="48" y="1368" font-size="15" fill="#c0392b" font-weight="bold">人が工程ごとに手で突き合わせ続ける</text>
+<text x="48" y="1346" font-size="15" fill="#c0392b" font-weight="bold">従来開発をAIで回しても 設計書とコードの食い違いを</text>
+<text x="48" y="1368" font-size="15" fill="#c0392b" font-weight="bold">工程ごとにAIと人が突き合わせ続ける</text>
 </svg>
