@@ -8,7 +8,7 @@
 <symbol id="icon-code" viewBox="0 0 24 29" overflow="visible"><path d="M0,0 H17 L24,7 V29 H0 Z" fill="#4a5a70" stroke="#ffffff" stroke-width="1"/><path d="M17,0 V7 H24 Z" fill="#ffffff" opacity="0.45"/><text x="12" y="22" font-size="9" font-family="Noto Sans JP" font-weight="bold" fill="#ffffff" text-anchor="middle">&lt;/&gt;</text></symbol>
 <symbol id="icon-script" viewBox="0 0 24 29" overflow="visible"><path d="M0,0 H17 L24,7 V29 H0 Z" fill="#4a5a70" stroke="#ffffff" stroke-width="1"/><path d="M17,0 V7 H24 Z" fill="#ffffff" opacity="0.45"/><text x="12" y="22" font-size="9" font-family="Noto Sans JP" font-weight="bold" fill="#ffffff" text-anchor="middle">&gt;_</text></symbol>
 <symbol id="icon-doc" viewBox="0 0 16 19" overflow="visible"><path d="M0,0 H11 L16,5 V19 H0 Z" fill="#4a5a70"/><path d="M11,0 V5 H16 Z" fill="#ffffff" opacity="0.45"/></symbol>
-<symbol id="icon-folder" viewBox="0 0 21 17" overflow="visible"><path d="M0,2 Q0,0 2,0 H7.5 L10,2.8 H19 Q21,2.8 21,4.8 V15 Q21,17 19,17 H2 Q0,17 0,15 Z" fill="#ffffff"/></symbol>
+<symbol id="icon-folder" viewBox="0 0 21 17" overflow="visible"><path d="M0,2 Q0,0 2,0 H7.5 L10,2.8 H19 Q21,2.8 21,4.8 V15 Q21,17 19,17 H2 Q0,17 0,15 Z" fill="#1d5bb8"/></symbol>
 </defs>
 <rect width="1600" height="1460" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
@@ -51,15 +51,15 @@
 <rect x="548.4" y="305" width="228.4" height="26" rx="13" fill="#efece6"/>
 <use href="#icon-doc" x="560.4" y="308" width="16" height="19"/>
 <text x="584.4" y="323" font-size="15" fill="#1f2328" font-weight="bold">文書</text>
-<rect x="800.8" y="305" width="228.4" height="26" rx="13" fill="#1d5bb8"/>
+<rect x="800.8" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
 <use href="#icon-folder" x="812.8" y="309" width="21" height="17"/>
-<text x="841.8" y="323" font-size="15" fill="#ffffff" font-weight="bold">リポジトリ</text>
-<rect x="1053.2" y="305" width="228.4" height="26" rx="13" fill="#1d5bb8"/>
+<text x="841.8" y="323" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
+<rect x="1053.2" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
 <use href="#icon-folder" x="1065.2" y="309" width="21" height="17"/>
-<text x="1094.2" y="323" font-size="15" fill="#ffffff" font-weight="bold">リポジトリ</text>
-<rect x="1305.6" y="305" width="228.4" height="26" rx="13" fill="#1d5bb8"/>
+<text x="1094.2" y="323" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
+<rect x="1305.6" y="305" width="228.4" height="26" rx="13" fill="#eaf1fb"/>
 <use href="#icon-folder" x="1317.6" y="309" width="21" height="17"/>
-<text x="1346.6" y="323" font-size="15" fill="#ffffff" font-weight="bold">リポジトリ</text>
+<text x="1346.6" y="323" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
 <text x="168" y="363" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-wx" x="302" y="335" width="38" height="35"/>
 <text x="350" y="363" font-size="16" fill="#666b72">Word Excel</text>
@@ -113,9 +113,9 @@
 <text x="1059.2" y="645" font-size="16" fill="#1f2328" font-weight="bold">テストコード（E2E）</text>
 <text x="1311.6" y="645" font-size="16" fill="#1f2328" font-weight="bold">テストスクリプト</text>
 <text x="168" y="707" font-size="15" fill="#666b72" font-weight="bold">置き場所</text>
-<rect x="296" y="689" width="1238" height="26" rx="13" fill="#1d5bb8"/>
+<rect x="296" y="689" width="1238" height="26" rx="13" fill="#eaf1fb"/>
 <use href="#icon-folder" x="308" y="693" width="21" height="17"/>
-<text x="337" y="707" font-size="15" fill="#ffffff" font-weight="bold">リポジトリ</text>
+<text x="337" y="707" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
 <text x="168" y="747" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-md" x="302" y="725" width="24" height="29"/>
 <text x="336" y="747" font-size="16" fill="#666b72">Markdown</text>
