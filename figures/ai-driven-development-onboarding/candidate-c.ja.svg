@@ -27,7 +27,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-repo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol>
 <symbol id="icon-yaml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1" /><path d="M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1" /></symbol>
 <symbol id="icon-sql" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol>
-<symbol id="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
 <symbol id="icon-cycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></symbol>
 </defs>
 <rect width="1720" height="1452" fill="#f7f6f2"/>
@@ -98,13 +97,13 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-repo" x="1368" y="370" width="24" height="24" color="#4a5a70"/>
 <text x="1400" y="387" font-size="15" fill="#666b72">リポジトリ</text>
 <rect x="500" y="218" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="501" y="219" width="22" height="22" color="#5b6068"/>
+<polygon points="507,223 518,230 507,237" fill="#6b7078"/>
 <rect x="780" y="218" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="781" y="219" width="22" height="22" color="#5b6068"/>
+<polygon points="787,223 798,230 787,237" fill="#6b7078"/>
 <rect x="1060" y="218" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="1061" y="219" width="22" height="22" color="#5b6068"/>
+<polygon points="1067,223 1078,230 1067,237" fill="#6b7078"/>
 <rect x="1340" y="218" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="1341" y="219" width="22" height="22" color="#5b6068"/>
+<polygon points="1347,223 1358,230 1347,237" fill="#6b7078"/>
 <rect x="64" y="428" width="1592" height="228" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="512" y1="440" x2="512" y2="644" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="792" y1="440" x2="792" y2="644" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
@@ -202,11 +201,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-repo" x="1368" y="1018" width="24" height="24" color="#a3a7ad"/>
 <text x="1400" y="1035" font-size="15" fill="#a3a7ad">リポジトリ</text>
 <rect x="500" y="866" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="501" y="867" width="22" height="22" color="#5b6068"/>
+<polygon points="507,871 518,878 507,885" fill="#6b7078"/>
 <rect x="1060" y="866" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="1061" y="867" width="22" height="22" color="#5b6068"/>
+<polygon points="1067,871 1078,878 1067,885" fill="#6b7078"/>
 <rect x="1340" y="866" width="24" height="24" fill="#ffffff"/>
-<use href="#icon-arrow" x="1341" y="867" width="22" height="22" color="#5b6068"/>
+<polygon points="1347,871 1358,878 1347,885" fill="#6b7078"/>
 <rect x="64" y="1076" width="1592" height="228" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="512" y1="1088" x2="512" y2="1292" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1072" y1="1088" x2="1072" y2="1292" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
