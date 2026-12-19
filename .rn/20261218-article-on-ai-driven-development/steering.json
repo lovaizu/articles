@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "002",
-      "task": "Write the body of the Japanese article articles/development-built-for-ai.md natively in Japanese, titled 「従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる」, on the design of Round 04 that the user agreed to, filling each TODO(rn@ccpm) of its skeleton.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "05-content"
-    },
-    {
       "id": "003",
       "task": "Write the English article en/development-built-for-ai.md natively in English, holding the thinking and facts of the Japanese article, titled after the English comparison figure's title, keeping the dev.to id in its front matter.",
       "kind": "article",
