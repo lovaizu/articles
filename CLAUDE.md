@@ -24,7 +24,7 @@ Each article on Zenn sets `emoji: "🍷"`, a glass of wine that the owner loves,
 
 ## Article design
 
-Most of the effort on an article goes into its design, before its text. Before any story, structure, or title, the maker first aligns with the author on the subject: it draws out what the author thinks and feels about it, puts that into words for the author with all it knows of the field, and confirms those words with the author. An author often can't put their thinking into words alone, and a story or a title built on the maker's own reading of the subject misses it. From that agreed thinking, the maker understands the subject as a whole, compares it with the best practices of its field and with similar articles and ways of thinking, and settles from that the thinking that the article carries. An article's message comes only from that understanding, and an article that only describes its subject's parts gives its reader nothing that the subject's own pages don't. The conditions that the understanding and the comparison meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.
+Most of the effort on an article goes into its design, before its text. Before any story, structure, or title, the maker first aligns with the author on the subject: it draws out what the author thinks and feels about it, puts that into words for the author with all it knows of the field, and confirms those words with the author. An author often can't put their thinking into words alone, and a story or a title built on the maker's own reading of the subject misses it. From that agreed thinking, the maker understands the subject as a whole, and settles from that the thinking that the article carries. An article's message comes only from that understanding, and an article that only describes its subject's parts gives its reader nothing that the subject's own pages don't. The maker researches the best practices of the field and similar articles and ways of thinking so as not to reinvent them, and uses each one that fits as it stands, such as spec-driven development or AI-DLC in place of a method of the article's own. The article doesn't compare itself with them, as readers don't want to read comparisons. Only where the article takes on a head-on rival does it compare, and there it says where it differs and why. The conditions that the understanding and the research meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.
 
 ## Titles
 
@@ -74,6 +74,8 @@ An article tells what it can by its figures, and its text tells only what the fi
 - Give each figure a background of its own, so that it reads on a light page and on a dark page alike. A PNG file doesn't follow the theme of the page.
 
 ## Per-article deliverable set
+
+The maker makes the English article and the posts of an article only after the owner agrees to its finished Japanese article. They carry the thinking and the facts of the Japanese article, so a maker who made all three before then would make each change to the Japanese article three times, once in each.
 
 Each article has these files:
 
