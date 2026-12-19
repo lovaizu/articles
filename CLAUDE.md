@@ -24,7 +24,7 @@ Each article on Zenn sets `emoji: "🍷"`, a glass of wine that the owner loves,
 
 ## Article design
 
-Most of the effort on an article goes into its design, before its text. The maker first understands the subject as a whole, compares it with the best practices of its field and with similar articles and ways of thinking, and settles from that the thinking that the article carries. An article's message comes only from that understanding, and an article that only describes its subject's parts gives its reader nothing that the subject's own pages don't. The conditions that the understanding and the comparison meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.
+Most of the effort on an article goes into its design, before its text. Before any story, structure, or title, the maker first aligns with the author on the subject: it draws out what the author thinks and feels about it, puts that into words for the author with all it knows of the field, and confirms those words with the author. An author often can't put their thinking into words alone, and a story or a title built on the maker's own reading of the subject misses it. From that agreed thinking, the maker understands the subject as a whole, compares it with the best practices of its field and with similar articles and ways of thinking, and settles from that the thinking that the article carries. An article's message comes only from that understanding, and an article that only describes its subject's parts gives its reader nothing that the subject's own pages don't. The conditions that the understanding and the comparison meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.
 
 ## Titles
 
