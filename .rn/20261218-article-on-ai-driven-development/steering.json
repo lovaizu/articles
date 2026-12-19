@@ -24,7 +24,8 @@
       "task": "Write the English article en/development-built-for-ai.md natively in English, holding the thinking and facts of the Japanese article, titled after the English comparison figure's title, keeping the dev.to id in its front matter.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "004",
