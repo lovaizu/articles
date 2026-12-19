@@ -1,0 +1,58 @@
+{
+  "ost": {
+    "outcome": "Each push to main sends dev.to every English article it should, so that no article is left with its old text or unpublished because dev.to throttled a write.",
+    "opportunities": [
+      {
+        "opportunity": "The merge of #28 failed with HTTP 429 on the second article that the publish job sent within the same second, so the spot article on dev.to kept its old title until the job ran again (Issue #29).",
+        "solutions": [
+          {
+            "solution": "scripts/devto.mjs waits 2 seconds between one write and the next, and on a 429 retries up to three times, waiting for Retry-After when given, else 2, 4, then 8 seconds, then stops with the error as now, so that a push that sends several articles finishes without being run again.",
+            "target": true,
+            "assumptions": [
+              "dev.to takes writes 2 seconds apart without a 429, as Forem throttles API writes to one a second for each IP and each key.",
+              "A 429 that still comes clears within the three retries, so the job ends green.",
+              "The merge of this pull request runs the publish job, as it changes scripts/devto.mjs, and it succeeds."
+            ]
+          }
+        ]
+      },
+      {
+        "opportunity": "When the draft job of a pull request fails, such as on a 429 that lasts past the third retry, the ids of the drafts that dev.to made earlier in that run aren't committed, as the step that commits them runs only when the job succeeds, so a rerun makes those drafts again and dev.to holds two of each (evaluator, task 001 Round 2; predates this work)."
+      }
+    ]
+  },
+  "tasks": [],
+  "decisions": [
+    "The user and rn talk in Japanese; the code, its comments, and the work's records are in English, as the user's CLAUDE.md and the repository's CLAUDE.md set. The user doesn't read English well.",
+    "The user settled with rn what Issue #29 says: scripts/devto.mjs waits 2 seconds between one write to dev.to and the next; on a 429 it retries up to three times, waiting for Retry-After when the response gives it, and otherwise 2, 4, then 8 seconds; after the third retry fails it stops with the error, as now; no jitter.",
+    "The flow is development and tests, then the inspection (the user's choice): the behavior is settled in the issue, so no requirements or design, and the change is small, so no refactoring.",
+    "The tests check the behavior with a stub that plays dev.to, as no key is here and a real call would publish; whether dev.to really takes the paced writes shows only when the merge runs the publish job.",
+    "Task 001 holds after Round 2: a Retry-After counts as a date only in an RFC 9110 form. No test of a 429 in draft is added, as draft and publish write through the one send that the tests of the retry run, and the test of draft's pacing shows that draft writes through it. Tests for refusals that predate this work (usage, unset environment, no front matter, draft leaving a published: true article alone) stay out, as they keep no article from dev.to."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "handed"
+      },
+      {
+        "stage": "inspection",
+        "word": "awaited"
+      }
+    ],
+    "at": "development-and-tests",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.17.0"
+}

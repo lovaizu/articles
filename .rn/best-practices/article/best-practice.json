@@ -1,20 +1,26 @@
 {
  "goal": {
-  "what": "A reader who meets the article in a feed, a search, or a post on social media sees from its title and the opening shown with it that its subject is one they care about, and when they finish it, the author's thinking has reached them as the author means it, they want to try it in their own work if they agree with it, and they've learned what kind of person the author is and how the author works.",
+  "what": "A reader who meets the article in a feed, a search, or a post on social media sees from its title and the opening shown with it that its subject is one they care about and what the article gives them, and when they finish it, the author's thinking has reached them as the author means it, they want to try it in their own work if they agree with it, and they've learned what kind of person the author is and how the author works.",
   "critical_success_factors": [
    {
-    "what": "The reader sees from the title and the opening shown with it that the article's subject is one they care about.",
+    "what": "The reader sees from the title and the opening shown with it that the article's subject is one they care about and what the article gives them.",
     "necessary_conditions": [
      {
       "id": "N1",
       "about": "title, body",
-      "what": "Do the title and the opening that a feed or a link preview shows with it, such as a description or the first lines of the body, name the article's subject in words that the readers who care about it use, so that together they make sense on their own in a feed, a search, or a post on social media?",
-      "why": "A reader meets the title alone, in a list or in search results, and opens the article only once they see that its subject is theirs. The Nielsen Norman Group's [guidelines for headlines](https://www.nngroup.com/articles/microcontent-how-to-write-headlines-page-titles-and-subject-lines/) say that headline text has to stand on its own and make sense when the rest of the content isn't available, and that it gives a clear idea of the underlying information in place of cute or clever wording.",
+      "what": "Does the title state, in a short statement or noun phrase that reads naturally and one way only, what the article's subject is and what it gives the readers who care about it that others don't, in the words that those readers search by, and do the title and the opening that a feed or a link preview shows with it, such as a description or the first lines of the body, make sense together on their own in a feed, a search, or a post on social media?",
+      "why": "A reader meets the title alone, in a list or in search results, and opens the article only once they see that its subject is theirs and what it gives them. The Nielsen Norman Group's [guidelines for headlines](https://www.nngroup.com/articles/microcontent-how-to-write-headlines-page-titles-and-subject-lines/) say that headline text has to stand on its own and make sense when the rest of the content isn't available, and that it gives a clear idea of the underlying information in place of cute or clever wording. Its [Headings Are Pick-Up Lines](https://www.nngroup.com/articles/headings-pickup-lines/) has a headline tell readers something specific and useful that sets it apart from others, omit nonessential words, minimize vague hype, and front-load familiar keywords, and Fang and Wheeler's [study of titles framed as questions](https://www.gsb.stanford.edu/faculty-research/publications/titles-framed-questions-reduce-reader-engagement) found that a question title reduces reader engagement, as readers see it as less informative than a statement.",
       "items": [
        "To aim the article, take from the decisions agreed for it its intended reader, and write that reader down as one person at a moment of their work: the work they do, what they care about in it, and what they already know, such as `a developer who works with an AI agent every day and wants it to finish work without being watched`.",
        "So that a reader who meets the article away from its page sees the subject, find what each platform that carries it shows with the title, such as a description where the front matter has one or the first lines of the body, and read the title and that opening together as a reader of the feed would.",
-       "So that those readers recognize the subject, list the words that they use for it when they search for it or talk of it, and name the subject in the title in those words, ahead of any name that the author coined, such as the name of the author's tool.",
-       "Where the subject's words alone would draw many readers who don't care about it, such as `AI` alone, add to the title the reader's work or the moment in it that the article speaks to."
+       "So that those readers recognize the subject, search the platforms where they read, such as Zenn and Qiita for Japanese and dev.to and Hacker News for English, for the subject in each word that could name it, take the word that the titles there use most, such as `review` over `feedback` for checking what an AI agent made, and name the subject in the title in that word, ahead of any name that the author coined, such as the name of the author's tool.",
+       "So that the reader sees what they get, name in the title what the reader gains or can do, such as reviewing what an agent made where it stands, in place of the means that gets it, such as a browser or a click: ask of each word in the title why the reader would want it, and where the answer is something the reader gains, put that answer in the title.",
+       "So that the reader sees why this article and not another, ask of what the title says whether the tools and the articles that the reader already knows give it too, such as a chat with an agent in a browser that the agent's own web app gives, and where they do, name instead what only this subject gives.",
+       "Where the subject is a thing that the reader may not know, such as the author's tool, so that the reader knows what it is from the title alone, say in the title what kind of thing it is, such as `a plugin for Claude Code`.",
+       "Where the subject's words alone would draw many readers who don't care about it, such as `AI` alone, add to the title the reader's work or the moment in it that the article speaks to.",
+       "So that the title tells the reader what the article holds, write it as a statement or a noun phrase of what the article gives, such as `Green tea has health benefits` in place of `Does green tea have health benefits?`.",
+       "So that the reader takes the title in at a glance, cut each word that the reader can do without to see the subject and what it gives, and read the title aloud as a native reader of its language, rephrasing each phrase that such a reader wouldn't say.",
+       "So that each reader takes the title as the author means it, read each phrase of the title for each meaning that it could have to the intended reader, such as `feedback to Claude Code` read as feedback on the product, and rephrase each phrase that has a reading other than the one meant."
       ]
      }
     ]
@@ -56,6 +62,17 @@
      {
       "id": "N4",
       "about": "body",
+      "what": "Does the author's thinking come from an understanding of the subject as a whole, of how its parts connect, what each aims at and why, and what they make up for in each other, weighed against the best practices of its field and against similar ways of thinking, so that the article tells the reader what a description of the parts doesn't?",
+      "why": "A reader can read the subject's parts in the subject's own pages, and gets from an article only what lies beyond them, such as why the parts are as they are and how they hold together. Google Search's Creating helpful, reliable, people-first content asks whether content provides insightful analysis or interesting information that is beyond the obvious, and Diátaxis's [explanation](https://diataxis.fr/explanation/) has the writer make connections, even to things outside the immediate topic, explain why things are so, such as design decisions and technical constraints, and consider alternatives and different approaches to the same question.",
+      "items": [
+       "To understand the subject before designing the article, list its parts, such as its components, steps, or rules, from what it rests on, such as its code, its documents, or the decisions agreed for it. Write for each part what it aims at, the purpose and the intent behind it, which other parts it connects to, and what it and they make up for in each other.",
+       "So that the thinking stands against what the field knows, compare the subject with the best practices of its field, such as widely accepted guides and standards, and with similar ways of thinking and the articles that tell them, such as a known method or a tool that meets the same need. Write where the subject agrees with them, where it departs from them, and why.",
+       "So that the article carries a thinking and not a tour of the parts, settle the thinking from what the understanding and the comparison show, such as why the parts fit together or what the subject gives that the best practices miss, and design the article from it, such as the order of its parts and its figures, before writing the body. Where they show nothing beyond a description of the parts, end with `point`, asking the user what the article brings."
+      ]
+     },
+     {
+      "id": "N5",
+      "about": "body",
       "what": "Does the article give the intended reader a value that the articles already out on its subject, in their language and in English, don't give them, such as known ideas put together into a new whole, put to work in a new kind of work, or tried in the author's own work?",
       "why": "A reader who has met the same thinking elsewhere gets nothing for their time, while new value seldom comes from an idea that no one has had: it comes from known ideas joined anew or put to new work. Google Search's [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content provides substantial value when compared to other pages in search results, and whether content that draws on other sources provides substantial additional value and originality, in place of copying or rewriting them.",
       "items": [
@@ -65,7 +82,7 @@
       ]
      },
      {
-      "id": "N5",
+      "id": "N6",
       "about": "body",
       "what": "Does each claim that the thinking rests on come with a reason that the reader can see or weigh, such as a case from the author's work, an excerpt, a run, or a source, or read as the author's judgment where it rests on nothing else?",
       "why": "A reader is convinced by what they see hold, tells a fact from an opinion only when the article marks which is which, and wants to try a way once they see it work in work like their own. A List Apart's Write for Us asks for convincing arguments, not just opinions, Smashing Magazine's [guidelines](https://www.smashingmagazine.com/write-for-us/) aim for practical advice that comes from real experience and turn down an obvious attempt at content marketing, and Julia Evans's [Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) puts `I think` before what she isn't sure of.",
@@ -80,7 +97,7 @@
       ]
      },
      {
-      "id": "N6",
+      "id": "N7",
       "about": "body",
       "what": "Is each fact that the article states, such as a date, a name, a number, or what a source says, true as its source or the author's own records show it?",
       "why": "A reader who finds one false fact doubts the rest of the article, and the author with it. A List Apart's Write for Us asks writers to fact-check, and cite sources where appropriate.",
@@ -91,7 +108,7 @@
       ]
      },
      {
-      "id": "N7",
+      "id": "N8",
       "about": "body",
       "what": "Does each source and each common idea that the article leans on, such as a law, a principle, or a known study, read as its field reads it, or does the article say where it departs from that reading and why?",
       "why": "A reader who knows the field trusts an article less when it gives a known idea a reading that the field doesn't hold, and a reader who doesn't takes the article's reading for the field's. Amy Guptill's [Writing in College](https://courses.lumenlearning.com/suny-writingincollege/chapter/listening-to-sources-talking-to-sources/), after Graff and Birkenstein's They Say / I Say, has the writer first report what published authors or prevalent ideas say, and then say whether they agree, and warns that a source quoted apart from its own argument is misrepresented, which harms the writer's credibility.",
@@ -107,7 +124,7 @@
     "what": "The reader learns what kind of person the author is and how the author works.",
     "necessary_conditions": [
      {
-      "id": "N8",
+      "id": "N9",
       "about": "body",
       "what": "Can the reader tell from the article what the author values in their work and how they work, from what the author decided and did in their own cases, told in the author's first person?",
       "why": "A reader who might work with the author judges them by how they think and work, and believes what the author did more than what the author says of themselves. Google Search's Creating helpful, reliable, people-first content asks whether content clearly demonstrates first-hand expertise, such as expertise that comes from having used a product, and whether it's self-evident to visitors who authored it, and Julia Evans's Some blogging myths finds personal stories really valuable.",

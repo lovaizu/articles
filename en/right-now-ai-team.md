@@ -1,6 +1,6 @@
 ---
 id: 5221221
-title: "Right now: what I ask of AI on my team"
+title: "Five things I ask of AI on my team"
 published: true
 description: "Five well-known ideas that I hold to so that work reaches its goal by the shortest path, and how I spell each of them out for AI in Claude Code."
 tags: ai, claudecode, productivity, softwareengineering
@@ -84,9 +84,7 @@ When AI reviews the work, errors that affect the goal come back mixed with other
 
 ## Reaching the goal by the shortest path
 
-The title's "Right now" is my name for all five: get to the goal by the shortest path.
-
-I wanted my AI teammates to value these five too, so I built a plugin for Claude Code. Its name, rn, is short for Right now.
+I wanted my AI teammates to value these five too, so I built a plugin for Claude Code. Its name is rn, short for Right now, which to me means getting to the goal by the shortest path.
 
 rn builds on Teresa Torres's [Opportunity Solution Tree (OST)](https://www.producttalk.org/opportunity-solution-trees/). An OST puts the outcome that you aim for at the root, and branches out from it into the needs of the people whom you serve, then into solutions. rn puts the goal of the people who use the work at the root and hangs everything that it makes on this tree. It decides there whether each piece is needed.
 
