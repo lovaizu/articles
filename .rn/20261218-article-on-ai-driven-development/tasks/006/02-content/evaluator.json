@@ -1,0 +1,76 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N2",
+   "lines": [
+    "そこで、AIの性質から開発のやり方を組み立て直し、AIの力を活かす開発にしてはどうかと考えています。",
+    "右に並んだ5つは、私の好きな手法を集めたものではありません。AIがこう振る舞うから、こう用意しておく。その順で考えていったら、こうなりました。ここからは図の5行を上から1つずつ見ていきます。",
+    "## 書かれていないことは推測で埋めるので、前提と設計をリポジトリにコードで書く",
+    "## 速く何度でも作り直せるので、先に完璧にせず回しながら良くする",
+    "## 作ったものの正しさを自分では保証できないので、回すたびに自動で確かめる",
+    "## 人は全部を読めないので、コードの設計を図と画面に描き出して見せる",
+    "## 作りながら教えられるので、新しく入る人はAIと作りながら学ぶ",
+    "5つはそれぞれ単独では回りません。設計をコードにすると、AIは読みやすくなり、CIで確かめられるようになります。その代わり人には読みにくくなるので、ビューがそれを補います。"
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "5つはそれぞれ単独では回りません。設計をコードにすると、AIは読みやすくなり、CIで確かめられるようになります。その代わり人には読みにくくなるので、ビューがそれを補います。作り直しの速さが生産性になるのも、CIが毎周確かめるからです。新しく入る人がループの中で学べるのも、リポジトリとCIとビューが揃っているからです。",
+    "同じ記事でFowlerは、XPの根本の前提を変更のコストの曲線を平らにできることだと書いています。それを可能にするのは、テスト、継続的インテグレーション、リファクタリングという実践です。このループにも、回すたびに確かめる仕組みを用意します。",
+    "ただし確かめられるのは、型、シグネチャ、SQLとスキーマの整合までです。Javadocに文章で書いた振る舞いが正しいかは、コンパイルしても分かりません。",
+    "ビューは、AIが作ったものが正しいという証拠ではありません。人には読みにくいコードの設計を、人が判断できる形にするためのものです。"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "- 画面設計書 → 画面スケルトン（APIのモックの上で動く画面のコード）",
+    "- API設計書 → OpenAPI",
+    "- DB設計書 → DDL",
+    "- 詳細設計書 → Javadoc付きのコードスケルトンとSQL",
+    "- Javadocやテストに業務ルールのID（例ではBR-012）を書いておけば、どこからも参照されていないルールをCIで洗い出せる",
+    "変わるのは3つだけです。設計の成果物の形、設計から結合テストまでが1つにまとまること、そしてオンボーディングです。V字の工程も残ります。要件定義とシステムテストは今のまま、その間が1つのループになります。"
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "Martin Fowlerは「[Is Design Dead?](https://martinfowler.com/articles/designDead.html)」（2004年改訂。元はXP 2000の基調講演）で、システムを実装するにつれて設計が育っていくやり方と説明しています。",
+    "AWSが2025年7月31日のブログで紹介したやり方です。AIが計画を作り、確認の質問をし、人の承認を得てから実装します。この流れを、開発のすべての作業で繰り返します。スプリントの代わりに、時間から日の単位で回る「bolt」という短い周期を使います。",
+    "AI-DLCでは、Unitの区切りごとに、人が承認した確認用のコマンドを実行します。",
+    "Kiroの[steering](https://kiro.dev/docs/steering/)も、新しく入った人も長くいる人も同じ標準で働けることを、狙いの1つに挙げています。",
+    "Neal Ford、Rebecca Parsons、Patrick Kuaの3人が、著書『Building Evolutionary Architectures』で定義したものです。",
+    "Cyrille Martraireの『[Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326)』（Addison-Wesley、2019年）は、コードと同じ速さで育つドキュメントを説いています。"
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "なおFowlerも、コードを書く前に設計する余地はあると書いています。ここでも設計を省くわけではありません。設計をループの中に入れて、コードやテストと一緒に育てます。",
+    "アーキテクチャの特性を客観的に評価する仕組みで、ユニットテストやメトリクスも含みます。アーキテクチャの特性を、自動で継続して守ることを狙っています。",
+    "ワークフローの実装である[aidlc-workflows](https://github.com/awslabs/aidlc-workflows)では、作る単位（Unit of Work）ごとに、Constructionフェーズの設計とコード生成を回します。Unitの区切りで確かめてから、人が承認して次のUnitに進みます。設計から結合テストまでのループは、この回し方をそのまま借りればいいと考えています。",
+    "SSoT（Single Source of Truth）、つまり信頼できる情報源を1か所にまとめる考え方です。"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N1",
+   "good_when": "A project lead or architect scanning a Zenn feed or searching words like AI駆動開発, 仕様駆動開発, or 設計 finds the article by its title and sees from the title alone what they take away: not only that it opposes adding AI as-is, but what the other way is (design written as code in one repository, a loop that AI runs and CI checks, views that people approve), so that 「AIの力を活かす開発」 no longer reads as a slogan any article could carry, and the title together with the first lines shown in the preview says one concrete thing worth opening."
+  },
+  {
+   "condition": "N3",
+   "good_when": "Each name that the reader meets in the figures or the body is explained where they meet it: Learning by Doing, which the first figure puts in red beside the other four ideas, is named and explained in its section like SSoT, Evolutionary Design, Fitness Function, and Living Documentation are; Given/When/Then, which the comparison figure lists as a format, means something in the body; the Construction phase of AI-DLC is said in a few words; and the reader meets one name for the proposed way of working, rather than 「AIの力を活かす開発」 in the text and 「AI向けの開発」 in the comparison figure."
+  },
+  {
+   "condition": "N6",
+   "good_when": "A lead who runs exactly the setup that the opening describes, and who reads 「これでも開発は進みます」, sees what in those sites showed that it doesn't suit AI, such as a moment where something went wrong or slowed down, so that the claim that starts the whole redesign rests on what the author saw rather than only on 「と感じました」; also, the statement that steering is read in every interaction with Kiro holds as Kiro's documentation says it, which is the foundation steering files by default."
+  },
+  {
+   "condition": "N9",
+   "good_when": "A reader who might hire the author learns how the author works from what the author decided and did in their own cases, told in the first person: for example, which part of this way the author has run, what they chose there and what came of it, or what they did on the sites in the opening, so that the reader sees someone who can lead this change, not only someone who proposes it; as it stands, the author appears only as an observer and in about ten instances of 「と考えています」, and nothing tells what they did."
+  }
+ ]
+}
