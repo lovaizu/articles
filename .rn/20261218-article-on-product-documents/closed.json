@@ -109,6 +109,15 @@
       "next": "fixer",
       "entry": "03-fix",
       "closed": "completed"
+    },
+    {
+      "id": "015",
+      "task": "Mend the Japanese article's title in articles/docs-for-software-others-use.md to 「誰かに使ってもらうソフトウェアを作るときに書いてる文書、何をどこまで書くか」, as the user chose とき over 時.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
