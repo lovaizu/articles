@@ -20,6 +20,22 @@
   },
   "tasks": [
     {
+      "id": "019",
+      "task": "Mend both figures (tree.ja and views.ja, SVG and PNG) as the user read them on 2026-12-20: 構成要素 in place of every 部品, no arrow crossing a heading's text, and each term as the text uses it.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "020",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: 方針 and 目標 each in one meaning, the walkthrough as rn's README tells it, the part after figure 1 as examples with the arrow from the objectives to the user stories, the floating sentence on どれか1つ, and the sentence on what each later view names.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
@@ -67,7 +83,8 @@
     "On 2026-12-19 the user chose the Japanese title 「誰かに使ってもらうソフトウェアを作るときに書いてる文書、何をどこまで書くか」 (on 2026-12-20 the user chose とき over 時, which the repository's Japanese check asks for): the article holds for plugins, tools, frameworks, libraries, and apps alike, so it says 誰かに使ってもらうソフトウェア, not プロダクト or 新規開発, and 書いてる tells readers it is about the documents they write now; the title holds no claim, as a claim sounds obvious to the experienced, and shows only what the reader gets (what to write and how far), the claim told in the body with its reasons. The body and the opening use the same naming, and the opening starts by answering the title's question. The slug is docs-for-software-others-use (rn's choice from the title): the Japanese article moves to articles/docs-for-software-others-use.md with its figures in figures/docs-for-software-others-use/ and images/docs-for-software-others-use/; en/ and social/ keep their old placeholders untouched until their tasks, which move them to the new slug, keeping en/'s dev.to id. The user's thought that tracing upward and cutting what can't be traced is the base of rn's way (building up the vital few and cutting the trivial many thoroughly), with the link to https://zenn.dev/kiyohome/articles/right-now-ai-team, stays in the article: it is the user's own thinking, not a comparison, and a fix dropped it by mistake.",
     "As the user set on 2026-12-19, the English article and the social posts are made only after the user agrees to the finished Japanese article, as making them together always brings rework.",
     "rn's own documents that the article quotes lie in the ccpm repository's dev/rn/ (product-vision.md, architecture.md) and the plugin's README.md at rn 0.17.0.",
-    "On 2026-12-20 the user read the Japanese article and asked for six mends before seeing it again, plus the Goodhart year: figure 1 (tree) shows what the text says, the concept leading to the principles, the user stories tracing to the objectives, and the makers' own needs leading into the deployment and the test strategy, with no note that each element traces to the one before; the non-goals are one list that prevents misreading and draws the line of what the makers don't build, in the heading and the figure alike; the opening defines 目標 at its first use and drops the stray sentence on 行き着く先; rn is the plugin the author made, as the article on rn says, and the article links rn's README (https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md), product vision (https://github.com/lovaizu/ccpm/blob/main/dev/rn/product-vision.md), and architecture document (https://github.com/lovaizu/ccpm/blob/main/dev/rn/architecture.md); figure 1 uses no term that the text defines after it, such as 方針, and says 構成要素 as the text does; the pull request's title and description tell the article as it now stands; and Goodhart's law is told only as far as a source that can be checked shows it, as the 1975 paper's page was not found."
+    "On 2026-12-20 the user read the Japanese article and asked for six mends before seeing it again, plus the Goodhart year: figure 1 (tree) shows what the text says, the concept leading to the principles, the user stories tracing to the objectives, and the makers' own needs leading into the deployment and the test strategy, with no note that each element traces to the one before; the non-goals are one list that prevents misreading and draws the line of what the makers don't build, in the heading and the figure alike; the opening defines 目標 at its first use and drops the stray sentence on 行き着く先; rn is the plugin the author made, as the article on rn says, and the article links rn's README (https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md), product vision (https://github.com/lovaizu/ccpm/blob/main/dev/rn/product-vision.md), and architecture document (https://github.com/lovaizu/ccpm/blob/main/dev/rn/architecture.md); figure 1 uses no term that the text defines after it, such as 方針, and says 構成要素 as the text does; the pull request's title and description tell the article as it now stands; and Goodhart's law is told only as far as a source that can be checked shows it, as the 1975 paper's page was not found.",
+    "On 2026-12-20 the user read the article again and asked for eight more mends, and that each mend checks the whole article and both figures for the same problem, as two of the six earlier problems stayed elsewhere: each term keeps one meaning throughout text and figures (構成要素, never 部品; 方針 only as the one way; 目標 only as the users' goals, so a quotation that uses the word otherwise says it in other words); rn's walkthrough is told as its README says (the user makes the command for their accounting team, and the README notes that no end-to-end run of this version records this walkthrough's work yet); the part after figure 1 tells its points as examples, not reasons, and says what the arrow from the objectives to the user stories means; no sentence floats without what it refers to; no sentence lacks its object or only repeats a figure's note; and no arrow crosses a heading's text."
   ],
   "flow": {
     "stages": [
