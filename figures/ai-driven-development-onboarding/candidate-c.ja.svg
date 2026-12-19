@@ -135,7 +135,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <polygon points="196,704 458,704 470,726 458,748 196,748" fill="#e6e3dc"/>
 <text x="327" y="732" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="466,704 998,704 1010,726 998,748 466,748 478,726" fill="#e6e3dc"/>
-<text x="732" y="732" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">設計〜単体テスト</text>
+<text x="732" y="732" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">設計・製造・単体テスト</text>
 <polygon points="1006,704 1268,704 1280,726 1268,748 1006,748 1018,726" fill="#e6e3dc"/>
 <text x="1137" y="732" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">結合テスト</text>
 <polygon points="1276,704 1538,704 1550,726 1538,748 1276,748 1288,726" fill="#e6e3dc"/>
