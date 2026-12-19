@@ -24,8 +24,9 @@
       "task": "Write the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, from the Japanese and the English article.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
+      "next": "orchestrator",
+      "entry": "01-content",
+      "evaluated": 1
     }
   ],
   "decisions": [
