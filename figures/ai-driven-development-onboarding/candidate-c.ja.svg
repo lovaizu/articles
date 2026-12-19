@@ -162,6 +162,14 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="168" y="805" font-size="15" fill="#666b72" font-weight="bold">格納場所</text>
 <use href="#icon-repo" x="302" y="787" width="24" height="24" color="#1d5bb8"/>
 <text x="336" y="805" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
+<use href="#icon-repo" x="554.4" y="787" width="24" height="24" color="#1d5bb8"/>
+<text x="588.4" y="805" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリ</text>
+<use href="#icon-repo" x="806.8" y="787" width="24" height="24" color="#a3a7ad"/>
+<text x="840.8" y="805" font-size="15" fill="#a3a7ad">リポジトリ</text>
+<use href="#icon-repo" x="1059.2" y="787" width="24" height="24" color="#a3a7ad"/>
+<text x="1093.2" y="805" font-size="15" fill="#a3a7ad">リポジトリ</text>
+<use href="#icon-repo" x="1311.6" y="787" width="24" height="24" color="#a3a7ad"/>
+<text x="1345.6" y="805" font-size="15" fill="#a3a7ad">リポジトリ</text>
 <text x="168" y="731" font-size="15" fill="#666b72" font-weight="bold">形式</text>
 <use href="#icon-md" x="302" y="713" width="24" height="24" color="#a3a7ad"/>
 <text x="336" y="731" font-size="16" fill="#a3a7ad">Markdown</text>
