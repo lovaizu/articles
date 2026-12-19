@@ -130,7 +130,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="88" y="747" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <rect x="256" y="730" width="138" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
 <text x="262" y="747" font-size="14" fill="#1f2328">サンプル実装で学ぶ</text>
-<polygon points="408,728 419,742 408,756" fill="#6b7078"/>
+<g transform="translate(405 742)" fill="none" stroke="#6b7078" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h16"/><path d="M10 -6l6 6l-6 6"/></g>
 <rect x="431" y="730" width="110" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
 <text x="437" y="747" font-size="14" fill="#1f2328">案件に参画する</text>
 <polygon points="232,828 520,828 532,850 520,872 232,872" fill="#e6e3dc"/>
@@ -228,7 +228,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="88" y="1435" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <rect x="256" y="1418" width="142" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="262" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">リポジトリをclone</text>
-<polygon points="410,1416 421,1430 410,1444" fill="#6b7078"/>
+<g transform="translate(408 1430)" fill="none" stroke="#6b7078" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h16"/><path d="M10 -6l6 6l-6 6"/></g>
 <rect x="433" y="1418" width="74" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="439" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">AIと作る</text>
 <use href="#icon-cycle" x="519" y="1414" width="32" height="32" color="#1d5bb8"/>
