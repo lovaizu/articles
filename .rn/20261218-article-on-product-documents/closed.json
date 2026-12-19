@@ -72,6 +72,16 @@
       "next": "fixer",
       "entry": "03-fix",
       "closed": "completed"
+    },
+    {
+      "id": "012",
+      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on the understanding of the subject that the user set on 2026-12-19.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 1,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
     }
   ]
 }

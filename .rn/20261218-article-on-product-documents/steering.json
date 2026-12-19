@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "012",
-      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on the understanding of the subject that the user set on 2026-12-19.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "fixer"
-    },
-    {
       "id": "010",
       "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
       "kind": "article",
