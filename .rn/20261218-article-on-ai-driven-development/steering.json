@@ -24,7 +24,7 @@
       "task": "Redesign the Japanese article articles/development-built-for-ai.md by the user's policy on comparisons in the steering's last decision: take out each part that only compares, and use SDD (Spec Kit, Kiro), AWS AI-DLC for the loop, and the other existing ideas as they are, without comparing, each checked at its primary source; first a design with a title without comparison and the structure, one line a part, shown to the user, then the body on the design they accept.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "02-content"
     },
     {
