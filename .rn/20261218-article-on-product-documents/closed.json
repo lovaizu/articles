@@ -34,6 +34,16 @@
       "stage": "development-and-tests",
       "next": "generator",
       "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Design the article anew, its title and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on what rn grasped of the elements and their links and on the comparison with the field's best practices and similar articles, as the decisions say.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
     }
   ]
 }
