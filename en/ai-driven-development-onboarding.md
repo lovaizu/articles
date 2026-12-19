@@ -8,7 +8,11 @@ tags: ai, softwaredevelopment, architecture, onboarding
 
 <!-- TODO(rn@ccpm): the opening lines, which a feed shows with the title: the trouble of a lead who runs a waterfall and hears of AI-driven development, and what this article shows, in the words of those readers. -->
 
-![Waterfall and AI-driven development side by side. In the waterfall, work goes from requirements to design, implementation and unit tests, and test; a change climbs back up to the affected stages and each stage is redone; a newcomer learns from a sample implementation and then joins. In AI-driven development, people decide the requirements; AI makes the SSoT (OpenAPI YAML, skeleton code with Javadoc, DDL, SQL), the implementation, and the unit tests together and refines them in a loop, while compiling, running SQL, and CI verify them; people check and approve the design in views drawn from the SSoT; a newcomer clones the repository and learns by making with AI.](images/ai-driven-development-onboarding/flow.en.png)
+![Conventional development with AI added, compared with development built for AI, stage by stage: in development built for AI, design, implementation, unit test, and integration test merge into one stage that AI iterates on, and newcomers learn by making with AI.](images/ai-driven-development-onboarding/comparison.en.png)
+
+![To make the most of AI: five traits of AI, each with the practice that answers it, SSoT, Evolutionary Design, CI / Fitness Function, Living Documentation, and Learning by Doing.](images/ai-driven-development-onboarding/principles.en.png)
+
+![Development that makes the most of AI: people decide the requirements, AI iterates on the design, code, and tests in one repository under automatic checks, people review and approve working screens and sequence diagrams, and newcomers learn by making with AI.](images/ai-driven-development-onboarding/overview.en.png)
 
 <!-- TODO(rn@ccpm): the thinking: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them, and people keep the requirements. Written as the author's judgment, without denying the reader's waterfall. -->
 
