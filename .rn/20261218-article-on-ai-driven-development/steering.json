@@ -24,7 +24,7 @@
       "task": "Write the Japanese article articles/ai-driven-development-onboarding.md natively in Japanese on the three figures the user accepted: first its design by the best practice's N4 and N1, shown to the user, then its body on the design they accept.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "02-content"
     },
     {
