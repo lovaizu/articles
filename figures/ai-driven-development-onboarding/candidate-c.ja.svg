@@ -29,7 +29,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-cycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></symbol>
 </defs>
 <rect width="1400" height="1276" fill="#f7f6f2"/>
-<text x="88" y="68" font-size="30" fill="#1f2328" font-weight="bold">AIの力を活かす開発に見直す</text>
+<text x="88" y="68" font-size="30" fill="#1f2328" font-weight="bold">従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考える</text>
 <polygon points="232,100 440,100 452,122 440,144 232,144" fill="#e6e3dc"/>
 <text x="336" y="128" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="448,100 656,100 668,122 656,144 448,144 460,122" fill="#e6e3dc"/>
