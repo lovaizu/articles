@@ -127,9 +127,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="120" y="685" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="685" font-size="14" fill="#666b72">―</text>
 <text x="472" y="685" font-size="14" fill="#666b72">―</text>
-<text x="688" y="685" font-size="14" fill="#1f2328"><tspan x="688">ユニットテスト・静的解析</tspan><tspan x="688" dy="22">アーキテクチャテスト</tspan><tspan x="688" dy="22">カバレッジ・複雑度の計測</tspan></text>
-<text x="904" y="685" font-size="14" fill="#1f2328">E2Eテストの実行</text>
-<text x="1120" y="685" font-size="14" fill="#1f2328">テストスクリプトの実行</text>
+<text x="688" y="685" font-size="14" fill="#1f2328"><tspan x="688">ユニットテスト・静的解析</tspan><tspan x="688" dy="22">アーキテクチャテスト</tspan><tspan x="688" dy="22">カバレッジ・複雑度</tspan></text>
+<text x="904" y="685" font-size="14" fill="#1f2328">E2Eテスト</text>
+<text x="1120" y="685" font-size="14" fill="#1f2328">テストスクリプト</text>
 <rect x="64" y="764" width="1272" height="76" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="448" y1="776" x2="448" y2="828" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="664" y1="776" x2="664" y2="828" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
@@ -222,8 +222,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-auto" x="88" y="1424" width="24" height="24" color="#14957b" fill="#14957b"/>
 <text x="120" y="1441" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="1441" font-size="14" fill="#666b72">―</text>
-<text x="472" y="1441" font-size="14" fill="#0e7560" font-weight="bold"><tspan x="472">コンパイル・SQL実行・ユニットテスト・静的解析・アーキテクチャテスト</tspan><tspan x="472" dy="22">カバレッジ・複雑度の計測</tspan><tspan x="472" dy="22">テスト仕様書の実行、画面録画とログの保存</tspan></text>
-<text x="1120" y="1441" font-size="14" fill="#a3a7ad">テストスクリプトの実行</text>
+<text x="472" y="1441" font-size="14" fill="#0e7560" font-weight="bold"><tspan x="472">コンパイル・SQL実行・ユニットテスト・静的解析・アーキテクチャテスト</tspan><tspan x="472" dy="22">カバレッジ・複雑度</tspan><tspan x="472" dy="22">テスト仕様書・証拠（画面録画とログ）</tspan></text>
+<text x="1120" y="1441" font-size="14" fill="#a3a7ad">テストスクリプト</text>
 <rect x="64" y="1520" width="1272" height="76" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="448" y1="1532" x2="448" y2="1584" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1096" y1="1532" x2="1096" y2="1584" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
