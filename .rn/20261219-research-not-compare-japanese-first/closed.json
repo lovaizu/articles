@@ -28,6 +28,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "In .rn/best-practices/article/best-practice.json, have each tool or method that the N4 research finds, which the intended reader would use for the same work and which the subject neither is nor uses, go to N5's question to the owner whether the article takes it on as a head-on rival.",
+      "kind": "meta",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

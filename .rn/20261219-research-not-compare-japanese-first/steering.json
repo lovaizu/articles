@@ -24,7 +24,8 @@
     "The user agreed to the work as rn read Issue #35 (2026-12-19): N1 drops 'that others don't' and its step that compares the title with known tools and articles, and has the maker write in one sentence what the reader takes away before any title; N4's comparison step becomes research to avoid reinventing and to use fitting ideas and facts as they are; N5 measures value by what the reader takes away, and the article compares only against a head-on rival, saying there where it differs and why; N9 and N6's case step ask the owner whether the article needs a case of the author's own, and an article with none passes where the owner says so; CLAUDE.md's Article design drops 'compares' in the same way, and CLAUDE.md gains the rule that the Japanese version is finished and agreed before the English version and the posts, as making them at once made each change three times.",
     "The user added (2026-12-19): where an article has a head-on rival, its title may show that opposition, and N1 or N5 says so, as in the work of Issue #24 the rule against comparisons was applied too far and nearly took out a title that showed such an opposition.",
     "The flow is development and tests, then the inspection: what changes is settled in Issue #35 and the hearing, and each change is a few lines in place, so no requirements, design, or refactoring.",
-    "The user's check: the pull request's diff of the article best practice and CLAUDE.md."
+    "The user's check: the pull request's diff of the article best practice and CLAUDE.md.",
+    "The user found (2026-12-20): a tool or method that the N4 research finds, which the intended reader would use for the same work and the subject neither is nor uses, such as a dotfile manager against the author's own dotfiles practice, goes to N5's question to the owner whether the article takes it on as a head-on rival, so that it isn't dropped unasked."
   ],
   "flow": {
     "stages": [
