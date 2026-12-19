@@ -14,6 +14,8 @@ published: false
 
 ![図の案d：AIの力を活かすには](/images/ai-driven-development-onboarding/candidate-d-principles.ja.png)
 
+![図の案d：AIの力を活かす開発](/images/ai-driven-development-onboarding/candidate-d-overview.ja.png)
+
 <!-- TODO(rn@ccpm): a glossary of the terms that the figure marks only by who does them: ヒアリング, 作成, チェック (consistency and coverage, by compiling, running SQL, building, static analysis, and tests), レビュー (AI does it, and people approve it on the views), 結果確認, and the three marks 人, AI, and 自動化. -->
 
 <!-- TODO(rn@ccpm): the thinking: AI-driven development isn't AI taking over each task of the waterfall; it redesigns the work after the requirements, and the onboarding, so that AI can run them, and people keep the requirements. Written as the author's judgment, without denying the reader's waterfall. -->
