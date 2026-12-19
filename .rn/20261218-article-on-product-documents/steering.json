@@ -24,7 +24,8 @@
       "task": "Write the Japanese article body at articles/docs-for-software-others-use.md (moved from articles/three-docs-new-product.md, whose design marks it writes out), with the title the user chose, the naming 誰かに使ってもらうソフトウェア throughout, the opening answering the title's question, the user's thought on rn's vital few restored, and each figure as an SVG in figures/docs-for-software-others-use/ (*.ja.svg) with its PNG in images/docs-for-software-others-use/.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     },
     {
       "id": "003",
