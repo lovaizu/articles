@@ -90,14 +90,14 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1446" y="235" font-size="14" fill="#1f2328">テストスクリプト</text>
 <use href="#icon-script" x="1440" y="310" width="24" height="24" color="#4a5a70"/>
 <text x="1472" y="327" font-size="15" fill="#666b72">スクリプト</text>
-<rect x="516" y="218" width="24" height="24" fill="#ffffff"/>
-<polygon points="523,223 534,230 523,237" fill="#6b7078"/>
-<rect x="812" y="218" width="24" height="24" fill="#ffffff"/>
-<polygon points="819,223 830,230 819,237" fill="#6b7078"/>
-<rect x="1108" y="218" width="24" height="24" fill="#ffffff"/>
-<polygon points="1115,223 1126,230 1115,237" fill="#6b7078"/>
-<rect x="1404" y="218" width="24" height="24" fill="#ffffff"/>
-<polygon points="1411,223 1422,230 1411,237" fill="#6b7078"/>
+<rect x="516" y="234" width="24" height="24" fill="#ffffff"/>
+<polygon points="523,239 534,246 523,253" fill="#6b7078"/>
+<rect x="812" y="234" width="24" height="24" fill="#ffffff"/>
+<polygon points="819,239 830,246 819,253" fill="#6b7078"/>
+<rect x="1108" y="234" width="24" height="24" fill="#ffffff"/>
+<polygon points="1115,239 1126,246 1115,253" fill="#6b7078"/>
+<rect x="1404" y="234" width="24" height="24" fill="#ffffff"/>
+<polygon points="1411,239 1422,246 1411,253" fill="#6b7078"/>
 <rect x="64" y="444" width="1672" height="252" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="528" y1="456" x2="528" y2="684" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="824" y1="456" x2="824" y2="684" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
@@ -190,12 +190,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1446" y="923" font-size="14" fill="#a3a7ad">テストスクリプト</text>
 <use href="#icon-script" x="1440" y="998" width="24" height="24" color="#a3a7ad"/>
 <text x="1472" y="1015" font-size="15" fill="#a3a7ad">スクリプト</text>
-<rect x="516" y="906" width="24" height="24" fill="#ffffff"/>
-<polygon points="523,911 534,918 523,925" fill="#6b7078"/>
-<rect x="1108" y="906" width="24" height="24" fill="#ffffff"/>
-<polygon points="1115,911 1126,918 1115,925" fill="#6b7078"/>
-<rect x="1404" y="906" width="24" height="24" fill="#ffffff"/>
-<polygon points="1411,911 1422,918 1411,925" fill="#6b7078"/>
+<rect x="516" y="922" width="24" height="24" fill="#ffffff"/>
+<polygon points="523,927 534,934 523,941" fill="#6b7078"/>
+<rect x="1108" y="922" width="24" height="24" fill="#ffffff"/>
+<polygon points="1115,927 1126,934 1115,941" fill="#6b7078"/>
+<rect x="1404" y="922" width="24" height="24" fill="#ffffff"/>
+<polygon points="1411,927 1422,934 1411,941" fill="#6b7078"/>
 <rect x="64" y="1132" width="1672" height="252" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="528" y1="1144" x2="528" y2="1372" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1120" y1="1144" x2="1120" y2="1372" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
