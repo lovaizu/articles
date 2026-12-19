@@ -116,19 +116,19 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-auto" x="70" y="539" width="30" height="30" color="#14957b" fill="#14957b"/>
 <text x="106" y="560.5" font-size="17" fill="#14957b" font-weight="bold">自動化</text>
 <text x="206" y="470.5" font-size="14" fill="#1f2328"><tspan x="206">業務をヒアリングしAIに作成を指示する</tspan><tspan x="206" dy="17">AIが作成した成果物をレビューする</tspan></text>
-<text x="476" y="479" font-size="14" fill="#1f2328">要件を聞き、設計書をレビューする</text>
-<text x="746" y="479" font-size="14" fill="#1f2328">コードをレビューする</text>
-<text x="1016" y="470.5" font-size="14" fill="#1f2328"><tspan x="1016">テストをレビューし、</tspan><tspan x="1016" dy="17">結果を確かめる</tspan></text>
-<text x="1286" y="470.5" font-size="14" fill="#1f2328"><tspan x="1286">テストをレビューし、</tspan><tspan x="1286" dy="17">結果を確かめる</tspan></text>
+<text x="476" y="470.5" font-size="14" fill="#1f2328"><tspan x="476">AIに設計書の作成を指示する</tspan><tspan x="476" dy="17">AIが作成した設計書をレビューする</tspan></text>
+<text x="746" y="470.5" font-size="14" fill="#1f2328"><tspan x="746">AIに実装を指示する</tspan><tspan x="746" dy="17">AIが作成したコードをレビューする</tspan></text>
+<text x="1016" y="470.5" font-size="14" fill="#1f2328"><tspan x="1016">AIにテストコードの作成を指示する</tspan><tspan x="1016" dy="17">テストコードと結果をレビューする</tspan></text>
+<text x="1286" y="470.5" font-size="14" fill="#1f2328"><tspan x="1286">AIにスクリプトの作成を指示する</tspan><tspan x="1286" dy="17">スクリプトと結果をレビューする</tspan></text>
 <text x="206" y="519" font-size="14" fill="#1f2328">成果物を作成する</text>
-<text x="476" y="519" font-size="14" fill="#1f2328">設計書を書いて確かめる</text>
-<text x="746" y="519" font-size="14" fill="#1f2328">コードを書いて確かめる</text>
-<text x="1016" y="519" font-size="14" fill="#1f2328">テストコードを書いて確かめる</text>
-<text x="1286" y="510.5" font-size="14" fill="#1f2328"><tspan x="1286">テストスクリプトを書いて</tspan><tspan x="1286" dy="17">確かめる</tspan></text>
+<text x="476" y="519" font-size="14" fill="#1f2328">設計書を作成する</text>
+<text x="746" y="519" font-size="14" fill="#1f2328">コードとテストコードを作成する</text>
+<text x="1016" y="519" font-size="14" fill="#1f2328">テストコードを作成する</text>
+<text x="1286" y="519" font-size="14" fill="#1f2328">テストスクリプトを作成する</text>
 <text x="206" y="559" font-size="16" fill="#666b72">―</text>
 <text x="476" y="559" font-size="16" fill="#666b72">―</text>
-<text x="746" y="559" font-size="14" fill="#1f2328">ユニットテストを回す</text>
-<text x="1016" y="559" font-size="14" fill="#1f2328">E2Eテストを回す</text>
+<text x="746" y="559" font-size="14" fill="#1f2328">ユニットテストを実行する</text>
+<text x="1016" y="559" font-size="14" fill="#1f2328">E2Eテストを実行する</text>
 <text x="1286" y="559" font-size="14" fill="#1f2328">テストスクリプトを実行する</text>
 <text x="72" y="629" font-size="15" fill="#666b72" font-weight="bold">オンボーディング</text>
 <text x="206" y="629" font-size="16" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
@@ -181,7 +181,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1016" y="1044.5" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1016">テストコードを書き、</tspan><tspan x="1016" dy="17">レビューして結果を確かめる</tspan></text>
 <text x="1286" y="1044.5" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1286">テストスクリプトを書き、</tspan><tspan x="1286" dy="17">レビューして結果を確かめる</tspan></text>
 <text x="206" y="1093" font-size="16" fill="#666b72">―</text>
-<text x="1016" y="1093" font-size="14" fill="#a3a7ad">E2Eテストを回す</text>
+<text x="1016" y="1093" font-size="14" fill="#a3a7ad">E2Eテストを実行する</text>
 <text x="1286" y="1093" font-size="14" fill="#a3a7ad">テストスクリプトを実行する</text>
 <text x="72" y="1163" font-size="15" fill="#666b72" font-weight="bold">オンボーディング</text>
 <text x="206" y="1163" font-size="16" fill="#1d5bb8" font-weight="bold">リポジトリをcloneして AIと作りながら学ぶ</text>
