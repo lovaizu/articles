@@ -229,7 +229,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="1096" y1="1532" x2="1096" y2="1584" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="88" y="1555" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <text x="256" y="1555" font-size="14" fill="#a3a7ad"><tspan x="256">業務フローと用語集を</tspan><tspan x="256" dy="22">読んで学ぶ</tspan></text>
-<text x="472" y="1555" font-size="14" fill="#1d5bb8" font-weight="bold">リポジトリをcloneし、設計・テスト仕様書・コードをAIと作りながら学ぶ</text>
+<text x="472" y="1555" font-size="14" fill="#1d5bb8" font-weight="bold">設計・テスト仕様書・コードをAIと作りながら学ぶ</text>
 <text x="1120" y="1555" font-size="14" fill="#a3a7ad"><tspan x="1120">既存のテスト仕様書を</tspan><tspan x="1120" dy="22">読んで学ぶ</tspan></text>
 <text x="1336" y="1636" font-size="14" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
 </svg>
