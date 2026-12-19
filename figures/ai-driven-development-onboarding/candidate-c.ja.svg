@@ -49,9 +49,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="1416" y1="212" x2="1416" y2="400" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="292" x2="1712" y2="292" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="352" x2="1712" y2="352" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
-<text x="88" y="235" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
-<text x="88" y="327" font-size="15" fill="#666b72" font-weight="bold">形式</text>
-<text x="88" y="387" font-size="15" fill="#666b72" font-weight="bold">格納場所</text>
+<text x="88" y="235" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
+<text x="88" y="327" font-size="16" fill="#666b72" font-weight="bold">形式</text>
+<text x="88" y="387" font-size="16" fill="#666b72" font-weight="bold">格納場所</text>
 <rect x="256" y="218" width="68" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
 <text x="262" y="235" font-size="14" fill="#1f2328">業務分割</text>
 <rect x="330" y="218" width="82" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
@@ -112,28 +112,28 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="88" y1="504" x2="1712" y2="504" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="580" x2="1712" y2="580" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <use href="#icon-person" x="88" y="446" width="24" height="24" color="#d9822b" fill="#d9822b"/>
-<text x="120" y="463" font-size="15" fill="#d9822b" font-weight="bold">人</text>
+<text x="120" y="463" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="463" font-size="14" fill="#1f2328"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
 <text x="552" y="463" font-size="14" fill="#1f2328"><tspan x="552">AIに設計書の作成を指示する</tspan><tspan x="552" dy="22">AIが作成した設計書をレビューする</tspan></text>
 <text x="848" y="463" font-size="14" fill="#1f2328"><tspan x="848">AIに実装を指示する</tspan><tspan x="848" dy="22">AIが作成したコードをレビューする</tspan></text>
 <text x="1144" y="463" font-size="14" fill="#1f2328"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">テストコードと結果をレビューする</tspan></text>
 <text x="1440" y="463" font-size="14" fill="#1f2328"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">スクリプトと結果をレビューする</tspan></text>
 <use href="#icon-ai" x="88" y="522" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
-<text x="120" y="539" font-size="15" fill="#2f6fdb" font-weight="bold">AI</text>
+<text x="120" y="539" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="539" font-size="14" fill="#1f2328">成果物を作成する</text>
 <text x="552" y="539" font-size="14" fill="#1f2328">設計書を作成する</text>
 <text x="848" y="539" font-size="14" fill="#1f2328">コードとテストコードを作成する</text>
 <text x="1144" y="539" font-size="14" fill="#1f2328">テストコードを作成する</text>
 <text x="1440" y="539" font-size="14" fill="#1f2328">テストスクリプトを作成する</text>
 <use href="#icon-auto" x="88" y="598" width="24" height="24" color="#14957b" fill="#14957b"/>
-<text x="120" y="615" font-size="15" fill="#14957b" font-weight="bold">自動化</text>
+<text x="120" y="615" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="615" font-size="14" fill="#666b72">―</text>
 <text x="552" y="615" font-size="14" fill="#666b72">―</text>
 <text x="848" y="615" font-size="14" fill="#1f2328">ユニットテストを実行する</text>
 <text x="1144" y="615" font-size="14" fill="#1f2328">E2Eテストを実行する</text>
 <text x="1440" y="615" font-size="14" fill="#1f2328">テストスクリプトを実行する</text>
 <rect x="64" y="672" width="1672" height="60" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<text x="88" y="707" font-size="15" fill="#666b72" font-weight="bold">オンボーディング</text>
+<text x="88" y="707" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <text x="256" y="707" font-size="15" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
 <polygon points="232,788 520,788 532,810 520,832 232,832" fill="#e6e3dc"/>
 <text x="376" y="816" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
@@ -150,9 +150,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="1416" y1="860" x2="1416" y2="1048" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="940" x2="1712" y2="940" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="1000" x2="1712" y2="1000" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
-<text x="88" y="883" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
-<text x="88" y="975" font-size="15" fill="#666b72" font-weight="bold">形式</text>
-<text x="88" y="1035" font-size="15" fill="#666b72" font-weight="bold">格納場所</text>
+<text x="88" y="883" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
+<text x="88" y="975" font-size="16" fill="#666b72" font-weight="bold">形式</text>
+<text x="88" y="1035" font-size="16" fill="#666b72" font-weight="bold">格納場所</text>
 <rect x="256" y="866" width="68" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
 <text x="262" y="883" font-size="14" fill="#a3a7ad">業務分割</text>
 <rect x="330" y="866" width="82" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
@@ -213,25 +213,25 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="88" y1="1152" x2="1712" y2="1152" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="1228" x2="1712" y2="1228" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <use href="#icon-person" x="88" y="1094" width="24" height="24" color="#d9822b" fill="#d9822b"/>
-<text x="120" y="1111" font-size="15" fill="#d9822b" font-weight="bold">人</text>
+<text x="120" y="1111" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="1111" font-size="14" fill="#a3a7ad"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
 <text x="552" y="1111" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">AIのレビュー結果を見て承認する</tspan></text>
 <text x="1144" y="1111" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">AIのレビュー結果を見て承認する</tspan></text>
 <text x="1440" y="1111" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">AIのレビュー結果を見て承認する</tspan></text>
 <use href="#icon-ai" x="88" y="1170" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
-<text x="120" y="1187" font-size="15" fill="#2f6fdb" font-weight="bold">AI</text>
+<text x="120" y="1187" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="1187" font-size="14" fill="#a3a7ad">成果物を作成する</text>
 <text x="552" y="1187" font-size="14" fill="#1d5bb8" font-weight="bold">設計・コード・テストコードを作成し、レビューして結果を確かめる</text>
 <text x="1144" y="1187" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1144">テストコードを作成し、</tspan><tspan x="1144" dy="22">レビューして結果を確かめる</tspan></text>
 <text x="1440" y="1187" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1440">テストスクリプトを作成し、</tspan><tspan x="1440" dy="22">レビューして結果を確かめる</tspan></text>
 <use href="#icon-auto" x="88" y="1246" width="24" height="24" color="#14957b" fill="#14957b"/>
-<text x="120" y="1263" font-size="15" fill="#14957b" font-weight="bold">自動化</text>
+<text x="120" y="1263" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="1263" font-size="14" fill="#666b72">―</text>
 <text x="552" y="1263" font-size="14" fill="#0e7560" font-weight="bold">コンパイル・SQL実行・ユニットテストを実行する</text>
 <text x="1144" y="1263" font-size="14" fill="#a3a7ad">E2Eテストを実行する</text>
 <text x="1440" y="1263" font-size="14" fill="#a3a7ad">テストスクリプトを実行する</text>
 <rect x="64" y="1320" width="1672" height="60" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<text x="88" y="1355" font-size="15" fill="#666b72" font-weight="bold">オンボーディング</text>
+<text x="88" y="1355" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <text x="256" y="1355" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリをcloneして AIと作りながら学ぶ</text>
 <text x="1736" y="1420" font-size="14" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
 </svg>
