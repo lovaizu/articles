@@ -163,6 +163,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "021",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it a third time on 2026-12-20: the sentence that restates figure 2, and the first mention of rn's guide for the vision with what its one run is.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
