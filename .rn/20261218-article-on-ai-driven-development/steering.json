@@ -20,19 +20,12 @@
   },
   "tasks": [
     {
-      "id": "003",
-      "task": "Write the English article en/development-built-for-ai.md natively in English, holding the thinking and facts of the Japanese article, titled after the English comparison figure's title, keeping the dev.to id in its front matter.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
-    },
-    {
       "id": "004",
       "task": "Write the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, from the Japanese and the English article.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     }
   ],
   "decisions": [
