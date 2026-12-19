@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="1200" height="376" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="404" viewBox="0 0 1200 404" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="1200" height="404" fill="#f5f5f5"/>
   <text x="28" y="48" font-size="18" font-weight="bold">AI向けの開発を支える考え方</text>
-  <rect x="300" y="100" width="628" height="176" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="316" y="128" fill="#c8361d" font-size="14" font-weight="bold">1つのリポジトリ</text>
+  <rect x="300" y="100" width="628" height="204" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <text x="316" y="128" font-size="14"><tspan fill="#c8361d" font-weight="bold">Docs as Code</tspan>　<tspan fill="#666666" font-size="13">要件からテストまで1つのリポジトリに置く</tspan></text>
   <rect x="316" y="146" width="140" height="76" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="386" y="170" font-size="14" font-weight="bold" text-anchor="middle">要件</text>
   <text x="386" y="192" fill="#666666" font-size="12" text-anchor="middle">Markdown</text>
@@ -20,7 +20,8 @@
   <text x="842" y="170" font-size="14" font-weight="bold" text-anchor="middle">テスト</text>
   <text x="842" y="192" fill="#666666" font-size="12" text-anchor="middle">テストコード</text>
   <text x="842" y="210" fill="#666666" font-size="12" text-anchor="middle">Given/When/Then</text>
-  <text x="316" y="254" fill="#666666" font-size="13">検証できる形で書いた1つの元。要件が変わってもここを直せば、自動化が毎回突き合わせる</text>
+  <text x="316" y="254" font-size="13"><tspan font-weight="bold">SSoT</tspan>　<tspan fill="#666666">要件が変わっても、ここを直せば済む唯一の元</tspan></text>
+  <text x="316" y="280" font-size="13"><tspan font-weight="bold">Executable Specification</tspan>　<tspan fill="#666666">設計とテストを、自動化が毎回突き合わせられる形で書く</tspan></text>
   <text x="28" y="171" font-size="14" font-weight="bold">人</text>
   <text x="64" y="171" font-size="13">聞き取り・指示・レビュー</text>
   <line x1="236" y1="166" x2="292" y2="166" stroke="#666666" stroke-width="1.4"/>
@@ -35,7 +36,7 @@
   <text x="1000" y="190" font-size="13">ユニットテスト・静的解析</text>
   <text x="1000" y="210" font-size="13">E2E・アーキテクチャテスト</text>
   <text x="1000" y="230" font-size="13">で毎回突き合わせる</text>
-  <line x1="614" y1="276" x2="614" y2="320" stroke="#666666" stroke-width="1.4"/>
-  <path d="M614,320 L609,311 L619,311 Z" fill="#666666"/>
-  <text x="614" y="350" font-size="14" text-anchor="middle"><tspan font-weight="bold">オンボーディング</tspan>　<tspan fill="#c8361d">設計・コード・テストをAIと作りながら学ぶ</tspan></text>
+  <line x1="614" y1="304" x2="614" y2="348" stroke="#666666" stroke-width="1.4"/>
+  <path d="M614,348 L609,339 L619,339 Z" fill="#666666"/>
+  <text x="614" y="378" font-size="14" text-anchor="middle"><tspan font-weight="bold">オンボーディング</tspan>　<tspan font-weight="bold" fill="#c8361d">Learning by Doing</tspan>　<tspan fill="#c8361d">設計・コード・テストをAIと作りながら学ぶ</tspan></text>
 </svg>
