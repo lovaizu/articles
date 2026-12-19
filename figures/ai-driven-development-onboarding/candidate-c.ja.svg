@@ -44,11 +44,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <rect x="64" y="200" width="1672" height="228" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="88" y1="352" x2="1712" y2="352" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="88" y="387" font-size="16" fill="#666b72" font-weight="bold">レビュー観点</text>
-<text x="256" y="387" font-size="14" fill="#1f2328"><tspan x="256">要件との一致・整合性・網羅性を</tspan><tspan x="256" dy="22">人が文書で確かめる</tspan></text>
-<text x="552" y="387" font-size="14" fill="#1f2328"><tspan x="552">要件との一致・整合性・網羅性を</tspan><tspan x="552" dy="22">人が設計書で確かめる</tspan></text>
-<text x="848" y="387" font-size="14" fill="#1f2328">テスト十分性を人が確かめる</text>
-<text x="1144" y="387" font-size="14" fill="#1f2328">テスト十分性を人が確かめる</text>
-<text x="1440" y="387" font-size="14" fill="#1f2328">テスト十分性を人が確かめる</text>
+<text x="256" y="387" font-size="14" fill="#1f2328"><tspan x="256">業務と要件が合っているか</tspan><tspan x="256" dy="22">用語と業務ルールに矛盾がないか</tspan></text>
+<text x="552" y="387" font-size="14" fill="#1f2328"><tspan x="552">設計が要件を満たしているか</tspan><tspan x="552" dy="22">設計書どうしが整合しているか</tspan></text>
+<text x="848" y="387" font-size="14" fill="#1f2328"><tspan x="848">コードが設計書どおりか</tspan><tspan x="848" dy="22">テストが十分か</tspan></text>
+<text x="1144" y="387" font-size="14" fill="#1f2328"><tspan x="1144">テストが十分か</tspan><tspan x="1144" dy="22">結果が期待どおりか</tspan></text>
+<text x="1440" y="387" font-size="14" fill="#1f2328"><tspan x="1440">テストが十分か</tspan><tspan x="1440" dy="22">結果が期待どおりか</tspan></text>
 <line x1="528" y1="212" x2="528" y2="416" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="824" y1="212" x2="824" y2="416" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1120" y1="212" x2="1120" y2="416" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
@@ -133,18 +133,18 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="376" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="528,828 1112,828 1124,850 1112,872 528,872 540,850" fill="#dde8f8"/>
 <text x="826" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">設計・製造・単体テスト</text>
-<polygon points="1120,828 1408,828 1420,850 1408,872 1120,872 1132,850" fill="#dde8f8"/>
-<text x="1270" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">結合テスト</text>
-<polygon points="1416,828 1704,828 1716,850 1704,872 1416,872 1428,850" fill="#dde8f8"/>
-<text x="1566" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">システムテスト</text>
+<polygon points="1120,828 1408,828 1420,850 1408,872 1120,872 1132,850" fill="#e6e3dc"/>
+<text x="1270" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">結合テスト</text>
+<polygon points="1416,828 1704,828 1716,850 1704,872 1416,872 1428,850" fill="#e6e3dc"/>
+<text x="1566" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">システムテスト</text>
 <text x="88" y="857" font-size="20" fill="#1d5bb8" font-weight="bold">AI駆動開発</text>
 <rect x="64" y="888" width="1672" height="228" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="88" y1="1040" x2="1712" y2="1040" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="88" y="1075" font-size="16" fill="#666b72" font-weight="bold">レビュー観点</text>
-<text x="256" y="1075" font-size="14" fill="#a3a7ad"><tspan x="256">要件との一致・整合性・網羅性を</tspan><tspan x="256" dy="22">人が文書で確かめる</tspan></text>
-<text x="552" y="1075" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">整合性・網羅性はコンパイルとテストが確かめ、</tspan><tspan x="552" dy="22">人は要件との一致とテスト十分性を確かめる</tspan></text>
-<text x="1144" y="1075" font-size="14" fill="#a3a7ad">テスト十分性を人が確かめる</text>
-<text x="1440" y="1075" font-size="14" fill="#a3a7ad">テスト十分性を人が確かめる</text>
+<text x="256" y="1075" font-size="14" fill="#a3a7ad"><tspan x="256">業務と要件が合っているか</tspan><tspan x="256" dy="22">用語と業務ルールに矛盾がないか</tspan></text>
+<text x="552" y="1075" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">設計が要件を満たしているか</tspan><tspan x="552" dy="22">テストが十分か</tspan></text>
+<text x="1144" y="1075" font-size="14" fill="#a3a7ad"><tspan x="1144">テストが十分か</tspan><tspan x="1144" dy="22">結果が期待どおりか</tspan></text>
+<text x="1440" y="1075" font-size="14" fill="#a3a7ad"><tspan x="1440">テストが十分か</tspan><tspan x="1440" dy="22">結果が期待どおりか</tspan></text>
 <line x1="528" y1="900" x2="528" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1120" y1="900" x2="1120" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1416" y1="900" x2="1416" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
@@ -205,15 +205,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-person" x="88" y="1150" width="24" height="24" color="#d9822b" fill="#d9822b"/>
 <text x="120" y="1167" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="1167" font-size="14" fill="#a3a7ad"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
-<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計を承認し、コードとテストをレビューする</tspan></text>
+<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計とコードとテストをレビューする</tspan></text>
 <text x="1144" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">コードとテストをレビューする</tspan></text>
 <text x="1440" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">コードとテストをレビューする</tspan></text>
 <use href="#icon-ai" x="88" y="1226" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
 <text x="120" y="1243" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="1243" font-size="14" fill="#a3a7ad">成果物を作成し、レビューする</text>
-<text x="552" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold">設計・コード・テストコードを作成し、レビューして結果を確かめる</text>
-<text x="1144" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1144">テストコードを作成し、</tspan><tspan x="1144" dy="22">レビューして結果を確かめる</tspan></text>
-<text x="1440" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1440">テストスクリプトを作成し、</tspan><tspan x="1440" dy="22">レビューして結果を確かめる</tspan></text>
+<text x="552" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold">設計・コード・テストコードを作成し、レビューする</text>
+<text x="1144" y="1243" font-size="14" fill="#a3a7ad">テストコードを作成し、レビューする</text>
+<text x="1440" y="1243" font-size="14" fill="#a3a7ad"><tspan x="1440">テストスクリプトを作成し、</tspan><tspan x="1440" dy="22">レビューする</tspan></text>
 <use href="#icon-auto" x="88" y="1302" width="24" height="24" color="#14957b" fill="#14957b"/>
 <text x="120" y="1319" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="1319" font-size="14" fill="#666b72">―</text>
