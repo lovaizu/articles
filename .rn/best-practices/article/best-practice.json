@@ -62,6 +62,17 @@
      {
       "id": "N4",
       "about": "body",
+      "what": "Does the author's thinking come from an understanding of the subject as a whole, of how its parts connect, what each aims at and why, and what they make up for in each other, weighed against the best practices of its field and against similar ways of thinking, so that the article tells the reader what a description of the parts doesn't?",
+      "why": "A reader can read the subject's parts in the subject's own pages, and gets from an article only what lies beyond them, such as why the parts are as they are and how they hold together. Google Search's Creating helpful, reliable, people-first content asks whether content provides insightful analysis or interesting information that is beyond the obvious, and Diátaxis's [explanation](https://diataxis.fr/explanation/) has the writer make connections, even to things outside the immediate topic, explain why things are so, such as design decisions and technical constraints, and consider alternatives and different approaches to the same question.",
+      "items": [
+       "To understand the subject before designing the article, list its parts, such as its components, steps, or rules, from what it rests on, such as its code, its documents, or the decisions agreed for it. Write for each part what it aims at, the purpose and the intent behind it, which other parts it connects to, and what it and they make up for in each other.",
+       "So that the thinking stands against what the field knows, compare the subject with the best practices of its field, such as widely accepted guides and standards, and with similar ways of thinking and the articles that tell them, such as a known method or a tool that meets the same need. Write where the subject agrees with them, where it departs from them, and why.",
+       "So that the article carries a thinking and not a tour of the parts, settle the thinking from what the understanding and the comparison show, such as why the parts fit together or what the subject gives that the best practices miss, and design the article from it, such as the order of its parts and its figures, before writing the body. Where they show nothing beyond a description of the parts, end with `point`, asking the user what the article brings."
+      ]
+     },
+     {
+      "id": "N5",
+      "about": "body",
       "what": "Does the article give the intended reader a value that the articles already out on its subject, in their language and in English, don't give them, such as known ideas put together into a new whole, put to work in a new kind of work, or tried in the author's own work?",
       "why": "A reader who has met the same thinking elsewhere gets nothing for their time, while new value seldom comes from an idea that no one has had: it comes from known ideas joined anew or put to new work. Google Search's [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content provides substantial value when compared to other pages in search results, and whether content that draws on other sources provides substantial additional value and originality, in place of copying or rewriting them.",
       "items": [
@@ -71,7 +82,7 @@
       ]
      },
      {
-      "id": "N5",
+      "id": "N6",
       "about": "body",
       "what": "Does each claim that the thinking rests on come with a reason that the reader can see or weigh, such as a case from the author's work, an excerpt, a run, or a source, or read as the author's judgment where it rests on nothing else?",
       "why": "A reader is convinced by what they see hold, tells a fact from an opinion only when the article marks which is which, and wants to try a way once they see it work in work like their own. A List Apart's Write for Us asks for convincing arguments, not just opinions, Smashing Magazine's [guidelines](https://www.smashingmagazine.com/write-for-us/) aim for practical advice that comes from real experience and turn down an obvious attempt at content marketing, and Julia Evans's [Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) puts `I think` before what she isn't sure of.",
@@ -86,7 +97,7 @@
       ]
      },
      {
-      "id": "N6",
+      "id": "N7",
       "about": "body",
       "what": "Is each fact that the article states, such as a date, a name, a number, or what a source says, true as its source or the author's own records show it?",
       "why": "A reader who finds one false fact doubts the rest of the article, and the author with it. A List Apart's Write for Us asks writers to fact-check, and cite sources where appropriate.",
@@ -97,7 +108,7 @@
       ]
      },
      {
-      "id": "N7",
+      "id": "N8",
       "about": "body",
       "what": "Does each source and each common idea that the article leans on, such as a law, a principle, or a known study, read as its field reads it, or does the article say where it departs from that reading and why?",
       "why": "A reader who knows the field trusts an article less when it gives a known idea a reading that the field doesn't hold, and a reader who doesn't takes the article's reading for the field's. Amy Guptill's [Writing in College](https://courses.lumenlearning.com/suny-writingincollege/chapter/listening-to-sources-talking-to-sources/), after Graff and Birkenstein's They Say / I Say, has the writer first report what published authors or prevalent ideas say, and then say whether they agree, and warns that a source quoted apart from its own argument is misrepresented, which harms the writer's credibility.",
@@ -113,7 +124,7 @@
     "what": "The reader learns what kind of person the author is and how the author works.",
     "necessary_conditions": [
      {
-      "id": "N8",
+      "id": "N9",
       "about": "body",
       "what": "Can the reader tell from the article what the author values in their work and how they work, from what the author decided and did in their own cases, told in the author's first person?",
       "why": "A reader who might work with the author judges them by how they think and work, and believes what the author did more than what the author says of themselves. Google Search's Creating helpful, reliable, people-first content asks whether content clearly demonstrates first-hand expertise, such as expertise that comes from having used a product, and whether it's self-evident to visitors who authored it, and Julia Evans's Some blogging myths finds personal stories really valuable.",

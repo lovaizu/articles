@@ -22,6 +22,10 @@ This repository exists to help the owner get freelance work under their own name
 
 Each article on Zenn sets `emoji: "🍷"`, a glass of wine that the owner loves, in its front matter, so that readers know the owner's articles by it in a list. Few articles on Zenn use it.
 
+## Article design
+
+Most of the effort on an article goes into its design, before its text. The maker first understands the subject as a whole, compares it with the best practices of its field and with similar articles and ways of thinking, and settles from that the thinking that the article carries. An article's message comes only from that understanding, and an article that only describes its subject's parts gives its reader nothing that the subject's own pages don't. The conditions that the understanding and the comparison meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.
+
 ## Titles
 
 The title of an article says what the article gives its reader, with no lead of a name and a colon, such as `rn:`. Readers meet the title before they know the name, so the lead gives them nothing to go on, and it takes the first words that they read. The article best practice, `.rn/best-practices/article/best-practice.json`, holds the other conditions of a good title.
