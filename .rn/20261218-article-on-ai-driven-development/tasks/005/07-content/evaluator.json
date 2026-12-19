@@ -1,0 +1,40 @@
+{
+  "result": "evaluated",
+  "good": [
+    {
+      "condition": "N2",
+      "lines": [
+        "Rather than bolt AI onto conventional development, rethink development to make the most of AI",
+        "To make the most of AI",
+        "Development that makes the most of AI",
+        "Design, implementation, unit test & integration test",
+        "Learn by making the design, code, and tests with AI"
+      ]
+    },
+    {
+      "condition": "N7",
+      "lines": [
+        "Screen skeletons, OpenAPI, DDL, SQL",
+        "Code skeletons + Javadoc",
+        "Source code, YAML, SQL, Given/When/Then",
+        "Unit tests, static analysis, E2E tests",
+        "Can't guarantee that its own output is right",
+        "Check automatically on every iteration",
+        "Compiling, running SQL, tests, static analysis",
+        "Draw working screens and sequence diagrams for people to approve",
+        "Everything in one repository",
+        "Requirements, architecture,",
+        "development rules, implementation guide",
+        "Compiling, tests",
+        "Newcomers, too,",
+        "learn by making with AI"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "condition": "N3",
+      "good_when": "In principles.en.png, each line reads one way on the first pass, as an engineer would say it: the first trait (\"Fills in whatever isn't written with guesses\") reads at once as AI guessing at what nobody wrote down, not first as \"isn't written with guesses\", and the first practice (\"Write every premise in the repository\") speaks of what a team writes down, such as its assumptions, in the word that engineers use for it, so the reader takes in the SSoT row as quickly as the other four."
+    }
+  ]
+}

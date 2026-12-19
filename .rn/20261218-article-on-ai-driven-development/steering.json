@@ -24,8 +24,8 @@
       "task": "Draw the English figures comparison.en.svg, principles.en.svg, and overview.en.svg in figures/ai-driven-development-onboarding/, with their PNG files in en/images/ai-driven-development-onboarding/, following the Japanese ones that the user accepted, and point the English article and the LinkedIn post at them in place of the removed flow.en.png.",
       "kind": "article",
       "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "evaluator",
+      "evaluated": 2,
+      "next": "orchestrator",
       "entry": "07-content"
     },
     {
