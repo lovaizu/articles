@@ -20,22 +20,22 @@
   },
   "tasks": [
     {
-      "id": "010",
-      "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "id": "014",
+      "task": "Write the Japanese article body at articles/docs-for-software-others-use.md (moved from articles/three-docs-new-product.md, whose design marks it writes out), with the title the user chose, the naming 誰かに使ってもらうソフトウェア throughout, the opening answering the title's question, the user's thought on rn's vital few restored, and each figure as an SVG in figures/docs-for-software-others-use/ (*.ja.svg) with its PNG in images/docs-for-software-others-use/.",
       "kind": "article",
       "stage": "development-and-tests",
       "next": "generator"
     },
     {
       "id": "003",
-      "task": "Write the English article en/three-docs-new-product.md natively for dev.to readers, on the Japanese article the user accepted, with each figure's English SVG and its PNG in en/images/three-docs-new-product/.",
+      "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
       "stage": "development-and-tests",
       "next": "generator"
     },
     {
       "id": "004",
-      "task": "Write the social posts social/three-docs-new-product.md, X in Japanese and LinkedIn in English, by the rules on posts in CLAUDE.md.",
+      "task": "Write the social posts, X in Japanese and LinkedIn in English, by the rules on posts in CLAUDE.md, moving social/three-docs-new-product.md to social/docs-for-software-others-use.md.",
       "kind": "general",
       "stage": "development-and-tests",
       "next": "generator"
@@ -70,7 +70,9 @@
     "On 2026-12-19 the user agreed to the words of their thinking (#34's condition met): the KRs are called leading indicators, said as measured in the run before release rather than waiting for the results that show in use after release (lagging); the PV's why we make it is the roles and the objectives themselves, whose goals we answer being the maker's reason, while the concept is not a reason but the way there; the non-goals stand in the README, and the makers use the same list as their border of what not to build (rn's choice, as rn's template holds them there, one place keeping the promise and the border together). The user leaves the remaining small choices, such as wording, where figures go, how sources are handled, and the slug, to rn by the agreed thinking and the rules, and wants to see next only the recommended title and the story, one line a part.",
     "Round 2 of the design from the user's agreed thinking (task 012) holds its title, story, and comparison with the field, and is mended by a fix in its marks alone: architecture best practice N13 sets the trace criterion for each story, principle item, component, and data, each test naming an element that exists, not stories and principles alone; that the principles come from the product's one way is cited to the architecture template's Principles note, not N3; the KRs as leading indicators are the author's own framing, said in the first person with the term's source, as rn's documents say only that a KR is counted from what an E2E run records; the first figure glosses each view's name in a few words where it first shows them; and where a part holds a decision of the author's own, such as the non-goals as the makers' border or KRs with no target value, the mark plans it in the first person with its reason, which is no story of experience. The title's length and hedge (作りにくい) stand for the user to judge, as they choose the title.",
     "On 2026-12-19 the user set: research of similar articles and ideas is to avoid reinventing, not for comparing in the article. Readers don't want comparisons, so the body holds none, except the difference from an idea that competes head-on with the article's claim; known ideas and facts that serve are used as they are, with no comparison. The title is thought from what the reader takes away from the article, not from its subject. Of the design, the marks drop: the opening's answer to 'aren't these known documents' (N5), Working Backwards and Readme Driven Development, and Kruchten's 4+1, arc42, ISO/IEC/IEEE 42010, Views and Beyond, and C4 with the 4+1 mapping in the views figure. The PV part keeps one difference, as usual OKR practice sets target values and so competes head-on with KRs that have none, with Goodhart's law used as the reason. The near article that pair found, Zenn 'スタートアップのための「ちょうどいい」プロダクト開発ドキュメントを調べて整理してみた' (https://zenn.dev/shimpei_takeda/articles/15ec30b4dce581), splits six documents by process stage (MRD, PRD, Epic, User Story, Design Doc, Task) and rejects claims that trace to nothing; the rule of tracing upward and cutting what can't be traced is used as it is, while what the article adds is one document per reader (the makers, the users, the developers), each line traced to the users' goals.",
-    "A search of Zenn and Qiita titles on 2026-12-19 found no title using 「新規開発のドキュメント」; readers of the subject use ドキュメント, Design Doc, 仕様書, and どこまで書く / 最小限, so the title uses those words."
+    "A search of Zenn and Qiita titles on 2026-12-19 found no title using 「新規開発のドキュメント」; readers of the subject use ドキュメント, Design Doc, 仕様書, and どこまで書く / 最小限, so the title uses those words.",
+    "On 2026-12-19 the user chose the Japanese title 「誰かに使ってもらうソフトウェアを作る時に書いてる文書、何をどこまで書くか」: the article holds for plugins, tools, frameworks, libraries, and apps alike, so it says 誰かに使ってもらうソフトウェア, not プロダクト or 新規開発, and 書いてる tells readers it is about the documents they write now; the title holds no claim, as a claim sounds obvious to the experienced, and shows only what the reader gets (what to write and how far), the claim told in the body with its reasons. The body and the opening use the same naming, and the opening starts by answering the title's question. The slug is docs-for-software-others-use (rn's choice from the title): the Japanese article moves to articles/docs-for-software-others-use.md with its figures in figures/docs-for-software-others-use/ and images/docs-for-software-others-use/; en/ and social/ keep their old placeholders untouched until their tasks, which move them to the new slug, keeping en/'s dev.to id. The user's thought that tracing upward and cutting what can't be traced is the base of rn's way (building up the vital few and cutting the trivial many thoroughly), with the link to https://zenn.dev/kiyohome/articles/right-now-ai-team, stays in the article: it is the user's own thinking, not a comparison, and a fix dropped it by mistake.",
+    "As the user set on 2026-12-19, the English article and the social posts are made only after the user agrees to the finished Japanese article, as making them together always brings rework."
   ],
   "flow": {
     "stages": [

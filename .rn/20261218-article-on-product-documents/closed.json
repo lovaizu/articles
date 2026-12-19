@@ -91,6 +91,14 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "010",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "canceled"
     }
   ]
 }
