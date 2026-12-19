@@ -109,9 +109,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="120" y="479" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="479" font-size="14" fill="#1f2328"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
 <text x="552" y="479" font-size="14" fill="#1f2328"><tspan x="552">AIに設計書の作成を指示する</tspan><tspan x="552" dy="22">AIが作成した設計書をレビューする</tspan></text>
-<text x="848" y="479" font-size="14" fill="#1f2328"><tspan x="848">AIに実装を指示する</tspan><tspan x="848" dy="22">テスト十分性をレビューする</tspan></text>
-<text x="1144" y="479" font-size="14" fill="#1f2328"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">テスト十分性をレビューする</tspan></text>
-<text x="1440" y="479" font-size="14" fill="#1f2328"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">テスト十分性をレビューする</tspan></text>
+<text x="848" y="479" font-size="14" fill="#1f2328"><tspan x="848">AIに実装を指示する</tspan><tspan x="848" dy="22">コードとテストをレビューする</tspan></text>
+<text x="1144" y="479" font-size="14" fill="#1f2328"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">コードとテストをレビューする</tspan></text>
+<text x="1440" y="479" font-size="14" fill="#1f2328"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">コードとテストをレビューする</tspan></text>
 <use href="#icon-ai" x="88" y="538" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
 <text x="120" y="555" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="555" font-size="14" fill="#1f2328">成果物を作成し、レビューする</text>
@@ -205,9 +205,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <use href="#icon-person" x="88" y="1150" width="24" height="24" color="#d9822b" fill="#d9822b"/>
 <text x="120" y="1167" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="1167" font-size="14" fill="#a3a7ad"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
-<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計を承認し、テスト十分性をレビューする</tspan></text>
-<text x="1144" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">テスト十分性をレビューする</tspan></text>
-<text x="1440" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">テスト十分性をレビューする</tspan></text>
+<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計を承認し、コードとテストをレビューする</tspan></text>
+<text x="1144" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1144">AIにテストコードの作成を指示する</tspan><tspan x="1144" dy="22">コードとテストをレビューする</tspan></text>
+<text x="1440" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1440">AIにスクリプトの作成を指示する</tspan><tspan x="1440" dy="22">コードとテストをレビューする</tspan></text>
 <use href="#icon-ai" x="88" y="1226" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
 <text x="120" y="1243" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="1243" font-size="14" fill="#a3a7ad">成果物を作成し、レビューする</text>
