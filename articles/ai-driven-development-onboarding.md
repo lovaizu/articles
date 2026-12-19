@@ -8,13 +8,11 @@ published: false
 
 <!-- TODO(rn@ccpm): the opening lines, which a feed shows with the title: the trouble of a lead who runs a waterfall and hears of AI-driven development, and what this article shows, in the words of those readers. -->
 
-<!-- TODO(rn@ccpm): the candidates of the figure below are for the user to choose from; remove them once one becomes flow.ja.png. -->
+![従来開発＋AIとAI向けの開発の比較](/images/ai-driven-development-onboarding/comparison.ja.png)
 
-![図の案d：記事の図の書き方に合わせたもの](/images/ai-driven-development-onboarding/candidate-d.ja.png)
+![AIの力を活かすには](/images/ai-driven-development-onboarding/principles.ja.png)
 
-![図の案d：AIの力を活かすには](/images/ai-driven-development-onboarding/candidate-d-principles.ja.png)
-
-![図の案d：AIの力を活かす開発](/images/ai-driven-development-onboarding/candidate-d-overview.ja.png)
+![AIの力を活かす開発](/images/ai-driven-development-onboarding/overview.ja.png)
 
 <!-- TODO(rn@ccpm): a glossary of the terms that the figure marks only by who does them: ヒアリング, 作成, チェック (consistency and coverage, by compiling, running SQL, building, static analysis, and tests), レビュー (AI does it, and people approve it on the views), 結果確認, and the three marks 人, AI, and 自動化. -->
 
