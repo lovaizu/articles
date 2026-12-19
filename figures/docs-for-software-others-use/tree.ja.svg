@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="640" viewBox="0 0 780 640" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="640" fill="#f5f5f5"/>
+  <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
+  <defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
+  <rect x="16" y="12" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="30" y="36" font-size="14" font-weight="bold" fill="#c8361d">ビジョン（PV）　読み手: 作る私たち　問い: なぜ作るか</text>
+  <rect x="32" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="146.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">目標（O）</text>
+  <text x="146.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">誰の、どんな目標に</text>
+  <text x="146.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">応えるか</text>
+  <rect x="276" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">KR（先行指標）</text>
+  <text x="390.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">目標への近づきを測る</text>
+  <text x="390.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">（目標値は置かない）</text>
+  <rect x="520" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="634.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">コンセプト</text>
+  <text x="634.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">目標へ向かう</text>
+  <text x="634.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">1つの方針</text>
+  <path d="M260 87 L274 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M504 87 L518 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M390 138 L390 162" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <rect x="16" y="164" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="30" y="188" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人　問い: 自分に合うか、何をしてくれるか</text>
+  <rect x="32" y="202" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="146.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
+  <text x="146.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">使う人の読み違えと、</text>
+  <text x="146.0" y="264" font-size="12.5" fill="#666666" text-anchor="middle">作らない線を防ぐ</text>
+  <rect x="276" y="202" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ウォークスルー</text>
+  <text x="390.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">KRの約束が守られたのを</text>
+  <text x="390.0" y="264" font-size="12.5" fill="#666666" text-anchor="middle">実行で見せる</text>
+  <rect x="520" y="202" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="634.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">How it works</text>
+  <text x="634.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">1つの方針を、</text>
+  <text x="634.0" y="264" font-size="12.5" fill="#666666" text-anchor="middle">使う人の言葉で言う</text>
+  <path d="M390 290 L390 314" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <rect x="16" y="316" width="748" height="312" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="30" y="340" font-size="14" font-weight="bold" fill="#c8361d">アーキテクチャ文書　読み手: 開発者　問い: どう作り、どう確かめるか</text>
+  <rect x="33" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="117.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
+  <text x="117.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">使う人が目標へ進む</text>
+  <text x="117.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">1つの仕事</text>
+  <rect x="215" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="299.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
+  <text x="299.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">作るときの基準</text>
+  <rect x="397" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="481.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">概念モデル</text>
+  <text x="481.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">どんな概念があり、</text>
+  <text x="481.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">どうつながるか</text>
+  <rect x="579" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="663.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">構成要素</text>
+  <text x="663.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">どの部品が</text>
+  <text x="663.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">何を引き受けるか</text>
+  <path d="M202 392 L214 392" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M384 392 L396 392" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M566 392 L578 392" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M663.0 432 L663.0 446 L117.0 446 L117.0 470" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <rect x="33" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="117.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">シーケンス</text>
+  <text x="117.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">部品の間の</text>
+  <text x="117.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">受け渡し</text>
+  <rect x="215" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="299.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">配置</text>
+  <text x="299.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">どこで動き、</text>
+  <text x="299.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">何に触れるか</text>
+  <rect x="397" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="481.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
+  <text x="481.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">約束が守られたかの</text>
+  <text x="481.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">確かめ方</text>
+  <path d="M202 510 L214 510" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <path d="M384 510 L396 510" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <rect x="579" y="472" width="168" height="76" stroke="#c8361d" stroke-width="1.4" fill="#ffffff" stroke-dasharray="5 4"/>
+  <text x="663.0" y="496" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">作る人自身の必要</text>
+  <text x="663.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">開発や運用に要るもの</text>
+  <text x="663.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">（前の文書に名がない）</text>
+  <path d="M578 530 L566 530" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
+  <text x="390" y="580" font-size="12.5" fill="#666666" text-anchor="middle">矢印をさかのぼって、目標か、作る人自身の必要に結べないものは、書かず、作らない。</text>
+  <text x="390" y="602" font-size="12.5" fill="#666666" text-anchor="middle">アーキテクチャ文書の中は、矢印の順に作り、各要素は前の要素にさかのぼる。</text>
+</svg>

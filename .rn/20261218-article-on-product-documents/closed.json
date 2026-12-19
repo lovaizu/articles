@@ -1,0 +1,123 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the article's title and story: put articles/product-docs-why-to-how.md in place with its front matter, title, and each heading as the point of its part, each part's body a TODO(rn@ccpm) mark naming what it says and the figure it takes, and en/product-docs-why-to-how.md and social/product-docs-why-to-how.md in place as marks alone.",
+      "kind": "article",
+      "stage": "design",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write the Japanese article articles/product-docs-why-to-how.md on the story the user accepted, with each figure as an SVG in figures/product-docs-why-to-how/ and its PNG in images/product-docs-why-to-how/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Mend the title and the slug to the user's choice: the Japanese title becomes 「新しいプロダクトをぶれずに作るための3つの文書」 and the English title \"Three documents that keep a new product on course\"; the slug becomes three-docs-new-product, so articles/, en/, and social/ product-docs-why-to-how.md move to three-docs-new-product.md, keeping en/'s dev.to id; and the marks name the article on rn by its new title 「AIをチームに迎えるにあたって私が求める5つのこと」.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Design the article anew, its title and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on what rn grasped of the elements and their links and on the comparison with the field's best practices and similar articles, as the decisions say.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "009",
+      "task": "Design the article's middle anew by its links, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks: one part for each thread, the one way, the objectives with their key results, the non-goals, and the makers' own needs joining in the architecture, each telling what the thread carries, what it prevents, and what each document adds to the one before, with each document described only as far as its thread needs; and give the title's candidates again for the story as it then stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "011",
+      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, from the article's aim as the user restated it on 2026-12-19: that the users of what's built reach their goals, the least elements and their links serving that, and the architecture's four views told each with what it's for, what it traces back to, and what the views make up for in each other.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "012",
+      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on the understanding of the subject that the user set on 2026-12-19.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 1,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "013",
+      "task": "Mend the design in articles/three-docs-new-product.md by the user's policy of 2026-12-19 on comparisons: drop from the marks each comparison that only compares, keep the one difference from usual OKR target values, and use known ideas as they are; keep the title and the headings.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "010",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "canceled"
+    },
+    {
+      "id": "014",
+      "task": "Write the Japanese article body at articles/docs-for-software-others-use.md (moved from articles/three-docs-new-product.md, whose design marks it writes out), with the title the user chose, the naming 誰かに使ってもらうソフトウェア throughout, the opening answering the title's question, the user's thought on rn's vital few restored, and each figure as an SVG in figures/docs-for-software-others-use/ (*.ja.svg) with its PNG in images/docs-for-software-others-use/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "015",
+      "task": "Mend the Japanese article's title in articles/docs-for-software-others-use.md to 「誰かに使ってもらうソフトウェアを作るときに書いてる文書、何をどこまで書くか」, as the user chose とき over 時.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}
