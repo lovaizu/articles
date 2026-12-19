@@ -1,0 +1,61 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N2",
+   "lines": [
+    "## 文書は、読み手と答える問いが違うので、3つに分ける",
+    "## たどれないものは、書かず、作らない",
+    "## 骨組みとテストを、作る前に文書から作ると、抜けが見つかる"
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "## PVは、誰の目標に応えるかを作る理由にし、KRを先行指標で測る",
+    "## READMEは、やらないことで読み違いと作る線を同時に防ぎ、ウォークスルーでKRの約束を見せる",
+    "## アーキテクチャ文書の4つのビューは、ユーザーストーリーと原則から、作る形へ降りる"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "## たどれないものは、書かず、作らない",
+    "## 1つの方針が、3つの文書を、読み手の言葉に変わって通る"
+   ]
+  },
+  {
+   "condition": "N6",
+   "lines": [
+    "## PVは、誰の目標に応えるかを作る理由にし、KRを先行指標で測る",
+    "## アーキテクチャ文書の4つのビューは、ユーザーストーリーと原則から、作る形へ降りる"
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "## PVは、誰の目標に応えるかを作る理由にし、KRを先行指標で測る",
+    "## READMEは、やらないことで読み違いと作る線を同時に防ぎ、ウォークスルーでKRの約束を見せる",
+    "## アーキテクチャ文書の4つのビューは、ユーザーストーリーと原則から、作る形へ降りる"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N1",
+   "good_when": "The reader sees a title they can take in at a glance: one claim about what the article gives them (documents split by reader, only what traces to the users' goals), short enough that it reads without a second pass, in the words they search by (the search of Zenn and Qiita is done, not planned), and with a hedge that doesn't weaken it. The title and the opening lines that the feed shows with it make sense together; today the opening is only a plan, so a reader meets no text there."
+  },
+  {
+   "condition": "N3",
+   "good_when": "The reader meets each term only after a few words explain it: the user story, concept model, component, sequence, and deployment that the first figure (section 2) names are explained there, not left to the section on the architecture document (section 6); likewise principle, README promise, leading indicator, integration test, and interface at their first use."
+  },
+  {
+   "condition": "N7",
+   "good_when": "Each fact about rn 0.17.0's documents is as its source says. The mark on the test skeleton says the trace criterion is that each story and principle item has an integration test, but the architecture best practice (N13) sets it for every story, principle item, component, and data, with every test naming an element that exists. The mark on the principles cites N3 for the principles being drawn from the concept of the vision, which N3 doesn't say (the template's Principles note says it). The mark that rn's key results are leading indicators measured by a run before release isn't in rn's documents (product-vision N5 says a key result is counted from what an end-to-end run records), so the article says it as the author's own framing, with the source of the term. The quotes of rn's own vision concept and architecture principle, and the claim that its deployment holds a Python version, come from rn's own documents that I couldn't open; only the README line 'rn puts in your hands, early, the least that runs for the one need you pick' matches."
+  },
+  {
+   "condition": "N9",
+   "good_when": "The reader can tell how the author works from the sections themselves: in the first person, what the author decided in building rn's documents and why (for example cutting what can't be traced, leaving key results without targets, putting non-goals in the README), not only in the opening."
+  }
+ ]
+}
