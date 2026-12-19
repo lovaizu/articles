@@ -147,10 +147,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1440" y="747" font-size="14" fill="#1f2328">既存のテスト仕様書を読んで学ぶ</text>
 <polygon points="232,828 520,828 532,850 520,872 232,872" fill="#e6e3dc"/>
 <text x="376" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
-<polygon points="528,828 1112,828 1124,850 1112,872 528,872 540,850" fill="#dde8f8"/>
-<text x="826" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">設計・製造・単体テスト</text>
-<polygon points="1120,828 1408,828 1420,850 1408,872 1120,872 1132,850" fill="#dde8f8"/>
-<text x="1270" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">結合テスト</text>
+<polygon points="528,828 1408,828 1420,850 1408,872 528,872 540,850" fill="#dde8f8"/>
+<text x="974" y="856" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">設計・製造・単体テスト・結合テスト</text>
 <polygon points="1416,828 1704,828 1716,850 1704,872 1416,872 1428,850" fill="#e6e3dc"/>
 <text x="1566" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">システムテスト</text>
 <text x="88" y="857" font-size="20" fill="#1d5bb8" font-weight="bold">AI駆動開発</text>
@@ -158,11 +156,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <line x1="88" y1="1040" x2="1712" y2="1040" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="88" y="1075" font-size="16" fill="#666b72" font-weight="bold">レビュー観点</text>
 <text x="256" y="1075" font-size="14" fill="#a3a7ad"><tspan x="256">業務と要件が合っているか</tspan><tspan x="256" dy="22">用語と業務ルールに矛盾がないか</tspan></text>
-<text x="552" y="1075" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">設計が要件を満たしているか</tspan><tspan x="552" dy="22">テストが十分か</tspan></text>
-<text x="1144" y="1075" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1144">テスト仕様書が要件を網羅しているか</tspan><tspan x="1144" dy="22">実行の証拠が期待どおりか</tspan></text>
+<text x="552" y="1075" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">設計とテスト仕様書が要件を満たしているか</tspan><tspan x="552" dy="22">テストが十分で、実行の証拠が期待どおりか</tspan></text>
 <text x="1440" y="1075" font-size="14" fill="#a3a7ad"><tspan x="1440">テスト仕様書が要件を網羅しているか</tspan><tspan x="1440" dy="22">結果が期待どおりか</tspan></text>
 <line x1="528" y1="900" x2="528" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
-<line x1="1120" y1="900" x2="1120" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1416" y1="900" x2="1416" y2="1104" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="980" x2="1712" y2="980" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="88" y="923" font-size="16" fill="#666b72" font-weight="bold">成果物</text>
@@ -187,25 +183,21 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="558" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">処理スケルトン＋Javadoc</text>
 <rect x="742.27" y="938" width="37.8" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="748.27" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
-<use href="#icon-cycle" x="804.1" y="918" width="32" height="32" color="#1d5bb8"/>
-<rect x="856.1" y="906" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="862.1" y="923" font-size="14" fill="#a3a7ad">ソースコード</text>
-<rect x="856.1" y="938" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="862.1" y="955" font-size="14" fill="#a3a7ad">テストコード</text>
+<rect x="788" y="938" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="794" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
+<use href="#icon-cycle" x="932" y="918" width="32" height="32" color="#1d5bb8"/>
+<rect x="984" y="906" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="990" y="923" font-size="14" fill="#a3a7ad">ソースコード</text>
+<rect x="984" y="938" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="990" y="955" font-size="14" fill="#a3a7ad">テストコード</text>
 <use href="#icon-code" x="552" y="998" width="24" height="24" color="#1d5bb8"/>
 <text x="584" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">ソースコード</text>
 <use href="#icon-yaml" x="702" y="998" width="24" height="24" color="#1d5bb8"/>
 <text x="734" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">YAML</text>
 <use href="#icon-sql" x="798.9" y="998" width="24" height="24" color="#1d5bb8"/>
 <text x="830.9" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">SQL</text>
-<rect x="1144" y="906" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="1150" y="923" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
-<rect x="1144" y="938" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="1150" y="955" font-size="14" fill="#a3a7ad">テストコード</text>
-<use href="#icon-md" x="1144" y="998" width="24" height="24" color="#1d5bb8"/>
-<text x="1176" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">Gherkin</text>
-<use href="#icon-code" x="1260" y="998" width="24" height="24" color="#a3a7ad"/>
-<text x="1292" y="1015" font-size="15" fill="#a3a7ad">ソースコード</text>
+<use href="#icon-md" x="877" y="998" width="24" height="24" color="#1d5bb8"/>
+<text x="909" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">Gherkin</text>
 <rect x="1440" y="906" width="152" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
 <text x="1446" y="923" font-size="14" fill="#a3a7ad">システムテスト仕様書</text>
 <rect x="1440" y="938" width="124" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
@@ -216,42 +208,34 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1595" y="1015" font-size="15" fill="#a3a7ad">スクリプト</text>
 <rect x="516" y="918" width="24" height="32" fill="#ffffff"/>
 <polygon points="523,920 534,934 523,948" fill="#6b7078"/>
-<rect x="1108" y="918" width="24" height="32" fill="#ffffff"/>
-<polygon points="1115,920 1126,934 1115,948" fill="#6b7078"/>
 <rect x="1404" y="918" width="24" height="32" fill="#ffffff"/>
 <polygon points="1411,920 1422,934 1411,948" fill="#6b7078"/>
 <rect x="64" y="1132" width="1672" height="252" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="528" y1="1144" x2="528" y2="1372" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
-<line x1="1120" y1="1144" x2="1120" y2="1372" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1416" y1="1144" x2="1416" y2="1372" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="1208" x2="1712" y2="1208" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="88" y1="1284" x2="1712" y2="1284" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <use href="#icon-person" x="88" y="1150" width="24" height="24" color="#d9822b" fill="#d9822b"/>
 <text x="120" y="1167" font-size="16" fill="#d9822b" font-weight="bold">人</text>
 <text x="256" y="1167" font-size="14" fill="#a3a7ad"><tspan x="256">業務をヒアリングしAIに作成を指示する</tspan><tspan x="256" dy="22">AIが作成した成果物をレビューする</tspan></text>
-<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計とコードとテストをレビューする</tspan></text>
-<text x="1144" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="1144">AIにテストの作成を指示する</tspan><tspan x="1144" dy="22">テスト仕様書と証拠をレビューする</tspan></text>
+<text x="552" y="1167" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="552">AIに設計と実装を指示する</tspan><tspan x="552" dy="22">設計・テスト仕様書・コード・実行の証拠をレビューする</tspan></text>
 <text x="1440" y="1167" font-size="14" fill="#a3a7ad"><tspan x="1440">AIにテストの作成を指示する</tspan><tspan x="1440" dy="22">テスト仕様書とコードをレビューする</tspan></text>
 <use href="#icon-ai" x="88" y="1226" width="24" height="24" color="#2f6fdb" fill="#2f6fdb"/>
 <text x="120" y="1243" font-size="16" fill="#2f6fdb" font-weight="bold">AI</text>
 <text x="256" y="1243" font-size="14" fill="#a3a7ad">成果物を作成し、レビューする</text>
-<text x="552" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold">設計・コード・テストコードを作成し、レビューする</text>
-<text x="1144" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="1144">テスト仕様書とテストコードを</tspan><tspan x="1144" dy="22">作成し、レビューする</tspan></text>
+<text x="552" y="1243" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">設計・テスト仕様書・コード・テストコードを作成し、レビューする</tspan></text>
 <text x="1440" y="1243" font-size="14" fill="#a3a7ad"><tspan x="1440">テスト仕様書とテストスクリプトを</tspan><tspan x="1440" dy="22">作成し、レビューする</tspan></text>
 <use href="#icon-auto" x="88" y="1302" width="24" height="24" color="#14957b" fill="#14957b"/>
 <text x="120" y="1319" font-size="16" fill="#14957b" font-weight="bold">自動化</text>
 <text x="256" y="1319" font-size="14" fill="#666b72">―</text>
-<text x="552" y="1319" font-size="14" fill="#0e7560" font-weight="bold"><tspan x="552">コンパイル・SQL実行・ユニットテスト・静的解析・</tspan><tspan x="552" dy="22">アーキテクチャテストを実行し、カバレッジと複雑度を計測する</tspan></text>
-<text x="1144" y="1319" font-size="14" fill="#0e7560" font-weight="bold"><tspan x="1144">テスト仕様書を実行し、</tspan><tspan x="1144" dy="22">画面録画とログを証拠に残す</tspan></text>
+<text x="552" y="1319" font-size="14" fill="#0e7560" font-weight="bold"><tspan x="552">コンパイル・SQL実行・ユニットテスト・静的解析・アーキテクチャテストを実行し、</tspan><tspan x="552" dy="22">カバレッジと複雑度を計測する</tspan><tspan x="552" dy="22">テスト仕様書を実行し、画面録画とログを証拠に残す</tspan></text>
 <text x="1440" y="1319" font-size="14" fill="#a3a7ad">テストスクリプトを実行する</text>
 <rect x="64" y="1400" width="1672" height="60" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <text x="88" y="1435" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
 <line x1="528" y1="1412" x2="528" y2="1448" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
-<line x1="1120" y1="1412" x2="1120" y2="1448" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <line x1="1416" y1="1412" x2="1416" y2="1448" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="256" y="1435" font-size="14" fill="#a3a7ad">業務フローと用語集を読んで学ぶ</text>
-<text x="552" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">リポジトリをcloneし、設計とコードをAIと作りながら学ぶ</text>
-<text x="1144" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">既存のテスト仕様書を読んで学ぶ</text>
+<text x="552" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold"><tspan x="552">リポジトリをcloneし、設計・テスト仕様書・コードをAIと作りながら学ぶ</tspan></text>
 <text x="1440" y="1435" font-size="14" fill="#a3a7ad">既存のテスト仕様書を読んで学ぶ</text>
 <text x="1736" y="1500" font-size="14" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
 </svg>
