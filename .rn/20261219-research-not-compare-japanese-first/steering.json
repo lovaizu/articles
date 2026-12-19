@@ -24,14 +24,16 @@
       "task": "In .rn/best-practices/article/best-practice.json, change N1, N4, N5, N6, and N9 as Issue #35's Desired state and the decisions say: research of prior work is for not reinventing and for using known ideas and facts as they are; the article's value and title come from what the reader takes away; the article compares only against a head-on rival, saying there where it differs and why, and the title may show that opposition; whether the article needs a case of the author's own is asked of the owner, and an article with none passes where the owner says so. Each changed why keeps its sources true to what they say.",
       "kind": "meta",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     },
     {
       "id": "002",
       "task": "In CLAUDE.md, change the Article design section so that the maker researches prior work to avoid reinventing and to use what fits, not to compare in the article, and add the rule that the Japanese version is finished and agreed by the owner before the English version and the social posts are made, with why, as the decisions say.",
       "kind": "prompt",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "entry": "01-content"
     }
   ],
   "decisions": [
