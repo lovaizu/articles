@@ -1,0 +1,66 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N1",
+   "lines": [
+    "title: \"新規開発のドキュメントは、目的からたどれるものだけに絞ると、実装とずれにくくなる\"",
+    "新しく作るものの文書が増えて読まれなくなり、実装ともずれるのは、書く量が多いからではない。",
+    "読み手の検索語「新規開発」「ドキュメント」「実装とずれ」を含む。",
+    "タイトルの「目的からたどれる」は、この「1つ前の文書にさかのぼれる」ことだと、ここで言い換える。"
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "この記事の新しさは、プロダクトの「なぜ」と「約束」（ビジョンとREADME）を置き、あとのすべての文書がそこへさかのぼれるようにする点で、プロジェクトごとの工学の原則と機能ごとの仕様は、それを与えない、と一文で言う",
+    "「3つの最小限の文書の関係を答える記事は、調べた範囲では見つからなかった」と、調べた事実として述べ、つなぎ方が空いている、という見立ては私の判断だと言う。",
+    "「プロダクト」は大きなものに限らず、ゼロから作る小さな道具にも同じ考え方が通じる、と冒頭で言う。"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "根拠: この記事全体の考えは私の判断として一人称で述べ（出典はない）、各部分でその理由を見せる。",
+    "ここで防げるのは、その水準で書いた内容のずれであり、コードがそれでも文書からそれることは起こりうる、と断る。",
+    "規則の根拠は、私の判断（出典なし）と、rnで実際に削った例1つを、実際のrnの記録から選んで示す"
+   ]
+  },
+  {
+   "condition": "N6",
+   "lines": [
+    "執筆前に各引用を原文で再確認する。",
+    "constitutionの記述を原文で確かめ、分野の読みどおりに述べる",
+    "要件のトレーサビリティ（要求から設計・実装へたどれること。書き手が追跡表を別に保つ形が一般的かを、原典で確かめてから言う。"
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "仕様駆動開発のSpec Kitは、READMEの記述では、プロジェクトに1度「constitution」（コード品質、テスト、保守性などの原則）を作り、そのあと機能ごとに仕様を作る。",
+    "ADRの「親がない」とは、原典が言っていない限り言わない。",
+    "Goodhartの法則（測る値が目標になると、よい測りでなくなる、という分野の読み）を、一次資料または分野の解説で確かめ、その読みの範囲で借りる。",
+    "分野では図の種類として並べて選ぶが、ここでは「どの約束にさかのぼるか」で選び、さかのぼれないものは書かない、と違いを言う（私の判断として、理由とともに）。"
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "rn自身のdev/rn/product-vision.md（方針の1文",
+    "体験談でなく、規則が働いた事例として、短く",
+    "規則と手順に出典はなく、私の判断として一人称で述べる。",
+    "取引先のエンジニアと新しく作り始めるときも、この3つと問いから話し始められる、と読み手が自分の仕事に持ち帰る形で締める"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N2",
+   "good_when": "A reader who finishes can say back one rule that holds from the title to the last part. Today the opening and the title say each document is written only on the one before it, but the threads then run from the vision's 方針 and 目標 straight into the architecture document, and the architecture document also starts from 開発や運用の必要, which is in no earlier document. The reader should see, in one rule, how these fit, so the claim they take away isn't one the article itself loosens. The title's 目的 and the body's 目標, 方針, and 約束 should also read as one line of thought for them."
+  },
+  {
+   "condition": "N3",
+   "good_when": "A reader who is an engineer about to build something new meets no name or term they must look up before it helps them. Today the marks explain 方針, 成果指標, 歩く骨組み, and 情報隠蔽, but they don't plan an explanation at first use for PR/FAQ, Readme Driven Development, Impact Mapping, Opportunity Solution Tree, Kiro, Design Doc, 金メッキ, 概念モデル, or シーケンス. rn first appears in the third part as the author's own documents with no word on what it is. 方針 is defined as a term in the opening, then used in its ordinary sense in the second part (仕様をあとで保つ方針が曖昧), which would blur the defined term for the reader."
+  }
+ ]
+}
