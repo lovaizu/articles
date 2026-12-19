@@ -24,7 +24,8 @@
       "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on the understanding of the subject that the user set on 2026-12-19.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "010",
