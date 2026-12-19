@@ -24,7 +24,8 @@
       "task": "Write the body of the Japanese article articles/development-built-for-ai.md natively in Japanese, titled 「従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる」, on the design of Round 04 that the user agreed to, filling each TODO(rn@ccpm) of its skeleton.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "05-content"
     },
     {
       "id": "003",

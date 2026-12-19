@@ -6,48 +6,176 @@ topics: ["ai", "ai駆動開発", "設計", "開発プロセス", "オンボー�
 published: false
 ---
 
-<!-- TODO(rn@ccpm): the opening, which a feed or a link preview may show with the title. First, lightly and as what the author saw, not as a hypothesis of problems or a judgment of that way: in projects that added AI to existing development, each task that a person did had a prompt or a slash command that did it in their place, a person ran each one and checked its deliverable as they went, and the stages and the deliverables stayed as they were: 従来開発＋AI itself. Then the author's sense, never stated as settled, that AI doesn't fit the existing way of developing as it is. Then the thinking, as a proposal in the author's voice (こう考えている, こうしてはどうか): rather than add AI to the conventional stages, build the way of developing from AI's nature; where that leads, named at once so that 設計をコードで書く isn't read as skipping design: the premises and the design in one repository as code that AI reads (OpenAPI, skeletons with Javadoc, DDL, SQL), design through integration test as one loop that AI runs and CI checks at each turn, and views (sequence diagrams, Swagger UI, a running screen) for people. People's roles stay the same. -->
+いくつかの現場で、従来の開発にAIを足すやり方を見てきました。人がやっていた作業ごとに、それを代わりにやるプロンプトやスラッシュコマンドが用意されています。人がそれを1つずつ実行し、できた成果物を確かめながら進めます。工程も成果物も従来のままです。まさに従来開発にそのままAIを足した形でした。
+
+これでも開発は進みます。ただ私は、AIは従来の開発のやり方にそのままでは合わないのではないか、と感じました。そこで、AIの性質から開発のやり方を組み立て直し、AIの力を活かす開発にしてはどうかと考えています。
+
+行き着く先は次のような形です。設計を省くわけではありません。設計をAIが読めるコード（OpenAPI、Javadoc付きのスケルトン、DDL、SQL）で書き、前提と一緒に1つのリポジトリに置きます。設計から結合テストまでをAIが1つのループで回し、回すたびにCIが確かめます。人にはシーケンス図やSwagger UI、動く画面のようなビューで見せます。人が指示してレビューするという役割は、今と変わりません。
 
 ## AIの性質から、開発のやり方を考える
 
 ![AIの5つの性質と、それぞれに用意するもの（SSoT・Evolutionary Design・CI・Living Documentation・Learning by Doing）](/images/development-built-for-ai/principles.ja.png)
 
-<!-- TODO(rn@ccpm): only what the figure doesn't say: that each answer follows from a trait of AI, not from a taste for a method, and that the sections below take the five rows in turn. Short. It's here because the whole article unfolds from this figure. -->
+右に並んだ5つは、私の好きな手法を集めたものではありません。AIがこう振る舞うから、こう用意しておく。その順で考えていったら、こうなりました。ここからは図の5行を上から1つずつ見ていきます。
 
 ## 書かれていないことは推測で埋めるので、前提と設計をリポジトリにコードで書く
 
-<!-- TODO(rn@ccpm): SSoT explained in a few words at its first use. What goes into the premises (要件 アーキテクチャ設計 開発ルール 実装ガイド 設計), so that AI finds in the repository what people used to fill with their heads and talk. Then the design written as code that AI reads as written: a short excerpt of a fictional business, an OpenAPI path, a code skeleton with Javadoc, and the SQL it runs. Said as the author's proposal. It's here because a design written as code stays abstract without seeing one. -->
+従来の開発では、設計書に書かれていない隙間を人が頭と会話で埋めてきました。「この場合はたぶんこうだよね」と聞けば、誰かが答えてくれます。レビューもその速さに追いついていました。
+
+AIはそうはいきません。書かれていないことは、聞かずにもっともらしく推測で埋めます。しかも作るのが速いので、推測の上にどんどん積み上がります。
+
+だから前提をすべてリポジトリに書きます。要件、アーキテクチャ設計、開発ルール、実装ガイド、そして設計です。SSoT（Single Source of Truth）、つまり信頼できる情報源を1か所にまとめる考え方です。AIが迷ったときに探す場所を、リポジトリ1つにします。
+
+そのうえで、設計はAIが読めるコードで書いてはどうかと考えています。従来の設計書との対応は次のとおりです。
+
+- 画面設計書 → 画面スケルトン（APIのモックの上で動く画面のコード）
+- API設計書 → OpenAPI
+- DB設計書 → DDL
+- 詳細設計書 → Javadoc付きのコードスケルトンとSQL
+
+架空の受注業務で、注文を取り消す処理を例にします。まずOpenAPIです。
+
+```yaml
+paths:
+  /orders/{orderId}/cancel:
+    post:
+      operationId: cancelOrder
+      summary: 注文を取り消す（業務ルール BR-012）
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: 取り消した }
+        "409": { description: 出荷済みのため取り消せない }
+```
+
+処理の中身は、Javadoc付きのスケルトンに書きます。
+
+```java
+/**
+ * 注文を取り消す。
+ * 業務ルール BR-012：出荷前の注文だけ取り消せる。
+ *
+ * 1. 注文を行ロックして読む（OrderMapper#selectForUpdate）
+ * 2. 出荷済みなら OrderAlreadyShippedException を投げる
+ * 3. 状態を CANCELLED にする（OrderMapper#updateStatus）
+ * 4. 在庫の引当を戻す（StockService#release）
+ *
+ * @param orderId 注文ID
+ * @throws OrderAlreadyShippedException 出荷済みのとき
+ */
+public void cancel(String orderId) {
+    throw new UnsupportedOperationException("not implemented yet");
+}
+```
+
+その処理が流すSQLも、設計として書いておきます。
+
+```sql
+-- OrderMapper#updateStatus
+UPDATE orders
+   SET status = :status, updated_at = CURRENT_TIMESTAMP
+ WHERE order_id = :orderId
+   AND status <> 'SHIPPED';
+```
+
+AIはこれを書かれたとおりに読み、そのまま実装に進めます。そしてコードなので、機械で確かめられます。これは3つ目の性質の節で使います。
 
 ## 速く何度でも作り直せるので、先に完璧にせず回しながら良くする
 
-<!-- TODO(rn@ccpm): design, code, and tests go round together in one loop that AI runs, from design through integration test, without climbing back up the stages. Evolutionary Design explained at its first use, as Fowler's "Is Design Dead?" (martinfowler.com, May 2004) reads it. XP placed as a proposal on Fowler's words, as the steering settles: XP は実践（テスト、継続的インテグレーション、リファクタリング）で変更のコストを下げ、設計を後から育てられるようにした。AI は作り直しのコストを最初から下げるので、同じ発想をもう一歩進められるのではないか. No mention of Beck. -->
+従来の開発では、設計を固めてから実装に入ります。実装で設計の誤りが見つかると、工程をさかのぼって設計書を直し、レビューをやり直します。作り直しが高くつくので、先に完璧にしておくのが理にかなっていました。
+
+AIは作り直しが速く、何度でも嫌がらずにやり直します。だったら先に完璧にせず、設計、コード、テストを一緒に回しながら良くしていけばいいと考えています。設計から結合テストまでを1つのループにして、AIに回してもらいます。工程をさかのぼる代わりに、ループをもう1周するだけです。
+
+これはEvolutionary Design（進化的設計）の考え方です。Martin Fowlerは「[Is Design Dead?](https://martinfowler.com/articles/designDead.html)」（2004年改訂。元はXP 2000の基調講演）で、システムを実装するにつれて設計が育っていくやり方と説明しています。同じ記事でFowlerは、XPの根本の前提を変更のコストの曲線を平らにできることだと書いています。それを可能にするのは、テスト、継続的インテグレーション、リファクタリングという実践です。
+
+XPは実践で変更のコストを下げ、設計を後から育てられるようにしました。AIは作り直しのコストを最初から下げてくれます。だから同じ発想をもう一歩進められるのではないか、と私は考えています。
+
+なおFowlerも、コードを書く前に設計する余地はあると書いています。ここでも設計を省くわけではありません。設計をループの中に入れて、コードやテストと一緒に育てます。
 
 ## 作ったものの正しさを自分では保証できないので、回すたびに自動で確かめる
 
-<!-- TODO(rn@ccpm): compiling, running SQL, tests, and static analysis check at each turn where the design and the code disagree, and return the result straight to AI, so people no longer reconcile them by hand. Fitness Function explained in a few words, as Ford, Parsons, and Kua read it, checked at the source. What these checks find (types and signatures, the SQL against the DDL) and what they don't (the behaviour written in Javadoc's prose), said plainly. No claim that this assures quality. -->
+AIは作ったものが正しいかを、自分では保証できません。それっぽいけれど食い違っている、ということが普通に起きます。速く回すほど、食い違いも速く増えます。
+
+そこで、ループを1周するたびに機械で確かめます。仕組み自体は、ユニットテスト、E2Eテスト、静的解析、アーキテクチャテストと、今と同じです。変わるのは、設計がコードになったので、設計も確かめる対象に入ることです。
+
+- OpenAPIから型を生成すれば、スケルトンや実装がそれと合っているかはコンパイルで分かる
+- SQLをDDLで作ったデータベースに流せば、テーブル名や列名の食い違いは実行で分かる
+- Javadocやテストに業務ルールのID（例ではBR-012）を書いておけば、どこからも参照されていないルールをCIで洗い出せる
+
+結果はそのままAIに返し、AIが直して次の周に入ります。設計書とコードの突き合わせを、人が手でやる必要がなくなります。
+
+これは[Fitness Function](https://www.thoughtworks.com/radar/techniques/architectural-fitness-function)という考え方に近いものです。Neal Ford、Rebecca Parsons、Patrick Kuaの3人が、著書『Building Evolutionary Architectures』で定義しました。アーキテクチャの特性を客観的に評価する仕組みのことです。ユニットテストやメトリクスも含み、アーキテクチャの特性を自動で継続して守ることを狙っています。この記事では、その考え方を設計とコードの食い違いを毎回見つけることにも広げて使っています。
+
+ただし確かめられるのは、型、シグネチャ、SQLとスキーマの整合までです。Javadocに文章で書いた振る舞いが正しいかは、コンパイルしても分かりません。
 
 ## 人は全部を読めないので、コードの設計を図と画面に描き出して見せる
 
-<!-- TODO(rn@ccpm): the other side of the design written as code, as the author's judgment: AI reads it easily, people don't, so it is drawn as views that people see, check, and approve: Swagger UI, which builds a page from the OpenAPI that people browse and try, sequence diagrams drawn from the code to judge coupling and cohesion, and screens running on a mock of the API to judge whether they fit the business. The views come from the repository each time, so they don't go out of date. Some views have existing tools, and AI makes the missing ones quickly. Living Documentation explained in a few words, as Martraire reads it, checked at the source. The views aren't framed as proof that what AI made is right. No mention of 納品. -->
+設計をコードにすると、AIには読みやすくなり、機械でも確かめられます。その代わり、人には読みにくくなります。そもそもAIが作る量は多く、人は全部を読み切れません。
+
+だから、コードの設計を人が見える形に描き出し、人はそれを見て確かめて承認します。
+
+- [Swagger UI](https://swagger.io/tools/swagger-ui/)：OpenAPIからAPIのページを作り、人がブラウザで眺めて試せる
+- シーケンス図：コードから描き出し、クラスどうしの結合や凝集が適切かを判断する
+- 動く画面：画面スケルトンをAPIのモックの上で動かし、業務に合うかを判断する
+
+SQLはSQLを読める人なら読めます。それでも図にすると、どのテーブルをどの順で触るかが一目で分かります。ビューは毎回リポジトリから描き出すので、古くなりません。既存のツールで描けるビューもあれば、ツールがないビューもあります。ないものは、AIに頼めばすぐに作れます。
+
+これはLiving Documentationの考え方です。Cyrille Martraireの『[Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326)』（Addison-Wesley、2019年）は、コードと同じ速さで育つドキュメントを説いています。コードから図を描き出すLiving Diagramもその1つです。Martraireはこれを知識を共有するために使います。この記事では、人が設計を確かめて承認するために使います。
+
+ビューは、AIが作ったものが正しいという証拠ではありません。人には読みにくいコードの設計を、人が判断できる形にするためのものです。
 
 ## 作りながら教えられるので、新しく入る人はAIと作りながら学ぶ
 
-<!-- TODO(rn@ccpm): kept short: a newcomer clones the repository, which holds the premises and the rules, and learns by making in the same loop with AI, with CI returning their mistakes and the views showing the whole, in place of reading design documents and a sample implementation before they join. -->
+従来は、新しく入る人は設計書やサンプル実装を読んでから現場に入っていました。
+
+AIは作りながら、なぜそう作るのかを教えることもできます。新しく入る人はリポジトリをクローンし、同じループでAIと一緒に作りながら学べばいいと考えています。前提とルールはリポジトリにあります。誤りはCIが返してくれます。全体はビューで見えます。
 
 ## 開発のやり方はこう変わる
 
 ![従来開発にそのままAIを足す場合と、AIの力を活かす開発の比較。人とAIの役割は同じで、設計から結合テストまでが1つにまとまり、成果物の形式とオンボーディングが変わる](/images/development-built-for-ai/comparison.ja.png)
 
-<!-- TODO(rn@ccpm): the landing of the five: only what the figure doesn't say. The rows of people and AI are the same in both tables; three things change: the form of the design, design through integration test merged into one, and onboarding. It's here because the reader, having followed AI's traits, now sees what their own V-model becomes. -->
+5つを組み合わせると、開発のやり方はこうなります。上下の表で、人の行もAIの行も同じです。人は指示とレビューをし、AIは作成とレビューをします。レビューの観点も自動化の仕組みも変わりません。
+
+変わるのは3つだけです。設計の成果物の形、設計から結合テストまでが1つにまとまること、そしてオンボーディングです。V字の工程も残ります。要件定義とシステムテストは今のまま、その間が1つのループになります。
 
 ![AIの力を活かす開発の全体像。人が要件を決め、1つのリポジトリでAIが設計・コード・テストを回し、CIが確かめる。人は動く画面と図で承認し、新しく入る人もAIと学ぶ](/images/development-built-for-ai/overview.ja.png)
 
-<!-- TODO(rn@ccpm): in a few lines, how the five make up for each other, which no single section gives: the design as code is easy for AI and checkable by CI, at the cost of being hard for people to read, and the views pay that back; fast remaking pays off only because CI checks each turn; newcomers learn in the loop only because the repository, CI, and the views are all in place. So adding one alone doesn't run. -->
+5つはそれぞれ単独では回りません。設計をコードにすると、AIは読みやすくなり、CIで確かめられるようになります。その代わり人には読みにくくなるので、ビューがそれを補います。作り直しの速さが生産性になるのも、CIが毎周確かめるからです。新しく入る人がループの中で学べるのも、リポジトリとCIとビューが揃っているからです。どれか1つだけを足しても、うまく回らないと思います。
 
 ## 仕様駆動開発は手順を足し、この考え方はやり方を組み立てる
 
-<!-- TODO(rn@ccpm): kept short, citing GitHub Spec Kit, Kiro, AWS AI-DLC, and Böckeler on martinfowler.com (2025-10-15). Agrees first, as a list: requirements in Markdown decided by people, specs in the repository beside the code (Kiro), tests first (Spec Kit), small iterative steps (Böckeler). Departs, in prose: spec-driven development adds steps fitted to AI (spec, plan, tasks) with an approval gate at each phase, while this article builds the way of developing itself from AI's nature; the mainstream makes the Markdown that people read the master and has AI interpret it, while this article makes code that AI reads and machines check the master and draws what people read from it; people look at the views, not at every Markdown file or line of code (Böckeler: "I'd rather review code than all these markdown files"). Its limit as the author's judgment: Javadoc's prose isn't verified. -->
+ここまで読んで、仕様駆動開発と同じではないかと思われたかもしれません。仕様駆動開発は、AIにコードを書かせる前に仕様を書くやり方です。[GitHub Spec Kit](https://github.com/github/spec-kit)、[Kiro](https://kiro.dev/docs/specs/)、[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)がよく知られています。
+
+重なるところはたくさんあります。
+
+- 要件はMarkdownで書き、人が決める
+- 仕様をコードと同じプロジェクトに置く（Kiroは`.kiro/specs/`に置く）
+- テストを先に書く（Spec Kitの[開発の原則](https://github.com/github/spec-kit/blob/main/spec-driven.md)にある）
+- 小さく繰り返す（Thoughtworksのビルギッタ・ベックラー（Birgitta Böckeler）が[2025年10月15日の記事](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)でその大切さを書いている）
+
+違うのは出発点です。仕様駆動開発は、仕様、計画、タスクというAIに合わせた手順を足します。KiroやAI-DLCは、フェーズの区切りごとに人が承認してから次へ進みます。この記事は手順を足すのではなく、開発のやり方そのものをAIの性質から組み立てます。
+
+何を正とするかも違います。Spec Kitは、自然言語で書いた仕様を信頼できる情報源とし、コードをそこから作られるものと位置づけています。人が読めるMarkdownを正とし、AIがそれを解釈する形です。この記事では、AIが読めて機械が確かめられるコードを正とし、人が読む形はそこから描き出します。Kiroのdesign.mdにもシーケンス図が入りますが、それはコードより先に書く設計です。ここでのビューは、コードから毎回描き出すものです。
+
+人が何を見るかも違います。ベックラーは仕様駆動開発のツールを試し、Markdownの量の多さについて「I'd rather review code than all these markdown files」と書いています。この記事では、人はMarkdownもコードも全部は読まず、描き出したビューを見ます。
+
+一方で、限界もあります。前の節に書いたとおり、Javadocに文章で書いた振る舞いは機械では確かめられません。そこは仕様駆動開発のMarkdownと同じく、人とAIのレビューに頼ることになります。
+
+日本語では、NTT DATAの[開発プロセスを再設計するチームハーネスの記事](https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10)（2026年12月15日）は、出発点が近い記事です。今の進め方にAIを足すのではなく「AIを前提に、開発の進め方そのものを組み直すこと」を説いています。その記事が扱うのは、要件定義から基本設計までの運営です。Markdownの設計書や記録を1つのリポジトリに集めています。この記事は、その先の設計から結合テストまでを、AIの性質から組み立てることを考えています。
 
 ## 仕組みはどれもすでにあり、小さく試せる
 
-<!-- TODO(rn@ccpm): that nothing here is invented: OpenAPI, DDL, Javadoc, CI, static analysis, Swagger UI, and diagram tools all exist before AI, and only the thinking changes, written as the author's judgment without "no risk" stated as fact. A short list of what to prepare first, to discuss with a team as it is: one repository that holds everything, the design written as code with the views drawn from it, and CI that returns results straight to AI. Then, only raised and not answered, the next problem that readers already know: how people review the mass of what AI makes, and how quality is assured. A humble close in Japanese, as a proposal. -->
+ここに出てきた仕組みは、どれも新しく発明したものではありません。OpenAPI、DDL、Javadoc、CI、静的解析、Swagger UI、シーケンス図を描くツールは、どれもAIより前からあります。変えるのは考え方だけです。だから、すでにある仕組みだけで小さく試せると私は考えています。
+
+最初に用意するものは3つです。チームで話すときのたたき台にしてください。
+
+1. 要件、ルール、設計、コード、テストをすべて置く1つのリポジトリ
+2. コードで書いた設計と、そこから描き出すビュー
+3. コンパイルやテストの結果をそのままAIに返すCI
+
+もちろん、これで全部が片付くわけではありません。AIが作る大量の成果物を人がどうレビューするのか。品質をどう担保するのか。みなさんもすでに感じている課題だと思います。そこは次の話として、この記事では触れずにおきます。
+
+まだ私の考えの段階で、足りないところも多いと思います。チームの開発のやり方を考えるときに、少しでもヒントになれば幸いです。ご意見をいただけるとうれしいです。
