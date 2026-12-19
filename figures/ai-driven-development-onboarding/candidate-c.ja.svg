@@ -33,25 +33,25 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <rect width="1600" height="1006" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
 <g transform="translate(0,-48)">
-<polygon points="292,170 536.4,170 548.4,192 536.4,214 292,214" fill="#e6def3"/>
-<text x="414.2" y="198" font-size="16" fill="#3d2a66" font-weight="bold" text-anchor="middle">要件定義</text>
-<polygon points="544.4,170 788.8,170 800.8,192 788.8,214 544.4,214 556.4,192" fill="#f1edf8"/>
-<text x="666.6" y="198" font-size="16" fill="#3d2a66" font-weight="bold" text-anchor="middle">設計</text>
-<polygon points="796.8,170 1041.2,170 1053.2,192 1041.2,214 796.8,214 808.8,192" fill="#e6def3"/>
-<text x="919" y="198" font-size="16" fill="#3d2a66" font-weight="bold" text-anchor="middle">製造・単体テスト</text>
-<polygon points="1049.2,170 1293.6,170 1305.6,192 1293.6,214 1049.2,214 1061.2,192" fill="#f1edf8"/>
-<text x="1171.4" y="198" font-size="16" fill="#3d2a66" font-weight="bold" text-anchor="middle">結合テスト</text>
-<polygon points="1301.6,170 1546,170 1558,192 1546,214 1301.6,214 1313.6,192" fill="#e6def3"/>
-<text x="1423.8" y="198" font-size="16" fill="#3d2a66" font-weight="bold" text-anchor="middle">システムテスト</text>
+<polygon points="292,170 536.4,170 548.4,192 536.4,214 292,214" fill="#e6e3dc"/>
+<text x="414.2" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
+<polygon points="544.4,170 788.8,170 800.8,192 788.8,214 544.4,214 556.4,192" fill="#e6e3dc"/>
+<text x="666.6" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">設計</text>
+<polygon points="796.8,170 1041.2,170 1053.2,192 1041.2,214 796.8,214 808.8,192" fill="#e6e3dc"/>
+<text x="919" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">製造・単体テスト</text>
+<polygon points="1049.2,170 1293.6,170 1305.6,192 1293.6,214 1049.2,214 1061.2,192" fill="#e6e3dc"/>
+<text x="1171.4" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">結合テスト</text>
+<polygon points="1301.6,170 1546,170 1558,192 1546,214 1301.6,214 1313.6,192" fill="#e6e3dc"/>
+<text x="1423.8" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">システムテスト</text>
 <rect x="48" y="228" width="1504" height="368" rx="12" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <rect x="48" y="228" width="104" height="368" rx="12" fill="#ecebe6"/>
 <rect x="140" y="228" width="12" height="368" rx="0" fill="#ecebe6"/>
 <text x="100" y="419" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="middle">従来開発</text>
-<rect x="292" y="229" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="292" y="229" width="244.4" height="366" fill="#f6f4ef"/>
 <rect x="544.4" y="229" width="244.4" height="366" fill="#ffffff"/>
-<rect x="796.8" y="229" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="796.8" y="229" width="244.4" height="366" fill="#f6f4ef"/>
 <rect x="1049.2" y="229" width="244.4" height="366" fill="#ffffff"/>
-<rect x="1301.6" y="229" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="1301.6" y="229" width="244.4" height="366" fill="#f6f4ef"/>
 <text x="168" y="261" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
 <rect x="296.0" y="245" width="68.0" height="22" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
 <text x="302.0" y="261" font-size="14" fill="#1f2328">業務分割</text>
@@ -163,11 +163,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <rect x="48" y="612" width="104" height="368" rx="12" fill="#dde8f8"/>
 <rect x="140" y="612" width="12" height="368" rx="0" fill="#dde8f8"/>
 <text x="100" y="803" font-size="18" fill="#1d5bb8" font-weight="bold" text-anchor="middle">AI駆動開発</text>
-<rect x="292" y="613" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="292" y="613" width="244.4" height="366" fill="#f6f4ef"/>
 <rect x="544.4" y="613" width="244.4" height="366" fill="#ffffff"/>
-<rect x="796.8" y="613" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="796.8" y="613" width="244.4" height="366" fill="#f6f4ef"/>
 <rect x="1049.2" y="613" width="244.4" height="366" fill="#ffffff"/>
-<rect x="1301.6" y="613" width="244.4" height="366" fill="#f5f1fa"/>
+<rect x="1301.6" y="613" width="244.4" height="366" fill="#f6f4ef"/>
 <text x="168" y="645" font-size="15" fill="#666b72" font-weight="bold">成果物</text>
 <rect x="296.0" y="629" width="68.0" height="22" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
 <text x="302.0" y="645" font-size="14" fill="#a3a7ad">業務分割</text>
