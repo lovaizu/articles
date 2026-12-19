@@ -128,7 +128,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1440" y="631" font-size="14" fill="#1f2328">テストスクリプトを実行する</text>
 <rect x="64" y="712" width="1672" height="60" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <text x="88" y="747" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
-<text x="256" y="747" font-size="15" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
+<rect x="256" y="730" width="138" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
+<text x="262" y="747" font-size="14" fill="#1f2328">サンプル実装で学ぶ</text>
+<polygon points="408,728 419,742 408,756" fill="#6b7078"/>
+<rect x="431" y="730" width="110" height="24" rx="4" fill="#ffffff" stroke="#d3cec4" stroke-width="1"/>
+<text x="437" y="747" font-size="14" fill="#1f2328">案件に参画する</text>
 <polygon points="232,828 520,828 532,850 520,872 232,872" fill="#e6e3dc"/>
 <text x="376" y="856" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="528,828 1112,828 1124,850 1112,872 528,872 540,850" fill="#dde8f8"/>
@@ -222,6 +226,13 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="1440" y="1319" font-size="14" fill="#a3a7ad">テストスクリプトを実行する</text>
 <rect x="64" y="1400" width="1672" height="60" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <text x="88" y="1435" font-size="16" fill="#666b72" font-weight="bold">オンボーディング</text>
-<text x="256" y="1435" font-size="15" fill="#1d5bb8" font-weight="bold">リポジトリをcloneして AIと作りながら学ぶ</text>
+<rect x="256" y="1418" width="142" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="262" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">リポジトリをclone</text>
+<polygon points="410,1416 421,1430 410,1444" fill="#6b7078"/>
+<rect x="433" y="1418" width="74" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="439" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">AIと作る</text>
+<use href="#icon-cycle" x="519" y="1414" width="32" height="32" color="#1d5bb8"/>
+<rect x="563" y="1418" width="42" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="569" y="1435" font-size="14" fill="#1d5bb8" font-weight="bold">学ぶ</text>
 <text x="1736" y="1500" font-size="14" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
 </svg>
