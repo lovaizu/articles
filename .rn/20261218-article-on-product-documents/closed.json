@@ -82,6 +82,15 @@
       "next": "fixer",
       "entry": "03-fix",
       "closed": "completed"
+    },
+    {
+      "id": "013",
+      "task": "Mend the design in articles/three-docs-new-product.md by the user's policy of 2026-12-19 on comparisons: drop from the marks each comparison that only compares, keep the one difference from usual OKR target values, and use known ideas as they are; keep the title and the headings.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
