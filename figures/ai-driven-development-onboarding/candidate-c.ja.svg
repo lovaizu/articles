@@ -131,12 +131,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="256" y="723" font-size="15" fill="#1f2328">サンプル実装で学んでから 案件に参画する</text>
 <polygon points="232,804 520,804 532,826 520,848 232,848" fill="#e6e3dc"/>
 <text x="376" y="832" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
-<polygon points="528,804 1112,804 1124,826 1112,848 528,848 540,826" fill="#e6e3dc"/>
-<text x="826" y="832" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">設計・製造・単体テスト</text>
-<polygon points="1120,804 1408,804 1420,826 1408,848 1120,848 1132,826" fill="#e6e3dc"/>
-<text x="1270" y="832" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">結合テスト</text>
-<polygon points="1416,804 1704,804 1716,826 1704,848 1416,848 1428,826" fill="#e6e3dc"/>
-<text x="1566" y="832" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">システムテスト</text>
+<polygon points="528,804 1112,804 1124,826 1112,848 528,848 540,826" fill="#dde8f8"/>
+<text x="826" y="832" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">設計・製造・単体テスト</text>
+<polygon points="1120,804 1408,804 1420,826 1408,848 1120,848 1132,826" fill="#dde8f8"/>
+<text x="1270" y="832" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">結合テスト</text>
+<polygon points="1416,804 1704,804 1716,826 1704,848 1416,848 1428,826" fill="#dde8f8"/>
+<text x="1566" y="832" font-size="16" fill="#1d5bb8" font-weight="bold" text-anchor="middle">システムテスト</text>
 <text x="88" y="833" font-size="20" fill="#1d5bb8" font-weight="bold">AI駆動開発</text>
 <rect x="64" y="864" width="1672" height="228" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
 <line x1="88" y1="1016" x2="1712" y2="1016" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
