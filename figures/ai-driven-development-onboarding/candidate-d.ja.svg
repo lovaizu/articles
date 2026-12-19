@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1044" viewBox="0 0 1120 1044" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="1120" height="1044" fill="#f5f5f5"/>
+  <rect x="342" y="596" width="566" height="426" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <text x="28" y="48" font-size="18" font-weight="bold">従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる</text>
+  <text x="28" y="98" fill="#666666" font-size="15" font-weight="bold">従来開発＋AI</text>
+  <text x="245" y="132" font-size="14" font-weight="bold" text-anchor="middle">要件定義</text>
+  <line x1="156" y1="144" x2="334" y2="144" stroke="#999999" stroke-width="1.4"/>
+  <path d="M336,138 L342,144 L336,150" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="435" y="132" font-size="14" font-weight="bold" text-anchor="middle">設計</text>
+  <line x1="346" y1="144" x2="524" y2="144" stroke="#999999" stroke-width="1.4"/>
+  <path d="M526,138 L532,144 L526,150" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="625" y="132" font-size="14" font-weight="bold" text-anchor="middle">実装・単体テスト</text>
+  <line x1="536" y1="144" x2="714" y2="144" stroke="#999999" stroke-width="1.4"/>
+  <path d="M716,138 L722,144 L716,150" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="815" y="132" font-size="14" font-weight="bold" text-anchor="middle">結合テスト</text>
+  <line x1="726" y1="144" x2="904" y2="144" stroke="#999999" stroke-width="1.4"/>
+  <path d="M906,138 L912,144 L906,150" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="1005" y="132" font-size="14" font-weight="bold" text-anchor="middle">システムテスト</text>
+  <line x1="916" y1="144" x2="1094" y2="144" stroke="#999999" stroke-width="1.4"/>
+  <text x="28" y="180" fill="#666666" font-size="13">成果物</text>
+  <text x="162" y="180" font-size="13">業務分割・業務フロー</text>
+  <text x="162" y="200" font-size="13">業務ルール・用語集</text>
+  <text x="162" y="220" font-size="13">システムテスト仕様書</text>
+  <text x="352" y="180" font-size="13">画面設計書・API設計書</text>
+  <text x="352" y="200" font-size="13">DB設計書・詳細設計書</text>
+  <text x="352" y="220" font-size="13">結合テスト仕様書</text>
+  <text x="542" y="180" font-size="13">ソースコード</text>
+  <text x="542" y="200" font-size="13">テストコード</text>
+  <text x="732" y="180" font-size="13">テストコード</text>
+  <text x="922" y="180" font-size="13">テストスクリプト</text>
+  <line x1="28" y1="234" x2="1100" y2="234" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="256" fill="#666666" font-size="13">形式</text>
+  <text x="162" y="256" font-size="13">Markdown</text>
+  <text x="352" y="256" font-size="13">Markdown</text>
+  <text x="542" y="256" font-size="13">ソースコード</text>
+  <text x="732" y="256" font-size="13">ソースコード</text>
+  <text x="922" y="256" font-size="13">スクリプト</text>
+  <line x1="28" y1="270" x2="1100" y2="270" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="292" fill="#666666" font-size="13">レビュー観点</text>
+  <text x="162" y="292" font-size="13">要件が業務と合うか</text>
+  <text x="162" y="312" font-size="13">業務ルールが矛盾しないか</text>
+  <text x="162" y="332" font-size="13">テストが要件を網羅するか</text>
+  <text x="352" y="292" font-size="13">設計が要件を満たすか</text>
+  <text x="352" y="312" font-size="13">設計書どうしが整合するか</text>
+  <text x="352" y="332" font-size="13">テストが設計を網羅するか</text>
+  <text x="542" y="292" font-size="13">コードが設計書どおりか</text>
+  <text x="542" y="312" font-size="13">テストが十分か</text>
+  <text x="732" y="292" font-size="13">テストが仕様書どおりか</text>
+  <text x="732" y="312" font-size="13">結果が期待どおりか</text>
+  <text x="922" y="292" font-size="13">テストが仕様書どおりか</text>
+  <text x="922" y="312" font-size="13">結果が期待どおりか</text>
+  <line x1="28" y1="346" x2="1100" y2="346" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="368" fill="#666666" font-size="13">人</text>
+  <text x="162" y="368" font-size="13">聞き取り・指示・レビュー</text>
+  <text x="352" y="368" font-size="13">指示・レビュー</text>
+  <text x="542" y="368" font-size="13">指示・レビュー</text>
+  <text x="732" y="368" font-size="13">指示・レビュー</text>
+  <text x="922" y="368" font-size="13">指示・レビュー</text>
+  <line x1="28" y1="382" x2="1100" y2="382" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="404" fill="#666666" font-size="13">AI</text>
+  <text x="162" y="404" font-size="13">作成・レビュー</text>
+  <text x="352" y="404" font-size="13">作成・レビュー</text>
+  <text x="542" y="404" font-size="13">作成・レビュー</text>
+  <text x="732" y="404" font-size="13">作成・レビュー</text>
+  <text x="922" y="404" font-size="13">作成・レビュー</text>
+  <line x1="28" y1="418" x2="1100" y2="418" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="440" fill="#666666" font-size="13">自動化</text>
+  <text x="162" y="440" font-size="13">―</text>
+  <text x="352" y="440" font-size="13">―</text>
+  <text x="542" y="440" font-size="13">ユニットテスト・静的解析</text>
+  <text x="542" y="460" font-size="13">アーキテクチャテスト</text>
+  <text x="732" y="440" font-size="13">E2Eテスト</text>
+  <text x="922" y="440" font-size="13">テストスクリプト</text>
+  <line x1="28" y1="474" x2="1100" y2="474" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="496" fill="#666666" font-size="13">オンボーディング</text>
+  <text x="162" y="496" font-size="13">業務フローと用語集を</text>
+  <text x="162" y="516" font-size="13">読んで学ぶ</text>
+  <text x="352" y="496" font-size="13">設計書を読んで学ぶ</text>
+  <text x="542" y="496" font-size="13">サンプル実装で学ぶ</text>
+  <text x="732" y="496" font-size="13">既存のテスト仕様書を</text>
+  <text x="732" y="516" font-size="13">読んで学ぶ</text>
+  <text x="922" y="496" font-size="13">既存のテスト仕様書を</text>
+  <text x="922" y="516" font-size="13">読んで学ぶ</text>
+  <text x="28" y="584" fill="#c8361d" font-size="15" font-weight="bold">AI向けの開発</text>
+  <text x="245" y="618" fill="#aaaaaa" font-size="14" font-weight="bold" text-anchor="middle">要件定義</text>
+  <line x1="156" y1="630" x2="334" y2="630" stroke="#999999" stroke-width="1.4"/>
+  <path d="M336,624 L342,630 L336,636" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="625" y="618" fill="#c8361d" font-size="14" font-weight="bold" text-anchor="middle">設計・実装・単体テスト・結合テスト</text>
+  <line x1="346" y1="630" x2="904" y2="630" stroke="#c8361d" stroke-width="1.4"/>
+  <path d="M906,624 L912,630 L906,636" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="1005" y="618" fill="#aaaaaa" font-size="14" font-weight="bold" text-anchor="middle">システムテスト</text>
+  <line x1="916" y1="630" x2="1094" y2="630" stroke="#999999" stroke-width="1.4"/>
+  <text x="28" y="666" fill="#666666" font-size="13">成果物</text>
+  <text x="162" y="666" fill="#aaaaaa" font-size="13">業務分割・業務フロー</text>
+  <text x="162" y="686" fill="#aaaaaa" font-size="13">業務ルール・用語集</text>
+  <text x="162" y="706" fill="#aaaaaa" font-size="13">システムテスト仕様書</text>
+  <text x="352" y="666" fill="#c8361d" font-size="13">画面スケルトン・OpenAPI・DDL・SQL</text>
+  <text x="352" y="686" fill="#c8361d" font-size="13">コードスケルトン＋Javadoc</text>
+  <text x="672" y="666" fill="#aaaaaa" font-size="13">ソースコード</text>
+  <text x="672" y="686" fill="#aaaaaa" font-size="13">テストコード</text>
+  <text x="922" y="666" fill="#aaaaaa" font-size="13">テストスクリプト</text>
+  <line x1="28" y1="720" x2="1100" y2="720" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="742" fill="#666666" font-size="13">形式</text>
+  <text x="162" y="742" fill="#aaaaaa" font-size="13">Markdown</text>
+  <text x="352" y="742" fill="#c8361d" font-size="13">ソースコード・YAML・SQL・Given/When/Then</text>
+  <text x="922" y="742" fill="#aaaaaa" font-size="13">スクリプト</text>
+  <line x1="28" y1="756" x2="1100" y2="756" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="778" fill="#666666" font-size="13">レビュー観点</text>
+  <text x="162" y="778" fill="#aaaaaa" font-size="13">要件が業務と合うか</text>
+  <text x="162" y="798" fill="#aaaaaa" font-size="13">業務ルールが矛盾しないか</text>
+  <text x="162" y="818" fill="#aaaaaa" font-size="13">テストが要件を網羅するか</text>
+  <text x="352" y="778" fill="#aaaaaa" font-size="13">設計が要件を満たすか・設計どうしが整合するか・テストが設計を網羅するか</text>
+  <text x="352" y="798" fill="#aaaaaa" font-size="13">コードが設計どおりか・テストが十分か・結果が期待どおりか</text>
+  <text x="922" y="778" fill="#aaaaaa" font-size="13">テストが仕様書どおりか</text>
+  <text x="922" y="798" fill="#aaaaaa" font-size="13">結果が期待どおりか</text>
+  <line x1="28" y1="832" x2="1100" y2="832" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="854" fill="#666666" font-size="13">人</text>
+  <text x="162" y="854" fill="#aaaaaa" font-size="13">聞き取り・指示・レビュー</text>
+  <text x="352" y="854" fill="#aaaaaa" font-size="13">指示・レビュー</text>
+  <text x="922" y="854" fill="#aaaaaa" font-size="13">指示・レビュー</text>
+  <line x1="28" y1="868" x2="1100" y2="868" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="890" fill="#666666" font-size="13">AI</text>
+  <text x="162" y="890" fill="#aaaaaa" font-size="13">作成・レビュー</text>
+  <text x="352" y="890" fill="#aaaaaa" font-size="13">作成・レビュー</text>
+  <text x="922" y="890" fill="#aaaaaa" font-size="13">作成・レビュー</text>
+  <line x1="28" y1="904" x2="1100" y2="904" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="926" fill="#666666" font-size="13">自動化</text>
+  <text x="162" y="926" fill="#aaaaaa" font-size="13">―</text>
+  <text x="352" y="926" fill="#aaaaaa" font-size="13">ユニットテスト・静的解析・E2Eテスト</text>
+  <text x="352" y="946" fill="#aaaaaa" font-size="13">アーキテクチャテスト</text>
+  <text x="922" y="926" fill="#aaaaaa" font-size="13">テストスクリプト</text>
+  <line x1="28" y1="960" x2="1100" y2="960" stroke="#dddddd" stroke-width="1"/>
+  <text x="28" y="982" fill="#666666" font-size="13">オンボーディング</text>
+  <text x="162" y="982" fill="#aaaaaa" font-size="13">業務フローと用語集を</text>
+  <text x="162" y="1002" fill="#aaaaaa" font-size="13">読んで学ぶ</text>
+  <text x="352" y="982" fill="#c8361d" font-size="13">設計・コード・テストをAIと作りながら学ぶ</text>
+  <text x="922" y="982" fill="#aaaaaa" font-size="13">既存のテスト仕様書を</text>
+  <text x="922" y="1002" fill="#aaaaaa" font-size="13">読んで学ぶ</text>
+  <path d="M602,661 L658,661" stroke="#c8361d" stroke-width="1.4" fill="none"/>
+  <path d="M652,656 L658,661 L652,666" stroke="#c8361d" stroke-width="1.4" fill="none"/>
+  <path d="M658,681 L602,681" stroke="#c8361d" stroke-width="1.4" fill="none"/>
+  <path d="M608,676 L602,681 L608,686" stroke="#c8361d" stroke-width="1.4" fill="none"/>
+</svg>

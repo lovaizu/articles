@@ -8,9 +8,11 @@ published: false
 
 <!-- TODO(rn@ccpm): the opening lines, which a feed shows with the title: the trouble of a lead who runs a waterfall and hears of AI-driven development, and what this article shows, in the words of those readers. -->
 
-<!-- TODO(rn@ccpm): the two candidates of the figure below are for the user to choose from; remove both once one becomes flow.ja.png. -->
+<!-- TODO(rn@ccpm): the candidates of the figure below are for the user to choose from; remove them once one becomes flow.ja.png. -->
 
 ![図の案c：インフォグラフィック](/images/ai-driven-development-onboarding/candidate-c.ja.png)
+
+![図の案d：記事の図の書き方に合わせたもの](/images/ai-driven-development-onboarding/candidate-d.ja.png)
 
 ![図の案c：AI駆動開発を支える考え方](/images/ai-driven-development-onboarding/candidate-c-principles.ja.png)
 
