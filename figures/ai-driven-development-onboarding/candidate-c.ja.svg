@@ -210,5 +210,13 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="168" y="1005" font-size="15" fill="#666b72" font-weight="bold">新規参画者</text>
 <text x="302" y="1005" font-size="16" fill="#1d5bb8" font-weight="bold">リポジトリをcloneして AIと作りながら学ぶ</text>
 <text x="1552" y="1070" font-size="15" fill="#666b72" text-anchor="end">アイコン：Lucide（ISC License）</text>
+<line x1="164" y1="299" x2="1540" y2="299" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="371" x2="1540" y2="371" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="479" x2="1540" y2="479" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="520" x2="1540" y2="520" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="707" x2="1540" y2="707" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="779" x2="1540" y2="779" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="887" x2="1540" y2="887" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="164" y1="928" x2="1540" y2="928" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 </g>
 </svg>
