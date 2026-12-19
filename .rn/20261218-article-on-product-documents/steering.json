@@ -20,6 +20,22 @@
   },
   "tasks": [
     {
+      "id": "016",
+      "task": "Mend figure 1 (figures/docs-for-software-others-use/tree.ja.svg and its PNG) to show what the article's text says: the concept leading to the principles, the stories tracing to the objectives, the makers' own needs leading into the deployment and the test strategy, no term the text defines after the figure (方針), 構成要素 as the text says, and the non-goals box saying the one list prevents misreading and draws the line of what isn't built.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "017",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: the non-goals heading, the opening's definition of 目標 and its stray sentence, rn as the plugin the author made with links to its three documents, the Goodhart passage as far as a checkable source shows, and the text around figure 1 in step with the mended figure.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
@@ -66,7 +82,8 @@
     "A search of Zenn and Qiita titles on 2026-12-19 found no title using 「新規開発のドキュメント」; readers of the subject use ドキュメント, Design Doc, 仕様書, and どこまで書く / 最小限, so the title uses those words.",
     "On 2026-12-19 the user chose the Japanese title 「誰かに使ってもらうソフトウェアを作るときに書いてる文書、何をどこまで書くか」 (on 2026-12-20 the user chose とき over 時, which the repository's Japanese check asks for): the article holds for plugins, tools, frameworks, libraries, and apps alike, so it says 誰かに使ってもらうソフトウェア, not プロダクト or 新規開発, and 書いてる tells readers it is about the documents they write now; the title holds no claim, as a claim sounds obvious to the experienced, and shows only what the reader gets (what to write and how far), the claim told in the body with its reasons. The body and the opening use the same naming, and the opening starts by answering the title's question. The slug is docs-for-software-others-use (rn's choice from the title): the Japanese article moves to articles/docs-for-software-others-use.md with its figures in figures/docs-for-software-others-use/ and images/docs-for-software-others-use/; en/ and social/ keep their old placeholders untouched until their tasks, which move them to the new slug, keeping en/'s dev.to id. The user's thought that tracing upward and cutting what can't be traced is the base of rn's way (building up the vital few and cutting the trivial many thoroughly), with the link to https://zenn.dev/kiyohome/articles/right-now-ai-team, stays in the article: it is the user's own thinking, not a comparison, and a fix dropped it by mistake.",
     "As the user set on 2026-12-19, the English article and the social posts are made only after the user agrees to the finished Japanese article, as making them together always brings rework.",
-    "rn's own documents that the article quotes lie in the ccpm repository's dev/rn/ (product-vision.md, architecture.md) and the plugin's README.md at rn 0.17.0."
+    "rn's own documents that the article quotes lie in the ccpm repository's dev/rn/ (product-vision.md, architecture.md) and the plugin's README.md at rn 0.17.0.",
+    "On 2026-12-20 the user read the Japanese article and asked for six mends before seeing it again, plus the Goodhart year: figure 1 (tree) shows what the text says, the concept leading to the principles, the user stories tracing to the objectives, and the makers' own needs leading into the deployment and the test strategy, with no note that each element traces to the one before; the non-goals are one list that prevents misreading and draws the line of what the makers don't build, in the heading and the figure alike; the opening defines 目標 at its first use and drops the stray sentence on 行き着く先; rn is the plugin the author made, as the article on rn says, and the article links rn's README (https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md), product vision (https://github.com/lovaizu/ccpm/blob/main/dev/rn/product-vision.md), and architecture document (https://github.com/lovaizu/ccpm/blob/main/dev/rn/architecture.md); figure 1 uses no term that the text defines after it, such as 方針, and says 構成要素 as the text does; the pull request's title and description tell the article as it now stands; and Goodhart's law is told only as far as a source that can be checked shows it, as the 1975 paper's page was not found."
   ],
   "flow": {
     "stages": [
