@@ -118,6 +118,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "017",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: the non-goals heading, the opening's definition of 目標 and its stray sentence, rn as the plugin the author made with links to its three documents, the Goodhart passage as far as a checkable source shows, and the text around figure 1 in step with the mended figure.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
