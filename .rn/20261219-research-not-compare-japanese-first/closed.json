@@ -19,6 +19,15 @@
       "next": "fixer",
       "entry": "03-fix",
       "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "In CLAUDE.md's Article design, say why an article that takes on a head-on rival compares with it, though readers don't want comparisons, so that a session tells a head-on rival from a known idea that the article uses.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
