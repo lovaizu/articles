@@ -8,9 +8,15 @@ published: false
 
 <!-- Attach: images/development-built-for-ai/overview.ja.png -->
 
-<!-- TODO(rn@ccpm): the post on X in Japanese, about 110 characters with the link and two hashtags: its first sentence names the trouble of engineers in Japan who run a waterfall, one point that makes them curious, in a plain casual first person. -->
+私が見た現場では、従来の開発にAIを足し、作業ごとのプロンプトを人が1つずつ実行して確かめていました。そこで、AIの性質から開発のやり方を組み立て直す案を書きました。設計をコードにし、設計から結合テストまでをAIがループで回します。
 
 （Zennの記事のURL）
+
+<!-- textlint-disable ja-technical-writing/ja-no-mixed-period -->
+
+#AI駆動開発 #開発プロセス
+
+<!-- textlint-enable ja-technical-writing/ja-no-mixed-period -->
 
 <!-- The posts on LinkedIn are in English, which the English check reads. -->
 <!-- textlint-disable -->
@@ -21,7 +27,13 @@ published: false
 
 <!-- Attach: en/images/development-built-for-ai/overview.en.png -->
 
-<!-- TODO(rn@ccpm): the post on LinkedIn in English: its point in the first lines, the trouble the owner met and what they built for it, plain and confident, ending with "Link in the comments." and one or two hashtags. -->
+On several projects, I've watched teams bolt AI onto how they already develop software: a prompt for each task, which a person runs and checks one at a time. So I propose the other way round: start from what AI is like, and build the way of developing on that.
+
+The design becomes code that AI can read, kept in one repository, and AI runs design through integration test as one loop. People still instruct and review, through diagrams and working screens drawn from that code.
+
+Link in the comments.
+
+#SoftwareDevelopment #AI
 
 ### Comment
 
