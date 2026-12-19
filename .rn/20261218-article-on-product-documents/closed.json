@@ -127,6 +127,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "016",
+      "task": "Mend figure 1 (figures/docs-for-software-others-use/tree.ja.svg and its PNG) to show what the article's text says: the concept leading to the principles, the stories tracing to the objectives, the makers' own needs leading into the deployment and the test strategy, no term the text defines after the figure (方針), 構成要素 as the text says, and the non-goals box saying the one list prevents misreading and draws the line of what isn't built.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

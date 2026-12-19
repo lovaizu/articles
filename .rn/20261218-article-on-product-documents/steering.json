@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "016",
-      "task": "Mend figure 1 (figures/docs-for-software-others-use/tree.ja.svg and its PNG) to show what the article's text says: the concept leading to the principles, the stories tracing to the objectives, the makers' own needs leading into the deployment and the test strategy, no term the text defines after the figure (方針), 構成要素 as the text says, and the non-goals box saying the one list prevents misreading and draws the line of what isn't built.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
