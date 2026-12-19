@@ -24,7 +24,8 @@
       "task": "Design the article's middle anew by its links, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks: one part for each thread, the one way, the objectives with their key results, the non-goals, and the makers' own needs joining in the architecture, each telling what the thread carries, what it prevents, and what each document adds to the one before, with each document described only as far as its thread needs; and give the title's candidates again for the story as it then stands.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "007",
