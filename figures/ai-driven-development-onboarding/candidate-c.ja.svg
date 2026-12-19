@@ -193,6 +193,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="656.857" y="1137" font-size="15" fill="#1d5bb8" font-weight="bold">YAML</text>
 <use href="#icon-sql" x="723.714" y="1120" width="24" height="24" color="#1d5bb8"/>
 <text x="755.714" y="1137" font-size="15" fill="#1d5bb8" font-weight="bold">SQL</text>
+<use href="#icon-md" x="813.571" y="1120" width="24" height="24" color="#1d5bb8"/>
+<text x="845.571" y="1137" font-size="15" fill="#1d5bb8" font-weight="bold">Given/When/Then</text>
 <use href="#icon-script" x="1120" y="1120" width="24" height="24" color="#a3a7ad"/>
 <text x="1152" y="1137" font-size="15" fill="#a3a7ad">スクリプト</text>
 <line x1="88" y1="1162" x2="1312" y2="1162" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
