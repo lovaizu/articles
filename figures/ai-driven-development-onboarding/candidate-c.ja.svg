@@ -179,15 +179,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="752.27" y="923" font-size="14" fill="#1d5bb8" font-weight="bold">DDL</text>
 <rect x="552" y="938" width="184.3" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="558" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">処理スケルトン＋Javadoc</text>
-<rect x="742.27" y="938" width="37.8" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="748.27" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
-<rect x="788" y="938" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="794" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
-<use href="#icon-cycle" x="932" y="918" width="32" height="32" color="#1d5bb8"/>
-<rect x="984" y="906" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="990" y="923" font-size="14" fill="#a3a7ad">ソースコード</text>
-<rect x="984" y="938" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="990" y="955" font-size="14" fill="#a3a7ad">テストコード</text>
+<rect x="790.07" y="906" width="37.8" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="796.07" y="923" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
+<rect x="742.3" y="938" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="748.3" y="955" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
+<use href="#icon-cycle" x="886" y="918" width="32" height="32" color="#1d5bb8"/>
+<rect x="938" y="906" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="944" y="923" font-size="14" fill="#a3a7ad">ソースコード</text>
+<rect x="938" y="938" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="944" y="955" font-size="14" fill="#a3a7ad">テストコード</text>
 <use href="#icon-code" x="552" y="998" width="24" height="24" color="#1d5bb8"/>
 <text x="584" y="1015" font-size="15" fill="#1d5bb8" font-weight="bold">ソースコード</text>
 <use href="#icon-yaml" x="702" y="998" width="24" height="24" color="#1d5bb8"/>
