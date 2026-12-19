@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="1200" height="376" fill="#f5f5f5"/>
-  <text x="28" y="48" font-size="18" font-weight="bold">AIの力を活かす開発を支える考え方</text>
+  <text x="28" y="48" font-size="18" font-weight="bold">AI向けの開発を支える考え方</text>
   <rect x="300" y="100" width="628" height="176" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
   <text x="316" y="128" fill="#c8361d" font-size="14" font-weight="bold">1つのリポジトリ</text>
   <rect x="316" y="146" width="140" height="76" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
