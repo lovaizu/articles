@@ -24,7 +24,8 @@
       "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, from the article's aim as the user restated it on 2026-12-19: that the users of what's built reach their goals, the least elements and their links serving that, and the architecture's four views told each with what it's for, what it traces back to, and what the views make up for in each other.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "010",
