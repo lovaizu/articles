@@ -20,22 +20,6 @@
   },
   "tasks": [
     {
-      "id": "019",
-      "task": "Mend both figures (tree.ja and views.ja, SVG and PNG) as the user read them on 2026-12-20: 構成要素 in place of every 部品, no arrow crossing a heading's text, and each term as the text uses it.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
-      "id": "020",
-      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: 方針 and 目標 each in one meaning, the walkthrough as rn's README tells it, the part after figure 1 as examples with the arrow from the objectives to the user stories, the floating sentence on どれか1つ, and the sentence on what each later view names.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",

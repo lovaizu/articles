@@ -19,7 +19,7 @@
   <text x="299.0" y="130" font-weight="bold" text-anchor="middle">構成要素</text>
   <text x="299.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（論理の役割）</text>
   <text x="215" y="196" font-size="12.5" font-weight="bold" fill="#c8361d">問い</text>
-  <text x="215" y="216" font-size="12.5">どの部品が、</text>
+  <text x="215" y="216" font-size="12.5">どの構成要素が、</text>
   <text x="215" y="234" font-size="12.5">何を引き受けるか</text>
   <text x="215" y="270" font-size="12.5" font-weight="bold" fill="#c8361d">名を挙げてよいもの</text>
   <text x="215" y="290" font-size="12.5">概念モデルの概念</text>
@@ -27,10 +27,10 @@
   <path d="M481.0 72 L481.0 104" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="397" y="106" width="168" height="58" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="481.0" y="130" font-weight="bold" text-anchor="middle">シーケンス</text>
-  <text x="481.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（部品のやり取り）</text>
+  <text x="481.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（構成要素の受け渡し）</text>
   <text x="397" y="196" font-size="12.5" font-weight="bold" fill="#c8361d">問い</text>
   <text x="397" y="216" font-size="12.5">各ストーリーで、</text>
-  <text x="397" y="234" font-size="12.5">部品は何を受け渡すか</text>
+  <text x="397" y="234" font-size="12.5">構成要素は何を受け渡すか</text>
   <text x="397" y="270" font-size="12.5" font-weight="bold" fill="#c8361d">名を挙げてよいもの</text>
   <text x="397" y="290" font-size="12.5">構成要素と、</text>
   <text x="397" y="308" font-size="12.5">その間の受け渡し</text>

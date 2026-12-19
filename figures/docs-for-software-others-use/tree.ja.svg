@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="688" viewBox="0 0 780 688" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="780" height="688" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="704" viewBox="0 0 780 704" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="704" fill="#f5f5f5"/>
   <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
   <rect x="16" y="12" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
@@ -18,14 +18,15 @@
   <text x="634.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">1つの方法</text>
   <path d="M260 87 L274 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
   <path d="M504 87 L518 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-    <path d="M146 126 L146 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <path d="M390 126 L390 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <path d="M634 126 L634 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <path d="M32 100 L24 100 L24 385 L31 385" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <path d="M520 112 L512 112 L512 385 L519 385" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <rect x="16" y="164" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
-  <rect x="26" y="172" width="432" height="16" fill="#f5f5f5"/>
-  <text x="30" y="185" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人　問い: 自分に合うか、何をしてくれるか</text>
+  <path d="M50 126 L50 216" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M350 126 L350 216" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M634 126 L634 216" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M32 100 L24 100 L24 401 L31 401" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M520 112 L512 112 L512 401 L519 401" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <rect x="16" y="164" width="748" height="140" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="70" y="186" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人</text>
+  <text x="70" y="204" font-size="14" font-weight="bold" fill="#c8361d">問い: 自分に合うか、何をしてくれるか</text>
+  <g transform="translate(0,16)">
   <rect x="32" y="202" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
   <text x="146.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">1つの一覧が読み違いを防ぎ、</text>
@@ -79,4 +80,5 @@
   <path d="M657 568 L657 541" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
   <path d="M574 601 L563 601" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
   <text x="390" y="660" font-size="12.5" fill="#666666" text-anchor="middle">矢印をさかのぼって、目標か、作る人自身の必要に結べないものは、書かず、作らない。</text>
+  </g>
 </svg>
