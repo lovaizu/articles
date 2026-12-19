@@ -1,0 +1,60 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N2",
+   "lines": [
+    "This file records the operating conventions for this repository. Follow it when creating, editing, or organizing content here.",
+    "From that agreed thinking, the maker understands the subject as a whole. As part of that, it researches the best practices of the field and similar articles and ways of thinking so as not to reinvent them, and uses each one that fits as it stands, such as spec-driven development or AI-DLC in place of a method of the article's own.",
+    "The maker makes the English article, the English SVG file of each figure, and the posts of an article only after the owner agrees to its finished Japanese article."
+   ]
+  },
+  {
+   "condition": "N3",
+   "lines": [
+    "This repository exists to help the owner get freelance work under their own name (\"ByName\"). It serves as the publishing/output base for that goal:",
+    "Before any story, structure, or title, the maker first aligns with the author on the subject: it draws out what the author thinks and feels about it, puts that into words for the author with all it knows of the field, and confirms those words with the author."
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "As part of that, it researches the best practices of the field and similar articles and ways of thinking so as not to reinvent them, and uses each one that fits as it stands, such as spec-driven development or AI-DLC in place of a method of the article's own.",
+    "The conditions that the understanding and the research meet stand in the article best practice, `.rn/best-practices/article/best-practice.json`.",
+    "The English one waits for the owner's agreement to the Japanese article, as Per-article deliverable set says."
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "Before any story, structure, or title, the maker first aligns with the author on the subject: it draws out what the author thinks and feels about it, puts that into words for the author with all it knows of the field, and confirms those words with the author.",
+    "The maker makes the English article, the English SVG file of each figure, and the posts of an article only after the owner agrees to its finished Japanese article."
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "The article doesn't compare itself with what the research found, as readers don't want to read comparisons.",
+    "Each of them carries the thinking and the facts of the Japanese article, so a maker who made them before then would make each change to the Japanese article again in each of them.",
+    "The English one waits for the owner's agreement to the Japanese article, as Per-article deliverable set says."
+   ]
+  },
+  {
+   "condition": "N10",
+   "lines": [
+    "The maker makes the English article, the English SVG file of each figure, and the posts of an article only after the owner agrees to its finished Japanese article.",
+    "Zenn deploys each article in `articles/` on each push to `main`, through its GitHub integration with this repository, and shows it once its front matter says `published: true`. The integration deploys a pull request too, as a draft that only the owner sees on Zenn."
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N6",
+   "good_when": "A session that has researched the field and settled the thinking that the article carries knows whether it next brings that thinking to the author for agreement or goes on to the story and the title. As it stands, the author confirms their words before the research, yet the reason for the order speaks of the author agreeing to the thinking after it ('the author doesn't agree to a thinking that the research later shows to be a known one'). A session can't tell whether a second agreement is meant, so one session may design on an article thinking that the author never saw, and another may stop to ask."
+  },
+  {
+   "condition": "N7",
+   "good_when": "A session that meets a tool or method that the article's reader might use for the same work sees why a head-on rival is the one exception to 'readers don't want to read comparisons', for example that a reader who weighs the two wants to know where they differ. With that reason it can tell a head-on rival from a known idea that the article only uses, and decide a case that the rule doesn't name, in place of reading the exception as going against the reason given just before it."
+  }
+ ]
+}
