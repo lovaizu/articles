@@ -170,15 +170,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="670.8" y="1013" font-size="14" fill="#1d5bb8" font-weight="bold">DDL</text>
 <rect x="708" y="996" width="37.2" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="714" y="1013" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
-<rect x="472" y="1028" width="182.8" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="478" y="1045" font-size="14" fill="#1d5bb8" font-weight="bold">処理スケルトン＋Javadoc</text>
-<rect x="660.8" y="1028" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="666.8" y="1045" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
-<use href="#icon-cycle" x="804.8" y="1008" width="32" height="32" color="#1d5bb8"/>
-<rect x="856.8" y="996" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="862.8" y="1013" font-size="14" fill="#a3a7ad">ソースコード</text>
-<rect x="856.8" y="1028" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="862.8" y="1045" font-size="14" fill="#a3a7ad">テストコード</text>
+<rect x="472" y="1028" width="196.8" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="478" y="1045" font-size="14" fill="#1d5bb8" font-weight="bold">コードスケルトン＋Javadoc</text>
+<rect x="674.8" y="1028" width="124" height="24" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="680.8" y="1045" font-size="14" fill="#1d5bb8" font-weight="bold">結合テスト仕様書</text>
+<use href="#icon-cycle" x="818.8" y="1008" width="32" height="32" color="#1d5bb8"/>
+<rect x="870.8" y="996" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="876.8" y="1013" font-size="14" fill="#a3a7ad">ソースコード</text>
+<rect x="870.8" y="1028" width="96" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="876.8" y="1045" font-size="14" fill="#a3a7ad">テストコード</text>
 <rect x="1120" y="996" width="124" height="24" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
 <text x="1126" y="1013" font-size="14" fill="#a3a7ad">テストスクリプト</text>
 <rect x="436" y="1024" width="24" height="32" fill="#ffffff"/>
