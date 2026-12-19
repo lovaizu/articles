@@ -1,5 +1,5 @@
 ---
-title: "AI駆動開発を、AIの5つの性質から考えてみる"
+title: "従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる"
 emoji: "🍷"
 type: "idea"
 topics: ["ai", "ai駆動開発", "設計", "開発プロセス", "オンボーディング"]
@@ -10,7 +10,7 @@ published: false
 
 ## AIの性質から、開発のやり方を考える
 
-![AIの5つの性質と、それぞれに用意するもの（SSoT・Evolutionary Design・CI・Living Documentation・Learning by Doing）](/images/ai-driven-development-onboarding/principles.ja.png)
+![AIの5つの性質と、それぞれに用意するもの（SSoT・Evolutionary Design・CI・Living Documentation・Learning by Doing）](/images/development-built-for-ai/principles.ja.png)
 
 <!-- TODO(rn@ccpm): only what the figure doesn't say: that each answer follows from a trait of AI, not from a taste for a method, and that the sections below take the five rows in turn. Short. It's here because the whole article unfolds from this figure. -->
 
@@ -36,11 +36,11 @@ published: false
 
 ## 開発のやり方はこう変わる
 
-![従来開発にそのままAIを足す場合と、AIの力を活かす開発の比較。人とAIの役割は同じで、設計から結合テストまでが1つにまとまり、成果物の形式とオンボーディングが変わる](/images/ai-driven-development-onboarding/comparison.ja.png)
+![従来開発にそのままAIを足す場合と、AIの力を活かす開発の比較。人とAIの役割は同じで、設計から結合テストまでが1つにまとまり、成果物の形式とオンボーディングが変わる](/images/development-built-for-ai/comparison.ja.png)
 
 <!-- TODO(rn@ccpm): the landing of the five: only what the figure doesn't say. The rows of people and AI are the same in both tables; three things change: the form of the design, design through integration test merged into one, and onboarding. It's here because the reader, having followed AI's traits, now sees what their own V-model becomes. -->
 
-![AIの力を活かす開発の全体像。人が要件を決め、1つのリポジトリでAIが設計・コード・テストを回し、CIが確かめる。人は動く画面と図で承認し、新しく入る人もAIと学ぶ](/images/ai-driven-development-onboarding/overview.ja.png)
+![AIの力を活かす開発の全体像。人が要件を決め、1つのリポジトリでAIが設計・コード・テストを回し、CIが確かめる。人は動く画面と図で承認し、新しく入る人もAIと学ぶ](/images/development-built-for-ai/overview.ja.png)
 
 <!-- TODO(rn@ccpm): in a few lines, how the five make up for each other, which no single section gives: the design as code is easy for AI and checkable by CI, at the cost of being hard for people to read, and the views pay that back; fast remaking pays off only because CI checks each turn; newcomers learn in the loop only because the repository, CI, and the views are all in place. So adding one alone doesn't run. -->
 
