@@ -20,14 +20,6 @@
   },
   "tasks": [
     {
-      "id": "011",
-      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, from the article's aim as the user restated it on 2026-12-19: that the users of what's built reach their goals, the least elements and their links serving that, and the architecture's four views told each with what it's for, what it traces back to, and what the views make up for in each other.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "evaluated": 2,
-      "next": "fixer"
-    },
-    {
       "id": "010",
       "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
       "kind": "article",
