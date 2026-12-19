@@ -32,26 +32,25 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
 <g transform="translate(0,-48)">
 <rect x="48" y="228" width="1504" height="202.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="229" width="262" height="200.99" fill="#f6f4ef"/>
-<rect x="736" y="229" width="262" height="200.99" fill="#f6f4ef"/>
-<rect x="1276" y="229" width="262" height="200.99" fill="#f6f4ef"/>
 <rect x="48" y="447" width="1504" height="133.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="448" width="262" height="131.99" fill="#f6f4ef"/>
-<rect x="736" y="448" width="262" height="131.99" fill="#f6f4ef"/>
-<rect x="1276" y="448" width="262" height="131.99" fill="#f6f4ef"/>
 <rect x="48" y="597" width="1504" height="54.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="598" width="262" height="52.99" fill="#f6f4ef"/>
-<rect x="736" y="598" width="262" height="52.99" fill="#f6f4ef"/>
-<rect x="1276" y="598" width="262" height="52.99" fill="#f6f4ef"/>
 <rect x="48" y="762" width="1504" height="202.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="763" width="262" height="200.99" fill="#f6f4ef"/>
-<rect x="1006" y="763" width="262" height="200.99" fill="#f6f4ef"/>
 <rect x="48" y="981" width="1504" height="133.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="982" width="262" height="131.99" fill="#f6f4ef"/>
-<rect x="1006" y="982" width="262" height="131.99" fill="#f6f4ef"/>
 <rect x="48" y="1131" width="1504" height="54.99" rx="10" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
-<rect x="196" y="1132" width="262" height="52.99" fill="#f6f4ef"/>
-<rect x="1006" y="1132" width="262" height="52.99" fill="#f6f4ef"/>
+<line x1="462" y1="238" x2="462" y2="420.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="732" y1="238" x2="732" y2="420.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1002" y1="238" x2="1002" y2="420.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1272" y1="238" x2="1272" y2="420.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="462" y1="457" x2="462" y2="570.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="732" y1="457" x2="732" y2="570.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1002" y1="457" x2="1002" y2="570.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1272" y1="457" x2="1272" y2="570.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="462" y1="772" x2="462" y2="954.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1002" y1="772" x2="1002" y2="954.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1272" y1="772" x2="1272" y2="954.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="462" y1="991" x2="462" y2="1104.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1002" y1="991" x2="1002" y2="1104.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="1272" y1="991" x2="1272" y2="1104.99" stroke="#d3cec4" stroke-width="1" stroke-dasharray="2 4"/>
 <polygon points="196,170 458,170 470,192 458,214 196,214" fill="#e6e3dc"/>
 <text x="327" y="198" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="middle">要件定義</text>
 <polygon points="466,170 728,170 740,192 728,214 466,214 478,192" fill="#e6e3dc"/>
