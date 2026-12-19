@@ -27,6 +27,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <symbol id="icon-repo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol>
 <symbol id="icon-yaml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1" /><path d="M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1" /></symbol>
 <symbol id="icon-sql" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol>
+<symbol id="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="icon-cycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></symbol>
 </defs>
 <rect width="1600" height="1212" fill="#f7f6f2"/>
 <text x="48" y="74" font-size="30" fill="#1f2328" font-weight="bold">従来開発をそのままAIで回さず AIが回せる開発に作り直す</text>
@@ -200,14 +202,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="592" y="795" font-size="14" fill="#1d5bb8" font-weight="bold">OpenAPI</text>
 <rect x="664.2" y="779" width="37.8" height="22" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
 <text x="670.2" y="795" font-size="14" fill="#1d5bb8" font-weight="bold">DDL</text>
-<rect x="708" y="779" width="184.2" height="22" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="714" y="795" font-size="14" fill="#1d5bb8" font-weight="bold">処理スケルトン＋Javadoc</text>
-<rect x="898.2" y="779" width="37.8" height="22" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
-<text x="904.2" y="795" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
-<rect x="470" y="805" width="96" height="22" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="476" y="821" font-size="14" fill="#a3a7ad">ソースコード</text>
-<rect x="572" y="805" width="96" height="22" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
-<text x="578" y="821" font-size="14" fill="#a3a7ad">テストコード</text>
+<rect x="470" y="805" width="184.2" height="22" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="476" y="821" font-size="14" fill="#1d5bb8" font-weight="bold">処理スケルトン＋Javadoc</text>
+<rect x="660.2" y="805" width="37.8" height="22" rx="4" fill="#dde8f8" stroke="#8fb0e8" stroke-width="1"/>
+<text x="666.2" y="821" font-size="14" fill="#1d5bb8" font-weight="bold">SQL</text>
+<use href="#icon-cycle" x="718" y="787" width="32" height="32" color="#1d5bb8"/>
+<rect x="764" y="779" width="96" height="22" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="770" y="795" font-size="14" fill="#a3a7ad">ソースコード</text>
+<rect x="764" y="805" width="96" height="22" rx="4" fill="#ffffff" stroke="#e3dfd7" stroke-width="1"/>
+<text x="770" y="821" font-size="14" fill="#a3a7ad">テストコード</text>
 <use href="#icon-code" x="472" y="839" width="24" height="24" color="#1d5bb8"/>
 <text x="506" y="857" font-size="16" fill="#1d5bb8" font-weight="bold">ソースコード</text>
 <use href="#icon-yaml" x="642" y="839" width="24" height="24" color="#1d5bb8"/>
@@ -219,5 +222,19 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <text x="472" y="1004.5" font-size="14" fill="#a8571a" font-weight="bold"><tspan x="472">AIに設計と実装を指示する</tspan><tspan x="472" dy="17">AIのレビュー結果を見て承認する</tspan></text>
 <text x="472" y="1053" font-size="14" fill="#1d5bb8" font-weight="bold">設計・コード・テストコードを作成し、レビューして結果を確かめる</text>
 <text x="472" y="1093" font-size="14" fill="#0e7560" font-weight="bold">コンパイル・SQL実行・ユニットテストを実行する</text>
+<rect x="452" y="259" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="453" y="261" width="16" height="16" color="#6b7078"/>
+<rect x="722" y="259" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="723" y="261" width="16" height="16" color="#6b7078"/>
+<rect x="992" y="259" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="993" y="261" width="16" height="16" color="#6b7078"/>
+<rect x="1262" y="259" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="1263" y="261" width="16" height="16" color="#6b7078"/>
+<rect x="452" y="793" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="453" y="795" width="16" height="16" color="#6b7078"/>
+<rect x="992" y="793" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="993" y="795" width="16" height="16" color="#6b7078"/>
+<rect x="1262" y="793" width="20" height="20" fill="#ffffff"/>
+<use href="#icon-arrow" x="1263" y="795" width="16" height="16" color="#6b7078"/>
 </g>
 </svg>
