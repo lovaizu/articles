@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="656" viewBox="0 0 780 656" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="780" height="656" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="688" viewBox="0 0 780 688" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="688" fill="#f5f5f5"/>
   <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
   <rect x="16" y="12" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
@@ -18,9 +18,14 @@
   <text x="634.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">1つの方法</text>
   <path d="M260 87 L274 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
   <path d="M504 87 L518 87" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <path d="M390 138 L390 162" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+    <path d="M146 126 L146 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M390 126 L390 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M634 126 L634 200" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M32 100 L24 100 L24 385 L31 385" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <path d="M520 112 L512 112 L512 385 L519 385" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="16" y="164" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
-  <text x="30" y="188" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人　問い: 自分に合うか、何をしてくれるか</text>
+  <rect x="26" y="172" width="432" height="16" fill="#f5f5f5"/>
+  <text x="30" y="185" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人　問い: 自分に合うか、何をしてくれるか</text>
   <rect x="32" y="202" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
   <text x="146.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">1つの一覧が読み違いを防ぎ、</text>
@@ -33,51 +38,45 @@
   <text x="634.0" y="226" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">How it works</text>
   <text x="634.0" y="246" font-size="12.5" fill="#666666" text-anchor="middle">その方法を、</text>
   <text x="634.0" y="264" font-size="12.5" fill="#666666" text-anchor="middle">使う人の言葉で言う</text>
-  <path d="M390 290 L390 314" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <rect x="16" y="316" width="748" height="328" stroke="#999999" stroke-width="1" fill="none"/>
+    <rect x="16" y="316" width="748" height="356" stroke="#999999" stroke-width="1" fill="none"/>
   <text x="30" y="340" font-size="14" font-weight="bold" fill="#c8361d">アーキテクチャ文書　読み手: 開発者　問い: どう作り、どう確かめるか</text>
-  <g transform="translate(0,16)">
-  <rect x="33" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="117.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
-  <text x="117.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">要件。使う人が目標へ進む</text>
-  <text x="117.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">1つの仕事</text>
-  <rect x="215" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="299.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
-  <text x="299.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを、作る</text>
-  <text x="299.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">基準にしたもの</text>
-  <rect x="397" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="481.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">概念モデル</text>
-  <text x="481.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">どんな概念があり、</text>
-  <text x="481.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">どうつながるか</text>
-  <rect x="579" y="354" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="663.0" y="378" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">構成要素</text>
-  <text x="663.0" y="398" font-size="12.5" fill="#666666" text-anchor="middle">どの部品が</text>
-  <text x="663.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">何を引き受けるか</text>
-    <path d="M384 392 L396 392" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <path d="M566 392 L578 392" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <path d="M663.0 432 L663.0 446 L117.0 446 L117.0 470" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <rect x="33" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="117.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">シーケンス</text>
-  <text x="117.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">部品の間の</text>
-  <text x="117.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">受け渡し</text>
-  <rect x="215" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="299.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">配置</text>
-  <text x="299.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">どこで動き、</text>
-  <text x="299.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">何に触れるか</text>
-  <rect x="397" y="472" width="168" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="481.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
-  <text x="481.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">約束が守られたかの</text>
-  <text x="481.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">確かめ方</text>
-  <path d="M202 510 L214 510" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <path d="M384 510 L396 510" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
-  <rect x="579" y="472" width="168" height="76" stroke="#c8361d" stroke-width="1.4" fill="#ffffff" stroke-dasharray="5 4"/>
-  <text x="663.0" y="496" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">作る人自身の必要</text>
-  <text x="663.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">開発や運用に要るもの</text>
-  <text x="663.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">（前の文書に名がない）</text>
-  <path d="M578 530 L566 530" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
-  <path d="M663 550 L663 562 L299 562 L299 550" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
-  <text x="390" y="580" font-size="12.5" fill="#666666" text-anchor="middle">矢印をさかのぼって、目標か、作る人自身の必要に結べないものは、書かず、作らない。</text>
-  </g>
-  <path d="M520 112 L512 112 L512 356 L299 356 L299 369" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <path d="M32 100 L24 100 L24 408 L31 408" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
+  <rect x="32" y="352" width="228" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="146.0" y="374" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
+  <text x="146.0" y="394" font-size="12.5" fill="#666666" text-anchor="middle">要件。使う人が目標へ進む</text>
+  <text x="146.0" y="410" font-size="12.5" fill="#666666" text-anchor="middle">1つの仕事</text>
+  <rect x="520" y="352" width="228" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="634.0" y="374" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
+  <text x="634.0" y="394" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを、作る</text>
+  <text x="634.0" y="410" font-size="12.5" fill="#666666" text-anchor="middle">基準にしたもの</text>
+  <path d="M146 420 L146 436 L634 436 M634 420 L634 436 M390 436 L390 447" stroke="#c8361d" stroke-width="1.6" fill="none" />
+  <path d="M390 436 L390 447" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
+  <rect x="24" y="448" width="732" height="100" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="38" y="466" font-size="12.5" font-weight="bold" fill="#666666">4つのビュー</text>
+  <rect x="40" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="123.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">概念モデル</text>
+  <text x="123.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">どんな概念があり、</text>
+  <text x="123.0" y="532" font-size="12.5" fill="#666666" text-anchor="middle">どうつながるか</text>
+  <rect x="218" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="301.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">構成要素</text>
+  <text x="301.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">どの構成要素が</text>
+  <text x="301.0" y="532" font-size="12.5" fill="#666666" text-anchor="middle">何を引き受けるか</text>
+  <rect x="396" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="479.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">シーケンス</text>
+  <text x="479.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">構成要素の間の</text>
+  <text x="479.0" y="532" font-size="12.5" fill="#666666" text-anchor="middle">受け渡し</text>
+  <rect x="574" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="657.0" y="496" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">配置</text>
+  <text x="657.0" y="516" font-size="12.5" fill="#666666" text-anchor="middle">どこで動き、</text>
+  <text x="657.0" y="532" font-size="12.5" fill="#666666" text-anchor="middle">何に触れるか</text>
+  <rect x="396" y="568" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="479.0" y="590" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
+  <text x="479.0" y="610" font-size="12.5" fill="#666666" text-anchor="middle">約束が守られたかの</text>
+  <text x="479.0" y="626" font-size="12.5" fill="#666666" text-anchor="middle">確かめ方</text>
+  <rect x="574" y="568" width="166" height="66" stroke="#c8361d" stroke-width="1.4" fill="#ffffff" stroke-dasharray="5 4"/>
+  <text x="657.0" y="590" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">作る人自身の必要</text>
+  <text x="657.0" y="610" font-size="12.5" fill="#666666" text-anchor="middle">開発や運用に要るもの</text>
+  <text x="657.0" y="626" font-size="12.5" fill="#666666" text-anchor="middle">（前の文書に名がない）</text>
+  <path d="M657 568 L657 541" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
+  <path d="M574 601 L563 601" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
+  <text x="390" y="660" font-size="12.5" fill="#666666" text-anchor="middle">矢印をさかのぼって、目標か、作る人自身の必要に結べないものは、書かず、作らない。</text>
 </svg>

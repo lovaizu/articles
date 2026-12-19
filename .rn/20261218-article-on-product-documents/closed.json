@@ -136,6 +136,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "018",
+      "task": "Mend figure 1 (tree.ja.svg and its PNG) so that each element's own arrow shows what it traces back to, as the text says each element does: the objectives to the non-goals and to the user stories, the key results to the walkthrough, the concept to How it works and to the principles, the user stories and the principles together to the views, and the makers' own needs to the deployment and the test strategy; with 構成要素 in place of 部品 in its boxes.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
