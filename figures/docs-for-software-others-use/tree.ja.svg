@@ -3,7 +3,7 @@
   <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
   <rect x="16" y="12" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
-  <text x="30" y="36" font-size="14" font-weight="bold" fill="#c8361d">ビジョン（PV）　読み手: 作る私たち　問い: なぜ作るか</text>
+  <text x="30" y="36" font-size="14" font-weight="bold" fill="#c8361d">PV　読み手: 作る私たち　問い: なぜ作るか</text>
   <rect x="32" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">目標（O）</text>
   <text x="146.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">誰の、どんな目標に</text>
