@@ -36,7 +36,7 @@
   <text x="415" y="356" font-size="12.5" fill="#666666" text-anchor="middle">何を確かめるか</text>
   <path d="M335 242 L335 266 L415 266 L415 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="660.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="735" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">仕組みの説明</text>
+  <text x="735" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">仕組み</text>
   <text x="735" y="338" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを</text>
   <text x="735" y="356" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーの言葉で説く</text>
   <path d="M815 242 L815 266 L735 266 L735 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
