@@ -59,6 +59,15 @@
       "next": "fixer",
       "entry": "04-fix",
       "closed": "completed"
+    },
+    {
+      "id": "009",
+      "task": "Mend the Japanese article articles/development-built-for-ai.md to meet each necessary condition of the refactor-doc best practice, as the flow holds no refactoring stage, keeping every fact, decision, and the thinking the user agreed to, its title, and its figures as they are.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
