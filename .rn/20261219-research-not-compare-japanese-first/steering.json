@@ -6,30 +6,44 @@
         "opportunity": "The article best practice and CLAUDE.md lead the maker to put comparisons in the article and in its title, to fail an article with no case of the author's own, and to write both language versions and the posts at once, which made each change three times (Issue #35).",
         "solutions": [
           {
-            "solution": "The article best practice and CLAUDE.md say what Issue #35's Desired state says, and N1 or N5 lets a title show the opposition to a head-on rival.",
+            "solution": "The article best practice and CLAUDE.md say what Issue #35's Desired state says, and N1 or N5 lets a title show the opposition to a head-on rival. Where the research overlaps the author's agreed thinking, such as showing it to be a known method, the maker shows the author the thinking settled anew and has them agree to it before designing on it.",
             "target": true,
             "assumptions": [
               "A later article made by these rules holds no comparison but against a head-on rival, and its title comes from what the reader takes away.",
               "A later article's evaluator doesn't fail it for having no case of the author's own where the owner says none is needed.",
-              "A later article session finishes the Japanese version with the owner's agreement before it makes the English version and the posts."
+              "A later article session finishes the Japanese version with the owner's agreement before it makes the English version and the posts.",
+              "A later article whose research overlaps the author's thinking has the author agree to the thinking settled anew before its Japanese draft, so the draft isn't rewritten for a thinking the author didn't see."
             ]
           }
         ]
-      },
-      {
-        "opportunity": "The author agrees to the words of their thinking only before the research, so where the research shows that thinking to be a known method, the maker settles the article's thinking anew unseen by the author, and the gap shows only in the Japanese draft (found tracing the rules, 2026-12-20; rn recommends asking the author again only where the research overlaps their thinking; the user hasn't decided).",
-        "solutions": []
       }
     ]
   },
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "005",
+      "task": "In .rn/best-practices/article/best-practice.json, have N4 ask the author again where its research overlaps the author's agreed thinking, as the decisions say.",
+      "kind": "meta",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
+      "id": "006",
+      "task": "In CLAUDE.md's Article design, say that the maker asks the author again where the research overlaps the author's agreed thinking, with why, as the decisions say.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "fixer"
+    }
+  ],
   "decisions": [
     "The user and rn talk in Japanese; CLAUDE.md, the article best practice, and the work's records are in English, as the repository and the earlier works set.",
     "The user agreed to the work as rn read Issue #35 (2026-12-19): N1 drops 'that others don't' and its step that compares the title with known tools and articles, and has the maker write in one sentence what the reader takes away before any title; N4's comparison step becomes research to avoid reinventing and to use fitting ideas and facts as they are; N5 measures value by what the reader takes away, and the article compares only against a head-on rival, saying there where it differs and why; N9 and N6's case step ask the owner whether the article needs a case of the author's own, and an article with none passes where the owner says so; CLAUDE.md's Article design drops 'compares' in the same way, and CLAUDE.md gains the rule that the Japanese version is finished and agreed before the English version and the posts, as making them at once made each change three times.",
     "The user added (2026-12-19): where an article has a head-on rival, its title may show that opposition, and N1 or N5 says so, as in the work of Issue #24 the rule against comparisons was applied too far and nearly took out a title that showed such an opposition.",
     "The flow is development and tests, then the inspection: what changes is settled in Issue #35 and the hearing, and each change is a few lines in place, so no requirements, design, or refactoring.",
     "The user's check: the pull request's diff of the article best practice and CLAUDE.md.",
-    "The user found (2026-12-20): a tool or method that the N4 research finds, which the intended reader would use for the same work and the subject neither is nor uses, such as a dotfile manager against the author's own dotfiles practice, goes to N5's question to the owner whether the article takes it on as a head-on rival, so that it isn't dropped unasked."
+    "The user found (2026-12-20): a tool or method that the N4 research finds, which the intended reader would use for the same work and the subject neither is nor uses, such as a dotfile manager against the author's own dotfiles practice, goes to N5's question to the owner whether the article takes it on as a head-on rival, so that it isn't dropped unasked.",
+    "The user decided (2026-12-20): where the N4 research overlaps the author's agreed thinking, such as showing it to be a known method, the maker shows the author the thinking settled from it and designs nothing from it until the author agrees; where the research doesn't overlap, no second agreement is asked, so articles with no overlap cost the author nothing more. It goes into this pull request, in CLAUDE.md's Article design and N4."
   ],
   "flow": {
     "stages": [
