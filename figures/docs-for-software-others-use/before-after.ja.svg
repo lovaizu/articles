@@ -39,7 +39,7 @@
   <path d="M620 122 L620 148" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
   <path d="M758 122 L758 148" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
   <rect x="420" y="150" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="482" y="174" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">PV</text>
+  <text x="482" y="174" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">プロダクトビジョン</text>
   <text x="482" y="196" font-size="12" fill="#666666" text-anchor="middle">なぜ作るか</text>
   <rect x="558" y="150" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="620" y="174" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">README</text>
