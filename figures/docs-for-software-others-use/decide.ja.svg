@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="840" height="400" fill="#f5f5f5"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
+  <rect x="20" y="140" width="180" height="80" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="110" y="172" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">追加の要望</text>
+  <text x="110" y="196" font-size="12.5" fill="#666666" text-anchor="middle">「これも入れて」</text>
+  <path d="M202 180 L234 180" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="236" y="120" width="260" height="120" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="366" y="152" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">問う</text>
+  <text x="366" y="182" font-size="13" fill="#222222" text-anchor="middle">これは、どのユーザーの目標か、</text>
+  <text x="366" y="204" font-size="13" fill="#222222" text-anchor="middle">どの開発・運用の要件のため？</text>
+  <path d="M498 150 L538 100" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M498 210 L538 260" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="540" y="30" width="280" height="140" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="556" y="58" font-size="14" font-weight="bold" fill="#222222">答えられる：作る</text>
+  <text x="556" y="82" font-size="12.5" fill="#666666">READMEとアーキテクチャ文書に書く</text>
+  <text x="556" y="118" font-size="12.5" fill="#222222">例：請求書に登録番号を載せて</text>
+  <text x="556" y="142" font-size="12.5" fill="#666666">→ 請求書を出すのに要る</text>
+  <rect x="540" y="190" width="280" height="140" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="556" y="218" font-size="14" font-weight="bold" fill="#c8361d">答えられない：作らない</text>
+  <text x="556" y="242" font-size="12.5" fill="#666666">READMEの「やらないこと」に書く</text>
+  <text x="556" y="278" font-size="12.5" fill="#222222">例：売上グラフも出せるようにして</text>
+  <text x="556" y="302" font-size="12.5" fill="#666666">→ 請求書を出す目標に紐づかない</text>
+  <text x="420" y="372" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">「やらないこと」は、ユーザーの読み違いを防ぎ、要望を断る根拠になる</text>
+</svg>

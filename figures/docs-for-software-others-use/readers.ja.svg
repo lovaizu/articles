@@ -1,38 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="780" height="420" fill="#f5f5f5"/>
-  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
-  <text x="138" y="40" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">開発チーム</text>
-  <rect x="24" y="56" width="228" height="44" stroke="#999999" stroke-width="1.4" fill="#ffffff"/>
-  <text x="138" y="83" font-size="13" fill="#666666" text-anchor="middle">「なぜ作るのか」</text>
-  <path d="M138 102 L138 138" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <rect x="24" y="140" width="228" height="60" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="138.0" y="175.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">PV</text>
-  <path d="M138 296 L138 202" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)"/>
-  <rect x="38" y="232" width="200" height="44" stroke="none" stroke-width="0" fill="#f5f5f5"/>
-  <text x="138" y="250" font-size="12.5" fill="#666666" text-anchor="middle">言い方を変えて</text>
-  <text x="138" y="268" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="middle">何を削るか</text>
-  <text x="390" y="40" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">ユーザー</text>
-  <rect x="276" y="56" width="228" height="44" stroke="#999999" stroke-width="1.4" fill="#ffffff"/>
-  <text x="390" y="83" font-size="13" fill="#666666" text-anchor="middle">「自分に合うか、何をしてくれるか」</text>
-  <path d="M390 102 L390 138" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <rect x="276" y="140" width="228" height="60" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="390.0" y="175.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">README</text>
-  <path d="M390 296 L390 202" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)"/>
-  <rect x="290" y="232" width="200" height="44" stroke="none" stroke-width="0" fill="#f5f5f5"/>
-  <text x="390" y="250" font-size="12.5" fill="#666666" text-anchor="middle">言い方を変えて</text>
-  <text x="390" y="268" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="middle">自分が何を手にするか</text>
-  <text x="642" y="40" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">開発者</text>
-  <rect x="528" y="56" width="228" height="44" stroke="#999999" stroke-width="1.4" fill="#ffffff"/>
-  <text x="642" y="83" font-size="13" fill="#666666" text-anchor="middle">「どう作り、どう確かめるか」</text>
-  <path d="M642 102 L642 138" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <rect x="528" y="140" width="228" height="60" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="642.0" y="175.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">アーキテクチャ文書</text>
-  <path d="M642 296 L642 202" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)"/>
-  <rect x="542" y="232" width="200" height="44" stroke="none" stroke-width="0" fill="#f5f5f5"/>
-  <text x="642" y="250" font-size="12.5" fill="#666666" text-anchor="middle">言い方を変えて</text>
-  <text x="642" y="268" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="middle">何を拠りどころにするか</text>
-  <rect x="24" y="298" width="732" height="70" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="390" y="326" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">1つのコンセプト</text>
-  <text x="390" y="350" font-size="13" fill="#222222" text-anchor="middle">ユーザーが目標に最も早く届くのに要るものだけを積み上げ、ほかは削る</text>
-  <text x="390" y="400" font-size="12.5" fill="#666666" text-anchor="middle">読み手が違うものを1つにすると、どの読み手にも要らない部分を読ませる</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="840" height="400" fill="#f5f5f5"/>
+  <text x="146" y="38" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">開発チーム</text>
+  <text x="420" y="38" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">ユーザー（経理チーム）</text>
+  <text x="694" y="38" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">開発者</text>
+  <rect x="20" y="54" width="252" height="44" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="146" y="82" font-size="15" font-weight="bold" fill="#c8361d" text-anchor="middle">PV</text>
+  <rect x="294" y="54" width="252" height="44" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="420" y="82" font-size="15" font-weight="bold" fill="#c8361d" text-anchor="middle">README</text>
+  <rect x="568" y="54" width="252" height="44" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="694" y="82" font-size="15" font-weight="bold" fill="#c8361d" text-anchor="middle">アーキテクチャ文書</text>
+  <rect x="20" y="110" width="252" height="220" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <rect x="294" y="110" width="252" height="220" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <rect x="568" y="110" width="252" height="220" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <g font-size="12" font-weight="bold" fill="#666666">
+    <text x="36" y="136">読むとき</text>
+    <text x="310" y="136">読むとき</text>
+    <text x="584" y="136">読むとき</text>
+    <text x="36" y="190">知りたいこと</text>
+    <text x="310" y="190">知りたいこと</text>
+    <text x="584" y="190">知りたいこと</text>
+    <text x="36" y="244">書くことの例</text>
+    <text x="310" y="244">書くことの例</text>
+    <text x="584" y="244">書くことの例</text>
+  </g>
+  <g font-size="13" fill="#222222">
+    <text x="36" y="158">作り始める前と、迷ったとき</text>
+    <text x="310" y="158">使うかどうか決めるとき</text>
+    <text x="584" y="158">作るときと、直すとき</text>
+    <text x="36" y="212">なぜ作るのか</text>
+    <text x="310" y="212">何ができて、何ができないか</text>
+    <text x="584" y="212">どう作り、どこを直すか</text>
+    <text x="36" y="266">経理チームが、開発者に</text>
+    <text x="36" y="286">頼まずに請求書を出せる</text>
+    <text x="36" y="306">ようにする</text>
+    <text x="310" y="266">明細のCSVから請求書を</text>
+    <text x="310" y="286">印刷できる。会計ソフトへの</text>
+    <text x="310" y="306">登録はしない</text>
+    <text x="584" y="266">CSVを読み、テンプレートに</text>
+    <text x="584" y="286">当てはめて、PDFにする</text>
+  </g>
+  <text x="420" y="370" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">読み手ごとに分けるので、誰も自分に要らない部分を読まずに済む</text>
 </svg>
