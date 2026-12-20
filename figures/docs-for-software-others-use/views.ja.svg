@@ -27,10 +27,10 @@
   <path d="M481.0 72 L481.0 104" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="397" y="106" width="168" height="58" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="481.0" y="130" font-weight="bold" text-anchor="middle">シーケンス</text>
-  <text x="481.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（コンポーネント間のやり取り）</text>
+  <text x="481.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（処理の流れ）</text>
   <text x="397" y="196" font-size="12.5" font-weight="bold" fill="#c8361d">問い</text>
   <text x="397" y="216" font-size="12.5">各ストーリーで</text>
-  <text x="397" y="234" font-size="12.5">コンポーネントは何をやり取りするか</text>
+  <text x="397" y="234" font-size="12.5">何をやり取りするか</text>
   <text x="397" y="270" font-size="12.5" font-weight="bold" fill="#c8361d">参照してよいもの</text>
   <text x="397" y="290" font-size="12.5">コンポーネントと</text>
   <text x="397" y="308" font-size="12.5">その間のやり取り</text>
