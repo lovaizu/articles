@@ -81,7 +81,7 @@
   <text x="732" y="516" font-size="13">読んで学ぶ</text>
   <text x="922" y="496" font-size="13">既存のテスト仕様書を</text>
   <text x="922" y="516" font-size="13">読んで学ぶ</text>
-  <text x="28" y="584" fill="#c8361d" font-size="15" font-weight="bold">AI向けの開発</text>
+  <text x="28" y="584" fill="#c8361d" font-size="15" font-weight="bold">AIと相性が良い開発の進め方</text>
   <text x="245" y="618" fill="#aaaaaa" font-size="14" font-weight="bold" text-anchor="middle">要件定義</text>
   <line x1="156" y1="630" x2="334" y2="630" stroke="#999999" stroke-width="1.4"/>
   <path d="M336,624 L342,630 L336,636" fill="none" stroke="#999999" stroke-width="1.4"/>
