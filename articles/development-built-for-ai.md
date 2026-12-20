@@ -28,7 +28,7 @@ AIは作ったものが正しいかを自分では保証できません。そこ
 
 AIが作る量は多く、人は全部を読めません。そこで作ったものを人が判断できる形に描き出し、人はそれを見て確認します。これはLiving Documentationの考え方です。Cyrille Martraireの『[Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326)』（Addison-Wesley、2019年）は、コードと同じ速さで育つドキュメントを説いています。コードから図を描き出すLiving Diagramもその1つです。図は毎回コードから描き出すので古くなりません。
 
-AIは作りながら教えることもできます。そこで新しく入る人は、設計書やサンプル実装を読み込んでから入るのではなく、AIと一緒に作りながら学べばいいと考えています。Learning by Doing（作りながら学ぶ）の考え方です。
+AIは何を聞いても、その場で答えてくれます。そこで新しく入る人は、設計書やサンプル実装を読み込んでから入るのではなく、AIに聞きながら一緒に作って学べばいいと考えています。Learning by Doing（作りながら学ぶ）の考え方です。
 
 ## AIと相性が良い開発の進め方
 
