@@ -96,6 +96,16 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Once the user agrees to the redesigned Japanese article, rewrite the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, on the Japanese and the English article.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
     }
   ]
 }

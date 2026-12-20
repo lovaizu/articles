@@ -18,17 +18,7 @@
       }
     ]
   },
-  "tasks": [
-    {
-      "id": "008",
-      "task": "Once the user agrees to the redesigned Japanese article, rewrite the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, on the Japanese and the English article.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "evaluator",
-      "entry": "02-content"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The request is Issue #24: an article of the owner's thinking on why development and onboarding are redesigned to be driven by AI, rather than AI taking over the tasks of the waterfall, with one figure that carries every point.",
     "A search on 2026-12-18 found no article that combines a design verified by compiling a skeleton with Javadoc and running SQL, the skeleton with Javadoc as the design deliverable, onboarding of human newcomers by making from a repository that holds everything, and one figure that sets the waterfall against AI-driven development with the roles of people, AI, and automation. The sharpest contrasts: the Digital Agency's 「AI駆動開発実践ガイドブック」 DS-930 (v1.0, 2026-12-17) keeps the seven stages common to waterfall and agile, each as AI use, verification, and a log (1.7.1, p.40), adds AI-Ready artifacts to the DS-100 deliverables (1.7.2, p.41), and names neither Javadoc, skeleton, DDL, nor compiling; spec-driven development (Spec Kit, Kiro) keeps a Markdown spec as the master and code as its output, which critics such as Marmelab's 'The Waterfall Strikes Back' call waterfall again; note.dev1x.org/tech/item/7580 (2026-06-23) packages waterfall documents as agent skills and itself concludes skills alone aren't enough; Qiita shouheitakai 2fa8fadb7ec7758c1890 (2026-12-08) makes acceptance criteria in Jira the single source of truth.",
