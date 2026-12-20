@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="680" viewBox="0 0 984 680" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="984" height="680" fill="#f5f5f5"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
+  <text x="492.0" y="34" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">どの項目も、上の項目か開発・運用の要件に紐づく。紐づかないものは書かない・作らない</text>
+  <text x="302.0" y="80" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">何を作り、何を作らないか</text>
+  <text x="574.0" y="80" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">目標に近づいたか</text>
+  <text x="846.0" y="80" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">書かれていない判断をどう決めるか</text>
+  <rect x="16" y="116" width="960" height="104" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="28" y="146" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">PV</text>
+  <text x="28" y="166" font-size="12.5" fill="#666666" text-anchor="start">読み手: 開発チーム</text>
+  <rect x="16" y="236" width="960" height="104" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="28" y="266" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">README</text>
+  <text x="28" y="286" font-size="12.5" fill="#666666" text-anchor="start">読み手: ユーザー</text>
+  <rect x="16" y="356" width="960" height="196" stroke="#999999" stroke-width="1" fill="none"/>
+  <text x="28" y="386" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">アーキテクチャ文書</text>
+  <text x="28" y="406" font-size="12.5" fill="#666666" text-anchor="start">読み手: 開発者</text>
+  <rect x="184" y="128" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="302.0" y="154" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">目標（O）</text>
+  <text x="302.0" y="176" font-size="12.5" fill="#666666" text-anchor="middle">誰が、自分の仕事で</text>
+  <text x="302.0" y="194" font-size="12.5" fill="#666666" text-anchor="middle">何を成し遂げたいか</text>
+  <rect x="456" y="128" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="574.0" y="154" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">KR（先行指標）</text>
+  <text x="574.0" y="176" font-size="12.5" fill="#666666" text-anchor="middle">E2E実行の記録から数える</text>
+  <text x="574.0" y="194" font-size="12.5" fill="#666666" text-anchor="middle">目標値は置かない</text>
+  <rect x="728" y="128" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="846.0" y="154" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">1つの方法（コンセプト）</text>
+  <text x="846.0" y="176" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーを目標へ連れていく</text>
+  <text x="846.0" y="194" font-size="12.5" fill="#666666" text-anchor="middle">方法を1つに絞る</text>
+  <rect x="184" y="248" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="302.0" y="274" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
+  <text x="302.0" y="296" font-size="12.5" fill="#666666" text-anchor="middle">頼られそうでも、しないこと</text>
+  <text x="302.0" y="314" font-size="12.5" fill="#666666" text-anchor="middle">使う前に読み違いを防ぐ</text>
+  <rect x="456" y="248" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="574.0" y="274" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ウォークスルー</text>
+  <text x="574.0" y="296" font-size="12.5" fill="#666666" text-anchor="middle">KRが指す結果を</text>
+  <text x="574.0" y="314" font-size="12.5" fill="#666666" text-anchor="middle">実際の実行で見せる</text>
+  <rect x="728" y="248" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="846.0" y="274" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">How it works</text>
+  <text x="846.0" y="296" font-size="12.5" fill="#666666" text-anchor="middle">1つの方法を</text>
+  <text x="846.0" y="314" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーの言葉で言う</text>
+  <rect x="184" y="368" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="302.0" y="394" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
+  <text x="302.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">目標を、それだけで</text>
+  <text x="302.0" y="434" font-size="12.5" fill="#666666" text-anchor="middle">価値になる要件に分ける</text>
+  <rect x="456" y="368" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="574.0" y="394" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
+  <text x="574.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">KRに照らすE2Eを含め</text>
+  <text x="574.0" y="434" font-size="12.5" fill="#666666" text-anchor="middle">何をいつ確かめるか</text>
+  <rect x="728" y="368" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="846.0" y="394" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
+  <text x="846.0" y="416" font-size="12.5" fill="#666666" text-anchor="middle">1つの方法を</text>
+  <text x="846.0" y="434" font-size="12.5" fill="#666666" text-anchor="middle">作るときの基準にする</text>
+  <rect x="184" y="480" width="508" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="438.0" y="506" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">4つのビュー</text>
+  <text x="438.0" y="528" font-size="12.5" fill="#666666" text-anchor="middle">ストーリーと原則を満たす。後のビューは前のビューだけを参照する</text>
+  <rect x="728" y="480" width="236" height="60" stroke="#666666" stroke-width="1.4" stroke-dasharray="5 3" fill="#ffffff"/>
+  <text x="846.0" y="506" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">開発・運用の要件</text>
+  <text x="846.0" y="526" font-size="12.5" fill="#666666" text-anchor="middle">前の文書にない、外からの入口</text>
+  <path d="M302.0 206 L302.0 247" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M574.0 206 L574.0 247" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M846.0 206 L846.0 247" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M184 188 L176 188 L176 408 L183 408" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M456 188 L448 188 L448 408 L455 408" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M964 188 L972 188 L972 408 L965 408" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M302.0 446 L302.0 479" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M846.0 446 L846.0 462 L652 462 L652 479" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M728 510 L693 510" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <text x="28" y="602" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">嬉しいこと</text>
+  <rect x="184" y="572" width="236" height="92" rx="6" stroke="#c8361d" stroke-width="1.4" fill="#fff4f1"/>
+  <text x="302.0" y="603" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">要望は紐づけを辿れば</text>
+  <text x="302.0" y="623" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">作るか断るかが決まり、</text>
+  <text x="302.0" y="643" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">文書も機能も増えない</text>
+  <rect x="456" y="572" width="236" height="92" rx="6" stroke="#c8361d" stroke-width="1.4" fill="#fff4f1"/>
+  <text x="574.0" y="613" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">リリース前に</text>
+  <text x="574.0" y="633" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">目標への近さが分かる</text>
+  <rect x="728" y="572" width="236" height="92" rx="6" stroke="#c8361d" stroke-width="1.4" fill="#fff4f1"/>
+  <text x="846.0" y="603" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">書かれていない判断も、</text>
+  <text x="846.0" y="623" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">開発者もAIも</text>
+  <text x="846.0" y="643" font-size="13.5" font-weight="bold" fill="#222222" text-anchor="middle">同じ向きに決める</text>
+</svg>
