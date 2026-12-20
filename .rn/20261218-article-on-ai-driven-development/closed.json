@@ -77,6 +77,16 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Once the user agrees to the redesigned Japanese article, rewrite the English article en/development-built-for-ai.md natively in English on it, keeping the dev.to id in its front matter.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "orchestrator",
+      "entry": "02-content",
+      "closed": "completed"
     }
   ]
 }
