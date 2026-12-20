@@ -2,7 +2,7 @@
 title: "誰かに使ってもらうソフトウェアを作るときに書いてる文書"
 emoji: "🍷"
 type: "idea"
-topics: ["ドキュメント", "アーキテクチャ", "ユーザーストーリー", "README"]
+topics: [] # TODO: 記事の最後にタグを考える
 published: false
 ---
 
