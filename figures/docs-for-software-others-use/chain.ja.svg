@@ -3,7 +3,7 @@
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <text x="495.0" y="34" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">どの要素も、ユーザーの目標か開発・運用の要件から生える。生えていないものは書かない・作らない</text>
   <rect x="295.0" y="58" width="320" height="58" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="455" y="84" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標（O）</text>
+  <text x="455" y="84" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
   <text x="455" y="106" font-size="12.5" fill="#666666" text-anchor="middle">誰が、自分の仕事で何を成し遂げたいか</text>
   <rect x="20.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="95" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
@@ -11,9 +11,9 @@
   <text x="95" y="232" font-size="12.5" fill="#666666" text-anchor="middle">しないこと</text>
   <path d="M455 116 L455 140 L95 140 L95 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="260.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="335" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">KR（先行指標）</text>
-  <text x="335" y="214" font-size="12.5" fill="#666666" text-anchor="middle">E2E実行の記録で数える</text>
-  <text x="335" y="232" font-size="12.5" fill="#666666" text-anchor="middle">目標値は置かない</text>
+  <text x="335" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">成果指標（KR）</text>
+  <text x="335" y="214" font-size="12.5" fill="#666666" text-anchor="middle">目標への近さを測る</text>
+  <text x="335" y="232" font-size="12.5" fill="#666666" text-anchor="middle">E2E実行の記録で数える</text>
   <path d="M455 116 L455 140 L335 140 L335 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="500.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="575" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
@@ -27,12 +27,12 @@
   <path d="M455 116 L455 140 L815 140 L815 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="180.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="255" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ウォークスルー</text>
-  <text x="255" y="338" font-size="12.5" fill="#666666" text-anchor="middle">KRが指す結果を</text>
+  <text x="255" y="338" font-size="12.5" fill="#666666" text-anchor="middle">指標が指す結果を</text>
   <text x="255" y="356" font-size="12.5" fill="#666666" text-anchor="middle">実例で見せる</text>
   <path d="M335 242 L335 266 L255 266 L255 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="340.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="415" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
-  <text x="415" y="338" font-size="12.5" fill="#666666" text-anchor="middle">KRに照らして</text>
+  <text x="415" y="338" font-size="12.5" fill="#666666" text-anchor="middle">指標に照らして</text>
   <text x="415" y="356" font-size="12.5" fill="#666666" text-anchor="middle">何を確かめるか</text>
   <path d="M335 242 L335 266 L415 266 L415 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
   <rect x="660.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
