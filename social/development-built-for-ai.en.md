@@ -8,9 +8,9 @@ published: false
 
 ![The figure to attach](../en/images/development-built-for-ai/overview.en.png)
 
-Reviewing everything AI makes wears you down, and mistakes are harder to spot in work you didn't make yourself.
+On several projects, I've watched teams add AI to their usual process and then rely on people to catch its mistakes in review. That's hard: people miss more in work they didn't make themselves.
 
-So instead of trying harder in review, I sketched a development process shaped around what AI is like.
+So I've sketched a development process built around what AI is like, rather than one that leans on review.
 
 How does your team review what AI makes? I'd like to hear.
 
