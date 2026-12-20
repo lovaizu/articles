@@ -20,13 +20,6 @@
   },
   "tasks": [
     {
-      "id": "024",
-      "task": "Rewrite articles/docs-for-software-others-use.md and both figures (tree.ja, views.ja, SVG and PNG) in the words and phrasing that a general engineer in Japan knows, by the term list in the decisions, keeping each fact and leaving what the deployment traces to as it stands.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",

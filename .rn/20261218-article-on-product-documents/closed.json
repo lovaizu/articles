@@ -190,6 +190,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "024",
+      "task": "Rewrite articles/docs-for-software-others-use.md and both figures (tree.ja, views.ja, SVG and PNG) in the words and phrasing that a general engineer in Japan knows, by the term list in the decisions, keeping each fact and leaving what the deployment traces to as it stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
