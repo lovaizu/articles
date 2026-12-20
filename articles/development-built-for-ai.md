@@ -2,7 +2,7 @@
 title: "AIでシステム開発の設計リスクとの向き合い方が変わる"
 emoji: "🍷"
 type: "idea"
-topics: ["ai", "ai駆動開発", "設計", "開発プロセス", "オンボーディング"]
+topics: ["ai", "ai駆動開発", "開発プロセス"]
 published: false
 ---
 
