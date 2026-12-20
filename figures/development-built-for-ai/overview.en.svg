@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="960" height="540" fill="#f5f5f5"/>
-  <text x="32" y="44" font-size="20" font-weight="bold" text-anchor="start">Development that makes the most of AI</text>
+  <text x="32" y="44" font-size="20" font-weight="bold" text-anchor="start">A development process that works well with AI</text>
   <rect x="250" y="74" width="460" height="318" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
   <text x="266" y="100" font-size="15" text-anchor="start"><tspan fill="#c8361d" font-weight="bold">SSoT</tspan><tspan dx="14" fill="#666666" font-size="13">Everything in one repository</tspan></text>
   <rect x="270" y="112" width="420" height="56" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
@@ -28,7 +28,7 @@
   <rect x="750" y="190" width="180" height="92" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="840" y="218" font-size="16" font-weight="bold" text-anchor="middle">Automatic checks</text>
   <text x="840" y="242" font-size="14" fill="#666666" text-anchor="middle">Compiling, tests</text>
-  <text x="840" y="266" font-size="12" fill="#c8361d" text-anchor="middle">CI / Fitness Function</text>
+  <text x="840" y="266" font-size="12" fill="#c8361d" text-anchor="middle">CI</text>
   <line x1="714" y1="214" x2="742" y2="214" stroke="#666666" stroke-width="1.4"/>
   <path d="M742,214 L732.0,219.5 L732.0,208.5 Z" fill="#666666"/>
   <line x1="742" y1="258" x2="714" y2="258" stroke="#666666" stroke-width="1.4"/>
@@ -42,8 +42,8 @@
   <line x1="362" y1="468" x2="160" y2="468" stroke="#666666" stroke-width="1.4"/>
   <path d="M160,468 L170.0,462.5 L170.0,473.5 Z" fill="#666666"/>
   <text x="40" y="458" font-size="17" font-weight="bold" text-anchor="start">People</text>
-  <text x="40" y="482" font-size="15" text-anchor="start">review and</text>
-  <text x="40" y="502" font-size="15" text-anchor="start">approve</text>
+  <text x="40" y="482" font-size="15" text-anchor="start">check the</text>
+  <text x="40" y="502" font-size="15" text-anchor="start">views</text>
   <rect x="750" y="428" width="180" height="80" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="840" y="452" font-size="15" font-weight="bold" text-anchor="middle">Newcomers, too,</text>
   <text x="840" y="474" font-size="14" fill="#666666" text-anchor="middle">learn by making with AI</text>

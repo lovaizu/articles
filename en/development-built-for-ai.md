@@ -1,36 +1,50 @@
 ---
 id: 5298456
-title: "Rather than bolt AI onto conventional development, rethink development to make the most of AI"
+title: "A software development process that might work well with AI"
 published: false
-description: "Handing each task of the usual stages to AI keeps the old process with AI inside it. I propose building the way of developing from what AI is like: the design as code in one repository, one loop that AI runs, and views for people to approve."
+description: "Many teams hand AI each task of their usual process, one prompt at a time. I sketch a process built on what AI is like instead: design as code, one loop that AI runs, automatic checks, and views for people."
 tags: ai, softwaredevelopment, architecture, softwareengineering
 ---
 
-On several projects, I've watched teams add AI to how they already develop software. For each task that a person used to do, there's a prompt or a slash command that does it instead. A person runs them one at a time and checks each result before moving on. The stages and the deliverables stay as they were. It's conventional development with AI bolted on.
+On several projects, I've watched teams add AI to the way they already develop software. For each task that a person used to do, there's a prompt that does it instead. A person runs those prompts one at a time and checks each result before moving on. The stages and the deliverables stay as they were. It's conventional development with AI added on top: conventional development + AI.
 
-That still gets the work done. But it struck me that AI doesn't fit the conventional way of developing as it stands. So I propose turning it around: start from what AI is like, and build the way of developing on that, so that development makes the most of AI.
+That still gets the work done. But I don't think conventional development, as it stands, works well with AI. It assumes that people make everything, which takes time and leaves little room to redo work. So the team thinks everything through in design documents first, and each stage hands deliverables that people have finished to the next one.
 
-Here's where that leads. The design doesn't go away. It's written as code that AI can read, such as OpenAPI, code skeletons with Javadoc, the DDL that defines the database tables, and SQL, and it lives in one repository with everything it rests on. AI runs design through integration test as one loop, and CI checks each turn of it. People see the design through views, such as sequence diagrams, Swagger UI, and working screens. People still instruct and review, as they do today.
+When AI takes over the tasks inside each stage one by one, people have to catch AI's mistakes in review, before they flow into the next stage. But people find mistakes harder to spot in work they didn't make themselves. Instead of building quality in, the team ends up relying on review to assure it.
 
-## Start from what AI is like
+It should clear design risks sooner to use AI's speed instead, and repeat making, checking, and improving in small increments. Each time, people check only a small step on top of the last one, so they can follow the work even though they didn't make it. So I've sketched a development process that fits how AI works.
 
-![To make the most of AI: five things AI does, each paired with what to prepare for it, from SSoT and Evolutionary Design to CI and Fitness Functions, Living Documentation, and Learning by Doing](images/development-built-for-ai/principles.en.png)
+## Work out the process from what AI is like
 
-The five practices on the right aren't a list of my favorite methods. I started from how AI behaves and asked what to prepare for each behavior, and these are where I ended up. The sections that follow take the five rows from the top.
+![Five ways that AI differs from people, each paired with what to prepare for it: SSoT, Evolutionary Design, CI, Living Documentation, and Learning by Doing](images/development-built-for-ai/principles.en.png)
 
-## AI fills gaps with guesses, so write the assumptions and the design in the repository as code
+I went through the ways that AI differs from people and asked what to prepare for each. I ended up with the five that this figure shows. Each is an idea that has been around for years.
 
-In conventional development, people fill the gaps in the design documents with their own judgment and with conversation. You ask, "In this case it should work like this, right?" and someone answers. Reviews kept up with that pace.
+AI fills in whatever isn't written with guesses. So every assumption goes into the repository: the requirements, the architecture, the development rules, the implementation guide, and the design. People have long filled the gaps in design documents from memory and in conversation. Write those down too, and AI guesses less and asks people less often. This is the idea of a single source of truth (SSoT): each assumption has one authoritative record, and everything else refers to it.
 
-AI doesn't work that way. Where something isn't written, it fills the gap with a plausible guess instead of asking. And because it builds fast, more work piles up on each guess.
+AI can remake its work fast, as often as needed. So rather than settle the design up front, design through integration test becomes one loop, and AI runs it. When a mistake in the design turns up, nobody goes back up the stages to redo the design documents and their review. The loop goes round once more and fixes it. This is the idea of evolutionary design.
 
-So every assumption goes into the repository: the requirements, the architecture, the development rules, the implementation guide, and the design. This is the idea of a single source of truth (SSoT), one place that holds what everyone relies on. When AI isn't sure, there's one place to look.
+In [Is Design Dead?](https://martinfowler.com/articles/designDead.html), Martin Fowler describes evolutionary design as design that grows as the team implements the system. The article is the May 2004 revision of a paper written for his keynote at the XP 2000 conference. Fowler also leaves room for design before code. Here, too, the design stays: it grows inside the loop as the code and the tests grow.
 
-On top of that, I propose writing the design as code that AI can read. Each conventional design document maps to one of these:
+AI can't confirm on its own that what it made is right. So every turn of the loop ends with automatic checks, as the faster the loop turns, the faster mismatches pile up. It's these checks, not AI's speed, that make evolutionary design work. In the same article, Fowler writes, "The fundamental assumption underlying XP is that it is possible to flatten the change curve enough to make evolutionary design work." XP here is Extreme Programming, and the practices that he names for flattening the curve are testing, continuous integration, and refactoring. He also warns that evolutionary design, in its common usage, ends up as "the aggregation of a bunch of ad-hoc tactical decisions," and that these practices are what make it workable.
+
+AI makes more than people can read in full. So a tool draws the work out in forms that people can judge, which I'll call views, and people check the views. This is the idea of living documentation. Cyrille Martraire's [Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326) (Addison-Wesley, 2019) argues for documentation that evolves at the same pace as the code. A living diagram, drawn from the code, is one form of it. A tool draws each view from the code every time, so none goes stale.
+
+AI answers whatever you ask it, right away. So I think newcomers don't need to study the design documents and a sample implementation before they start. They can learn by building with AI and asking it as they go. This is the idea of learning by doing.
+
+## A development process that works well with AI
+
+![A development process that works well with AI. People decide the requirements, AI iterates on the design, code, and tests in one repository, and CI checks each turn. People check the work through views that are easy to read, such as working screens and diagrams, and newcomers learn with AI too](images/development-built-for-ai/overview.en.png)
+
+Put the five together, and they make the process in this figure. People decide the requirements. AI iterates on the design, the code, and the tests in the repository, and CI checks each turn. People check the work through views, such as screens that they can run and diagrams. The rest of this section shows how to build the three parts where AI can do the most: the design, the views, and onboarding.
+
+### Write the design so that a machine can check it
+
+Write the design as code, so that a machine can check it. AI can remake its work fast and often. But while the design stays in Markdown documents, a person has to read it again after each remake, which wears people out. Each conventional design document maps to code like this:
 
 - The UI design document becomes screen skeletons: screen code that runs against a mock of the API.
 - The API design document becomes OpenAPI.
-- The database design document becomes DDL.
+- The database design document becomes DDL, the SQL statements that define the tables.
 - The detailed design document becomes code skeletons with Javadoc, plus SQL.
 
 Take canceling an order in a made-up order management system. First, the OpenAPI:
@@ -81,101 +95,52 @@ UPDATE orders
    AND status <> 'SHIPPED';
 ```
 
-AI reads this as written and goes straight on to the implementation. And since it's code, a machine can check it, which the third trait below puts to use.
+CI checks the design once it's code. The tools are the ones teams use today: unit tests, E2E tests, static analysis, and architecture tests. What changes is that the design is now among the things they check:
 
-## AI can remake its work fast and often, so improve as you go rather than perfect it first
+- Generate types from the OpenAPI, and compiling shows where the skeletons or the implementation drift from it.
+- Run the SQL against a database built from the DDL, and any table or column name that doesn't match shows up.
+- Write the ID of each business rule, such as BR-012 in the example, in the Javadoc and the tests, and CI can list each rule that nothing refers to.
 
-Conventional development settles the design before implementation starts. When implementation turns up a mistake in the design, the team goes back up the stages, fixes the design documents, and reviews them again. Rework is expensive, so getting it right up front makes sense.
+AI gets the results, fixes the work, and starts the next turn of the loop. Nobody has to compare the design documents with the code by hand to find mismatches like these.
 
-AI remakes its work fast, and it doesn't mind doing it again and again. So I think there's no need to perfect the design first. The design, the code, and the tests can improve together as they go round. Design through integration test becomes one loop, and AI runs it. Instead of going back up the stages, the loop goes round once more.
+These checks reach only as far as types, signatures, and whether the SQL fits the schema, though. Compiling can't tell whether the behavior that the Javadoc describes in prose is right.
 
-This is evolutionary design. In [Is Design Dead?](https://martinfowler.com/articles/designDead.html), revised in 2004 from his keynote at XP 2000, Martin Fowler describes it as a design that grows as you implement the system. In the same article he writes, "The fundamental assumption underlying XP is that it is possible to flatten the change curve enough to make evolutionary design work." The practices that make that possible are testing, continuous integration, and refactoring.
+### Make the design easy for people to judge
 
-XP lowered the cost of change through its practices, so that a design could grow after the fact. AI lowers the cost of remaking from the start. I think that takes the same idea one step further.
+A tool draws the design, now code, out as views, and people check the views. Design written as code is hard for people to read, and there's more of it than they can get through.
 
-Fowler also leaves room for design before code, and so does this approach. The design stays. It moves inside the loop and grows with the code and the tests.
-
-## AI can't guarantee that its own output is right, so check automatically on every turn
-
-AI can't vouch for what it makes. Output that looks right but doesn't match the rest is common, and the faster the loop turns, the faster such mismatches pile up.
-
-So a machine checks the work on every turn of the loop. The tools are the ones teams use today: unit tests, E2E tests, static analysis, and architecture tests. What changes is that the design is now code, so the checks cover the design too:
-
-- Generate types from the OpenAPI, and compiling shows whether the skeletons and the implementation match it.
-- Run the SQL against a database built from the DDL, and running it shows any table or column name that doesn't match.
-- Write the business rule IDs, such as BR-012 in the example, in the Javadoc and the tests, and CI can list each rule that nothing refers to.
-
-The results go straight back to AI, which fixes the work and starts the next turn. No one has to compare the design documents with the code by hand.
-
-This is close to the idea of a [fitness function](https://www.thoughtworks.com/radar/techniques/architectural-fitness-function). Neal Ford, Rebecca Parsons, and Patrick Kua defined it in their book *Building Evolutionary Architectures* as an objective assessment of an architectural characteristic. It can include existing checks, such as unit tests and metrics, and it aims to preserve architectural characteristics in an automated, continual way. I'm stretching the idea here to also catch, on every turn, where the design and the code disagree.
-
-These checks reach only as far as types, signatures, and whether the SQL fits the schema. Compiling can't tell whether the behavior that the Javadoc describes in prose is right.
-
-## People can't read everything AI makes, so draw the design out as diagrams and screens
-
-Writing the design as code makes it easy for AI to read and lets a machine check it. The price is that it's harder for people to read. And AI makes so much that no one can read all of it anyway.
-
-So I propose drawing the design out of the code in forms that people can see, and having people check and approve the design through them:
-
-- [Swagger UI](https://swagger.io/tools/swagger-ui/) builds pages for the API from the OpenAPI, which people can browse and try out.
+- [Swagger UI](https://swagger.io/tools/swagger-ui/) builds pages for the API from the OpenAPI, which people can browse and try out in a browser.
 - Sequence diagrams drawn from the code let people judge whether the coupling and cohesion between classes are right.
-- Working screens, the screen skeletons running against the mock API, let people judge whether they fit the business.
+- Working screens, the screen skeletons running against the API mock, let people judge whether they fit the business.
 
-Anyone who reads SQL can read the SQL. A diagram still shows at a glance which tables it touches, and in what order. A tool draws each view from the repository every time, so no view goes stale. Some views have existing tools. For the ones that don't, AI can build a tool quickly.
+Anyone who reads SQL can read the SQL. A diagram still shows at a glance which tables it touches, and in what order. Some views have existing tools, and some don't. For the ones that don't, AI can build a tool quickly.
 
-This is the idea of living documentation. Cyrille Martraire's [Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326) (Addison-Wesley, 2019) argues for documentation that evolves at the same pace as the code, and a living diagram, drawn from the code, is one form of it. Martraire uses it to share knowledge. Here it's for people to check and approve the design.
+A view doesn't prove that what AI made is right. Its job is to turn a design that's hard to read as code into something that people can judge.
 
-A view isn't proof that what AI made is right. It turns a design that people find hard to read as code into something that they can judge.
+### Newcomers learn by building with AI
 
-## AI can teach while it makes, so newcomers learn by making with AI
+Onboarding changes a lot. Until now, newcomers have first studied the design documents and a sample implementation, then asked senior teammates to fill the gaps that nothing wrote down, and only then started building. They can't build while they study, and the people they ask lose time too.
 
-Newcomers have usually read the design documents or a sample implementation before they join the work.
+In a process that works well with AI, newcomers clone the repository and build with AI in the same loop as everyone else, from day one. Where they don't understand something, they ask AI why, right there. The assumptions and the rules are in the repository, so newcomers and AI work from the same ones. CI reports what's wrong, and the views show them the whole. Instead of reading everything before building, they learn as they build.
 
-AI can explain why it builds something the way it does, while it builds it. So I think a newcomer can clone the repository and learn by making things with AI, in the same loop as everyone else. The assumptions and the rules are in the repository, CI points out what's wrong, and the views show the whole.
+## How it differs from conventional development + AI
 
-## How development changes
+![Conventional development + AI compared with development that works well with AI. The roles of people and AI stay the same. Design through integration test merge into one, and what changes is the form of the deliverables and onboarding](images/development-built-for-ai/comparison.en.png)
 
-![Conventional development plus AI compared with development built for AI. The rows for people and for AI stay the same. Design through integration test merge into one stage, and what changes is the form of the deliverables and how newcomers learn](images/development-built-for-ai/comparison.en.png)
+Rethink conventional development so that AI can work at full strength, and this figure shows how the result differs from simply adding AI.
 
-Put the five together, and this is how development changes. The rows for people and for AI read the same in both tables. People instruct and review, and AI creates and reviews. The review criteria and the kinds of automation don't change either.
+Write the design as code, and automatic checks reach further. CI reports mismatches, so AI can take the results, fix the work, and keep the loop going. That widens what you can leave to AI.
 
-Only three things change: the form of the design deliverables, design through integration test merging into one stage, and onboarding. The V-model's stages remain. Requirements and system test don't change, and what lies between them becomes one loop.
+In turn, people make less of the work themselves, and they risk losing track of what's inside work that they didn't make. But with AI working alongside them, they can ask it about anything they don't understand, right there. And the views show them the whole, so they learn as they build.
 
-![Development that makes the most of AI. People decide the requirements, AI iterates on the design, code, and tests in one repository under automatic checks, people review and approve working screens and sequence diagrams, and newcomers learn by making with AI](images/development-built-for-ai/overview.en.png)
+The roles of people and AI barely change. Doesn't it seem that just rethinking how the work flows could lower design risk?
 
-None of the five works on its own. Writing the design as code makes it readable for AI and checkable by CI. It also makes the design harder for people to read, and the views make up for that. The speed of remaking turns into productivity only because CI checks every turn. Newcomers can learn inside the loop only because the repository, CI, and the views are all in place. I don't think adding any one of them alone would work.
+## Every mechanism already exists, so you can try this small
 
-## Spec-driven development adds steps, and this builds the way of developing
+Nothing here is a new invention. OpenAPI, DDL, Javadoc, CI, static analysis, Swagger UI, and tools that draw sequence diagrams all existed before AI. The only thing that changes is how they fit together. So you can try this in a small way with what you already have.
 
-You might be thinking this sounds like spec-driven development, where you write a spec before AI writes the code. Well-known examples are [GitHub Spec Kit](https://github.com/github/spec-kit), [Kiro](https://kiro.dev/docs/specs/), and the [AI-Driven Development Life Cycle (AI-DLC)](https://github.com/awslabs/aidlc-workflows) from AWS.
+## What's left is review and quality assurance
 
-The two overlap a lot:
+This doesn't settle everything, of course. How do people review the sheer volume of what AI makes? How do you assure quality? You've likely run into both already. I haven't found answers to them yet either. If you have a good idea, I'd love to hear it.
 
-- People decide the requirements, written in Markdown.
-- The specs live in the same project as the code. Kiro keeps them in `.kiro/specs/`.
-- Tests come first. Spec Kit makes that one of its [development principles](https://github.com/github/spec-kit/blob/main/spec-driven.md).
-- Work moves in small iterations. Birgitta Böckeler of Thoughtworks [stresses](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) how much that matters, in her October 2025 article on spec-driven development tools.
-
-Where they differ is the starting point. Spec-driven development adds steps fitted to AI: spec, plan, and tasks. In Kiro and AI-DLC, a person approves the end of each phase before the next one starts. Rather than adding steps, this approach builds the way of developing itself from what AI is like.
-
-What counts as the source of truth differs too. Spec Kit treats the spec, written in natural language, as the source of truth, and the code as the output generated from it. The Markdown that people read is the master, and AI interprets it. Here, the master is code that AI can read and a machine can check, and the views that people read come from it. Kiro's design.md holds sequence diagrams too, but someone writes those as design before the code exists. The views here come fresh from the code every time.
-
-What people look at differs as well. Böckeler tried spec-driven development tools and wrote of all the Markdown they produce, "I'd rather review code than all these markdown files." Here, people don't read all the Markdown or all the code. They look at the views drawn from it.
-
-This approach has its limit too. As the previous section said, no machine can check the behavior that the Javadoc describes in prose. There, as with the Markdown of spec-driven development, it comes down to review by people and AI.
-
-On December 15, 2026, NTT DATA published an [article in Japanese on a team harness that redesigns the development process](https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10), and it starts from a similar place. Rather than adding AI to the current way of working, it argues for rebuilding the way of developing itself on the premise of AI. It covers how a team runs the work from requirements through high-level design, and it gathers Markdown design documents and records in one repository. This article looks at what comes after: building design through integration test from what AI is like.
-
-## Every mechanism already exists, so you can start small
-
-Nothing here is a new invention. OpenAPI, DDL, Javadoc, CI, static analysis, Swagger UI, and tools that draw sequence diagrams all existed before AI. Only the thinking changes. That's why I believe a team can try this in a small way with tools it already has.
-
-To start, prepare three things. Use them as a starting point when you talk it over with your team:
-
-1. One repository that holds the requirements, the rules, the design, the code, and the tests.
-2. A design written as code, with views drawn from it.
-3. CI that sends the results of compiling and testing straight back to AI.
-
-This doesn't solve everything. How do people review the sheer volume of what AI makes? How do you assure quality? You've likely run into these already. They're the next problem, and this article leaves them for another time.
-
-This is how I think development should change to make the most of AI. If you try it on your team, or see it differently, I'd like to hear about it.
+This is still an early idea. I hope it helps when your team works out how to develop with AI.

@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1236" height="1044" viewBox="0 0 1236 1044" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<svg xmlns="http://www.w3.org/2000/svg" width="1236" height="994" viewBox="0 50 1236 994" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="1236" height="1044" fill="#f5f5f5"/>
   <rect x="366" y="596" width="638" height="426" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="28" y="48" font-size="18" font-weight="bold">Rather than bolt AI onto conventional development, rethink development to make the most of AI</text>
   <text x="28" y="98" fill="#666666" font-size="15" font-weight="bold">Conventional development + AI</text>
   <text x="257" y="132" font-size="14" font-weight="bold" text-anchor="middle">Requirements</text>
   <line x1="156" y1="144" x2="358" y2="144" stroke="#999999" stroke-width="1.4"/>
@@ -82,7 +81,7 @@
   <line x1="28" y1="382" x2="1216" y2="382" stroke="#dddddd" stroke-width="1"/>
   <line x1="28" y1="418" x2="1216" y2="418" stroke="#dddddd" stroke-width="1"/>
   <line x1="28" y1="474" x2="1216" y2="474" stroke="#dddddd" stroke-width="1"/>
-  <text x="28" y="584" fill="#c8361d" font-size="15" font-weight="bold">Development built for AI</text>
+  <text x="28" y="584" fill="#c8361d" font-size="15" font-weight="bold">Development that works well with AI</text>
   <text x="257" y="618" fill="#aaaaaa" font-size="14" font-weight="bold" text-anchor="middle">Requirements</text>
   <line x1="156" y1="630" x2="358" y2="630" stroke="#999999" stroke-width="1.4"/>
   <path d="M360,624 L366,630 L360,636" fill="none" stroke="#999999" stroke-width="1.4"/>

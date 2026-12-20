@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="1100" height="500" fill="#f5f5f5"/>
-  <text x="28" y="44" font-size="18" font-weight="bold">To make the most of AI</text>
+  <text x="28" y="44" font-size="18" font-weight="bold">What AI is like, and how to develop with it</text>
   <text x="28" y="84" fill="#666666" font-size="13">AI</text>
   <text x="476" y="84" fill="#666666" font-size="13">So</text>
   <rect x="28" y="96" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="132" font-size="15">Fills the gaps in what's written with guesses</text>
   <line x1="428" y1="126" x2="456" y2="126" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,126 L455,121 L455,131 Z" fill="#666666"/>
-  <text x="476" y="120" font-size="15"><tspan font-weight="bold">Write every assumption in the repository</tspan><tspan dx="14" fill="#c8361d" font-weight="bold" font-size="13">SSoT</tspan></text>
+  <text x="476" y="120" font-size="15"><tspan font-weight="bold">Gather every assumption in the repository</tspan><tspan dx="14" fill="#c8361d" font-weight="bold" font-size="13">SSoT (Single Source of Truth)</tspan></text>
   <text x="476" y="144" fill="#666666" font-size="13">Requirements, architecture, development rules, implementation guide, design</text>
   <rect x="28" y="172" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="208" font-size="15">Can remake its work fast, as often as needed</text>
@@ -19,14 +19,14 @@
   <text x="48" y="284" font-size="15">Can't guarantee that its own output is right</text>
   <line x1="428" y1="278" x2="456" y2="278" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,278 L455,273 L455,283 Z" fill="#666666"/>
-  <text x="476" y="272" font-size="15"><tspan font-weight="bold">Check automatically on every iteration</tspan><tspan dx="14" fill="#c8361d" font-weight="bold" font-size="13">CI / Fitness Function</tspan></text>
+  <text x="476" y="272" font-size="15"><tspan font-weight="bold">Check automatically on every iteration</tspan><tspan dx="14" fill="#c8361d" font-weight="bold" font-size="13">CI</tspan></text>
   <text x="476" y="296" fill="#666666" font-size="13">Compiling, running SQL, tests, static analysis</text>
   <rect x="28" y="324" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="360" font-size="15">Makes more than people can read in full</text>
   <line x1="428" y1="354" x2="456" y2="354" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,354 L455,349 L455,359 Z" fill="#666666"/>
   <text x="476" y="348" font-size="15"><tspan font-weight="bold">Show the work in a form people can judge</tspan><tspan dx="14" fill="#c8361d" font-weight="bold" font-size="13">Living Documentation</tspan></text>
-  <text x="476" y="372" fill="#666666" font-size="13">Draw working screens and sequence diagrams for people to approve</text>
+  <text x="476" y="372" fill="#666666" font-size="13">Draw working screens and sequence diagrams for people to check</text>
   <rect x="28" y="400" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="436" font-size="15">Can teach while it makes</text>
   <line x1="428" y1="430" x2="456" y2="430" stroke="#666666" stroke-width="1.4"/>
