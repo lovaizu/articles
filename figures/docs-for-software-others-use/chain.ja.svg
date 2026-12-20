@@ -8,15 +8,15 @@
   <rect x="16" y="116" width="960" height="104" stroke="#999999" stroke-width="1" fill="none"/>
   <text x="28" y="146" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">プロダクトビジョン</text>
   <text x="28" y="166" font-size="12.5" fill="#666666" text-anchor="start">読み手: 開発チーム</text>
-  <text x="28" y="186" font-size="12.5" fill="#666666" text-anchor="start">問い: なぜ作るか</text>
+  <text x="28" y="186" font-size="12.5" fill="#666666" text-anchor="start">Why: なぜ作るか</text>
   <rect x="16" y="236" width="960" height="104" stroke="#999999" stroke-width="1" fill="none"/>
   <text x="28" y="266" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">README</text>
   <text x="28" y="286" font-size="12.5" fill="#666666" text-anchor="start">読み手: ユーザー</text>
-  <text x="28" y="306" font-size="12.5" fill="#666666" text-anchor="start">問い: 自分に合うか</text>
+  <text x="28" y="306" font-size="12.5" fill="#666666" text-anchor="start">What: 何ができるか</text>
   <rect x="16" y="356" width="960" height="196" stroke="#999999" stroke-width="1" fill="none"/>
   <text x="28" y="386" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="start">アーキテクチャ文書</text>
   <text x="28" y="406" font-size="12.5" fill="#666666" text-anchor="start">読み手: 開発者</text>
-  <text x="28" y="426" font-size="12.5" fill="#666666" text-anchor="start">問い: どう作るか</text>
+  <text x="28" y="426" font-size="12.5" fill="#666666" text-anchor="start">How: どう作るか</text>
   <rect x="184" y="128" width="236" height="78" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="302.0" y="154" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">目標（O）</text>
   <text x="302.0" y="176" font-size="12.5" fill="#666666" text-anchor="middle">誰が、自分の仕事で</text>
