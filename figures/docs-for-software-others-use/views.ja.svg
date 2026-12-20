@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="780" height="400" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="430" viewBox="0 0 780 430" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="430" fill="#f5f5f5"/>
   <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
   <rect x="16" y="14" width="748" height="56" stroke="#c8361d" stroke-width="1.6" fill="#ffffff"/>
   <text x="390" y="38" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーストーリー（要件）と原則（作る基準）</text>
-  <text x="390" y="58" font-size="12.5" fill="#666666" text-anchor="middle">どのビューも、ここにさかのぼる</text>
+  <text x="390" y="58" font-size="12.5" fill="#666666" text-anchor="middle">どのビューも、ここにたどれる</text>
   <path d="M117.0 72 L117.0 104" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="33" y="106" width="168" height="58" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="117.0" y="130" font-weight="bold" text-anchor="middle">概念モデル</text>
@@ -19,7 +19,7 @@
   <text x="299.0" y="130" font-weight="bold" text-anchor="middle">構成要素</text>
   <text x="299.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（論理の役割）</text>
   <text x="215" y="196" font-size="12.5" font-weight="bold" fill="#c8361d">問い</text>
-  <text x="215" y="216" font-size="12.5">どの構成要素が、</text>
+  <text x="215" y="216" font-size="12.5">どの構成要素が</text>
   <text x="215" y="234" font-size="12.5">何を引き受けるか</text>
   <text x="215" y="270" font-size="12.5" font-weight="bold" fill="#c8361d">名を挙げてよいもの</text>
   <text x="215" y="290" font-size="12.5">概念モデルの概念</text>
@@ -29,10 +29,10 @@
   <text x="481.0" y="130" font-weight="bold" text-anchor="middle">シーケンス</text>
   <text x="481.0" y="152" font-size="12.5" fill="#666666" text-anchor="middle">（構成要素の受け渡し）</text>
   <text x="397" y="196" font-size="12.5" font-weight="bold" fill="#c8361d">問い</text>
-  <text x="397" y="216" font-size="12.5">各ストーリーで、</text>
+  <text x="397" y="216" font-size="12.5">各ストーリーで</text>
   <text x="397" y="234" font-size="12.5">構成要素は何を受け渡すか</text>
   <text x="397" y="270" font-size="12.5" font-weight="bold" fill="#c8361d">名を挙げてよいもの</text>
-  <text x="397" y="290" font-size="12.5">構成要素と、</text>
+  <text x="397" y="290" font-size="12.5">構成要素と</text>
   <text x="397" y="308" font-size="12.5">その間の受け渡し</text>
   <path d="M663.0 72 L663.0 104" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="579" y="106" width="168" height="58" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
@@ -48,5 +48,6 @@
   <path d="M384 135 L396 135" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
   <path d="M566 135 L578 135" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a666666)"/>
   <text x="390" y="352" font-size="12.5" fill="#666666" text-anchor="middle">後のビューは、前のビューが挙げた名だけを挙げる。配置だけが、環境と外部サービスを足す。</text>
-  <text x="390" y="374" font-size="12.5" fill="#666666" text-anchor="middle">ディレクトリ構造は、4つに添える補足。</text>
+  <text x="390" y="374" font-size="12.5" fill="#666666" text-anchor="middle">S/Pの印（ストーリーと原則の番号）は、名ではないので、どのビューの項目にも付く。</text>
+  <text x="390" y="396" font-size="12.5" fill="#666666" text-anchor="middle">ディレクトリ構造（実装のフォルダとファイルの並び）は、4つに添える補足。</text>
 </svg>
