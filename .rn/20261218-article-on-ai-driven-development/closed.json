@@ -68,6 +68,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "010",
+      "task": "Review each 読点 of the Japanese article articles/development-built-for-ai.md once it is refactored: a 読点 stands only where it makes the sentence easier to read in Japanese, such as after a long subject or clause, or to keep words from reading as one, and none splits a phrase that reads as one; change nothing else.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
