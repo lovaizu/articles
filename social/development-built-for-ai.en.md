@@ -6,7 +6,7 @@ published: false
 
 ## Post
 
-<!-- Attach: en/images/development-built-for-ai/overview.en.png -->
+![The figure to attach](../en/images/development-built-for-ai/overview.en.png)
 
 When teams add AI to the way they already develop software, people have to catch AI's mistakes in review. But people find mistakes harder to spot in work they didn't make themselves. I've watched this on several projects: a prompt for each task, which a person runs and checks one at a time.
 
