@@ -4,19 +4,19 @@
   <text x="28" y="84" fill="#666666" font-size="13">AIは</text>
   <text x="476" y="84" fill="#666666" font-size="13">だから</text>
   <rect x="28" y="96" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="48" y="132" font-size="15">書かれていないことは、推測で埋める</text>
+  <text x="48" y="132" font-size="15">書かれていないことは推測で埋める</text>
   <line x1="428" y1="126" x2="456" y2="126" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,126 L455,121 L455,131 Z" fill="#666666"/>
   <text x="476" y="120" font-size="15"><tspan font-weight="bold">前提をすべてリポジトリに書く</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">SSoT（Single Source of Truth）</tspan></text>
   <text x="476" y="144" fill="#666666" font-size="13">要件・アーキテクチャ設計・開発ルール・実装ガイド・設計</text>
   <rect x="28" y="172" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="48" y="208" font-size="15">速く、何度でも作り直せる</text>
+  <text x="48" y="208" font-size="15">速く何度でも作り直せる</text>
   <line x1="428" y1="202" x2="456" y2="202" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,202 L455,197 L455,207 Z" fill="#666666"/>
-  <text x="476" y="196" font-size="15"><tspan font-weight="bold">先に完璧にせず、回しながら良くする</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">Evolutionary Design</tspan></text>
+  <text x="476" y="196" font-size="15"><tspan font-weight="bold">先に完璧にせず回しながら良くする</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">Evolutionary Design</tspan></text>
   <text x="476" y="220" fill="#666666" font-size="13">設計・コード・テストを一緒に回す</text>
   <rect x="28" y="248" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="48" y="284" font-size="15">作ったものが正しいかは、自分では保証できない</text>
+  <text x="48" y="284" font-size="15">作ったものが正しいかは自分では保証できない</text>
   <line x1="428" y1="278" x2="456" y2="278" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,278 L455,273 L455,283 Z" fill="#666666"/>
   <text x="476" y="272" font-size="15"><tspan font-weight="bold">回すたびに自動で確認する</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">CI・Fitness Function</tspan></text>
@@ -28,7 +28,7 @@
   <text x="476" y="348" font-size="15"><tspan font-weight="bold">人が判断できる形で見せる</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">Living Documentation</tspan></text>
   <text x="476" y="372" fill="#666666" font-size="13">動く画面・シーケンス図を描き、人が承認する</text>
   <rect x="28" y="400" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="48" y="436" font-size="15">作りながら、教えることもできる</text>
+  <text x="48" y="436" font-size="15">作りながら教えることもできる</text>
   <line x1="428" y1="430" x2="456" y2="430" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,430 L455,425 L455,435 Z" fill="#666666"/>
   <text x="476" y="424" font-size="15"><tspan font-weight="bold">新しく入る人はAIと作りながら学ぶ</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">Learning by Doing</tspan></text>
