@@ -1,4 +1,23 @@
 {
+  "ost": {
+    "outcome": "Project leads, architects, and tech leads who decide the development process in system development, product development included, read the owner's article, take in the thinking of redesigning the work after the requirements, and the onboarding, to be driven by AI, and see the owner as one who can lead that, so that the owner's articles bring freelance work under their name, and the article and its figure serve the owner as a first draft when they join a client's work as support.",
+    "opportunities": [
+      {
+        "opportunity": "As one who decides the development process in system development, I hear of AI-driven development, but what I read is AI taking over each task of the stages, or a Markdown spec that drifts back to the waterfall, and I can't see concretely how my process would change, what people still do, and whether it's safe to start.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn and in English on dev.to, 「AIと相性が良さそうなシステム開発の進め方」, proposed as the author's idea from AI's traits: every premise in the repository (SSoT), the design as code checked automatically at each loop, small loops with AI, people judging by views, newcomers learning by making with AI; its figures (the comparison, AI's traits and what to prepare, the overview) carry the points, it compares with no other idea but the conventional way with AI added, and it holds that the mechanisms already exist and can be tried small. Social posts on X and LinkedIn lead to it.",
+            "target": true,
+            "assumptions": [
+              "The figures alone tell how the way of developing changes while people's and AI's roles stay much the same.",
+              "A reader who runs conventional development reads on without feeling their process denied.",
+              "The reader sees that the mechanisms already exist and can be tried small, and wants to try it."
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "tasks": [
     {
       "id": "007",
