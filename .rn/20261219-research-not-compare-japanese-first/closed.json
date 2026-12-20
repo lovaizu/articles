@@ -37,6 +37,23 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "In .rn/best-practices/article/best-practice.json, have N4 ask the author again where its research overlaps the author's agreed thinking, as the decisions say.",
+      "kind": "meta",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "In CLAUDE.md's Article design, say that the maker asks the author again where the research overlaps the author's agreed thinking, with why, as the decisions say.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "closed": "completed"
     }
   ]
 }
