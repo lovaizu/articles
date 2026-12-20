@@ -24,7 +24,7 @@ AIを工程内の作業に1つずつ当てはめると、AIの成果物が次の
 
 要件、アーキテクチャ設計、開発ルール、実装ガイド、そして設計まで、前提をすべてリポジトリに集めます。これまで人が頭と会話で埋めてきた設計書の隙間も書いておけば、AIが推測で埋めることも、そのたびに人に聞くことも減ります。信頼できる情報源を1か所にまとめるSSoT（Single Source of Truth）の考え方です。
 
-要件と開発ルールの置き場には、AIにコードを書かせる前に仕様を書く仕様駆動開発のツールがそのまま使えます。[GitHub Spec Kit](https://github.com/github/spec-kit)では、プロジェクトの原則は一度だけconstitutionに書き、機能ごとの要件はspec.mdに書きます。[Kiro](https://kiro.dev/docs/specs/)では前提をsteeringに書きます。プロダクトはproduct.md、技術はtech.md、構成はstructure.mdと、`.kiro/steering/`の下に分けて置きます。この3つは設定を変えない限り、Kiroとのやり取りのたびに読み込まれます。機能ごとの要件はspecのrequirements.mdに書きます。
+要件や開発ルールは、すでにMarkdownで書いてリポジトリに置いている現場も多いと思います。[GitHub Spec Kit](https://github.com/github/spec-kit)や[Kiro](https://kiro.dev/docs/specs/)のような仕様駆動開発のツールも、要件をMarkdownで書きます。
 
 そのうえで設計もAIが読めるコードで書くのが私の提案です。従来の設計書との対応は次のとおりです。
 
