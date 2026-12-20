@@ -24,7 +24,7 @@
   <line x1="150" y1="140" x2="262" y2="140" stroke="#666666" stroke-width="1.4"/>
   <path d="M262,140 L252.0,145.5 L252.0,134.5 Z" fill="#666666"/>
   <rect x="750" y="190" width="180" height="92" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="840" y="218" font-size="16" font-weight="bold" text-anchor="middle">自動で確かめる</text>
+  <text x="840" y="218" font-size="16" font-weight="bold" text-anchor="middle">自動で確認する</text>
   <text x="840" y="242" font-size="14" fill="#666666" text-anchor="middle">コンパイル・テスト</text>
   <text x="840" y="266" font-size="12" fill="#c8361d" text-anchor="middle">CI・Fitness Function</text>
   <line x1="714" y1="214" x2="742" y2="214" stroke="#666666" stroke-width="1.4"/>
