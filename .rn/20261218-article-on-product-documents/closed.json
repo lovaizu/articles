@@ -181,6 +181,15 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "023",
+      "task": "Mend articles/docs-for-software-others-use.md and both figures (tree.ja, views.ja, SVG and PNG) by the weighed review against the article and refactor-doc best practices, as the problem given lists it, leaving what the deployment traces to as it stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
