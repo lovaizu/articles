@@ -62,7 +62,7 @@ paths:
           schema: { type: string }
       responses:
         "200": { description: Canceled }
-        "409": { description: Can't cancel, as the order has shipped }
+        "409": { description: "Can't cancel, as the order has shipped" }
 ```
 
 What the operation does goes in a code skeleton with Javadoc:
