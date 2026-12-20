@@ -2,14 +2,14 @@
   <rect width="780" height="730" fill="#f5f5f5"/>
   <defs><marker id="ac8361d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <rect x="16" y="12" width="748" height="124" stroke="#999999" stroke-width="1" fill="none"/>
-  <text x="30" y="36" font-size="14" font-weight="bold" fill="#c8361d">PV　読み手: 作る私たち　問い: なぜ作るか</text>
+  <text x="30" y="36" font-size="14" font-weight="bold" fill="#c8361d">PV　読み手: 開発チーム　問い: なぜ作るか</text>
   <rect x="32" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">目標（O）</text>
   <text x="146.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">誰のどんな目標に</text>
   <text x="146.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">応えるか</text>
   <rect x="276" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="390.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">KR（先行指標）</text>
-  <text x="390.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">目標へどこまで来たかを測る</text>
+  <text x="390.0" y="94" font-size="12.5" fill="#666666" text-anchor="middle">目標にどこまで近づいたかを測る</text>
   <text x="390.0" y="112" font-size="12.5" fill="#666666" text-anchor="middle">（目標値は置かない）</text>
   <rect x="520" y="50" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="634.0" y="74" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">コンセプト</text>
@@ -21,7 +21,7 @@
   <path d="M32 100 L24 100 L24 401 L31 401" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <path d="M520 112 L512 112 L512 401 L519 401" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <rect x="16" y="164" width="748" height="140" stroke="#999999" stroke-width="1" fill="none"/>
-  <text x="70" y="186" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: 使う人</text>
+  <text x="70" y="186" font-size="14" font-weight="bold" fill="#c8361d">README　読み手: ユーザー</text>
   <text x="70" y="204" font-size="14" font-weight="bold" fill="#c8361d">問い: 自分に合うか、何をしてくれるか</text>
   <rect x="32" y="218" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="242" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
@@ -34,17 +34,17 @@
   <rect x="520" y="218" width="228" height="74" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="634.0" y="242" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">How it works</text>
   <text x="634.0" y="262" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを</text>
-  <text x="634.0" y="280" font-size="12.5" fill="#666666" text-anchor="middle">使う人の言葉で言う</text>
+  <text x="634.0" y="280" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーの言葉で言う</text>
   <rect x="16" y="316" width="748" height="364" stroke="#999999" stroke-width="1" fill="none"/>
   <text x="30" y="340" font-size="14" font-weight="bold" fill="#c8361d">アーキテクチャ文書　読み手: 開発者　問い: どう作り、どう確かめるか</text>
   <rect x="32" y="352" width="228" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="146.0" y="376" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
-  <text x="146.0" y="396" font-size="12.5" fill="#666666" text-anchor="middle">要件。使う人がそれだけで</text>
+  <text x="146.0" y="396" font-size="12.5" fill="#666666" text-anchor="middle">要件。ユーザーがそれだけで</text>
   <text x="146.0" y="412" font-size="12.5" fill="#666666" text-anchor="middle">価値を得る1つの仕事</text>
   <rect x="520" y="352" width="228" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="634.0" y="376" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
   <text x="634.0" y="396" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを</text>
-  <text x="634.0" y="412" font-size="12.5" fill="#666666" text-anchor="middle">作る基準にしたもの</text>
+  <text x="634.0" y="412" font-size="12.5" fill="#666666" text-anchor="middle">作るときの基準にしたもの</text>
   <path d="M146 420 L146 436 L756 436 M634 420 L634 436" stroke="#c8361d" stroke-width="1.6" fill="none"/>
   <path d="M390 436 L390 447" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
   <path d="M756 436 L756 654 L479 654 L479 635" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
@@ -55,15 +55,15 @@
   <text x="123.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">どんな概念があり</text>
   <text x="123.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">どうつながるか</text>
   <rect x="218" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="301.0" y="498" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">構成要素</text>
-  <text x="301.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">どの構成要素が</text>
+  <text x="301.0" y="498" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">コンポーネント</text>
+  <text x="301.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">どのコンポーネントが</text>
   <text x="301.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">何を引き受けるか</text>
   <rect x="396" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
   <text x="479.0" y="498" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">シーケンス</text>
-  <text x="479.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">構成要素の間の</text>
-  <text x="479.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">受け渡し</text>
+  <text x="479.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">コンポーネント間の</text>
+  <text x="479.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">やり取り</text>
   <rect x="574" y="474" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="657.0" y="498" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">配置</text>
+  <text x="657.0" y="498" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">デプロイ</text>
   <text x="657.0" y="518" font-size="12.5" fill="#666666" text-anchor="middle">どこで動き</text>
   <text x="657.0" y="534" font-size="12.5" fill="#666666" text-anchor="middle">何に触れるか</text>
   <rect x="396" y="568" width="166" height="66" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
@@ -71,13 +71,13 @@
   <text x="479.0" y="612" font-size="12.5" fill="#666666" text-anchor="middle">ストーリーと原則を</text>
   <text x="479.0" y="628" font-size="12.5" fill="#666666" text-anchor="middle">どう確かめるか</text>
   <rect x="574" y="568" width="166" height="66" stroke="#c8361d" stroke-width="1.4" fill="#ffffff" stroke-dasharray="5 4"/>
-  <text x="657.0" y="592" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">作る人自身の必要</text>
+  <text x="657.0" y="592" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">開発・運用の要件</text>
   <text x="657.0" y="612" font-size="12.5" fill="#666666" text-anchor="middle">開発や運用に要るもの</text>
-  <text x="657.0" y="628" font-size="12.5" fill="#666666" text-anchor="middle">（前の文書に名がない）</text>
+  <text x="657.0" y="628" font-size="12.5" fill="#666666" text-anchor="middle">（前の文書には出てこない）</text>
   <path d="M657 568 L657 541" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
   <path d="M574 601 L563 601" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
   <path d="M30 704 L62 704" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ac8361d)"/>
-  <text x="70" y="709" font-size="12.5" fill="#666666">矢印の先の項目は、元の項目にたどれる</text>
+  <text x="70" y="709" font-size="12.5" fill="#666666">矢印の先の項目は、元の項目に紐づく</text>
   <path d="M400 704 L432 704" stroke="#c8361d" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ac8361d)"/>
-  <text x="440" y="709" font-size="12.5" fill="#666666">作る人自身の必要から来る</text>
+  <text x="440" y="709" font-size="12.5" fill="#666666">開発・運用の要件から来る</text>
 </svg>
