@@ -20,6 +20,20 @@
   },
   "tasks": [
     {
+      "id": "009",
+      "task": "Mend the Japanese article articles/development-built-for-ai.md to meet each necessary condition of the refactor-doc best practice, as the flow holds no refactoring stage, keeping every fact, decision, and the thinking the user agreed to, its title, and its figures as they are.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer"
+    },
+    {
+      "id": "010",
+      "task": "Review each 読点 of the Japanese article articles/development-built-for-ai.md once it is refactored: a 読点 stands only where it makes the sentence easier to read in Japanese, such as after a long subject or clause, or to keep words from reading as one, and none splits a phrase that reads as one; change nothing else.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer"
+    },
+    {
       "id": "007",
       "task": "Once the user agrees to the redesigned Japanese article, rewrite the English article en/development-built-for-ai.md natively in English on it, keeping the dev.to id in its front matter.",
       "kind": "article",
@@ -69,7 +83,8 @@
     "On 2026-12-19 the user set the article's policy on similar articles and ideas: they are looked up so as not to reinvent, not to be compared in the article; readers neither want to see nor hear comparisons, so the body and the title hold no comparison, except where the article states its difference from an idea that competes with it head-on. An existing idea that serves is used as it is, without comparing: spec-driven development (SDD; GitHub Spec Kit, Kiro) can be used as is in development built for AI, and its facts can be used; AWS AI-DLC can be used for the part that goes round. This replaces the earlier decisions that settled the article's value against SDD, the section 「仕様駆動開発は手順を足し、この考え方はやり方を組み立てる」, the link to the NTT DATA article as a comparison, XP placed as 'one step further than XP', and the notes that the article widens Fitness Function and Living Documentation beyond their usual reading; each of those ideas is used, not compared. The comparison figure stays, as the conventional way with AI added is the one way the article answers head-on, and so does the opening on the user's observation. The title drops its comparison part 「従来開発にそのままAIを足すのではなく」; the new title and the structure, one line a part, are shown to the user before the body is rewritten. The English article and the posts are made anew on the Japanese article once its body is rewritten.",
     "On 2026-12-19 the user set the order of an article's languages: the Japanese article is finished first, and the English article and the posts start only once the user agrees to the Japanese article, as making them at once always brings rework. Until then, en/development-built-for-ai.md and social/development-built-for-ai.md stay untouched; the redesign without comparisons is done on the Japanese article alone.",
     "On 2026-12-19 the user agreed to the structure of design Round 01 of task 006 (tasks/006/01-content/design.md: nine parts, spec-driven development and AI-DLC used as parts without comparing) and to writing the body on it, but kept the title 「従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる」: the article opposes head-on the way of adding AI as it is to conventional development, so the title may show that contrast, and it matches the comparison figure's title. What comes out is only the comparison with existing ideas that can be used, such as spec-driven development. The body is shown to the user once finished; the English article and the posts stay untouched until the user agrees to it.",
-    "On 2026-12-20 the orchestrator weighed the evaluation of Round 03 of task 006: two claims go beyond what the body itself supports, and a fixer mends only those, keeping the rest as it is. Left as they are: the comparison figure's 「AI向けの開発」 and Given/When/Then (figures the user accepted, decision 23)."
+    "On 2026-12-20 the orchestrator weighed the evaluation of Round 03 of task 006: two claims go beyond what the body itself supports, and a fixer mends only those, keeping the rest as it is. Left as they are: the comparison figure's 「AI向けの開発」 and Given/When/Then (figures the user accepted, decision 23).",
+    "On 2026-12-20, once their feedback on PR #25 was mended, the user asked in their words 「あとはリファクタリングのBPで見直し、読点見直しをやって」: refactor the Japanese article by refactor-doc, then review its 読点, before they judge it; the English article and the posts still wait for their agreement to the Japanese article."
   ],
   "flow": {
     "stages": [
