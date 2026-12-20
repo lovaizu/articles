@@ -87,6 +87,15 @@
       "next": "orchestrator",
       "entry": "02-content",
       "closed": "completed"
+    },
+    {
+      "id": "011",
+      "task": "Mend the OpenAPI example of en/development-built-for-ai.md (line 65): the unquoted comma in `description: Can't cancel, as the order has shipped` inside `{ }` breaks the YAML, so the article's own example of a design that CI checks would fail that check. Make it valid YAML with the same meaning, as plain English.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

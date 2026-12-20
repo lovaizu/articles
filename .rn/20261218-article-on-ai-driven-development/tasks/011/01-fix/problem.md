@@ -1,1 +1,0 @@
-The unquoted comma in `description: Can't cancel, as the order has shipped` inside `{ }` on line 65 of en/development-built-for-ai.md breaks the YAML: a parser reads it as description "Can't cancel" plus a stray key, so the article's own example of a design that CI checks would fail that check.
