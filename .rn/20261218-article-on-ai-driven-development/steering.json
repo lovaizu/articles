@@ -24,7 +24,7 @@
       "task": "Once the user agrees to the redesigned Japanese article, rewrite the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, on the Japanese and the English article.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "01-content"
     }
   ],
