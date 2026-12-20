@@ -12,7 +12,7 @@ That still gets the work done. But I don't think conventional development, as it
 
 When AI takes over the tasks inside each stage one by one, people have to catch AI's mistakes in review, before they flow into the next stage. But people find mistakes harder to spot in work they didn't make themselves. Instead of building quality in, the team ends up relying on review to assure it.
 
-It should clear design risks sooner to use AI's speed instead, and repeat making, checking, and improving in small increments. Each time, people check only a small step on top of the last one, so they can follow the work even though they didn't make it. So I've sketched a development process that fits how AI works.
+Instead, the team can use AI's speed to make, check, and improve the work in many small increments. That should clear design risks sooner than catching AI's mistakes in review. Each time, people check only a small step on top of the last one, so they can follow the work even though they didn't make it. So I've sketched a development process that fits how AI works.
 
 ## Work out the process from what AI is like
 
