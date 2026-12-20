@@ -1,23 +1,4 @@
 {
-  "ost": {
-    "outcome": "Project leads, architects, and tech leads who decide the development process in system development, product development included, read the owner's article, take in the thinking of redesigning the work after the requirements, and the onboarding, to be driven by AI, and see the owner as one who can lead that, so that the owner's articles bring freelance work under their name, and the article and its figure serve the owner as a first draft when they join a client's work as support.",
-    "opportunities": [
-      {
-        "opportunity": "As one who decides the development process in system development, I hear of AI-driven development, but what I read is AI taking over each task of the stages, or a Markdown spec that drifts back to the waterfall, and I can't see concretely how my process would change, what people still do, and whether it's safe to start.",
-        "solutions": [
-          {
-            "solution": "An article in Japanese on Zenn and in English on dev.to, built on one figure that sets the waterfall against AI-driven development: each stage's deliverables with the SSoT among them, the roles of people, AI, and automation, and how each meets a change. The body tells the agreed thinking, why the views exist for people to check and approve the design, and that each mechanism already exists and starts with no risk, and closes with a short list of what to prepare to start; social posts on X and LinkedIn lead to it.",
-            "target": true,
-            "assumptions": [
-              "The figure alone tells the stages, the deliverables, the roles of people, AI, and automation, and how each process meets a change.",
-              "A reader who runs a waterfall reads on without feeling their process denied.",
-              "The reader reads that each mechanism already exists and starts with no risk, and wants to try it."
-            ]
-          }
-        ]
-      }
-    ]
-  },
   "tasks": [
     {
       "id": "007",
@@ -70,7 +51,8 @@
     "On 2026-12-19 the user set the order of an article's languages: the Japanese article is finished first, and the English article and the posts start only once the user agrees to the Japanese article, as making them at once always brings rework. Until then, en/development-built-for-ai.md and social/development-built-for-ai.md stay untouched; the redesign without comparisons is done on the Japanese article alone.",
     "On 2026-12-19 the user agreed to the structure of design Round 01 of task 006 (tasks/006/01-content/design.md: nine parts, spec-driven development and AI-DLC used as parts without comparing) and to writing the body on it, but kept the title 「従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる」: the article opposes head-on the way of adding AI as it is to conventional development, so the title may show that contrast, and it matches the comparison figure's title. What comes out is only the comparison with existing ideas that can be used, such as spec-driven development. The body is shown to the user once finished; the English article and the posts stay untouched until the user agrees to it.",
     "On 2026-12-20 the orchestrator weighed the evaluation of Round 03 of task 006: two claims go beyond what the body itself supports, and a fixer mends only those, keeping the rest as it is. Left as they are: the comparison figure's 「AI向けの開発」 and Given/When/Then (figures the user accepted, decision 23).",
-    "On 2026-12-20, once their feedback on PR #25 was mended, the user asked in their words 「あとはリファクタリングのBPで見直し、読点見直しをやって」: refactor the Japanese article by refactor-doc, then review its 読点, before they judge it; the English article and the posts still wait for their agreement to the Japanese article."
+    "On 2026-12-20, once their feedback on PR #25 was mended, the user asked in their words 「あとはリファクタリングのBPで見直し、読点見直しをやって」: refactor the Japanese article by refactor-doc, then review its 読点, before they judge it; the English article and the posts still wait for their agreement to the Japanese article.",
+    "On 2026-12-20, after the refactoring and the 読点 review, the user found in spot that the title 「AIでシステム開発の設計リスクとの向き合い方が変わる」 and the worker's options missed the point: 「書いてる内容のメッセージになるタイトルだよね？」. The title states the article's message: rather than add AI to conventional development, rebuild how development goes around AI's traits (every premise in the repository, the design as code checked automatically, small loops with AI, people judging by views). The orchestrator offered in the terminal: 1 (recommended) 「従来開発にAIを足すより、AIの性質に合わせて開発を組み直したい」, 2 「AIの性質に合わせると、設計はコードになり、人はビューで判断する」, 3 「設計をコードにしてAIと小さく回せば、設計リスクは早く減らせる」; the user's pick is awaited, then line 2 of articles/development-built-for-ai.md changes, and the user judges the Japanese article before the English article and the posts start."
   ],
   "flow": {
     "stages": [
