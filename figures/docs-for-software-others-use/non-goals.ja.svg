@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="300" fill="#f5f5f5"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
+  <rect x="250" y="40" width="280" height="150" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="70.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">やらないこと</text>
+  <text x="390.0" y="90.0" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーが期待しそうでも、</text>
+  <text x="390.0" y="110.0" font-size="12.5" fill="#666666" text-anchor="middle">ソフトウェアがしないこと</text>
+  <text x="390.0" y="130.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+  <text x="390.0" y="150.0" font-size="12.5" fill="#666666" text-anchor="middle">例: 1行の修正を速くはしない</text>
+  <text x="390.0" y="170.0" font-size="12.5" fill="#666666" text-anchor="middle">例: 依頼の全部を一度には作らない</text>
+  <path d="M248 115 L170 115" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="24" y="70" width="144" height="90" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="96.0" y="100.0" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザー</text>
+  <text x="96.0" y="120.0" font-size="12.5" fill="#666666" text-anchor="middle">読み違えない</text>
+  <text x="96.0" y="140.0" font-size="12.5" fill="#666666" text-anchor="middle">期待外れにならない</text>
+  <path d="M532 115 L610 115" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="612" y="70" width="144" height="90" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="684.0" y="100.0" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">開発チーム</text>
+  <text x="684.0" y="120.0" font-size="12.5" fill="#666666" text-anchor="middle">作らない範囲</text>
+  <text x="684.0" y="140.0" font-size="12.5" fill="#666666" text-anchor="middle">要望を断る根拠</text>
+  <text x="390" y="240" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">1つの一覧なので、ユーザーへの約束と</text>
+  <text x="390" y="264" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作らない範囲がずれない</text>
+</svg>

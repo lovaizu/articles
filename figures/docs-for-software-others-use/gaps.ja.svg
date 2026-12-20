@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="380" viewBox="0 0 780 380" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="780" height="380" fill="#f5f5f5"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
+  <rect x="24" y="40" width="200" height="80" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="124.0" y="65.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">アーキテクチャ文書</text>
+  <text x="124.0" y="85.0" font-size="12.5" fill="#666666" text-anchor="middle">ストーリー、原則、</text>
+  <text x="124.0" y="105.0" font-size="12.5" fill="#666666" text-anchor="middle">4つのビュー</text>
+  <path d="M226 80 L280 80" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="282" y="24" width="216" height="52" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="45.0" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">スケルトン</text>
+  <text x="390.0" y="65.0" font-size="12.5" fill="#666666" text-anchor="middle">中身が空のインターフェース</text>
+  <rect x="282" y="86" width="216" height="52" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="107.0" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト</text>
+  <text x="390.0" y="127.0" font-size="12.5" fill="#666666" text-anchor="middle">Given / When / Then</text>
+  <path d="M500 80 L554 80" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="556" y="24" width="200" height="114" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="656.0" y="46.0" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">抜けが見つかる</text>
+  <text x="656.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="middle">どのコンポーネントにも</text>
+  <text x="656.0" y="86.0" font-size="12.5" fill="#666666" text-anchor="middle">載らないテスト</text>
+  <text x="656.0" y="106.0" font-size="12.5" fill="#666666" text-anchor="middle">どのインターフェースにも</text>
+  <text x="656.0" y="126.0" font-size="12.5" fill="#666666" text-anchor="middle">載らないやり取り</text>
+  <path d="M656 140 L656 200 L124 200 L124 122" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="390" y="192" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">コードではなく、文書を直す</text>
+  <rect x="24" y="250" width="732" height="70" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="390.0" y="280.0" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作る</text>
+  <text x="390.0" y="300.0" font-size="12.5" fill="#666666" text-anchor="middle">作っている間も、開発者は文書を拠りどころにし続ける</text>
+  <path d="M64 122 L64 248" stroke="#666666" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="74" y="232" font-size="12.5" fill="#666666" text-anchor="start">抜けが埋まったら</text>
+  <text x="390" y="356" font-size="12.5" fill="#666666" text-anchor="middle">文書に書くのは、目標・コンセプト・原則が変わらなければ変える理由のないものだけ</text>
+</svg>
