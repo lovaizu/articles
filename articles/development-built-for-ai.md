@@ -24,7 +24,7 @@ AIは書かれていないことを推測で埋めます。そこで要件、ア
 
 AIは速く何度でも作り直せます。そこで設計を先に固めきらず、設計から結合テストまでを1つのループにしてAIに回してもらいます。設計の誤りが見つかっても、工程をさかのぼって設計書とレビューをやり直さずに、ループをもう1周するだけです。これはEvolutionary Design（進化的設計）の考え方です。Martin Fowlerは「[Is Design Dead?](https://martinfowler.com/articles/designDead.html)」（2004年改訂。元はXP 2000の基調講演）で、システムの実装とともに設計が育つやり方と説明しています。コードを書く前に設計する余地があることはFowlerも認めています。ここでも設計は省かず、ループの中でコードやテストと一緒に育てます。
 
-AIは作ったものが正しいかを自分では保証できません。そこでループを1周するたびに機械で確認します。速く回すほど、食い違いも速く増えるからです。Fowlerも同じ記事で、変更のコストの曲線を平らにできることがXPの根本の前提だと書き、曲線を平らにする実践としてテスト、継続的インテグレーション、リファクタリングを挙げています。アーキテクチャの確認は[Fitness Function](https://www.thoughtworks.com/radar/techniques/architectural-fitness-function)として書きます。Neal Ford、Rebecca Parsons、Patrick Kuaの3人が著書『Building Evolutionary Architectures』で定義したものです。アーキテクチャの特性を客観的に評価する仕組みで、ユニットテストやメトリクスもこれに含まれます。狙いは、その特性を自動で守り続けることです。
+AIは作ったものが正しいかを自分では保証できません。そこでループを1周するたびに機械で確認します。速く回すほど、食い違いも速く増えるからです。Fowlerも同じ記事で、変更のコストの曲線を平らにできることがXPの根本の前提だと書き、曲線を平らにする実践としてテスト、継続的インテグレーション、リファクタリングを挙げています。
 
 AIが作る量は多く、人は全部を読めません。そこで作ったものを人が判断できる形に描き出し、人はそれを見て承認します。これはLiving Documentationの考え方です。Cyrille Martraireの『[Living Documentation](https://www.informit.com/store/living-documentation-continuous-knowledge-sharing-by-9780134689326)』（Addison-Wesley、2019年）は、コードと同じ速さで育つドキュメントを説いています。コードから図を描き出すLiving Diagramもその1つです。図は毎回コードから描き出すので古くなりません。
 

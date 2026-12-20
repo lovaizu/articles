@@ -19,7 +19,7 @@
   <text x="48" y="284" font-size="15">作ったものが正しいかは自分では保証できない</text>
   <line x1="428" y1="278" x2="456" y2="278" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,278 L455,273 L455,283 Z" fill="#666666"/>
-  <text x="476" y="272" font-size="15"><tspan font-weight="bold">回すたびに自動で確認する</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">CI・Fitness Function</tspan></text>
+  <text x="476" y="272" font-size="15"><tspan font-weight="bold">回すたびに自動で確認する</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">CI</tspan></text>
   <text x="476" y="296" fill="#666666" font-size="13">コンパイル・SQL実行・テスト・静的解析</text>
   <rect x="28" y="324" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="360" font-size="15">作る量が多く、人は全部を読めない</text>
