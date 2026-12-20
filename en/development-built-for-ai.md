@@ -1,7 +1,7 @@
 ---
 id: 5298456
 title: "A software development process that might work well with AI"
-published: false
+published: true
 description: "Many teams hand AI each task of their usual process, one prompt at a time. I sketch a process built on what AI is like instead: design as code, one loop that AI runs, automatic checks, and views for people."
 tags: ai, softwaredevelopment, architecture, softwareengineering
 ---
