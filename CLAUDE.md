@@ -109,6 +109,8 @@ Public articles that a human reviews are each written as an original in their ow
 
 Neither version is a translation of the other. Each holds the same thinking and facts, and fits the culture of its readers in tone, such as a humble close in Japanese, and a plain, confident close with no self-deprecation in English. Neither exaggerates.
 
+Before an article goes to the owner for review, its text is refactored by the best practice `refactor-doc` of rn, which keeps only the commas that a sentence needs, words each sentence as its readers do, and builds it so that it reads from the top with no going back. The owner otherwise spends each review on these, and asks for them on every article.
+
 ## License
 
 The repository is public, drafts included, as the way that each article is made shows the owner's work too. A license lets others reuse what it shows, which carries the owner's name with each reuse:
