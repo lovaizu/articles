@@ -26,7 +26,7 @@
   <line x1="428" y1="354" x2="456" y2="354" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,354 L455,349 L455,359 Z" fill="#666666"/>
   <text x="476" y="348" font-size="15"><tspan font-weight="bold">人が判断できる形で見せる</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">Living Documentation</tspan></text>
-  <text x="476" y="372" fill="#666666" font-size="13">動く画面・シーケンス図を描き、人が承認する</text>
+  <text x="476" y="372" fill="#666666" font-size="13">動く画面・シーケンス図を描き、人が確認する</text>
   <rect x="28" y="400" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="436" font-size="15">作りながら教えることもできる</text>
   <line x1="428" y1="430" x2="456" y2="430" stroke="#666666" stroke-width="1.4"/>

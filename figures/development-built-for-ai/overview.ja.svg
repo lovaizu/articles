@@ -39,7 +39,7 @@
   <line x1="372" y1="463" x2="160" y2="463" stroke="#666666" stroke-width="1.4"/>
   <path d="M160,463 L170.0,457.5 L170.0,468.5 Z" fill="#666666"/>
   <text x="40" y="458" font-size="17" font-weight="bold" text-anchor="start">人</text>
-  <text x="40" y="482" font-size="15" text-anchor="start">見て承認する</text>
+  <text x="40" y="482" font-size="15" text-anchor="start">見て確認する</text>
   <rect x="750" y="428" width="180" height="70" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="840" y="452" font-size="15" font-weight="bold" text-anchor="middle">新しく入る人も</text>
   <text x="840" y="474" font-size="14" fill="#666666" text-anchor="middle">AIと回しながら学ぶ</text>
