@@ -19,7 +19,16 @@
       }
     ]
   },
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "007",
+      "task": "In CLAUDE.md's Article design, say that the maker asks the author again where the research overlaps the author's agreed thinking, with why, as the decisions say.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    }
+  ],
   "decisions": [
     "The user and rn talk in Japanese; CLAUDE.md, the article best practice, and the work's records are in English, as the repository and the earlier works set.",
     "The user agreed to the work as rn read Issue #35 (2026-12-19): N1 drops 'that others don't' and its step that compares the title with known tools and articles, and has the maker write in one sentence what the reader takes away before any title; N4's comparison step becomes research to avoid reinventing and to use fitting ideas and facts as they are; N5 measures value by what the reader takes away, and the article compares only against a head-on rival, saying there where it differs and why; N9 and N6's case step ask the owner whether the article needs a case of the author's own, and an article with none passes where the owner says so; CLAUDE.md's Article design drops 'compares' in the same way, and CLAUDE.md gains the rule that the Japanese version is finished and agreed before the English version and the posts, as making them at once made each change three times.",
