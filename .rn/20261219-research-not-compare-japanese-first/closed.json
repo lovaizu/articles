@@ -54,6 +54,15 @@
       "stage": "development-and-tests",
       "next": "fixer",
       "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "In CLAUDE.md's Article design, say that the maker asks the author again where the research overlaps the author's agreed thinking, with why, as the decisions say.",
+      "kind": "prompt",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
