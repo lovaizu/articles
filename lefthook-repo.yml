@@ -3,18 +3,19 @@
 glob_matcher: doublestar
 
 # An article is in Japanese in articles/ and in English in en/, and its posts
-# in social/ are in both languages, so social/ goes to both jobs. Each other file
-# that holds prose, such as the README and the comments of this file, is in
-# English.
+# in social/ are in Japanese in <slug>.ja.md and in English in <slug>.en.md.
+# Each other file that holds prose, such as the README and the comments of
+# this file, is in English.
 pre-commit:
   jobs:
     - name: english
       exclude:
         - "articles/*.md"
+        - "social/*.ja.md"
     - name: japanese
       glob:
         - "articles/*.md"
-        - "social/*.md"
+        - "social/*.ja.md"
     # Each article uses the PNG file of each of its SVG files, so each
     # commit stages the PNG file that it makes from each staged SVG file.
     # The job stages each PNG file itself, as stage_fixed stages only the

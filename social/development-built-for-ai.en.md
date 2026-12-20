@@ -2,28 +2,9 @@
 published: false
 ---
 
-# Social posts
+# LinkedIn
 
-## X
-
-<!-- Attach: images/development-built-for-ai/overview.ja.png -->
-
-従来開発にAIを足すと、AIの誤りを人がレビューで止めることになります。でも自分で作っていないと誤りに気付きにくいです。そこで、設計をOpenAPIやDDLなどのコードで書き、設計から結合テストまでをAIがループで回す進め方を考えてみました。
-
-（Zennの記事のURL）
-
-<!-- textlint-disable ja-technical-writing/ja-no-mixed-period -->
-
-#AI駆動開発 #開発プロセス
-
-<!-- textlint-enable ja-technical-writing/ja-no-mixed-period -->
-
-<!-- The posts on LinkedIn are in English, which the English check reads. -->
-<!-- textlint-disable -->
-
-## LinkedIn
-
-### Post
+## Post
 
 <!-- Attach: en/images/development-built-for-ai/overview.en.png -->
 
@@ -37,8 +18,6 @@ Link in the comments.
 
 #SoftwareDevelopment #AI
 
-### Comment
+## Comment
 
 The article: (the URL of the article on dev.to)
-
-<!-- textlint-enable -->
