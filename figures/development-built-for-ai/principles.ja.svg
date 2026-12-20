@@ -7,7 +7,7 @@
   <text x="48" y="132" font-size="15">書かれていないことは、推測で埋める</text>
   <line x1="428" y1="126" x2="456" y2="126" stroke="#666666" stroke-width="1.4"/>
   <path d="M464,126 L455,121 L455,131 Z" fill="#666666"/>
-  <text x="476" y="120" font-size="15"><tspan font-weight="bold">前提をすべてリポジトリに書く</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">SSoT</tspan></text>
+  <text x="476" y="120" font-size="15"><tspan font-weight="bold">前提をすべてリポジトリに書く</tspan>　<tspan fill="#c8361d" font-weight="bold" font-size="13">SSoT（Single Source of Truth）</tspan></text>
   <text x="476" y="144" fill="#666666" font-size="13">要件・アーキテクチャ設計・開発ルール・実装ガイド・設計</text>
   <rect x="28" y="172" width="392" height="60" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="48" y="208" font-size="15">速く、何度でも作り直せる</text>
