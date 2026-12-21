@@ -209,6 +209,15 @@
       "entry": "01-content",
       "evaluated": 1,
       "closed": "completed"
+    },
+    {
+      "id": "026",
+      "task": "Refactor the whole text of articles/docs-for-software-others-use.md by rn's refactor-doc before the user reads it, as CLAUDE.md asks of every article before the owner's review: only the commas a sentence needs, each sentence worded as a general engineer in Japan says it, read from the top with no going back; the title, the figure, the facts, and the quotations stay as they are.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }

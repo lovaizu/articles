@@ -30,13 +30,6 @@
   },
   "tasks": [
     {
-      "id": "026",
-      "task": "Refactor the whole text of articles/docs-for-software-others-use.md by rn's refactor-doc before the user reads it, as CLAUDE.md asks of every article before the owner's review: only the commas a sentence needs, each sentence worded as a general engineer in Japan says it, read from the top with no going back; the title, the figure, the facts, and the quotations stay as they are.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "fixer"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
