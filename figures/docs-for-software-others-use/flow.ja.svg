@@ -16,7 +16,7 @@
 <path d="M362 198 L438 198" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="150" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M400 250 L400 309" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="412" y="285" font-weight="bold" fill="#c8361d">仮説を決める</text>
+<text x="412" y="285" font-weight="bold" fill="#c8361d">仮決めする</text>
 <rect x="130" y="351" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="245" y="384" text-anchor="middle" font-weight="bold">作る</text>
 <rect x="440" y="351" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
@@ -25,10 +25,10 @@
 <path d="M362 379 L438 379" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="370" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M700 381 L740 381 L740 131 L701 131" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="752" y="248" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 752 248)">仮説が違ったら戻る</text>
+<text x="752" y="248" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 752 248)">仮決めが違ったら戻る</text>
 <path d="M400 436 L400 465" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
 <rect x="285" y="466" width="230" height="36" rx="18" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
 <text x="400" y="489" text-anchor="middle" font-weight="bold" fill="#c8361d">手応えを持って公開する</text>
-<text x="114" y="32" font-weight="bold" fill="#666666">仮説</text>
-<text x="114" y="330" font-weight="bold" fill="#666666">検証</text>
+<text x="114" y="32" font-weight="bold" fill="#666666">仮決め</text>
+<text x="114" y="330" font-weight="bold" fill="#666666">試す</text>
 </svg>
