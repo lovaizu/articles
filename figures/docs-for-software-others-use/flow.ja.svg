@@ -6,8 +6,7 @@
 <rect x="285" y="28" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="400" y="61" text-anchor="middle" font-weight="bold">1. 誰が何を達成できるか</text>
 <rect x="130" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="245" y="194" text-anchor="middle" font-weight="bold">2. その人が使うか決めるのに</text>
-<text x="245" y="212" text-anchor="middle" font-weight="bold">知りたいこと</text>
+<text x="245" y="203" text-anchor="middle" font-weight="bold">2. 使うか決めるのに知りたいこと</text>
 <rect x="440" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="555" y="203" text-anchor="middle" font-weight="bold">3. 何をどう作れば達成できるか</text>
 <path d="M330 86 L272 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
