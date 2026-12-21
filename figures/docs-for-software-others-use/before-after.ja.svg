@@ -2,8 +2,7 @@
   <rect width="440" height="390" fill="#f5f5f5"/>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
   <rect x="20" y="24" width="400" height="56" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="220" y="47" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
-  <text x="220" y="68" font-size="12.5" fill="#222222" text-anchor="middle">経理チームが、開発者に頼まずに請求書を出せる</text>
+  <text x="220" y="57" font-size="15" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
   <path d="M82 82 L82 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
   <path d="M220 82 L220 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
   <path d="M358 82 L358 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
@@ -20,10 +19,9 @@
   <path d="M220 170 L220 184" stroke="#c8361d" stroke-width="1.6" fill="none"/>
   <path d="M220 184 L220 206" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
   <rect x="70" y="208" width="300" height="52" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="220" y="229" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作るもの</text>
-  <text x="220" y="250" font-size="12.5" fill="#222222" text-anchor="middle">請求書を印刷するコマンド</text>
+  <text x="220" y="239" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作るもの</text>
   <rect x="70" y="274" width="300" height="46" stroke="#999999" stroke-width="1.2" fill="#ffffff" stroke-dasharray="4 3"/>
-  <text x="220" y="293" font-size="12.5" font-weight="bold" fill="#999999" text-anchor="middle">売上グラフ</text>
-  <text x="220" y="311" font-size="12" fill="#c8361d" text-anchor="middle">目標に紐づかないので、書かない・作らない</text>
+  <text x="220" y="293" font-size="12.5" font-weight="bold" fill="#999999" text-anchor="middle">目標に紐づかないもの</text>
+  <text x="220" y="311" font-size="12" fill="#c8361d" text-anchor="middle">書かない・作らない</text>
   <text x="220" y="360" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">目標に紐づくものだけを書き、作る</text>
 </svg>
