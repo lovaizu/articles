@@ -7,7 +7,7 @@ published: false
 ---
 
 
-![経理チーム向けの請求書コマンドを例に、目標を書かずに作り始めた場合と、ユーザーの目標から書き始めた場合の文書と機能を比べる図](/images/docs-for-software-others-use/before-after.ja.png)
+![経理チーム向けの請求書コマンドを例に、ユーザーの目標から3つの文書と作るものが決まり、目標に紐づかない売上グラフは書かず作らないことを示す図](/images/docs-for-software-others-use/before-after.ja.png)
 
 持ち帰れること: 最初にユーザーの目標を書き、文書にも機能にも、目標に紐づくものだけを書き、作る。
 

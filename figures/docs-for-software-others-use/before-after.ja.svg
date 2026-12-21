@@ -1,60 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="840" height="430" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="390" viewBox="0 0 440 390" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="440" height="390" fill="#f5f5f5"/>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
-  <text x="205" y="40" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">目標を書かずに作り始めると</text>
-  <rect x="30" y="64" width="350" height="136" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="205" y="88" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">文書</text>
-  <rect x="42" y="100" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="79" y="119" font-size="12.5" fill="#666666" text-anchor="middle">仕様書</text>
-  <rect x="124" y="100" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="161" y="119" font-size="12.5" fill="#666666" text-anchor="middle">設計書</text>
-  <rect x="206" y="100" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="243" y="119" font-size="12.5" fill="#666666" text-anchor="middle">議事録</text>
-  <rect x="288" y="100" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="325" y="119" font-size="12.5" fill="#666666" text-anchor="middle">Wiki</text>
-  <rect x="42" y="134" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="79" y="153" font-size="12.5" fill="#666666" text-anchor="middle">手順書</text>
-  <rect x="124" y="134" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="161" y="153" font-size="12.5" fill="#666666" text-anchor="middle">調査メモ</text>
-  <rect x="206" y="134" width="74" height="28" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-  <text x="243" y="153" font-size="12.5" fill="#666666" text-anchor="middle">決定事項</text>
-  <text x="325" y="153" font-size="12.5" fill="#666666" text-anchor="middle">…</text>
-  <text x="205" y="188" font-size="12.5" fill="#c8361d" text-anchor="middle">増え続けて、どれを読めばいいか分からない</text>
-  <rect x="30" y="216" width="350" height="144" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="205" y="240" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">機能</text>
-  <rect x="49" y="256" width="100" height="32" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-  <text x="99" y="277" font-size="12.5" fill="#222222" text-anchor="middle">請求書の印刷</text>
-  <rect x="161" y="256" width="100" height="32" stroke="#999999" stroke-width="1.2" fill="#ffffff" stroke-dasharray="4 3"/>
-  <text x="211" y="277" font-size="12.5" fill="#999999" text-anchor="middle">売上グラフ</text>
-  <rect x="273" y="256" width="100" height="32" stroke="#999999" stroke-width="1.2" fill="#ffffff" stroke-dasharray="4 3"/>
-  <text x="323" y="277" font-size="11.5" fill="#999999" text-anchor="middle">ダッシュボード</text>
-  <text x="205" y="318" font-size="12.5" fill="#c8361d" text-anchor="middle">誰も使わない機能が混ざり、</text>
-  <text x="205" y="338" font-size="12.5" fill="#c8361d" text-anchor="middle">作る手間も直す手間も増える</text>
-  <path d="M400 64 L400 360" stroke="#cccccc" stroke-width="1"/>
-  <text x="620" y="40" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーの目標から書き始めると</text>
-  <rect x="420" y="64" width="400" height="56" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="620" y="87" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
-  <text x="620" y="108" font-size="12.5" fill="#222222" text-anchor="middle">経理チームが、開発者に頼まずに請求書を出せる</text>
-  <path d="M482 122 L482 148" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <path d="M620 122 L620 148" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <path d="M758 122 L758 148" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <rect x="420" y="150" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="482" y="174" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">プロダクトビジョン</text>
-  <text x="482" y="196" font-size="12" fill="#666666" text-anchor="middle">Why: なぜ作るか</text>
-  <rect x="558" y="150" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="620" y="174" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">README</text>
-  <text x="620" y="196" font-size="12" fill="#666666" text-anchor="middle">What: 何ができるか</text>
-  <rect x="696" y="150" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="758" y="174" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">アーキテクチャ文書</text>
-  <text x="758" y="196" font-size="12" fill="#666666" text-anchor="middle">How: どう作るか</text>
-  <path d="M482 210 L482 224 L758 224 L758 210" stroke="#c8361d" stroke-width="1.6" fill="none"/>
-  <path d="M620 210 L620 224" stroke="#c8361d" stroke-width="1.6" fill="none"/>
-  <path d="M620 224 L620 246" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
-  <rect x="470" y="248" width="300" height="52" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="620" y="269" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作るもの</text>
-  <text x="620" y="290" font-size="12.5" fill="#222222" text-anchor="middle">請求書を印刷するコマンド</text>
-  <rect x="470" y="314" width="300" height="46" stroke="#999999" stroke-width="1.2" fill="#ffffff" stroke-dasharray="4 3"/>
-  <text x="620" y="333" font-size="12.5" font-weight="bold" fill="#999999" text-anchor="middle">売上グラフ</text>
-  <text x="620" y="351" font-size="12" fill="#c8361d" text-anchor="middle">目標に紐づかないので、書かない・作らない</text>
-  <text x="420" y="405" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">目標に紐づくものだけを書き、作る</text>
+  <rect x="20" y="24" width="400" height="56" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="220" y="47" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
+  <text x="220" y="68" font-size="12.5" fill="#222222" text-anchor="middle">経理チームが、開発者に頼まずに請求書を出せる</text>
+  <path d="M82 82 L82 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M220 82 L220 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M358 82 L358 108" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="20" y="110" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="82" y="134" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">プロダクトビジョン</text>
+  <text x="82" y="156" font-size="12" fill="#666666" text-anchor="middle">Why: なぜ作るか</text>
+  <rect x="158" y="110" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="220" y="134" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">README</text>
+  <text x="220" y="156" font-size="12" fill="#666666" text-anchor="middle">What: 何ができるか</text>
+  <rect x="296" y="110" width="124" height="60" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="358" y="134" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">アーキテクチャ文書</text>
+  <text x="358" y="156" font-size="12" fill="#666666" text-anchor="middle">How: どう作るか</text>
+  <path d="M82 170 L82 184 L358 184 L358 170" stroke="#c8361d" stroke-width="1.6" fill="none"/>
+  <path d="M220 170 L220 184" stroke="#c8361d" stroke-width="1.6" fill="none"/>
+  <path d="M220 184 L220 206" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <rect x="70" y="208" width="300" height="52" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="220" y="229" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">作るもの</text>
+  <text x="220" y="250" font-size="12.5" fill="#222222" text-anchor="middle">請求書を印刷するコマンド</text>
+  <rect x="70" y="274" width="300" height="46" stroke="#999999" stroke-width="1.2" fill="#ffffff" stroke-dasharray="4 3"/>
+  <text x="220" y="293" font-size="12.5" font-weight="bold" fill="#999999" text-anchor="middle">売上グラフ</text>
+  <text x="220" y="311" font-size="12" fill="#c8361d" text-anchor="middle">目標に紐づかないので、書かない・作らない</text>
+  <text x="220" y="360" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">目標に紐づくものだけを書き、作る</text>
 </svg>
