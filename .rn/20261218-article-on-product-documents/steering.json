@@ -18,6 +18,16 @@
       }
     ]
   },
+  "purpose": {
+    "why": "When engineers build software that others will use, they don't know what to write down, and how far, so what's built strays from the users' goals, and the documents grow until no one reads them.",
+    "intent": [
+      "The article carries one core: every element of the three documents grows in one line from the users' goal, or from the development and operation needs, and what doesn't is neither written nor built.",
+      "It is an article of thinking, with no story of the author's experience.",
+      "It compares itself with no other method, but only says where it differs from an idea that competes head-on with its claim.",
+      "It is written in the words that a general engineer in Japan uses.",
+      "The English article and the social posts are made only after the user agrees to the Japanese article."
+    ]
+  },
   "tasks": [
     {
       "id": "025",
