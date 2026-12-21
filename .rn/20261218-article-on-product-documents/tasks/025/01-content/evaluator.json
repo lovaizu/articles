@@ -1,0 +1,41 @@
+{
+ "result": "evaluated",
+ "good": [
+  {"condition": "N2", "lines": [
+   "ただし、どの要素もユーザーの目標か、開発・運用の要件から生やします。生えていないものは書かないし、作りません。",
+   "要素は、ユーザーの目標から線を引いて紐づけます。紐づかない要素は、誰の目標にも役立たないので書かず、作りません。",
+   "誰かに使ってもらうものを作るときは、まず目標を書き、そこから生えた要素だけを書いて作ってみてください。"]},
+  {"condition": "N3", "lines": [
+   "E2E（End-to-End）実行は、ユーザーの依頼から結果までを通しで1回動かすことです。",
+   "KR（Key Result）は、この目標にどれだけ近づいたかを測る指標です。",
+   "スケルトンは、各モジュールにインターフェースだけがあって本体は空のコードです。",
+   "リリース後の利用で出る結果（遅行指標）を待たず、リリース前のE2E実行で測れるからです。"]},
+  {"condition": "N4", "lines": [
+   "「重要な少数を継ぎ足し、些末な多数を徹底的に削る」という私の考えを、文書の書き方に当てはめたものです。",
+   "このやり方は、READMEとアーキテクチャ文書にもそれぞれの読む人の言葉で出てきます。次からそれを見ます。",
+   "私はこの答え方がKRとつながると読んでいます。"]},
+  {"condition": "N5", "lines": [
+   "読む人が違うので、同じ内容を言い換えて3つに書くことはしません。それぞれの問いに答える要素だけを置きます。",
+   "疑いに答えることは、KRで約束したことを仕組みで示すことです。",
+   "rnのアーキテクチャのベストプラクティスは、これを直すのをコードではなく文書の側にするよう求めています。"]},
+  {"condition": "N6", "lines": [
+   "KRに目標値は置きません。rnのPVは、指標を目標値にするとその指標は良い指標でなくなるというグッドハートの法則を理由に挙げています。",
+   "約束と境界を1か所に置くのは、私の判断です。",
+   "抜けのあるまま作り始めて、コードの途中で気づくよりずっと安く済むと、私は考えています。"]},
+  {"condition": "N7", "lines": [
+   "> rnが渡した成果物のうち、それを使う人が目的に使えなかったものの割合。低いほどよい。",
+   "> 「最初に細部を全部決められないので、間違ったものができる。」",
+   "> ユーザーは、作業をいったん止めて、どの会話からでも、何も失わずに続きができるようにしたい。",
+   "rnのREADMEは「rnは小さな変更をClaude Code単体より速くはしない。1行の修正はClaude Codeに頼んでください」と書いています。"]},
+  {"condition": "N8", "lines": [
+   "OKRでは一般にKRへ目標値を置きます。そこが違うので、私はリリースを目標値の達成ではなく、KRが前より良くなったかで判断します。",
+   "rnのPVは、各目標の最初のKRを優先し、変更はそれより前のKRが悪化しない場合だけ残すと決めています。"]},
+  {"condition": "N9", "lines": [
+   "私の答えは、PV（Product Vision）、README、アーキテクチャ文書の3つです。",
+   "例には、私が作っているClaude Codeのプラグイン「[rn](https://github.com/lovaizu/ccpm)」の文書を使います。",
+   "私はこのKRを先行指標として扱っています。"]}
+ ],
+ "more": [
+  {"condition": "N1", "good_when": "A reader who sees only the title and the first lines in a feed, a search, or a link preview learns what the article gives them, not just which documents the author writes. The title now says only 'the documents I write when building software that others use'. It names neither the answer (a few documents, each element traced to the users' goal) nor what the reader takes away, and '書いてる文書' reads as a diary line rather than the words that engineers search by, such as what to write and how far. The opening lines already pose the question and the answer, so title and opening together make the subject and the takeaway clear."}
+ ]
+}

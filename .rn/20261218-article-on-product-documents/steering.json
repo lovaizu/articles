@@ -34,8 +34,9 @@
       "task": "Write the body of articles/docs-for-software-others-use.md around its one figure, the tree of the elements from the users' goal, as the user settled it, telling what each element is for and only what the figure doesn't, in the words that a general engineer in Japan knows, with real topics in place of TODO.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
+      "next": "orchestrator",
+      "entry": "01-content",
+      "evaluated": 1
     },
     {
       "id": "003",
