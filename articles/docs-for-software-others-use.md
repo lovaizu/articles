@@ -7,7 +7,7 @@ published: false
 ---
 
 
-![User goalを左上に、文書の要素を大事なものから字下げで並べ、Dev & Ops needsからもViewsが生えることを示すツリー](/images/docs-for-software-others-use/chain.ja.png)
+![User goalから文書の要素を大事な順に並べ、ツリーの外の紐づきも線で示す図](/images/docs-for-software-others-use/chain.ja.png)
 
 持ち帰れること: どの要素も、ユーザーの目標か開発・運用の要件から生やす。生えていないものは書かず、作らない。
 
