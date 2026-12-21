@@ -20,8 +20,8 @@
 <rect x="130" y="351" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="245" y="384" text-anchor="middle" font-weight="bold">作る</text>
 <rect x="440" y="351" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="555" y="375" text-anchor="middle" font-weight="bold">使ってみて</text>
-<text x="555" y="393" text-anchor="middle" font-weight="bold">達成に近づいたか判断する</text>
+<text x="555" y="375" text-anchor="middle" font-weight="bold">使ってみて、ユーザーの</text>
+<text x="555" y="393" text-anchor="middle" font-weight="bold">目的達成に近づいたか判断する</text>
 <path d="M362 379 L438 379" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="370" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M700 381 L740 381 L740 131 L701 131" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
