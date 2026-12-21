@@ -4,26 +4,24 @@
 <rect x="100" y="12" width="600" height="238" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
 <rect x="100" y="310" width="600" height="110" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
 <rect x="285" y="28" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="400.0" y="52.0" text-anchor="middle" font-weight="bold">1. 誰が何を</text>
-<text x="400.0" y="70.0" text-anchor="middle" font-weight="bold">達成できるかを考える</text>
+<text x="400" y="61" text-anchor="middle" font-weight="bold">1. 誰が何を達成できるか</text>
 <rect x="130" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="245.0" y="194.0" text-anchor="middle" font-weight="bold">2. その人が使うか決めるのに</text>
-<text x="245.0" y="212.0" text-anchor="middle" font-weight="bold">知りたいことを考える</text>
+<text x="245" y="194" text-anchor="middle" font-weight="bold">2. その人が使うか決めるのに</text>
+<text x="245" y="212" text-anchor="middle" font-weight="bold">知りたいこと</text>
 <rect x="440" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="555.0" y="194.0" text-anchor="middle" font-weight="bold">3. 何をどう作れば</text>
-<text x="555.0" y="212.0" text-anchor="middle" font-weight="bold">達成できるかを考える</text>
+<text x="555" y="203" text-anchor="middle" font-weight="bold">3. 何をどう作れば達成できるか</text>
 <path d="M330 86 L272 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M470 86 L528 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M362 198 L438 198" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="150" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M400 250 L400 309" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
 <text x="412" y="285" font-weight="bold" fill="#c8361d">仮決めする</text>
-<rect x="130" y="335" width="240" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="250.0" y="368.0" text-anchor="middle" font-weight="bold">4. 作る</text>
-<rect x="430" y="335" width="240" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="550.0" y="359.0" text-anchor="middle" font-weight="bold">5. 使う人の立場で試し、</text>
-<text x="550.0" y="377.0" text-anchor="middle" font-weight="bold">どこまで達成できたか見る</text>
-<path d="M372 363 L428 363" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
+<rect x="130" y="335" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="245" y="368" text-anchor="middle" font-weight="bold">4. 作る</text>
+<rect x="440" y="335" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="555" y="359.0" text-anchor="middle" font-weight="bold">5. 使う人の立場で試し、</text>
+<text x="555" y="377.0" text-anchor="middle" font-weight="bold">どこまで達成できたか見る</text>
+<path d="M362 363 L438 363" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="354" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M700 365 L740 365 L740 131 L701 131" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
 <text x="752" y="248" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 752 248)">前提が崩れたら戻る</text>
