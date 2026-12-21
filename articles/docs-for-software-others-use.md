@@ -2,7 +2,7 @@
 title: "TODO"
 emoji: "🍷"
 type: "idea"
-topics: ["プロダクト開発", "OKR", "設計", "ドキュメント"]
+topics: ["TODO"]
 published: false
 ---
 
