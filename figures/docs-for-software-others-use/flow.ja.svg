@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="516" viewBox="0 0 800 516" font-family="Noto Sans JP" font-size="13" fill="#222222">
-<rect width="800" height="516" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="536" viewBox="0 0 800 536" font-family="Noto Sans JP" font-size="13" fill="#222222">
+<rect width="800" height="536" fill="#f5f5f5"/>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c8361d"/></marker></defs>
 <rect x="100" y="12" width="600" height="238" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
 <rect x="100" y="310" width="600" height="126" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
@@ -26,9 +26,10 @@
 <text x="400" y="370" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
 <path d="M700 381 L740 381 L740 131 L701 131" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
 <text x="752" y="248" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 752 248)">仮説が違ったら戻る</text>
-<path d="M400 436 L400 465" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<rect x="285" y="466" width="230" height="36" rx="18" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-<text x="400" y="489" text-anchor="middle" font-weight="bold" fill="#c8361d">リリース</text>
+<path d="M400 436 L400 485" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
+<rect x="285" y="486" width="230" height="36" rx="18" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+<text x="400" y="509" text-anchor="middle" font-weight="bold" fill="#c8361d">リリース</text>
 <text x="114" y="32" font-weight="bold" fill="#666666">仮説</text>
 <text x="114" y="330" font-weight="bold" fill="#666666">検証</text>
+<text x="412" y="465" font-weight="bold" fill="#c8361d">目的を達成できそうなら</text>
 </svg>
