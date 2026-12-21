@@ -9,7 +9,8 @@
 <text x="245" y="194" text-anchor="middle" font-weight="bold">2. ユーザーが使うか</text>
 <text x="245" y="212" text-anchor="middle" font-weight="bold">決めるのに知りたいこと</text>
 <rect x="440" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="555" y="203" text-anchor="middle" font-weight="bold">3. 1の達成のために何をどう作るか</text>
+<text x="555" y="194" text-anchor="middle" font-weight="bold">3. 1と2を達成するために</text>
+<text x="555" y="212" text-anchor="middle" font-weight="bold">何をどう作るか</text>
 <path d="M330 86 L272 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M470 86 L528 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M362 198 L438 198" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
