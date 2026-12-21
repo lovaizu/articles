@@ -1,31 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530" font-family="Noto Sans JP" font-size="13" fill="#222222">
-<rect width="800" height="530" fill="#f5f5f5"/>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
-<rect x="165" y="12" width="414" height="228" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
-<rect x="165" y="288" width="414" height="152" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
-<path d="M390 76 L390 99" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<path d="M390 152 L390 175" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<path d="M390 228 L390 299" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<path d="M390 352 L390 375" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<path d="M390 428 L390 475" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="402" y="269" font-weight="bold" fill="#c8361d">仮決めする</text>
-<rect x="225" y="476" width="330" height="36" rx="18" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-<text x="390" y="499" text-anchor="middle" font-weight="bold" fill="#c8361d">リリース</text>
-<path d="M225 202 L201 202 L201 50 L224 50" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<path d="M201 126 L224 126" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="193" y="126" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(-90 193 126)">くり返す</text>
-<path d="M225 402 L201 402 L201 326 L224 326" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="193" y="364" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(-90 193 364)">くり返す</text>
-<path d="M579 364 L609 364 L609 126 L580 126" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
-<text x="619" y="245" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 619 245)">前提が崩れたら戻る</text>
-<rect x="225" y="24" width="330" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="237" y="55.0" font-weight="bold">1. 誰が何を達成できるかを考える</text>
-<rect x="225" y="100" width="330" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="237" y="131.0" font-weight="bold">2. その人が使うか決めるのに知りたいことを考える</text>
-<rect x="225" y="176" width="330" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="237" y="207.0" font-weight="bold">3. 何をどう作れば達成できるかを考える</text>
-<rect x="225" y="300" width="330" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="237" y="331.0" font-weight="bold">4. 作って、使う人の立場で試す</text>
-<rect x="225" y="376" width="330" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="237" y="407.0" font-weight="bold">5. その人がどこまで達成できたかで判断する</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Noto Sans JP" font-size="13" fill="#222222">
+<rect width="800" height="500" fill="#f5f5f5"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c8361d"/></marker></defs>
+<rect x="100" y="12" width="600" height="238" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
+<rect x="100" y="310" width="600" height="110" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
+<rect x="285" y="28" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="400.0" y="52.0" text-anchor="middle" font-weight="bold">1. 誰が何を</text>
+<text x="400.0" y="70.0" text-anchor="middle" font-weight="bold">達成できるかを考える</text>
+<rect x="130" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="245.0" y="194.0" text-anchor="middle" font-weight="bold">2. その人が使うか決めるのに</text>
+<text x="245.0" y="212.0" text-anchor="middle" font-weight="bold">知りたいことを考える</text>
+<rect x="440" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="555.0" y="194.0" text-anchor="middle" font-weight="bold">3. 何をどう作れば</text>
+<text x="555.0" y="212.0" text-anchor="middle" font-weight="bold">達成できるかを考える</text>
+<path d="M330 86 L272 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
+<path d="M470 86 L528 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
+<path d="M362 198 L438 198" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
+<text x="400" y="150" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
+<path d="M400 250 L400 309" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
+<text x="412" y="285" font-weight="bold" fill="#c8361d">仮決めする</text>
+<rect x="130" y="335" width="240" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="250.0" y="368.0" text-anchor="middle" font-weight="bold">4. 作る</text>
+<rect x="430" y="335" width="240" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
+<text x="550.0" y="359.0" text-anchor="middle" font-weight="bold">5. 使う人の立場で試し、</text>
+<text x="550.0" y="377.0" text-anchor="middle" font-weight="bold">どこまで達成できたか見る</text>
+<path d="M372 363 L428 363" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
+<text x="400" y="354" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
+<path d="M700 365 L740 365 L740 131 L701 131" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
+<text x="752" y="248" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(90 752 248)">前提が崩れたら戻る</text>
+<path d="M400 420 L400 449" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
+<rect x="285" y="450" width="230" height="36" rx="18" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+<text x="400" y="473" text-anchor="middle" font-weight="bold" fill="#c8361d">リリース</text>
 </svg>

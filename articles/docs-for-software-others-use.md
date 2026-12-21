@@ -10,7 +10,7 @@ published: false
 
 プラグインでもツールでもライブラリでもアプリでも同じです。ゼロから作る小さなものにも当てはまります。
 
-![誰が何を達成できるかを考える3つの段をくり返して仮決めし、作って試すことと判断することをくり返し、前提が崩れたら考える段に戻ってリリースに至る流れを示す図](/images/docs-for-software-others-use/flow.ja.png)
+![誰が何を達成できるか、その人が知りたいこと、何をどう作るかの3つを行き来して仮決めし、作ることと試すことを行き来し、前提が崩れたら3つに戻ってリリースに至る流れを示す図](/images/docs-for-software-others-use/flow.ja.png)
 
 例には、私が作っているClaude Codeのプラグイン「[rn](https://github.com/lovaizu/ccpm)」の文書を使います。rn 0.17.0の[PV](https://github.com/lovaizu/ccpm/blob/main/dev/rn/product-vision.md)、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)、[アーキテクチャ文書](https://github.com/lovaizu/ccpm/blob/main/dev/rn/architecture.md)です。引用の日本語訳は私によるものです。
 
