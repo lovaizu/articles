@@ -10,7 +10,7 @@
 <text x="245" y="212" text-anchor="middle" font-weight="bold">決めるのに知りたいこと</text>
 <rect x="440" y="164" width="230" height="68" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="555" y="194" text-anchor="middle" font-weight="bold">ユーザーの目的達成のために</text>
-<text x="555" y="212" text-anchor="middle" font-weight="bold">何をどう作るか</text>
+<text x="555" y="212" text-anchor="middle" font-weight="bold">どう作るか</text>
 <path d="M330 86 L269 162" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M470 86 L531 162" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <path d="M362 198 L438 198" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
