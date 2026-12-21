@@ -7,7 +7,7 @@ published: false
 ---
 
 
-![ユーザーの目標を根に、やらないことや成果指標から4つのビューまでの要素が何から生えるかを、各要素のねらいとともに示す木の図](/images/docs-for-software-others-use/chain.ja.png)
+![User goalから文書の要素がViewsまで生え、ViewsにはDev & Ops needsも入ることを示す木の図](/images/docs-for-software-others-use/chain.ja.png)
 
 持ち帰れること: どの要素も、ユーザーの目標か開発・運用の要件から生やす。生えていないものは書かず、作らない。
 

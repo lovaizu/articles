@@ -1,78 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="990" height="590" viewBox="0 0 990 590" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="990" height="590" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Noto Sans JP" font-size="15" fill="#222222">
+  <rect width="960" height="400" fill="#f5f5f5"/>
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker></defs>
-  <text x="495.0" y="34" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">どの要素も、ユーザーの目標か開発・運用の要件から生える。生えていないものは書かない・作らない</text>
-  <rect x="295.0" y="58" width="320" height="58" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
-  <text x="455" y="84" font-size="14" font-weight="bold" fill="#c8361d" text-anchor="middle">ユーザーの目標</text>
-  <text x="455" y="106" font-size="12.5" fill="#666666" text-anchor="middle">誰が、自分の仕事で何を成し遂げたいか</text>
-  <rect x="20.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="95" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">やらないこと</text>
-  <text x="95" y="214" font-size="12.5" fill="#666666" text-anchor="middle">頼られそうでも</text>
-  <text x="95" y="232" font-size="12.5" fill="#666666" text-anchor="middle">しないこと</text>
-  <path d="M455 116 L455 140 L95 140 L95 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="260.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="335" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">成果指標（KR）</text>
-  <text x="335" y="214" font-size="12.5" fill="#666666" text-anchor="middle">目標への近さを測る</text>
-  <text x="335" y="232" font-size="12.5" fill="#666666" text-anchor="middle">E2E実行の記録で数える</text>
-  <path d="M455 116 L455 140 L335 140 L335 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="500.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="575" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ユーザーストーリー</text>
-  <text x="575" y="214" font-size="12.5" fill="#666666" text-anchor="middle">目標を、価値になる</text>
-  <text x="575" y="232" font-size="12.5" fill="#666666" text-anchor="middle">要件に分ける</text>
-  <path d="M455 116 L455 140 L575 140 L575 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="740.0" y="166" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="815" y="192" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">コンセプト</text>
-  <text x="815" y="214" font-size="12.5" fill="#666666" text-anchor="middle">目標へ連れていく</text>
-  <text x="815" y="232" font-size="12.5" fill="#666666" text-anchor="middle">1つの方法</text>
-  <path d="M455 116 L455 140 L815 140 L815 165" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="180.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="255" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">ウォークスルー</text>
-  <text x="255" y="338" font-size="12.5" fill="#666666" text-anchor="middle">指標が指す結果を</text>
-  <text x="255" y="356" font-size="12.5" fill="#666666" text-anchor="middle">実例で見せる</text>
-  <path d="M335 242 L335 266 L255 266 L255 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="340.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="415" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">テスト戦略</text>
-  <text x="415" y="338" font-size="12.5" fill="#666666" text-anchor="middle">指標に照らして</text>
-  <text x="415" y="356" font-size="12.5" fill="#666666" text-anchor="middle">何を確かめるか</text>
-  <path d="M335 242 L335 266 L415 266 L415 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="660.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="735" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">仕組み</text>
-  <text x="735" y="338" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを</text>
-  <text x="735" y="356" font-size="12.5" fill="#666666" text-anchor="middle">ユーザーの言葉で説く</text>
-  <path d="M815 242 L815 266 L735 266 L735 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="820.0" y="290" width="150" height="76" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="895" y="316" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">原則</text>
-  <text x="895" y="338" font-size="12.5" fill="#666666" text-anchor="middle">コンセプトを</text>
-  <text x="895" y="356" font-size="12.5" fill="#666666" text-anchor="middle">作るときの基準に</text>
-  <path d="M815 242 L815 266 L895 266 L895 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="490" y="414" width="485" height="150" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
-  <text x="732.5" y="440" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">4つのビュー</text>
-  <rect x="502" y="454" width="94" height="74" stroke="#999999" stroke-width="1" fill="#ffffff"/>
-  <text x="549" y="476" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">概念モデル</text>
-  <text x="549" y="498" font-size="12" fill="#666666" text-anchor="middle">何があり</text>
-  <text x="549" y="515" font-size="12" fill="#666666" text-anchor="middle">どうつながるか</text>
-  <rect x="624" y="454" width="94" height="74" stroke="#999999" stroke-width="1" fill="#ffffff"/>
-  <text x="671" y="476" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">コンポーネント</text>
-  <text x="671" y="498" font-size="12" fill="#666666" text-anchor="middle">どこが何を</text>
-  <text x="671" y="515" font-size="12" fill="#666666" text-anchor="middle">受け持つか</text>
-  <rect x="746" y="454" width="94" height="74" stroke="#999999" stroke-width="1" fill="#ffffff"/>
-  <text x="793" y="476" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">シーケンス</text>
-  <text x="793" y="498" font-size="11" fill="#666666" text-anchor="middle">ストーリーごとに</text>
-  <text x="793" y="515" font-size="11" fill="#666666" text-anchor="middle">どこへ何を渡すか</text>
-  <rect x="868" y="454" width="94" height="74" stroke="#999999" stroke-width="1" fill="#ffffff"/>
-  <text x="915" y="476" font-size="12" font-weight="bold" fill="#222222" text-anchor="middle">デプロイ</text>
-  <text x="915" y="498" font-size="12" fill="#666666" text-anchor="middle">どこで動き</text>
-  <text x="915" y="515" font-size="12" fill="#666666" text-anchor="middle">何に触れるか</text>
-  <text x="732.5" y="552" font-size="12.5" fill="#666666" text-anchor="middle">右のビューは、左のビューに出たものだけを使う</text>
-  <path d="M596 491 L623 491" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <path d="M718 491 L745 491" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <path d="M840 491 L867 491" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <path d="M575 242 L575 413" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <path d="M895 366 L895 413" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <path d="M735 366 L735 413" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
-  <rect x="260" y="414" width="190" height="94" stroke="#666666" stroke-width="1.4" stroke-dasharray="5 3" fill="#ffffff"/>
-  <text x="355" y="440" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">開発・運用の要件</text>
-  <text x="355" y="462" font-size="12.5" fill="#666666" text-anchor="middle">目標とは別に入る、</text>
-  <text x="355" y="480" font-size="12.5" fill="#666666" text-anchor="middle">開発や運用に要るもの</text>
-  <path d="M450 461 L489 461" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="400.0" y="24" width="160" height="44" stroke="#c8361d" stroke-width="1.4" fill="#ffffff"/>
+  <text x="480" y="51.0" font-size="15" font-weight="bold" fill="#c8361d" text-anchor="middle">User goal</text>
+  <rect x="40.0" y="110" width="140" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="110" y="137.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Non-goals</text>
+  <path d="M480 68 L480 89 L110 89 L110 109" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="270.0" y="110" width="140" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="340" y="137.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">KR</text>
+  <path d="M480 68 L480 89 L340 89 L340 109" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="500.0" y="110" width="140" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="570" y="137.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">User stories</text>
+  <path d="M480 68 L480 89 L570 89 L570 109" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="730.0" y="110" width="140" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="800" y="137.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Concept</text>
+  <path d="M480 68 L480 89 L800 89 L800 109" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="210.0" y="196" width="120" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="270" y="223.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Walkthrough</text>
+  <path d="M340 154 L340 175 L270 175 L270 195" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="350.0" y="196" width="120" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="410" y="223.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Test strategy</text>
+  <path d="M340 154 L340 175 L410 175 L410 195" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="670.0" y="196" width="120" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="730" y="223.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">How it works</text>
+  <path d="M800 154 L800 175 L730 175 L730 195" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="810.0" y="196" width="120" height="44" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="870" y="223.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Principles</text>
+  <path d="M800 154 L800 175 L870 175 L870 195" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="30.0" y="196" width="160" height="44" stroke="#666666" stroke-width="1.4" stroke-dasharray="5 3" fill="#ffffff"/>
+  <text x="110" y="223.0" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Dev &amp; Ops needs</text>
+  <rect x="30" y="290" width="900" height="90" stroke="#666666" stroke-width="1.4" fill="#ffffff"/>
+  <text x="480.0" y="312" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Views</text>
+  <rect x="50.0" y="326" width="150" height="40" stroke="#999999" stroke-width="1" fill="#ffffff"/>
+  <text x="125.0" y="351" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Concept model</text>
+  <path d="M200.0 346 L285.6666666666667 346" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="286.6666666666667" y="326" width="150" height="40" stroke="#999999" stroke-width="1" fill="#ffffff"/>
+  <text x="361.6666666666667" y="351" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Components</text>
+  <path d="M436.6666666666667 346 L522.3333333333334 346" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="523.3333333333334" y="326" width="150" height="40" stroke="#999999" stroke-width="1" fill="#ffffff"/>
+  <text x="598.3333333333334" y="351" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Sequences</text>
+  <path d="M673.3333333333334 346 L759.0 346" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <rect x="760.0" y="326" width="150" height="40" stroke="#999999" stroke-width="1" fill="#ffffff"/>
+  <text x="835.0" y="351" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Deployment</text>
+  <path d="M110 240 L110 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M570 154 L570 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M730 240 L730 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+  <path d="M870 240 L870 289" stroke="#c8361d" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
 </svg>
