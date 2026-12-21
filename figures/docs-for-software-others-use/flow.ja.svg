@@ -16,11 +16,11 @@
 <path d="M110 430.0 L42 430.0 L42 286.0 L109 286.0" stroke="#c8361d" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
 <text x="34" y="358.0" text-anchor="middle" font-size="12" fill="#c8361d" transform="rotate(-90 34 358.0)">前提が崩れたら</text>
 <rect x="110" y="24" width="260" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="122" y="55.0" font-weight="bold">1. ユーザーのゴールを決める</text>
+<text x="122" y="55.0" font-weight="bold">1. ユーザーのゴールを考える</text>
 <path d="M370 50.0 L388 50.0" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="394" y="55.0" fill="#444444">PV: Roles, Objective</text>
 <rect x="110" y="100" width="260" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="122" y="131.0" font-weight="bold">2. ユーザーが知りたいことを決める</text>
+<text x="122" y="131.0" font-weight="bold">2. ユーザーが知りたいことを考える</text>
 <path d="M370 126.0 L388 126.0" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="394" y="131.0" fill="#444444">README: Non-goals, Walkthrough, How it works</text>
 <rect x="110" y="176" width="260" height="52" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
