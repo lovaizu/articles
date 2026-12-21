@@ -10,7 +10,7 @@ published: false
 
 プラグインでもツールでもライブラリでもアプリでも同じです。ゼロから作る小さなものにも当てはまります。
 
-![ユーザーのゴールを決めてからリリースするまでの6つの段と、各段を支える構成要素を示す図](/images/docs-for-software-others-use/flow.ja.png)
+![誰が何を達成できるかを考えてからリリースするまでの6つの段と、各段を支える構成要素を示す図](/images/docs-for-software-others-use/flow.ja.png)
 
 例には、私が作っているClaude Codeのプラグイン「[rn](https://github.com/lovaizu/ccpm)」の文書を使います。rn 0.17.0の[PV](https://github.com/lovaizu/ccpm/blob/main/dev/rn/product-vision.md)、[README](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)、[アーキテクチャ文書](https://github.com/lovaizu/ccpm/blob/main/dev/rn/architecture.md)です。引用の日本語訳は私によるものです。
 
