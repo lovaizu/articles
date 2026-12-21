@@ -36,7 +36,7 @@ One slug, a short form of the title of an article, names each of its files, so t
 
 - `articles/<slug>.md` holds the Japanese article, and `images/<slug>/` its figures and GIFs, as the GitHub integration of Zenn reads `articles/` and `images/` alone, and deploys each file there.
 - `en/<slug>.md` holds the English article, and `en/images/<slug>/` its figures and GIFs, which the workflow `dev.to` sends.
-- `social/<slug>.md` holds the posts of the article.
+- `social/<slug>.ja.md` holds the Japanese post of the article, and `social/<slug>.en.md` its English post, so that each language's check reads each file whole, with no comment that turns a check off.
 - `figures/<slug>/` holds the SVG file of each figure, apart from `images/`, as Zenn takes only PNG, JPEG, GIF, and WebP files there.
 
 A `published` flag in the front matter of each article tracks its state: draft or published. The place of a file doesn't encode it.
@@ -60,7 +60,8 @@ Example directory tree:
 │       ├── flow.ja.svg
 │       └── flow.en.svg
 └── social/
-    └── my-first-article.md
+    ├── my-first-article.ja.md
+    └── my-first-article.en.md
 ```
 
 ## Figures
@@ -80,14 +81,20 @@ The maker makes the English article, the English SVG file of each figure, and th
 Each article has these files:
 
 - `articles/<slug>.md` holds the Japanese article body, and `en/<slug>.md` holds the English article body. See Writing-language policy.
-- `social/<slug>.md` holds the social post copy for these platforms, in the same conversational tone as the article:
-  - X (Twitter) gets a Japanese post, which links to the Zenn article. It includes the key points, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
-  - LinkedIn gets an English-language summary of the article body, a link, and 1–2 hashtags. The link goes in a comment rather than in the post body. LinkedIn says that hashtags help viewers see what a post is about, not that they widen its reach, so only the hashtags that name the subject go in.
+- `social/<slug>.ja.md` and `social/<slug>.en.md` hold the social post copy for these platforms, in the same conversational tone as the article:
+  - X (Twitter) gets a Japanese post in `social/<slug>.ja.md`, which links to the Zenn article. It holds the post, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
+  - LinkedIn gets, in `social/<slug>.en.md`, an English-language post, a link, and 1–2 hashtags. The link goes in a comment rather than in the post body. LinkedIn says that hashtags help viewers see what a post is about, not that they widen its reach, so only the hashtags that name the subject go in.
 
-  Readers meet each post among many in a feed, and decide from its first words whether to open the article. So each post answers three questions for the readers of its platform:
+  Readers meet each post among many in a feed, and decide from its first words whether to open the article. A post that explains the article gives them its content without the article, and no reason to open it. So a post doesn't summarize or explain the article: it makes its readers want to open it, in this shape:
+
+  1. A line where its readers see their own moment at work, such as the trouble that they know.
+  2. What the article concludes for that moment, in a sentence, with no means or how, such as a tool, a format, or steps.
+  3. The link and the hashtags.
+
+  Each post answers three questions for the readers of its platform:
 
   - Do its readers see that it's for them? Its first sentence names the trouble that they know, or what they gain, in their own words. On X they're engineers in Japan who use the tools of the article. On LinkedIn they're engineers around the world and the people who hire them, who judge the owner's work by the post. X ranks each post by how likely each viewer is to reply to it, repost it, like it, or stay on it, as [the code of its feed](https://github.com/xai-org/x-algorithm) shows.
-  - Do they want to open the article? The post carries the one point of the article that makes them curious, and leaves how it works to the article, as a list of features reads like an ad. It attaches a GIF or a figure of the article that shows that point, so that its readers grasp the point at a glance: a GIF where the point is something moving on a screen, such as a tool in use, and a figure otherwise. `social/<slug>.md` names the file. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page. On X, a GIF goes alone, as [X takes](https://docs.x.com/x-api/media/quickstart/best-practices) one animated GIF a post, with no other image. No official source of LinkedIn says whether it plays an uploaded GIF, so check the preview of the post before it goes out.
+  - Do they want to open the article? The post carries only the conclusion of the article for their moment, and leaves its content and how it works to the article, as an explanation answers the question that would make them open it, and a list of features reads like an ad. It attaches a GIF or a figure of the article that shows that point, so that its readers grasp the point at a glance: a GIF where the point is something moving on a screen, such as a tool in use, and a figure otherwise. The file of the post names it. [LinkedIn finds](https://business.linkedin.com/advertise/linkedin-pages/best-practices) that an image typically doubles the comments on a post of a Page. On X, a GIF goes alone, as [X takes](https://docs.x.com/x-api/media/quickstart/best-practices) one animated GIF a post, with no other image. No official source of LinkedIn says whether it plays an uploaded GIF, so check the preview of the post before it goes out.
   - Does its length suit its platform? The post on X fits in one post of 280 characters, where [X counts](https://docs.x.com/fundamentals/counting-characters) each Japanese character as 2, and each URL as 23. With its link and two hashtags, it holds about 110 Japanese characters. The post on LinkedIn puts its point in its first lines, as LinkedIn shows only the first lines of a long post until its reader opens the rest.
 
   Each post takes the tone that its readers expect on its platform, as the Writing-language policy sets for each article. On X, it speaks in the plain, casual first person of an engineer in Japan, with no hype. On LinkedIn, the owner speaks plainly and with confidence in the first person. They name the trouble that they met, and what they built for it.

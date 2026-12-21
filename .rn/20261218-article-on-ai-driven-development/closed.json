@@ -1,0 +1,111 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Draw the one figure as figures/ai-driven-development-onboarding/flow.ja.svg and flow.en.svg with their PNG files in images/ai-driven-development-onboarding/ and en/images/ai-driven-development-onboarding/, and put articles/ai-driven-development-onboarding.md, en/ai-driven-development-onboarding.md, and social/ai-driven-development-onboarding.md in place in their final shape with published: false, each part that a later task writes marked TODO(rn@ccpm):, so that the user judges the figure before the body is written.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "orchestrator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Draw the English figures comparison.en.svg, principles.en.svg, and overview.en.svg in figures/ai-driven-development-onboarding/, with their PNG files in en/images/ai-driven-development-onboarding/, following the Japanese ones that the user accepted, and point the English article and the LinkedIn post at them in place of the removed flow.en.png.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "08-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write the body of the Japanese article articles/development-built-for-ai.md natively in Japanese, titled 「従来開発にそのままAIを足すのではなく、AIの力を活かす開発を考えてみる」, on the design of Round 04 that the user agreed to, filling each TODO(rn@ccpm) of its skeleton.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "orchestrator",
+      "entry": "05-content",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "Write the English article en/development-built-for-ai.md natively in English, holding the thinking and facts of the Japanese article, titled after the English comparison figure's title, keeping the dev.to id in its front matter.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "evaluator",
+      "entry": "01-content",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "Write the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, from the Japanese and the English article.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Redesign the Japanese article articles/development-built-for-ai.md by the user's policy on comparisons in the steering's last decision: take out each part that only compares, and use SDD (Spec Kit, Kiro), AWS AI-DLC for the loop, and the other existing ideas as they are, without comparing, each checked at its primary source; first a design with a title without comparison and the structure, one line a part, shown to the user, then the body on the design they accept.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "04-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "009",
+      "task": "Mend the Japanese article articles/development-built-for-ai.md to meet each necessary condition of the refactor-doc best practice, as the flow holds no refactoring stage, keeping every fact, decision, and the thinking the user agreed to, its title, and its figures as they are.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "010",
+      "task": "Review each 読点 of the Japanese article articles/development-built-for-ai.md once it is refactored: a 読点 stands only where it makes the sentence easier to read in Japanese, such as after a long subject or clause, or to keep words from reading as one, and none splits a phrase that reads as one; change nothing else.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Once the user agrees to the redesigned Japanese article, rewrite the English article en/development-built-for-ai.md natively in English on it, keeping the dev.to id in its front matter.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "orchestrator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "011",
+      "task": "Mend the OpenAPI example of en/development-built-for-ai.md (line 65): the unquoted comma in `description: Can't cancel, as the order has shipped` inside `{ }` breaks the YAML, so the article's own example of a design that CI checks would fail that check. Make it valid YAML with the same meaning, as plain English.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Once the user agrees to the redesigned Japanese article, rewrite the posts of social/development-built-for-ai.md for X and LinkedIn by the rules of CLAUDE.md, on the Japanese and the English article.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    }
+  ]
+}
