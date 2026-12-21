@@ -6,7 +6,8 @@
 <rect x="285" y="28" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="400" y="61" text-anchor="middle" font-weight="bold">1. 誰が何を達成できるか</text>
 <rect x="130" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="245" y="203" text-anchor="middle" font-weight="bold">2. 使うか決めるのに知りたいこと</text>
+<text x="245" y="194" text-anchor="middle" font-weight="bold">2. ユーザーが使うか</text>
+<text x="245" y="212" text-anchor="middle" font-weight="bold">決めるのに知りたいこと</text>
 <rect x="440" y="170" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="555" y="203" text-anchor="middle" font-weight="bold">3. 1の達成のために何をどう作るか</text>
 <path d="M330 86 L272 168" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
@@ -18,7 +19,7 @@
 <rect x="130" y="335" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
 <text x="245" y="368" text-anchor="middle" font-weight="bold">4. 作る</text>
 <rect x="440" y="335" width="230" height="56" stroke="#666666" stroke-width="1.2" fill="#ffffff"/>
-<text x="555" y="359.0" text-anchor="middle" font-weight="bold">5. 使う人の立場で試し、</text>
+<text x="555" y="359.0" text-anchor="middle" font-weight="bold">5. ユーザーの立場で試し、</text>
 <text x="555" y="377.0" text-anchor="middle" font-weight="bold">どこまで達成できたか見る</text>
 <path d="M362 363 L438 363" stroke="#c8361d" stroke-width="1.4" fill="none" marker-start="url(#as)" marker-end="url(#ar)"/>
 <text x="400" y="354" text-anchor="middle" font-size="12" fill="#c8361d">行き来する</text>
