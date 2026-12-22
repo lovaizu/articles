@@ -57,8 +57,6 @@ published: false
 
 > コンセプト（ユーザーをどう目的達成に導くか）→ 気になったところをその場で指し、短く伝えて、待たずに次へ進める
 
-ユーザーの状態の変化から考えるのは[ジョブ理論（Jobs to Be Done）](https://www.christenseninstitute.org/theory/jobs-to-be-done/)と同じです。人は製品が欲しいのではなく、ある状況で目標に向かって前に進むために製品を「雇う」と捉えます。
-
 ## ユーザーが知りたいことの答えを先に決める
 
 ![全体の図を小さくし、「ユーザーが知りたいこと」に色を付けた図](/images/docs-for-software-others-use/map-know.ja.png)
@@ -92,8 +90,6 @@ published: false
 > ライセンス（使ってよいか）→ MITライセンス
 
 答えに詰まったら「誰が何を達成できるか」か「どう作るか」に無理があります。作る前なら書き直すだけで済みます。書いたものは公開するときにそのまま使えます（[spotのREADME](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)）。
-
-作る前に疑問へ答えておくのは、Amazonの[Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)というやり方にならっています。Amazonでは作る前にプレスリリースとFAQを書き、そこからさかのぼって作るものを決めます。
 
 ## 目的達成のためにどう作るかを仮決めする
 
@@ -130,8 +126,6 @@ READMEで「待たずに次を送れる」と答えたので、それを本当�
 > テスト戦略（何を確かめるか）→ 実際のレビューを最後まで行い、不具合で止まらなければ合格
 
 性能向上や不具合の解消も、どの「したいこと」のためかを確かめてから取りかかります。そうすると、ユーザーの目的達成に近いものから選べます（[spotのアーキテクチャ文書](https://github.com/lovaizu/ccpm/blob/main/dev/spot/architecture.md)）。
-
-全体を形づくる決定を短くまとめて説明するのは、arc42の[Solution Strategy](https://docs.arc42.org/section-4/)と同じです。arc42はアーキテクチャ文書のテンプレートです。
 
 ## 試して近づいたかを判断する
 
@@ -224,5 +218,13 @@ READMEで「待たずに次を送れる」と答えたので、それを本当�
 - 言い直したところ、手が止まったところ：
 - 見直すところ：誰が何を達成できるか／ユーザーが知りたいこと／どう作るか／見直さず公開
 ```
+
+## 参考にしているベストプラクティス
+
+この進め方は、次のベストプラクティスを参考にしています。
+
+- 誰が何を達成できるか：[ジョブ理論（Jobs to Be Done）](https://www.christenseninstitute.org/theory/jobs-to-be-done/)。人は製品が欲しいのではなく、ある状況で目標に向かって前に進むために製品を「雇う」と捉える
+- ユーザーが知りたいこと：[Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)。Amazonのやり方で、作る前にプレスリリースとFAQを書き、そこからさかのぼって作るものを決める
+- どう作るか：[arc42のSolution Strategy](https://docs.arc42.org/section-4/)。arc42はアーキテクチャ文書のテンプレートで、全体を形づくる決定を短くまとめて説明する
 
 この記事が何かを作る人の参考になれば幸いです。
