@@ -18,7 +18,7 @@
 <text x="512" y="90" text-anchor="start" font-size="14" fill="#777777">手応えなし（見直す）</text>
 <text x="595" y="17" text-anchor="middle" font-size="14" fill="#777777">手応えあり</text>
 <g transform="translate(0 122)">
-<rect x="2" y="4" width="796" height="382" rx="24" fill="none" stroke="#bbbbbb" stroke-width="1.6"/>
+<rect x="2" y="4" width="796" height="382" rx="24" fill="#e6e6e6"/>
 <rect x="12" y="14" width="218" height="358" rx="16" fill="#ffffff"/>
 <text x="32" y="46" text-anchor="start" font-size="18" font-weight="bold">誰が何を達成できるか</text>
 <text x="32" y="70" text-anchor="start" font-size="14" fill="#777777">Product vision</text>
