@@ -24,7 +24,7 @@ published: false
 
 この3つを図にしてみました。
 
-![要件と開発方針で色分けした3つの文書から「1 達成を決める」で作り、「2 早く自分で使う」で試し、「3 手応えで判断」して公開するか文書を見直す図](/images/docs-for-software-others-use/whole.ja.png)
+![「1 達成を決める」を役割と目的、主要な成果が支え、「2 早く自分で使う」を解決戦略、テスト戦略が支え、「3 手応えで判断」して公開するか文書を見直す図](/images/docs-for-software-others-use/whole.ja.png)
 
 ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この図を1周します。spotはClaude Codeが作ったものに、ブラウザでフィードバックできるプラグインです。
 

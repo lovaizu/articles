@@ -72,5 +72,13 @@
 <text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">要件：なぜやるのか</text>
 <rect x="32" y="333" width="24" height="16" rx="4" fill="#c5e8d6"/>
 <text x="66" y="346" text-anchor="start" font-size="14" fill="#777777">開発方針：どうやるのか</text>
+<circle cx="137" cy="102" r="11" fill="#c8361d"/>
+<text x="137" y="107" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+<circle cx="137" cy="132" r="11" fill="#c8361d"/>
+<text x="137" y="137" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+<circle cx="763" cy="132" r="11" fill="#c8361d"/>
+<text x="763" y="137" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+<circle cx="685" cy="342" r="11" fill="#c8361d"/>
+<text x="685" y="347" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">2</text>
 </g>
 </svg>
