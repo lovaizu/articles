@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="544" viewBox="0 0 816 544" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<rect width="816" height="544" fill="#f5f5f5"/>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
+</defs>
+<rect x="96" y="24" width="238" height="496" rx="16" fill="#ffffff"/>
+<text x="120" y="62" font-size="18" font-weight="bold">アーキテクチャ文書</text>
+<text x="394" y="62" font-size="18" font-weight="bold">読む開発者の心境</text>
+<path d="M64 98 L64 498" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="120" y="112">ユーザーストーリー</text>
+<path d="M346 106 L382 106" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="112">「ユーザーは何をしたいんだろう？」</text>
+<text x="120" y="156">解決戦略</text>
+<path d="M346 150 L382 150" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="156">「それをどうやってかなえるんだろう？」</text>
+<text x="142" y="200">原則</text>
+<path d="M346 194 L382 194" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="200">「迷ったら何を大切にすればいいかな？」</text>
+<text x="142" y="244">概念モデル</text>
+<path d="M346 238 L382 238" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="244">「何を扱うんだろう？」</text>
+<text x="142" y="288">コンポーネント</text>
+<path d="M346 282 L382 282" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="288">「何がどこを受け持つんだろう？」</text>
+<text x="142" y="332">シーケンス</text>
+<path d="M346 326 L382 326" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="332">「どんな流れでやり取りするんだろう？」</text>
+<text x="142" y="376">デプロイ</text>
+<path d="M346 370 L382 370" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="376">「どこで動くんだろう？」</text>
+<text x="142" y="420">ディレクトリ構成</text>
+<path d="M346 414 L382 414" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="420">「どこを直せばいいかな？」</text>
+<text x="120" y="464">テスト戦略</text>
+<path d="M346 458 L382 458" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="464">「直したら何を確かめればいいかな？」</text>
+</svg>
