@@ -24,6 +24,7 @@
 <text x="32" y="138" text-anchor="start">主要な成果</text>
 <text x="32" y="168" text-anchor="start">コンセプト</text>
 <rect x="268" y="14" width="238" height="358" rx="16" fill="#ffffff"/>
+<rect x="281" y="147" width="135" height="121" rx="8" fill="#eeeeee"/>
 <text x="288" y="46" text-anchor="start" font-size="18" font-weight="bold">ユーザーが知りたいこと</text>
 <text x="288" y="70" text-anchor="start" font-size="14" fill="#777777">README</text>
 <text x="288" y="108" text-anchor="start">紹介</text>
@@ -50,8 +51,7 @@
 <path d="M120 133 L278 223" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M120 163 L278 253" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M328 103 L570 103" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M402 154 L411 154 L411 262 L402 262" stroke="#888888" stroke-width="1.6" fill="none"/>
 <path d="M392 220 L570 111" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M411 244 L570 137" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M420 242 L570 137" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 </g>
 </svg>
