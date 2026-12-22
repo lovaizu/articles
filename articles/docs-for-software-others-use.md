@@ -32,8 +32,6 @@ READMEや設計書を作ることはあるかと思います。でも結局、�
 
 ![Claude Codeが作業しているあいだに、README.mdの3つの段落を続けてクリックしてフィードバックを送り、スレッドに返事が届きはじめる様子](/images/spot-claude-code-feedback/rapid-feedback.ja.gif)
 
-spotのユーザーが目指すのは「気になったところだけ伝えれば思いどおりに仕上がる」状態です。
-
 ## ユーザーが目的を達成した状態を常に目指す
 
 ![全体の図を小さくし、「役割と目的」「主要な成果」に水色を付けた図](/images/docs-for-software-others-use/map-axis.ja.png)
