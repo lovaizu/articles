@@ -42,7 +42,7 @@
 <text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ文書</text>
 <text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
 <rect x="572" y="119" width="174" height="206" rx="6" fill="#c5e8d6"/>
-<text x="580" y="138" text-anchor="start">解決戦略</text>
+<text x="580" y="138" text-anchor="start">ソリューション戦略</text>
 <text x="602" y="168" text-anchor="start">原則</text>
 <text x="602" y="198" text-anchor="start">概念モデル</text>
 <text x="602" y="228" text-anchor="start">コンポーネント</text>
