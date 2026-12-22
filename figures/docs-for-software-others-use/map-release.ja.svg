@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="144" viewBox="0 0 800 144" font-family="Noto Sans JP" font-size="16" fill="#777777">
-<rect width="800" height="144" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" font-family="Noto Sans JP" font-size="16" fill="#777777">
+<rect width="800" height="180" fill="#f5f5f5"/>
 <defs>
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
 <marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
 <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
 </defs>
-<rect x="148.5" y="18" width="103" height="33" rx="8" fill="#ffffff"/>
-<text x="200" y="40" text-anchor="middle" font-size="15">どう作るか</text>
-<rect x="321.0" y="18" width="178" height="33" rx="8" fill="#ffffff"/>
-<text x="410" y="40" text-anchor="middle" font-size="15">誰が何を達成できるか</text>
-<rect x="561.0" y="18" width="118" height="33" rx="8" fill="#ffffff"/>
-<text x="620" y="40" text-anchor="middle" font-size="15">知りたいこと</text>
-<text x="200" y="120" text-anchor="middle" font-size="15">作る</text>
-<text x="410" y="120" text-anchor="middle" font-size="15">使ってみる</text>
-<rect x="576.0" y="98" width="88" height="33" rx="8" fill="#f5d0c8"/>
-<text x="620" y="120" text-anchor="middle" font-size="15" font-weight="bold" fill="#c8361d">公開する</text>
-<path d="M258 35 L316 35" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
-<path d="M504 35 L558 35" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
-<path d="M200 58 L200 96" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M396 58 L396 96" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M424 96 L424 58" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M620 58 L620 96" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M228 115 L356 115" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
-<path d="M464 115 L576 115" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<text x="434" y="82" text-anchor="start" font-size="14">戻る</text>
+<rect x="111.0" y="16" width="178" height="33" rx="8" fill="#ffffff"/>
+<text x="200" y="38" text-anchor="middle" font-size="15">誰が何を達成できるか</text>
+<rect x="351.0" y="16" width="118" height="33" rx="8" fill="#ffffff"/>
+<text x="410" y="38" text-anchor="middle" font-size="15">知りたいこと</text>
+<rect x="548.5" y="16" width="103" height="33" rx="8" fill="#ffffff"/>
+<text x="600" y="38" text-anchor="middle" font-size="15">どう作るか</text>
+<text x="600" y="112" text-anchor="middle" font-size="15">作る</text>
+<text x="200" y="112" text-anchor="middle" font-size="15">使ってみる</text>
+<rect x="366.0" y="132" width="88" height="33" rx="8" fill="#f5d0c8"/>
+<text x="410" y="154" text-anchor="middle" font-size="15" font-weight="bold" fill="#c8361d">公開する</text>
+<path d="M296 33 L344 33" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M476 33 L540 33" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M600 55 L600 88" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M186 55 L186 88" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M214 88 L214 55" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M258 107 L570 107" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M200 126 L200 149 L360 149" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="224" y="77" text-anchor="start" font-size="14">戻る</text>
 </svg>
