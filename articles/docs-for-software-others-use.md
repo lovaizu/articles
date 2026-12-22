@@ -64,7 +64,7 @@ spotではこう答えています。
 
 作る前に疑問へ答えておくのは、Amazonの[Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)というやり方にならっています。Amazonでは作る前にプレスリリースとFAQを書き、そこからさかのぼって作るものを決めます。
 
-## 目的達成に必要な分だけ作る
+## 目的達成に欠かせないものから作る
 
 ![進め方の図を小さくし、「どう作るか」と「作る」に色を付けた図](/images/docs-for-software-others-use/map-make.ja.png)
 
