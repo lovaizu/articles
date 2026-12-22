@@ -14,9 +14,11 @@ published: false
 
 そうならないために大事なのは、ユーザーの目的達成に近づいたかをいつも判断できるようにしておくことです。それには作る前に誰が何を達成できるかを決めておく必要があります。最初から正しく決めるのは難しいのであとで変えてよい仮決めにします。作ったら使ってみて近づいたかを判断し、違ったら決め直します。この記事ではこの進め方を紹介します。
 
+![達成すること、知りたいこと、作り方の3つを行き来して仮決めし、作ることと使ってみて判断することを行き来して試し、手応えを持って公開するまでの流れを示す図](/images/docs-for-software-others-use/flow.ja.png)
+
 例には自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を使います。spotはClaude Codeのプラグインです。Claude Codeが作ったドキュメントやコードをブラウザで開いて気になったところにフィードバックできます。機能は[spotの紹介記事](https://zenn.dev/kiyohome/articles/spot-claude-code-feedback)に書きました。
 
-![達成すること、知りたいこと、作り方の3つを行き来して仮決めし、作ることと使ってみて判断することを行き来して試し、手応えを持って公開するまでの流れを示す図](/images/docs-for-software-others-use/flow.ja.png)
+![Claude Codeが作業しているあいだに、README.mdの3つの段落を続けてクリックしてフィードバックを送り、スレッドに返事が届きはじめる様子](/images/spot-claude-code-feedback/rapid-feedback.ja.gif)
 
 ## 誰が何を達成できるかを仮決めする
 
