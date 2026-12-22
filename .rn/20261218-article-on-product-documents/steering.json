@@ -47,7 +47,7 @@
   "decisions": [
     "Each role runs on Sonnet, as the user asked: the orchestrator starts each with model \"sonnet\" on the Agent tool.",
     "The user and rn talk in Japanese; each article is written natively in its language, and the work's records in English.",
-    "The user agrees to the story, one line a part, and then to the title before the body is written; the title is chosen from what the reader takes away and stays TODO until then. The Japanese article waits on that agreement, and the English article and the posts wait on the user's agreement to the finished Japanese article.",
+    "The user settled the title on 2026-12-22, 「何かを作り始める時に大事なのはユーザーの目的達成に近づいたか」, the article's conclusion in their own words, and the story as the headings and bullets that articles/docs-for-software-others-use.md held at 33eb15f. The body follows both. The English article and the posts wait on the user's agreement to the finished Japanese article.",
     "The three results that the article answers stand in the user's own words, never reworded: 「何でもできそうだけど役に立つ場面が思い浮かばない」「ユーザーの目的達成より性能向上や不具合の解消に大半の時間を費やす」「目標値だけを追いかけユーザーの目的達成に自分が手応えを感じていない」. They are results, not the state that the reader starts from, and a cause that the user didn't name is not told as theirs.",
     "The article says 誰かに使ってもらうソフトウェア, as the thinking holds for plugins, tools, libraries, and apps alike, and doesn't use プロダクトアウト, which the user finds grand, nor 「インタビューしない自分ごとの開発」, which is not the user's framing.",
     "The article is on the way of proceeding, 進め方 and never プロセス, not on documents: the product vision, README, and architecture document are only how each step is put into words, and the third is called アーキテクチャ文書, never 設計書.",
@@ -63,7 +63,8 @@
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
     "The user sees only the article's title and story and then the finished Japanese article, on spot's page by a URL that rn gives; rn settles every other detail.",
-    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up 作業復元\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\""
+    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up 作業復元\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
+    "spot's facts for the article: the goal and the key results of dev/spot/product-vision.md, and plugins/spot/README.md, on ccpm's branch 312-spot-goal-leads-documents, linked as they stand on main once merged; and issue #298 of lovaizu/ccpm, where the user gave the same feedback on Japanese commas again and again on 2026-12-20, so spot came to carry what was said once to each later comment (0.5.0). No record measures the time spent on feedback, so the article tells it only as what the author judges by, never as a result, and claims no result that no record shows."
   ],
   "flow": {
     "stages": [
