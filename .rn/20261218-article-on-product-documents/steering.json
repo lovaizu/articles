@@ -23,14 +23,6 @@
   },
   "tasks": [
     {
-      "id": "027",
-      "task": "Write the Japanese article natively for Zenn in articles/docs-for-software-others-use.md on the title and story that the user agreed to, around the one figure it already holds, figures/docs-for-software-others-use/flow.ja.svg, and refactor its text by rn's refactor-doc before the user reads it.",
-      "kind": "article",
-      "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
