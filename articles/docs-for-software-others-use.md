@@ -24,7 +24,7 @@ published: false
 
 この3つを図にしてみました。
 
-![上に「作る」「試す」「公開する」の流れ、下にそれを支える3つの文書の見出しを並べ、要件と開発方針で背景の色を分けた図。文書をもとに作り、試した結果で文書を見直す](/images/docs-for-software-others-use/whole.ja.png)
+![上に「作る」「試す」「公開する」の流れ、下にそれを支える3つの文書の見出しを並べた図。文書をもとに作り、試した結果で文書を見直す](/images/docs-for-software-others-use/whole.ja.png)
 
 ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この図を1周します。spotはClaude Codeが作ったものに、ブラウザでフィードバックできるプラグインです。
 

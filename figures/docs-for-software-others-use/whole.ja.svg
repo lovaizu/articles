@@ -20,37 +20,24 @@
 <rect x="12" y="14" width="218" height="358" rx="16" fill="#ffffff"/>
 <text x="32" y="46" text-anchor="start" font-size="18" font-weight="bold">誰が何を達成できるか</text>
 <text x="32" y="70" text-anchor="start" font-size="14" fill="#777777">プロダクトビジョン</text>
-<rect x="24" y="89" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <text x="32" y="108" text-anchor="start">役割と目的</text>
-<rect x="24" y="119" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <text x="32" y="138" text-anchor="start">主要な成果</text>
-<rect x="24" y="149" width="96" height="26" rx="6" fill="#c5e8d6"/>
 <text x="32" y="168" text-anchor="start">コンセプト</text>
 <rect x="268" y="14" width="238" height="358" rx="16" fill="#ffffff"/>
 <text x="288" y="46" text-anchor="start" font-size="18" font-weight="bold">ユーザーが知りたいこと</text>
 <text x="288" y="70" text-anchor="start" font-size="14" fill="#777777">README</text>
-<rect x="280" y="89" width="48" height="26" rx="6" fill="#cbe2f6"/>
 <text x="288" y="108" text-anchor="start">紹介</text>
-<rect x="280" y="119" width="144" height="26" rx="6" fill="#cbe2f6"/>
 <text x="288" y="138" text-anchor="start">目標としないこと</text>
-<rect x="280" y="149" width="80" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="168" text-anchor="start">動作要件</text>
-<rect x="280" y="179" width="112" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="198" text-anchor="start">インストール</text>
-<rect x="280" y="209" width="112" height="26" rx="6" fill="#cbe2f6"/>
 <text x="288" y="228" text-anchor="start">使い方の流れ</text>
-<rect x="280" y="239" width="64" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="258" text-anchor="start">仕組み</text>
-<rect x="280" y="269" width="112" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="288" text-anchor="start">ドキュメント</text>
-<rect x="280" y="299" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <text x="288" y="318" text-anchor="start">ライセンス</text>
 <rect x="560" y="14" width="228" height="358" rx="16" fill="#ffffff"/>
 <text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
 <text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ文書</text>
-<rect x="572" y="89" width="160" height="26" rx="6" fill="#cbe2f6"/>
 <text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
-<rect x="572" y="119" width="174" height="206" rx="6" fill="#c5e8d6"/>
 <text x="580" y="138" text-anchor="start">解決戦略</text>
 <text x="602" y="168" text-anchor="start">原則</text>
 <text x="602" y="198" text-anchor="start">概念モデル</text>
@@ -58,11 +45,6 @@
 <text x="602" y="258" text-anchor="start">シーケンス</text>
 <text x="602" y="288" text-anchor="start">デプロイ</text>
 <text x="602" y="318" text-anchor="start">ディレクトリ構成</text>
-<rect x="572" y="329" width="96" height="26" rx="6" fill="#c5e8d6"/>
 <text x="580" y="348" text-anchor="start">テスト戦略</text>
-<rect x="32" y="305" width="24" height="16" rx="4" fill="#cbe2f6"/>
-<text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">要件：なぜやるのか</text>
-<rect x="32" y="333" width="24" height="16" rx="4" fill="#c5e8d6"/>
-<text x="66" y="346" text-anchor="start" font-size="14" fill="#777777">開発方針：どうやるのか</text>
 </g>
 </svg>
