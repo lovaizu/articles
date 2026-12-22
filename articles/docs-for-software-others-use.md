@@ -20,12 +20,6 @@ published: false
 
 ![上に「作る」「試す」「公開する」の流れ、下にそれを支える3つの文書の見出しを並べ、要件と開発方針で背景の色を分けた図。文書をもとに作り、試した結果で文書を見直す](/images/docs-for-software-others-use/whole.ja.png)
 
-ポイントは次の3つです。
-
-- 「役割と目的」を起点に、3つの文書を行ったり来たりしながら仮決めする
-- 要件はユーザー視点、開発方針は開発者視点で決める
-- 手応えは、ユーザーの目的達成に近づいたかで判断する
-
 ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この図を1周します。spotはClaude Codeのプラグインです。Claude Codeが作ったドキュメントやコードをブラウザで開いて気になったところにフィードバックできます。
 
 ![Claude Codeが作業しているあいだに、README.mdの3つの段落を続けてクリックしてフィードバックを送り、スレッドに返事が届きはじめる様子](/images/spot-claude-code-feedback/rapid-feedback.ja.gif)
@@ -112,7 +106,7 @@ published: false
 
 > ドキュメント（もっと詳しい説明はどこか）→ 更新で変わったことは変更履歴、質問や不具合はIssues
 
-READMEの答えに詰まったら、要件か開発方針に無理があります。作る前なら書き直すだけで済みます。書いたものは公開するときにそのまま使えます（[spotのREADME](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)）。
+READMEの答えに詰まったら、要件か開発方針に無理があるので、戻って決め直します。3つの文書は、こうして行ったり来たりしながら仮決めします。作る前なら書き直すだけで済みます。書いたものは公開するときにそのまま使えます（[spotのREADME](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)）。
 
 続いて思い浮かべるのは、アーキテクチャ文書を読む開発者です。初めて開発に加わった人が見出しを読み進めると、心境が次のように変わります。
 
