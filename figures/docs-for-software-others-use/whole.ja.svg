@@ -61,7 +61,7 @@
 <rect x="572" y="329" width="96" height="26" rx="6" fill="#c5e8d6"/>
 <text x="580" y="348" text-anchor="start">テスト戦略</text>
 <rect x="32" y="305" width="24" height="16" rx="4" fill="#cbe2f6"/>
-<text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">要件：何を実現するか</text>
+<text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">要件：なぜ実現するか</text>
 <rect x="32" y="333" width="24" height="16" rx="4" fill="#c5e8d6"/>
 <text x="66" y="346" text-anchor="start" font-size="14" fill="#777777">設計：どう実現するか</text>
 </g>
