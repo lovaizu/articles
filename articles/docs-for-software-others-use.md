@@ -24,7 +24,7 @@ published: false
 
 この3つを図にしてみました。
 
-![上に「作る」「試す」「公開する」の流れ、下にそれを支える3つの文書の見出しを並べた図。文書をもとに作り、試した結果で文書を見直す](/images/docs-for-software-others-use/whole.ja.png)
+![3つの文書をもとに作って試し、公開するか文書を見直す図。ポイントの1と3は「役割と目的」「主要な成果」、2は「解決戦略」「テスト戦略」に背景色で示す](/images/docs-for-software-others-use/whole.ja.png)
 
 ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この図を1周します。spotはClaude Codeが作ったものに、ブラウザでフィードバックできるプラグインです。
 
