@@ -14,14 +14,14 @@
 <text x="659" y="111" text-anchor="middle" font-size="15">どう作るか</text>
 <text x="179" y="30" text-anchor="middle" font-size="15">作る</text>
 <text x="319" y="30" text-anchor="middle" font-size="15">試す</text>
-<text x="499" y="30" text-anchor="middle" font-size="15">学ぶ</text>
+<text x="499" y="30" text-anchor="middle" font-size="15">判断する</text>
 <rect x="615" y="8" width="88" height="33" rx="8" fill="#f5d0c8"/>
 <text x="659" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#c8361d">公開する</text>
 <path d="M276 106 L334 106" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
 <path d="M544 106 L599 106" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
 <path d="M214 25 L280 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M358 25 L460 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M538 25 L606 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M358 25 L446 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M552 25 L606 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M179 77 L179 42" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M499 44 L499 76" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <text x="509" y="74" text-anchor="start" font-size="14">見直す</text>
