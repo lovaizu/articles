@@ -7,7 +7,6 @@
 <text x="120" y="62" font-size="18" font-weight="bold">アーキテクチャ文書</text>
 <text x="394" y="62" font-size="18" font-weight="bold">読む開発者の心境</text>
 <path d="M64 98 L64 498" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<rect x="112" y="93" width="160" height="26" rx="6" fill="#cbe2f6"/>
 <text x="120" y="112">ユーザーストーリー</text>
 <path d="M346 106 L382 106" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="112">「ユーザーが何をできないといけないんだろう？」</text>
