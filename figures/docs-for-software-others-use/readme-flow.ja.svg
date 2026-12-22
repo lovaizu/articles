@@ -8,11 +8,9 @@
 <text x="394" y="62" font-size="18" font-weight="bold">読むユーザーの心境</text>
 <path d="M64 98 L64 454" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <text x="120" y="112">紹介</text>
-<path d="M346 106 L382 106" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
-<text x="394" y="112">「自分に合うかな？」</text>
 <text x="120" y="156">目標としないこと</text>
-<path d="M346 150 L382 150" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
-<text x="394" y="156">「期待と違わないかな？」</text>
+<path d="M346 106 L360 106 L360 150 L346 150 M360 128 L382 128" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
+<text x="394" y="134">「自分の困りごとを解決するのかな？」</text>
 <text x="120" y="200">動作要件</text>
 <path d="M346 194 L382 194" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="200">「自分の環境で使えるかな？」</text>
@@ -27,7 +25,7 @@
 <text x="394" y="332">「なぜそんなことができるんだろう？」</text>
 <text x="120" y="376">ドキュメント</text>
 <path d="M346 370 L382 370" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
-<text x="394" y="376">「もっと使いこなすには？困ったときは？」</text>
+<text x="394" y="376">「もっと詳しい説明はどこかな？」</text>
 <text x="120" y="420">ライセンス</text>
 <path d="M346 414 L382 414" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="420">「仕事で使っていいのかな？」</text>
