@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="-8 -6 816 530" font-family="Noto Sans JP" font-size="16" fill="#222222">
-<rect x="-8" y="-6" width="816" height="530" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="548" viewBox="-8 -24 816 548" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<rect x="-8" y="-24" width="816" height="548" fill="#f5f5f5"/>
 <defs>
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
 <marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
