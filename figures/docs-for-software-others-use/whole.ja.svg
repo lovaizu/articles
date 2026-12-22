@@ -8,7 +8,6 @@
 <text x="121" y="34" text-anchor="middle" font-size="20" font-weight="bold">作る</text>
 <text x="387" y="34" text-anchor="middle" font-size="20" font-weight="bold">試す</text>
 <text x="674" y="34" text-anchor="middle" font-size="20" font-weight="bold">公開する</text>
-<text x="387" y="8" text-anchor="middle" font-size="14" fill="#777777">自分で使う</text>
 <path d="M160 27 L347 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M427 27 L620 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M121 120 L121 48" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
