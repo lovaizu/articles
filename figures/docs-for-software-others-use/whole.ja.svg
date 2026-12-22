@@ -53,6 +53,7 @@
 <path d="M120 163 L278 253" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M328 103 L570 103" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M402 154 L411 154 L411 262 L402 262" stroke="#888888" stroke-width="1.6" fill="none"/>
-<path d="M411 208 L570 133" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M392 220 L570 111" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M411 244 L570 137" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 </g>
 </svg>
