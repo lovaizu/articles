@@ -152,7 +152,7 @@ PrinciplesからDirectory structureまでが、「ユーザーがしたいこと
 
 ## 違ったら仮決めを見直す
 
-![全体の図を小さくし、使ってみたあとに仮決めを「見直す」矢印に色を付けた図](/images/docs-for-software-others-use/map-back.ja.png)
+![全体の図を小さくし、使ってみたあとに「見直す」矢印と、その先にある3つの仮決めの枠に色を付けた図](/images/docs-for-software-others-use/map-back.ja.png)
 
 使ってみて違うとわかったら、何が起きたかで見直すところを選びます。
 
