@@ -46,9 +46,10 @@
 <path d="M190 446 L640 446" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
 <text x="686" y="410" text-anchor="start" font-size="14" fill="#777777">もとに作る</text>
 <text x="87" y="410" text-anchor="end" font-size="14" fill="#777777">これで判断</text>
-<text x="157" y="410" text-anchor="start" font-size="14" fill="#777777">戻る</text>
-<text x="438" y="520" text-anchor="start" font-size="14" fill="#777777">READMEで伝える</text>
+<text x="157" y="410" text-anchor="start" font-size="14" fill="#777777">見直す</text>
+<text x="399" y="410" text-anchor="start" font-size="14" fill="#777777">ユーザーに伝える</text>
 <text x="674" y="452" text-anchor="middle" font-size="18" font-weight="bold">作る</text>
 <text x="121" y="452" text-anchor="middle" font-size="18" font-weight="bold">使ってみる</text>
 <text x="387" y="520" text-anchor="middle" font-size="18" font-weight="bold">公開する</text>
+<path d="M387 494 L387 380" stroke="#888888" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#g)"/>
 </svg>

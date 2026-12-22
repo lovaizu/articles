@@ -22,5 +22,6 @@
 <path d="M164 88 L164 55" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M208 107 L600 107" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
 <path d="M150 126 L150 149 L360 149" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<text x="174" y="77" text-anchor="start" font-size="14">戻る</text>
+<text x="174" y="77" text-anchor="start" font-size="14">見直す</text>
+<path d="M410 128 L410 55" stroke="#888888" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#g)"/>
 </svg>
