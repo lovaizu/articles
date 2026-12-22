@@ -29,7 +29,7 @@ published: false
 
 文書間の矢印は見出しの依存関係を表しています。たとえば「紹介」は「役割と目的」に依存するので、「役割と目的」が変われば「紹介」も見直します。どの見出しもユーザーの目的達成に近づくために必要な最小構成なので、すべて埋めます。
 
-ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この順番で1周します。spotはClaude Codeのプラグインです。Claude Codeが作ったドキュメントやコードをブラウザで開いて気になったところにフィードバックできます。機能は[spotの紹介記事](https://zenn.dev/kiyohome/articles/spot-claude-code-feedback)に書きました。
+ここからは自作の[spot](https://github.com/lovaizu/ccpm/blob/main/plugins/spot/README.md)を例に、この順番で1周します。spotはClaude Codeのプラグインです。Claude Codeが作ったドキュメントやコードをブラウザで開いて気になったところにフィードバックできます。
 
 ![Claude Codeが作業しているあいだに、README.mdの3つの段落を続けてクリックしてフィードバックを送り、スレッドに返事が届きはじめる様子](/images/spot-claude-code-feedback/rapid-feedback.ja.gif)
 
