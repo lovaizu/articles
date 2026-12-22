@@ -15,7 +15,7 @@
 <text x="394" y="156">「ユーザーストーリーをどう実現するんだろう？」</text>
 <text x="142" y="200">原則</text>
 <path d="M346 194 L382 194" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
-<text x="394" y="200">「どんな方針で実現するんだろう？」</text>
+<text x="394" y="200">「どんな取り決めを守って作るんだろう？」</text>
 <text x="142" y="244">概念モデル</text>
 <path d="M346 238 L382 238" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="244">「どんな情報を扱って、どうつながるんだろう？」</text>
