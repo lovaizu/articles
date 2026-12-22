@@ -53,11 +53,14 @@
     "The article is on the way of proceeding, 進め方 and never プロセス, not on documents: the product vision, README, and architecture document are only how each step is put into words, and the third is called アーキテクチャ文書, never 設計書.",
     "The article holds one figure, flow.ja, whose words the user settled box by box on spot's page; the text tells what the figure doesn't, restates none of it, and says 仮決め and 試す, not 仮説 and 検証.",
     "What gets built is only what traces to the users' objective, performance and fixes included only so far as they serve it. The judgment before release is how close it came to that objective, with no target values, Goodhart's law giving the reason.",
-    "The article is one of thinking, with no story of the author's experience, so each claim carries a reason that the reader can weigh, a source, or the first person as the author's own judgment. No example that readers can't picture is used, such as the accounting team's invoice command.",
+    "The article is one of thinking, with spot as its one example, as the user chose: how spot's goal, what its users want to know, and how it's built were settled, and how its use was judged, not a tour of its features, which articles/spot-claude-code-feedback.md holds. Each claim carries a reason that the reader can weigh, a source, or the first person as the author's own judgment. No other story of the author's experience is told.",
     "The value over the many articles that warn of these results or tell readers to confirm demand first is the whole way in one: what to settle provisionally before building, and what to judge by after using it. The searches of 2026-12-22 found no article that joins them. The article compares itself with none; it names a known practice only where it uses it, with a link and a few words, each saying only what its source says.",
     "The text uses the words of a general engineer in Japan and keeps one meaning for each term, with the fewest commas (読点) that each sentence needs, the sentence recast rather than split by them.",
     "Getting work or clients is no aim of the article and is mentioned nowhere, as the user had it removed from the records, the rules, and the best practice.",
-    "The slug docs-for-software-others-use stays, unless the title that the user chooses calls for another."
+    "The slug docs-for-software-others-use stays, unless the title that the user chooses calls for another.",
+    "spot's goal comes from the user's own articles on it: one who hands Claude Code a good chunk of work gets it into the state they want by looking at it later and saying only what catches their eye, without watching it. The user judges a change by whether the feedback sent one after another without waiting was fixed, and whether the time spent giving feedback got shorter.",
+    "Before the article's story is settled, spot's documents are made to stand as its example in lovaizu/ccpm, issue #312, branch 312-spot-goal-leads-documents: the product vision first, then the README and the architecture's user stories on it. The article shows the documents as they stand and holds no note on when each was written, which the user finds noise.",
+    "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions."
   ],
   "flow": {
     "stages": [
