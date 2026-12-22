@@ -15,7 +15,6 @@
 <path d="M554 27 L636 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M121 120 L121 48" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M500 48 L500 118" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<text x="133" y="90" text-anchor="start" font-size="14" fill="#777777">もとに作る</text>
 <text x="512" y="90" text-anchor="start" font-size="14" fill="#777777">手応えなし（見直す）</text>
 <text x="595" y="17" text-anchor="middle" font-size="14" fill="#777777">手応えあり</text>
 <g transform="translate(0 122)">
