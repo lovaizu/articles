@@ -4,8 +4,8 @@
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
 <marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
 <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
-<linearGradient id="og"><stop offset="0.5" stop-color="#fbdfa8"/><stop offset="0.5" stop-color="#c5e8d6"/></linearGradient>
-<linearGradient id="bo"><stop offset="0.5" stop-color="#cbe2f6"/><stop offset="0.5" stop-color="#fbdfa8"/></linearGradient>
+<linearGradient id="og" gradientUnits="userSpaceOnUse" x1="310" y1="196" x2="362" y2="248"><stop offset="0.5" stop-color="#fbdfa8"/><stop offset="0.5" stop-color="#c5e8d6"/></linearGradient>
+<linearGradient id="bo" gradientUnits="userSpaceOnUse" x1="626" y1="76" x2="678" y2="128"><stop offset="0.5" stop-color="#cbe2f6"/><stop offset="0.5" stop-color="#fbdfa8"/></linearGradient>
 </defs>
 <text x="121" y="34" text-anchor="middle" font-size="20" font-weight="bold">作る</text>
 <text x="387" y="34" text-anchor="middle" font-size="20" font-weight="bold">試す</text>
