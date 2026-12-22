@@ -60,7 +60,10 @@
     "The slug docs-for-software-others-use stays, unless the title that the user chooses calls for another.",
     "spot's goal comes from the user's own articles on it: one who hands Claude Code a good chunk of work gets it into the state they want by looking at it later and saying only what catches their eye, without watching it. The user judges a change by whether the feedback sent one after another without waiting was fixed, and whether the time spent giving feedback got shorter.",
     "Before the article's story is settled, spot's documents are made to stand as its example in lovaizu/ccpm, issue #312, branch 312-spot-goal-leads-documents: the product vision first, then the README and the architecture's user stories on it. The article shows the documents as they stand and holds no note on when each was written, which the user finds noise.",
-    "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions."
+    "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
+    "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
+    "The user sees only the article's title and story and then the finished Japanese article, on spot's page by a URL that rn gives; rn settles every other detail.",
+    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up 作業復元\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\""
   ],
   "flow": {
     "stages": [
