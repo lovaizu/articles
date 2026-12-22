@@ -7,25 +7,33 @@
 <text x="120" y="62" font-size="18" font-weight="bold">READMEの見出し</text>
 <text x="394" y="62" font-size="18" font-weight="bold">読むユーザーの心境</text>
 <path d="M64 98 L64 454" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<rect x="112" y="93" width="48" height="26" rx="6" fill="#cbe2f6"/>
 <text x="120" y="112">紹介</text>
+<rect x="112" y="137" width="144" height="26" rx="6" fill="#cbe2f6"/>
 <text x="120" y="156">目標としないこと</text>
 <path d="M346 106 L360 106 L360 150 L346 150 M360 128 L382 128" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="134">「自分の困りごとを解決するのかな？」</text>
+<rect x="112" y="181" width="80" height="26" rx="6" fill="#c5e8d6"/>
 <text x="120" y="200">動作要件</text>
 <path d="M346 194 L382 194" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="200">「自分の環境で使えるかな？」</text>
+<rect x="112" y="225" width="112" height="26" rx="6" fill="#c5e8d6"/>
 <text x="120" y="244">インストール</text>
 <path d="M346 238 L382 238" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="244">「手軽に試せるかな？」</text>
+<rect x="112" y="269" width="112" height="26" rx="6" fill="#cbe2f6"/>
 <text x="120" y="288">使い方の流れ</text>
 <path d="M346 282 L382 282" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="288">「どんな感じなんだろう？」</text>
+<rect x="112" y="313" width="64" height="26" rx="6" fill="#c5e8d6"/>
 <text x="120" y="332">仕組み</text>
 <path d="M346 326 L382 326" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="332">「なぜそんなことができるんだろう？」</text>
+<rect x="112" y="357" width="112" height="26" rx="6" fill="#c5e8d6"/>
 <text x="120" y="376">ドキュメント</text>
 <path d="M346 370 L382 370" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="376">「もっと詳しい説明はどこかな？」</text>
+<rect x="112" y="401" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <text x="120" y="420">ライセンス</text>
 <path d="M346 414 L382 414" stroke="#bbbbbb" stroke-width="1.6" fill="none"/>
 <text x="394" y="420">「仕事で使っていいのかな？」</text>
