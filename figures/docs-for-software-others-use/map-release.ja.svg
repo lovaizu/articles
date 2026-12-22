@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="136" viewBox="0 0 800 136" font-family="Noto Sans JP" font-size="13" fill="#666666">
-<rect width="800" height="136" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" font-family="Noto Sans JP" font-size="18" fill="#777777">
+<rect width="800" height="140" fill="#f5f5f5"/>
 <defs>
-<marker id="ge" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#999999"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#999999"/></marker>
-<marker id="re" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c8361d"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
+<marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
+<marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c8361d"/></marker>
 </defs>
-<rect x="16" y="10" width="350" height="116" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
-<rect x="462" y="10" width="226" height="116" rx="8" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
-<rect x="106" y="22" width="170" height="30" rx="0" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-<text x="191" y="42" text-anchor="middle">誰が何を達成できるか</text>
-<rect x="28" y="84" width="150" height="30" rx="0" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-<text x="103" y="104" text-anchor="middle">知りたいこと</text>
-<rect x="204" y="84" width="150" height="30" rx="0" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-<text x="279" y="104" text-anchor="middle">どう作るか</text>
-<path d="M150 54 L118 82" stroke="#999999" stroke-width="1.2" fill="none" marker-start="url(#gs)" marker-end="url(#ge)"/>
-<path d="M232 54 L264 82" stroke="#999999" stroke-width="1.2" fill="none" marker-start="url(#gs)" marker-end="url(#ge)"/>
-<path d="M180 99 L202 99" stroke="#999999" stroke-width="1.2" fill="none" marker-start="url(#gs)" marker-end="url(#ge)"/>
-<path d="M462 48 L368 48" stroke="#999999" stroke-width="1.2" fill="none" marker-end="url(#ge)"/>
-<text x="415" y="38" text-anchor="middle">戻る</text>
-<path d="M366 99 L460 99" stroke="#999999" stroke-width="1.2" fill="none" marker-end="url(#ge)"/>
-<text x="413" y="89" text-anchor="middle">仮決めする</text>
-<rect x="474" y="53" width="76" height="30" rx="0" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-<text x="512" y="73" text-anchor="middle">作る</text>
-<rect x="580" y="53" width="96" height="30" rx="0" stroke="#999999" stroke-width="1.2" fill="#ffffff"/>
-<text x="628" y="73" text-anchor="middle">使ってみる</text>
-<path d="M552 68 L578 68" stroke="#999999" stroke-width="1.2" fill="none" marker-start="url(#gs)" marker-end="url(#ge)"/>
-<path d="M688 68 L712 68" stroke="#999999" stroke-width="1.2" fill="none" marker-end="url(#ge)"/>
-<rect x="714" y="53" width="72" height="30" rx="15" stroke="#c8361d" stroke-width="1.2" fill="#c8361d"/>
-<text x="750" y="73" text-anchor="middle" font-weight="bold" fill="#ffffff">公開する</text>
+<g transform="translate(120 0) scale(0.7)">
+<rect x="12" y="14" width="340" height="172" rx="16" fill="#ffffff"/>
+<rect x="440" y="14" width="216" height="172" rx="16" fill="#ffffff"/>
+<text x="182" y="58" text-anchor="middle">誰が何を達成できるか</text>
+<text x="82" y="158" text-anchor="middle">知りたいこと</text>
+<text x="291" y="158" text-anchor="middle">どう作るか</text>
+<path d="M140 74 L100 128" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M232 74 L272 128" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M150 152 L232 152" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M432 82 L360 82" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M360 138 L432 138" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="396" y="68" text-anchor="middle" font-size="16" fill="#777777">戻る</text>
+<text x="396" y="126" text-anchor="middle" font-size="16" fill="#777777">仮決め</text>
+<text x="476" y="106" text-anchor="middle">作る</text>
+<text x="593" y="106" text-anchor="middle">使ってみる</text>
+<path d="M506 100 L536 100" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<path d="M664 100 L692 100" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<rect x="692" y="82" width="92" height="35" rx="8" fill="#f5d0c8"/>
+<text x="738" y="106" text-anchor="middle" font-weight="bold" fill="#c8361d">公開する</text>
+</g>
 </svg>
