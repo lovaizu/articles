@@ -10,16 +10,14 @@
 <text x="500" y="34" text-anchor="middle" font-size="20" font-weight="bold">判断する</text>
 <text x="690" y="34" text-anchor="middle" font-size="20" font-weight="bold">公開する</text>
 <text x="310" y="58" text-anchor="middle" font-size="14" fill="#777777">自分で使う</text>
-<text x="500" y="58" text-anchor="middle" font-size="14" fill="#777777">目的に近づいたか見る</text>
 <path d="M160 27 L270 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M350 27 L446 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M554 27 L636 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M121 120 L121 48" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M500 68 L500 118" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<text x="133" y="96" text-anchor="start" font-size="14" fill="#777777">もとに作る</text>
-<text x="512" y="96" text-anchor="start" font-size="14" fill="#777777">見直す</text>
+<path d="M500 48 L500 118" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="133" y="90" text-anchor="start" font-size="14" fill="#777777">もとに作る</text>
+<text x="512" y="90" text-anchor="start" font-size="14" fill="#777777">手応えなし（見直す）</text>
 <text x="595" y="17" text-anchor="middle" font-size="14" fill="#777777">手応えあり</text>
-<text x="488" y="96" text-anchor="end" font-size="14" fill="#777777">手応えなし</text>
 <g transform="translate(0 122)">
 <rect x="2" y="4" width="796" height="382" rx="24" fill="none" stroke="#bbbbbb" stroke-width="1.6"/>
 <rect x="12" y="14" width="218" height="358" rx="16" fill="#ffffff"/>
