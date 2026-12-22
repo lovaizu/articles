@@ -40,7 +40,7 @@
   "decisions": [
     "Each role runs on Sonnet, as the user asked: the orchestrator starts each with model \"sonnet\" on the Agent tool.",
     "The user and rn talk in Japanese; each article is written natively in its language, and the work's records in English.",
-    "The user settled the title on 2026-12-22, 「何かを作り始める時に大事なのはユーザーの目的達成に近づいたか」, the article's conclusion in their own words, and the story as the headings and bullets that articles/docs-for-software-others-use.md held at 33eb15f. The body follows both. The English article and the posts wait on the user's agreement to the finished Japanese article.",
+    "The user settled the title on 2026-12-22, 「何かを作るときに大事なのはユーザーの目的達成に近づいたか」, the article's conclusion in their own words, and the story as the headings and bullets that articles/docs-for-software-others-use.md held at 33eb15f. The body follows both. The English article and the posts wait on the user's agreement to the finished Japanese article.",
     "The three results that the article answers stand in the user's own words, never reworded: 「何でもできそうだけど役に立つ場面が思い浮かばない」「ユーザーの目的達成より性能向上や不具合の解消に大半の時間を費やす」「目標値だけを追いかけユーザーの目的達成に自分が手応えを感じていない」. They are results, not the state that the reader starts from, and a cause that the user didn't name is not told as theirs.",
     "The article says 誰かに使ってもらうソフトウェア, as the thinking holds for plugins, tools, libraries, and apps alike, and doesn't use プロダクトアウト, which the user finds grand, nor 「インタビューしない自分ごとの開発」, which is not the user's framing.",
     "The article is on the way of proceeding, 進め方 and never プロセス, not on documents: the product vision, README, and architecture document are only how each step is put into words, and the third is called アーキテクチャ文書, never 設計書.",
