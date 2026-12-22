@@ -1,40 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="408" viewBox="0 0 800 408" font-family="Noto Sans JP" font-size="16" fill="#222222">
-<rect width="800" height="408" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="584" viewBox="0 0 800 584" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<rect width="800" height="584" fill="#f5f5f5"/>
 <defs>
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
 <marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
 </defs>
-<rect x="180" y="14" width="440" height="116" rx="16" fill="#ffffff"/>
-<text x="200" y="48" font-size="18" font-weight="bold">誰が何を達成できるか</text>
-<text x="600" y="48" text-anchor="end" font-size="14" fill="#777777">プロダクトビジョン</text>
-<text x="200" y="82">誰が</text>
-<text x="200" y="110">何を達成できるか</text>
-<text x="410" y="82">何を見て判断するか</text>
-<text x="410" y="110">達成のしかた</text>
-<rect x="12" y="194" width="360" height="200" rx="16" fill="#ffffff"/>
-<text x="32" y="228" font-size="18" font-weight="bold">知りたいこと</text>
-<text x="352" y="228" text-anchor="end" font-size="14" fill="#777777">README</text>
-<text x="32" y="262">自分に合うか</text>
-<text x="32" y="290">もう使えるか</text>
-<text x="32" y="318">期待と違わないか</text>
-<text x="32" y="346">自分の環境で使えるか</text>
-<text x="214" y="262">使うとどうなるか</text>
-<text x="214" y="290">なぜできるのか</text>
-<text x="214" y="318">次にどこを見るか</text>
-<text x="214" y="346">使ってよいか</text>
-<rect x="428" y="194" width="360" height="200" rx="16" fill="#ffffff"/>
-<text x="448" y="228" font-size="18" font-weight="bold">どう作るか</text>
-<text x="768" y="228" text-anchor="end" font-size="14" fill="#777777">アーキテクチャ文書</text>
-<text x="448" y="262">ユーザーがしたいこと</text>
-<text x="448" y="290">大切にすること</text>
-<text x="448" y="318">扱うもの</text>
-<text x="448" y="346">仕組みの分担</text>
-<text x="448" y="374">やり取りの流れ</text>
-<text x="630" y="262">動く場所</text>
-<text x="630" y="290">ファイルの置き場所</text>
-<text x="630" y="318">選ばなかった案</text>
-<text x="630" y="346">テスト</text>
-<path d="M256 138 L220 186" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
-<path d="M544 138 L580 186" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
-<path d="M380 304 L420 304" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<rect x="12" y="14" width="240" height="462" rx="16" fill="#ffffff"/>
+<text x="132.0" y="46" text-anchor="middle" font-size="18" font-weight="bold">どう作るか</text>
+<text x="132.0" y="70" text-anchor="middle" font-size="14" fill="#777777">Architecture</text>
+<rect x="308" y="14" width="204" height="462" rx="16" fill="#ffffff"/>
+<text x="410.0" y="46" text-anchor="middle" font-size="18" font-weight="bold">誰が何を達成できるか</text>
+<text x="410.0" y="70" text-anchor="middle" font-size="14" fill="#777777">Product vision</text>
+<rect x="568" y="14" width="220" height="462" rx="16" fill="#ffffff"/>
+<text x="678.0" y="46" text-anchor="middle" font-size="18" font-weight="bold">知りたいこと</text>
+<text x="678.0" y="70" text-anchor="middle" font-size="14" fill="#777777">README</text>
+<rect x="28" y="240" width="208" height="180" rx="10" fill="#f5f5f5"/>
+<text x="132" y="130" text-anchor="middle">User stories</text>
+<text x="132" y="210" text-anchor="middle">Principles</text>
+<text x="132" y="264" text-anchor="middle">Concept model</text>
+<text x="132" y="292" text-anchor="middle">Components</text>
+<text x="132" y="320" text-anchor="middle">Sequences</text>
+<text x="132" y="348" text-anchor="middle">Deployment</text>
+<text x="132" y="376" text-anchor="middle">Directory structure</text>
+<text x="132" y="404" text-anchor="middle">Strategies</text>
+<text x="132" y="456" text-anchor="middle">Test strategy</text>
+<text x="410" y="104" text-anchor="middle">Roles</text>
+<text x="410" y="130" text-anchor="middle">Objectives</text>
+<text x="410" y="210" text-anchor="middle">Concept</text>
+<text x="410" y="456" text-anchor="middle">Key results</text>
+<text x="678" y="130" text-anchor="middle">Opening</text>
+<text x="678" y="172" text-anchor="middle">Non-goals</text>
+<text x="678" y="214" text-anchor="middle">Requirements</text>
+<text x="678" y="256" text-anchor="middle">Installation</text>
+<text x="678" y="298" text-anchor="middle">Walkthrough</text>
+<text x="678" y="340" text-anchor="middle">How it works</text>
+<text x="678" y="382" text-anchor="middle">Documentation</text>
+<text x="678" y="424" text-anchor="middle">License</text>
+<path d="M410 140 L410 190" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M456 125 L486 125 L486 451 L460 451" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M364 125 L186 125" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M370 205 L180 205" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M362 451 L190 451" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M486 125 L634 125" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M486 125 L618 288" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M446 205 L618 330" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M80 125 L48 125 L48 236" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M132 218 L132 236" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M132 484 L132 532" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M384 484 L384 532" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M436 532 L436 484" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M678 484 L678 532" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M476 550 L624 550" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M168 550 L344 550" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
+<text x="144" y="514" text-anchor="start" fill="#777777">もとに作る</text>
+<text x="372" y="514" text-anchor="end" fill="#777777">これで判断</text>
+<text x="448" y="514" text-anchor="start" fill="#777777">戻る</text>
+<text x="690" y="514" text-anchor="start" fill="#777777">これで伝える</text>
+<text x="132" y="556" text-anchor="middle" font-size="18" font-weight="bold">作る</text>
+<text x="410" y="556" text-anchor="middle" font-size="18" font-weight="bold">使ってみる</text>
+<text x="678" y="556" text-anchor="middle" font-size="18" font-weight="bold">公開する</text>
 </svg>
