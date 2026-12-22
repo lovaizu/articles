@@ -2,7 +2,7 @@
 title: "何かを作るときに大事なのはユーザーの目的達成に近づいたか"
 emoji: "🍷"
 type: "idea"
-topics: ["個人開発", "プロダクト開発", "claudecode", "oss"]
+topics: ["個人開発", "プロダクト開発", "claudecode"]
 published: false
 ---
 
