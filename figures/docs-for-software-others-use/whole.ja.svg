@@ -26,19 +26,19 @@
 <text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
 <text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">Architecture</text>
 <text x="580" y="108" text-anchor="start">User stories</text>
-<text x="580" y="138" text-anchor="start">Principles</text>
-<text x="580" y="168" text-anchor="start">Concept model</text>
-<text x="580" y="198" text-anchor="start">Components</text>
-<text x="580" y="228" text-anchor="start">Sequences</text>
-<text x="580" y="258" text-anchor="start">Deployment</text>
-<text x="580" y="288" text-anchor="start">Directory structure</text>
-<text x="580" y="318" text-anchor="start">Strategies</text>
+<text x="580" y="138" text-anchor="start">Solution strategy</text>
+<text x="602" y="168" text-anchor="start">Principles</text>
+<text x="602" y="198" text-anchor="start">Concept model</text>
+<text x="602" y="228" text-anchor="start">Components</text>
+<text x="602" y="258" text-anchor="start">Sequences</text>
+<text x="602" y="288" text-anchor="start">Deployment</text>
+<text x="602" y="318" text-anchor="start">Directory structure</text>
 <text x="580" y="348" text-anchor="start">Test strategy</text>
 <path d="M174 103 L278 103" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M120 133 L278 223" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M102 163 L278 253" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M386 103 L570 103" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M392 253 L570 133" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M392 253 L592 163" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M674 380 L674 426" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M95 380 L95 426" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M147 426 L147 380" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
