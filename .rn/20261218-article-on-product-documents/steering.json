@@ -27,7 +27,8 @@
       "task": "Write the Japanese article natively for Zenn in articles/docs-for-software-others-use.md on the title and story that the user agreed to, around the one figure it already holds, figures/docs-for-software-others-use/flow.ja.svg, and refactor its text by rn's refactor-doc before the user reads it.",
       "kind": "article",
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "003",
