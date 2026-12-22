@@ -20,8 +20,7 @@
 <path d="M360 138 L432 138" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <text x="396" y="68" text-anchor="middle" font-size="16" fill="#777777">戻る</text>
 <text x="396" y="126" text-anchor="middle" font-size="16" fill="#777777">仮決め</text>
-<rect x="448" y="82" width="56" height="35" rx="8" fill="#f5d0c8"/>
-<text x="476" y="106" text-anchor="middle" font-weight="bold" fill="#c8361d">作る</text>
+<text x="476" y="106" text-anchor="middle">作る</text>
 <text x="593" y="106" text-anchor="middle">使ってみる</text>
 <path d="M506 100 L536 100" stroke="#888888" stroke-width="1.6" fill="none" marker-start="url(#gs)" marker-end="url(#g)"/>
 <path d="M664 100 L692 100" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
