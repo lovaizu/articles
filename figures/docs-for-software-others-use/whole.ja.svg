@@ -4,6 +4,8 @@
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
 <marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
 <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
+<linearGradient id="og"><stop offset="0.5" stop-color="#fbdfa8"/><stop offset="0.5" stop-color="#c5e8d6"/></linearGradient>
+<linearGradient id="bo"><stop offset="0.5" stop-color="#cbe2f6"/><stop offset="0.5" stop-color="#fbdfa8"/></linearGradient>
 </defs>
 <text x="121" y="34" text-anchor="middle" font-size="20" font-weight="bold">作る</text>
 <text x="387" y="34" text-anchor="middle" font-size="20" font-weight="bold">試す</text>
@@ -20,37 +22,35 @@
 <rect x="12" y="14" width="218" height="358" rx="16" fill="#ffffff"/>
 <text x="32" y="46" text-anchor="start" font-size="18" font-weight="bold">誰が何を達成できるか</text>
 <text x="32" y="70" text-anchor="start" font-size="14" fill="#777777">プロダクトビジョン</text>
+<rect x="24" y="89" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <text x="32" y="108" text-anchor="start">役割と目的</text>
-<circle cx="128" cy="102" r="6.5" fill="#0072b2"/>
+<rect x="24" y="119" width="96" height="26" rx="6" fill="#fbdfa8"/>
 <text x="32" y="138" text-anchor="start">主要な成果</text>
-<circle cx="128" cy="132" r="6.5" fill="#e69f00"/>
+<rect x="24" y="149" width="96" height="26" rx="6" fill="#c5e8d6"/>
 <text x="32" y="168" text-anchor="start">コンセプト</text>
-<circle cx="128" cy="162" r="6.5" fill="#009e73"/>
 <rect x="268" y="14" width="238" height="358" rx="16" fill="#ffffff"/>
 <text x="288" y="46" text-anchor="start" font-size="18" font-weight="bold">ユーザーが知りたいこと</text>
 <text x="288" y="70" text-anchor="start" font-size="14" fill="#777777">README</text>
+<rect x="280" y="89" width="48" height="26" rx="6" fill="#cbe2f6"/>
 <text x="288" y="108" text-anchor="start">紹介</text>
-<circle cx="336" cy="102" r="6.5" fill="#0072b2"/>
 <text x="288" y="138" text-anchor="start">目標としないこと</text>
+<rect x="280" y="149" width="80" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="168" text-anchor="start">動作要件</text>
-<circle cx="368" cy="162" r="6.5" fill="#009e73"/>
+<rect x="280" y="179" width="112" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="198" text-anchor="start">インストール</text>
-<circle cx="400" cy="192" r="6.5" fill="#009e73"/>
+<rect x="280" y="209" width="112" height="26" rx="6" fill="url(#og)"/>
 <text x="288" y="228" text-anchor="start">使い方の流れ</text>
-<circle cx="400" cy="222" r="6.5" fill="#e69f00"/>
-<circle cx="418" cy="222" r="6.5" fill="#009e73"/>
+<rect x="280" y="239" width="64" height="26" rx="6" fill="#c5e8d6"/>
 <text x="288" y="258" text-anchor="start">仕組み</text>
-<circle cx="352" cy="252" r="6.5" fill="#009e73"/>
 <text x="288" y="288" text-anchor="start">ドキュメント</text>
 <text x="288" y="318" text-anchor="start">ライセンス</text>
 <rect x="560" y="14" width="228" height="358" rx="16" fill="#ffffff"/>
 <text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
 <text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ文書</text>
+<rect x="572" y="89" width="160" height="26" rx="6" fill="url(#bo)"/>
 <text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
-<circle cx="740" cy="102" r="6.5" fill="#0072b2"/>
-<circle cx="758" cy="102" r="6.5" fill="#e69f00"/>
+<rect x="572" y="119" width="80" height="26" rx="6" fill="#c5e8d6"/>
 <text x="580" y="138" text-anchor="start">解決戦略</text>
-<circle cx="660" cy="132" r="6.5" fill="#009e73"/>
 <text x="602" y="168" text-anchor="start">原則</text>
 <text x="602" y="198" text-anchor="start">概念モデル</text>
 <text x="602" y="228" text-anchor="start">コンポーネント</text>
@@ -58,5 +58,12 @@
 <text x="602" y="288" text-anchor="start">デプロイ</text>
 <text x="602" y="318" text-anchor="start">ディレクトリ構成</text>
 <text x="580" y="348" text-anchor="start">テスト戦略</text>
+<text x="32" y="262" text-anchor="start" font-size="14" fill="#777777">色：見出しのつながり</text>
+<rect x="32" y="277" width="24" height="16" rx="4" fill="#cbe2f6"/>
+<text x="66" y="290" text-anchor="start" font-size="14" fill="#777777">何を達成するか</text>
+<rect x="32" y="305" width="24" height="16" rx="4" fill="#fbdfa8"/>
+<text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">使うとどうなるか</text>
+<rect x="32" y="333" width="24" height="16" rx="4" fill="#c5e8d6"/>
+<text x="66" y="346" text-anchor="start" font-size="14" fill="#777777">どう実現するか</text>
 </g>
 </svg>
