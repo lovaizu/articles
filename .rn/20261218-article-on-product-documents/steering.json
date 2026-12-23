@@ -39,11 +39,12 @@
         "Lead-in: say how headings can be a structure, such as that each thing made has to answer to what stands under them, so the work can't go on past them, and that rn is where the author does this.",
         "Section 1: say what 役割と目的 and 主要な成果 are at once, by rn's own: the one who asks for a deliverable gets one that the people it's for can use for what they're after, shown by a lower share of deliverables they couldn't use (dev/rn/product-vision.md). Say what the script was for as far as #23 tells it, or why the finding didn't matter to its one user, who sees a failure at once. Then the author's thinking: everything traces back to these two, a part to a user story and a user story to the objective, and that trace is what decides, each time, whether to make it or not. That's why the state is aimed at always, not once.",
         "Section 2 answers its heading in this order: whether a decision was right shows only in use, so all are provisional and one makes it early and uses it oneself; going round that fast needs engineering as its ground; on site speed is taken as a reason to skip it, as in #230. Say what each heading is: ソリューション戦略, the few decisions on how to reach the objective, which keep the code from turning to spaghetti as it's mended; テスト戦略, what to confirm and how far, without which what breaks goes unnoticed and breaks more and more. No sentence says that the architecture is settled first or for good, as it's provisional too, and a prototype may come before it.",
-        "Section 3: tie the case to the heading: criteria that were met didn't tell that it was usable, and a target value does the same. Give one line of 主要な成果 with its direction, the one of section 1, in place of an abstract 向き. Say the author's thinking in so many words: to listen to one's own voice, such as the sense that something is hard to use though it passed. The judge is one throughout, the maker who used it for real work, so the sentence on rn waiting for the one who asked goes, or says that this one is the maker. It ends on who would use what its own maker has no confidence in."
+        "Section 3: tie the case to the heading: criteria that were met didn't tell that it was usable, and a target value does the same. Give one line of 主要な成果 with its direction, the one of section 1, in place of an abstract 向き. Say the author's thinking in so many words: to listen to one's own voice, such as the sense that something is hard to use though it passed. The judge is one throughout, the maker who used it for real work, so the sentence on rn waiting for the one who asked goes, or says that this one is the maker. It ends on who would use what its own maker has no confidence in.",
+        "A fact to mend in section 3: at the time of lovaizu/ccpm#240, the condition on sequences was judged good, while other conditions of the same design weren't (N1, N3, and N10 in the first Round, N10 and N15 in the second, at c66ed84aa). So the text says that the diagram's condition was judged as met, never that all conditions were, and what follows from it, that a condition met doesn't mean usable, stays."
       ],
       "stage": "development-and-tests",
-      "next": "evaluator",
-      "evaluated": 1,
+      "next": "orchestrator",
+      "evaluated": 2,
       "entry": "02-content"
     },
     {
@@ -82,7 +83,7 @@
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
     "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up コマンド\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\" Pull request lovaizu/ccpm#313 merges together with the article, once it is checked against the settled article and brought in step with it.",
-    "The second Round of the Japanese article (task 028) is in the user's hands on spot's page while the evaluator tries it. The user is asked whether the three claims read as their own thinking, and a mend of the text waits for that word, so that the text doesn't change while they read it."
+    "The second Round of the Japanese article (task 028) is in the user's hands on spot's page, asked whether the three claims read as their own thinking. Its evaluator found one thing short, the fact of section 3 in the task's rests_on, which the orchestrator confirmed at the records. That mend goes in together with what the user's word brings, so that the text doesn't change while they read it."
   ],
   "flow": {
     "stages": [
