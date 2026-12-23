@@ -42,8 +42,8 @@
         "Section 3: tie the case to the heading: criteria that were met didn't tell that it was usable, and a target value does the same. Give one line of 主要な成果 with its direction, the one of section 1, in place of an abstract 向き. Say the author's thinking in so many words: to listen to one's own voice, such as the sense that something is hard to use though it passed. The judge is one throughout, the maker who used it for real work, so the sentence on rn waiting for the one who asked goes, or says that this one is the maker. It ends on who would use what its own maker has no confidence in."
       ],
       "stage": "development-and-tests",
-      "evaluated": 1,
       "next": "evaluator",
+      "evaluated": 1,
       "entry": "02-content"
     },
     {
@@ -81,7 +81,8 @@
     "The slug docs-for-software-others-use stays.",
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
-    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up セッション再開\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\" Pull request lovaizu/ccpm#313 merges together with the article, once it is checked against the settled article and brought in step with it."
+    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up セッション再開\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\" Pull request lovaizu/ccpm#313 merges together with the article, once it is checked against the settled article and brought in step with it.",
+    "Where the work stands on 2026-12-23: the second Round of the Japanese article (task 028) is written and in the user's hands on spot's page, with no word on it yet. Only the orchestrator read it, no evaluator. The next conversation starts spot by /spot:up, gives the user its URL with articles/docs-for-software-others-use.md to read, and asks whether the three claims read as their own thinking; the English article and the posts wait on that word."
   ],
   "flow": {
     "stages": [
