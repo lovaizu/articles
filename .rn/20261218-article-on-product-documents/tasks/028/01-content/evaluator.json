@@ -1,0 +1,62 @@
+{
+ "result": "evaluated",
+ "good": [
+  {
+   "condition": "N1",
+   "lines": [
+    "title: \"何かを作るときに大事なのはユーザーの目的達成に近づいたか\"",
+    "機能も性能も目標値も手段です。大事なのは「ユーザーの目的達成に近づいたか」だと考えています。この記事では自分の開発で普段使っている進め方を紹介します。"
+   ]
+  },
+  {
+   "condition": "N4",
+   "lines": [
+    "だから「主要な成果」には良くしたい向きだけを書き、目標値は置きません。[グッドハートの法則](https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AE%E6%B3%95%E5%89%87)が言うように、尺度は目標になると良い尺度ではなくなるからです。公開するかは、自分で使って「役割と目的」に近づいた手応えがあるかで決めます。",
+    "どう実現するかの考えがないまま直すと、直すたびに違う作り方が増えてコードがスパゲティになります。何を確認するかが決まっていないと、直した拍子に別の場所が動かなくなっても気づけません。"
+   ]
+  },
+  {
+   "condition": "N5",
+   "lines": [
+    "だから作るものはすべて「役割と目的」と「主要な成果」にたどれるようにします。誰が何を達成するのか、何が起きれば近づいたと言えるのかの2つです。ここにたどれないものは、どんなに正しくても作りません。"
+   ]
+  },
+  {
+   "condition": "N7",
+   "lines": [
+    "約200行のセットアップ用スクリプトをレビュー役のAIに延べ12回見てもらったときのことです。使うのは1人で、動かすのは年に数回です。",
+    "そこでrnは、試作のあとに設計し、終わる前にリファクタリングする流れを基本にしました。",
+    "あるとき160行のシーケンス図が、すべての条件を満たしたと評価されました。"
+   ]
+  },
+  {
+   "condition": "N8",
+   "lines": [
+    "が言うように、尺度は目標になると良い尺度ではなくなるからです。",
+    "人は製品が欲しいのではなく、ある状況で前に進むために製品を「雇う」と捉える",
+    "全体を形づくる決定を短くまとめて説明する"
+   ]
+  },
+  {
+   "condition": "N9",
+   "lines": [
+    "正しいかどうかだけで選ぶと断る理由がありません。",
+    "でも読んでみると、私には使いにくい図でした（[lovaizu/ccpm#240](https://github.com/lovaizu/ccpm/issues/240)）。条件がそろうことと、使う人が目的を果たせることは別だったんです。"
+   ]
+  }
+ ],
+ "more": [
+  {
+   "condition": "N2",
+   "good_when": "The section under 「決めたことはすべて仮なので早く作って自分で使ってみる」 answers its heading: the reader learns why each decision is only provisional, and what building early and using it yourself gave the author. Today the section is about code made for speed getting out of hand and needing design first. It never says 仮 or using it yourself after the heading, so a reader can't say the second point back. Its two halves also pull against each other: 「試作のあとに設計し」 (design after the prototype) is followed at once by 「早く直し続けるには先にアーキテクチャを決めておく必要があります」 (architecture first), and 「先に…決めておく」 pulls against 「決めたことはすべて仮」. The reader can tell which comes first and what stays open to change."
+  },
+  {
+   "condition": "N3",
+   "good_when": "The reader learns what each of the four colored headings is, as 「この4つが何で…説明します」 promises, at its first use. 「ソリューション戦略」 and 「テスト戦略」 first appear in the body text as already known names at the end of section 2, and the reader has to work back to guess that the two sentences before describe them. 「良くしたい向きだけを書き」 can be pictured at once, for example what such a line of 「主要な成果」 looks like. 「この構造」 and 「仕事が3つのとおりに進むような構造」 read without going back to ask how four headings are a structure or how a plugin holds them."
+  },
+  {
+   "condition": "N6",
+   "good_when": "Each point's claim is borne out by the case under it. (1) 「作るものはすべて「役割と目的」と「主要な成果」にたどれるようにします」 is followed by an rn architecture document that traces to 「原則やユーザーストーリー」, not to those two headings, so the reader stops and asks whether rn does what was just said, or how principles and stories lead back to the two. The setup-script case also says why the findings didn't serve the script's purpose: the reader is told neither that purpose nor why a half-copied file would not matter. (2) 「仮」 and 「自分で使ってみる」 come with a reason or a case. (3) After 「公開の判断には基準がほしくなります」 and a heading about 目標値 and publishing, the case is a diagram that passed yes/no 条件 in an AI review. The reader can tell how 基準, 条件, and 目標値 relate, and what this says about deciding to publish. 「頼んだ人が自分で試して」 followed by 「作った本人が自信を持てないもの」 leaves it clear whose sense of it working decides."
+  }
+ ]
+}
