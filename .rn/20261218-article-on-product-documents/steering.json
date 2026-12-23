@@ -38,7 +38,8 @@
         "Short sections: a reader takes in each claim at once, with one fact for each, and no list of rn's parts."
       ],
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     },
     {
       "id": "003",
