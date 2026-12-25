@@ -3,7 +3,11 @@
   "decisions": [
     "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are localized in the model, with each term of DDD used correctly. The issue holds the owner's thinking and the points on terms.",
     "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, the English one and the posts only after the user agrees to the Japanese article, and the work's records in English, as CLAUDE.md sets.",
-    "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review each deliverable through a spot URL. Only they mark the pull request ready and merge it."
+    "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review each deliverable through a spot URL. Only they mark the pull request ready and merge it.",
+    "The article's thinking, as worded with the user on 2026-12-25 and awaiting their last word at the hearing's end: 業務ルールはドメインモデルに集める。その外側にある、ドメインモデルを使うクラスは、画面・モバイル・コマンド・AIエージェントなど使う側の都合で分けてよいと考えている。どの操作をどのクラスに置いても業務ルールは変わらず、使いにくくなったら後から置き直せる。だから分け方に悩む時間を、業務をそのままモデルに表すことに使いたい。業務がそのままモデルに表れていれば業務そのものを磨きやすく、業務ルールは使う側から独立しているので、業務のやり方も現場や技術に合わせて自由に変えられる。",
+    "The article speaks by HRT (humility, respect, trust), as the user asked on 2026-12-25: it offers the thinking as the owner's own, never tells readers what to do (not 分ければいい), and respects those who take care over the division.",
+    "The division means which operation goes in which class. It's a matter of the outside of the domain model, not of DDD, as Evans's application layer is part of DDD: kept thin, with no business rules (his book, read only as Fowler's AnemicDomainModel quotes it). The thinking holds on the condition that the rules are in the model.",
+    "Research on 2026-12-25 found no page that says the division is free because the model holds the rules; the nearest are https://dev.to/peholmst/domain-driven-design-and-the-hexagonal-architecture-2o87 and Cockburn's https://alistair.cockburn.us/hexagonal-architecture/ (the choice of ports is largely a matter of taste). Bounded contexts don't take their boundaries simply from the business: Evans's DDD Reference sets them by team organization, usage, and code bases, where one model holds. Vernon's book wasn't opened, so nothing is quoted from it."
   ],
   "flow": {
     "stages": [
