@@ -72,7 +72,8 @@
   <text x="133" y="446" fill="#222222" font-size="13" text-anchor="middle">与信限度額を超えたら受けない</text>
   <path d="M236,429 H595 V314" fill="none" stroke="#c8361d" stroke-width="2.4"/>
   <polygon points="589,314 595,304 601,314" fill="#c8361d"/>
-  <text x="415" y="419" fill="#c8361d" font-size="13" text-anchor="middle">型にしてコンパイルで検査</text>
+  <text x="432" y="419" fill="#c8361d" font-size="14" text-anchor="middle">型で業務ルールを表現</text>
+  <text x="432" y="449" fill="#c8361d" font-size="13" text-anchor="middle">コンパイルで検査</text>
   <text x="370" y="332" fill="#222222" font-size="18" font-weight="bold" text-anchor="middle">柔軟に変更</text>
   <text x="595" y="474" fill="#c8361d" font-size="18" font-weight="bold" text-anchor="middle">洗練</text>
 </svg>
