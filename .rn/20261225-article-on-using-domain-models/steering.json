@@ -1,12 +1,63 @@
 {
-  "tasks": [],
+  "ost": {
+    "outcome": "Developers who work with DDD choose the unit of the classes that use a domain model by a rule that suits their scale, without spending their time wondering over it, and come to know the owner as one to trust with design.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who works with DDD, I stop at the unit in which to make application services: articles argue for one class for each use case or for one class with several methods, and I can't tell which is right for mine.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn and in English on dev.to that gives the premises of DDD briefly and accurately, then says that the unit is free to decide once one rule is chosen by scale and kept, shows the candidates of the unit by scale, and answers the risks that come to mind, with posts on X and LinkedIn that lead to it.",
+            "target": true,
+            "assumptions": [
+              "A reader finds in the candidates the unit that suits their own scale.",
+              "A reader who knows DDD finds no term used wrongly.",
+              "A reader takes it as one way of thinking offered with respect, not as a rule laid on them."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "Tell, in an article that uses DDD's terms correctly, the owner's thinking that the unit of the classes that use a domain model is free to decide once a rule is chosen by scale and kept, and show the candidates of that unit.",
+    "why": "The owner wants to put this thinking, which they find seldom written, into words, and to be known by it as one to trust with design, so that work comes under their own name."
+  },
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Write articles/units-of-application-services.md, the Japanese article, with its one figure figures/units-of-application-services/roles.ja.svg and the PNG file images/units-of-application-services/roles.ja.png made from it.",
+      "kind": "article",
+      "rests_on": [
+        "Write the body on the decisions of the steering, which hold the owner's thinking in their words, and the order that the user agreed to: the question of the unit; the premises of DDD, brief and accurate, a sentence or two each; the unit is free to decide, and why; the candidates of the unit by scale, the center of the article, with the trade-off of many classes against large ones, naming, and AI; the same talk for Transaction Scripts; the risks that come to mind and whether each is one; what it gives: the business easy to refine, and its way of working free to change.",
+        "The figure shows the roles of the using side and the domain model: the entrances such as Web, mobile, CLI, and an AI agent, the using class such as an application service that asks and proceeds, and the domain model, whose aggregates and domain services hold the rules. It follows the house style of figures/spot-claude-code-feedback and figures/right-now-ai-team: a light grey ground, plain boxes, one accent, short captions. Leave it plain, with nothing that the text tells as fast.",
+        "Check each statement on DDD at its source, and link the source where a reader would want it. Say of what only a secondary source gives, such as the three kinds of subdomains, no more than that source says. Quote nothing from a book that wasn't opened.",
+        "Write the text so that it meets refactor-doc's conditions from the first, at /home/agent/.claude/plugins/cache/ccpm/rn/0.18.1/domain/best-practices/refactor-doc/best-practice.json, with only the 読点 that a sentence needs, and in the voice of articles/development-built-for-ai.md: ですます調, plain, humble, with a humble close.",
+        "Front matter: emoji 🍷, type idea, published false. The title says what the reader takes away, with no lead of a name and a colon."
+      ],
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "002",
+      "task": "Once the user agrees to the Japanese article, write en/units-of-application-services.md natively in English on the same thinking and facts, with figures/units-of-application-services/roles.en.svg and its PNG file en/images/units-of-application-services/roles.en.png.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "003",
+      "task": "Once the user agrees to the Japanese article, write the posts social/units-of-application-services.ja.md for X and social/units-of-application-services.en.md for LinkedIn by the rules of CLAUDE.md.",
+      "kind": "general",
+      "stage": "development-and-tests",
+      "next": "generator"
+    }
+  ],
   "decisions": [
     "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are localized in the model, with each term of DDD used correctly. The issue holds the owner's thinking and the points on terms.",
     "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, the English one and the posts only after the user agrees to the Japanese article, and the work's records in English, as CLAUDE.md sets.",
     "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review each deliverable through a spot URL. Only they mark the pull request ready and merge it.",
     "The article speaks by HRT (humility, respect, trust), as the user asked on 2026-12-25: it offers the thinking as the owner's own, never tells readers what to do (not 分ければいい), and respects those who take care over the division.",
     "Research on 2026-12-25 found no page that says the division is free because the model holds the rules; the nearest are https://dev.to/peholmst/domain-driven-design-and-the-hexagonal-architecture-2o87 and Cockburn's https://alistair.cockburn.us/hexagonal-architecture/ (the choice of ports is largely a matter of taste). Bounded contexts don't take their boundaries simply from the business: Evans's DDD Reference sets them by team organization, usage, and code bases, where one model holds. Vernon's book wasn't opened, so nothing is quoted from it.",
-    "In the talk with the user, the draft of the thinking keeps one form, that of the user's own base text, and changes only the part they point at, as they lost the thread when its form changed at each turn.",
     "What DDD says, read on 2026-12-25 in Evans's DDD Reference (2015) and in his book's passage on the layers as Fowler's AnemicDomainModel quotes it; the book itself and Vernon's weren't opened. The application layer defines the jobs the software is to do and directs domain objects; its tasks are meaningful to the business or needed to interact with other systems; it's thin, holds no business rules, and coordinates. So its units and the order it coordinates in can have business meaning, against rn's earlier words to the user. A service in the domain is for a significant process or transformation that isn't natural to an entity or value object; spanning aggregates isn't its definition. Within an aggregate consistency is synchronous, and across aggregates updates are asynchronous. The domain layer holds entities, value objects, domain events, services, and aggregates. Neither text read says how to divide application services into classes.",
     "Where there's no domain model, no separate application service is needed: Fowler's Transaction Script organizes business logic by procedures, each handling a single request from the presentation, and Microsoft's .NET microservices guide keeps DDD to complex parts with significant business rules and lets CRUD be simpler. The user holds that how to divide Transaction Scripts is the same question (2026-12-25).",
     "Above the application layer is the user interface layer, such as a web controller, a command line, or an AI agent's tool, which takes the differences of each way in. Fowler and Stafford's Service Layer says that interfaces often need common interactions and that encoding them in each causes duplication, so the application service isn't divided by each screen as such. Whether the article's thinking takes this is open with the user.",
@@ -15,23 +66,34 @@
     "Sources for the terms: NN/g's https://www.nngroup.com/articles/navigation-ia-tests/ defines findability as users easily finding content or functionality that they assume is present; Robert C. Martin's Screaming Architecture (https://blog.cleancoder.com/uncle-bob/2011/09/30/Screaming-Architecture.html) has the structure of the source tell the application's use cases.",
     "The article explains aggregates and domain services first, as the thinking rests on them: the domain model takes the business rules, an aggregate those that it can keep alone, and a domain service those that are unnatural in one aggregate, such as a rule that spans aggregates, for example refusing an order whose total exceeds the customer's credit limit. The aggregate also sets the range of a transaction (DDD Reference). It speaks of ドメインモデルを利用する側のクラス, with the application service as the example of such a class. It doesn't say that the presentation and application layers can be one, as the user cut it.",
     "The article takes up the risks that come to a reader's mind, and whether each is one, with the user's answers of 2026-12-25: too many classes, and one class grown too large: review the unit that groups them by the scale; duplicated steps: refactor the common part out beside them and delegate to it; business rules leaking into the using class: a true risk of any unit, for which one considers a domain service or an aggregate.",
-    "rn proposed the plan, awaiting the user's word: the reader is a developer who works with DDD and wonders about the unit of application services; the example is a fictional order business with the credit limit, with short code and no case of the owner's own; one figure; the Japanese article and figure first, then on the user's word the English article and the posts, then refactoring and inspection. Purpose: tell the thinking that the unit of the classes using the domain model is free once a rule is chosen by scale and kept. Intent: by an article with DDD's terms used correctly, be known as one to trust with design, and so get work under the owner's name.",
     "Showing the candidates of the unit is what matters in the article. By the user's words of 2026-12-25: at a small scale, a class for each context, or for each main aggregate or domain service; at a large scale, a package for each subdomain or context, with one class and one method for each use case in it, which leaves nothing to wonder about. The guide is whether the user side finds an operation at once.",
-    "The article opens with DDD told briefly and accurately, as the talk doesn't stand without it: strategic and tactical design; the core, supporting, and generic subdomains; the bounded context and the context map; the domain model and Transaction Script, chosen by how complex the rules are, not by the core alone; aggregates and domain services; and the transaction boundary. It also says that the same talk of the unit holds for Transaction Scripts, where a class goes by main data in place of the aggregate."
+    "The article opens with DDD told briefly and accurately, as the talk doesn't stand without it: strategic and tactical design; the core, supporting, and generic subdomains; the bounded context and the context map; the domain model and Transaction Script, chosen by how complex the rules are, not by the core alone; aggregates and domain services; and the transaction boundary. It also says that the same talk of the unit holds for Transaction Scripts, where a class goes by main data in place of the aggregate.",
+    "The plan that the user set going on 2026-12-25: the Japanese article and its figure first, its text refactored by refactor-doc's conditions before the user reviews it on spot, as CLAUDE.md asks; only on the user's word on it, the English article with its figure, and the posts; then the inspection. So the flow takes no refactoring stage, which would come after the review. The slug is units-of-application-services.",
+    "The reader is a developer who works with DDD and wonders in which unit to make application services. The example is a fictional order business with a customer's credit limit, with short code; the article tells no case of the owner's own.",
+    "The article is a way of thinking (考え方), offered as the owner's own and never as the right answer, as the user said again on 2026-12-25.",
+    "On the larger scale the user said on 2026-12-25: the larger the scale, the more one wonders, as one class with one method makes many classes; it's a trade-off of what one would be troubled by; either way the class name and the method name together tell an operation from the others, so naming is needed in each; with a rule set, 見つけやすさ and 一貫性 hold; AI isn't troubled by more files; and time spent on naming and on how to cut the units may well do less for the development as a whole."
   ],
   "flow": {
     "stages": [
       {
         "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "awaited"
+      },
+      {
+        "stage": "inspection",
         "word": "awaited"
       }
     ],
-    "at": "hearing",
+    "at": "development-and-tests",
     "names": {
       "hearing": "ヒアリング",
       "requirements": "要件定義",
       "design": "設計",
-      "development-and-tests": "開発・テスト",
+      "development-and-tests": "記事作成",
       "refactoring": "リファクタリング",
       "inspection": "最終確認"
     }
