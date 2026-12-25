@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="720" height="480" fill="#f5f5f5"/>
-  <rect x="18" y="56" width="434" height="262" rx="8" fill="#e2e2e2"/>
-  <path d="M492,60 H698 V446 H22 V342 H492 Z" fill="#f9ddd6" stroke="#f9ddd6" stroke-width="8" stroke-linejoin="round"/>
-  <text x="133" y="34" fill="#222222" font-size="18" text-anchor="middle">業務</text>
-  <path d="M30,46 H236" fill="none" stroke="#222222" stroke-width="1.2"/>
-  <text x="495" y="34" fill="#222222" font-size="18" text-anchor="middle">コード</text>
-  <path d="M300,46 H690" fill="none" stroke="#222222" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="720" height="500" fill="#f5f5f5"/>
+  <rect x="16" y="14" width="234" height="472" rx="8" fill="#e3e3e3"/>
+  <rect x="286" y="14" width="418" height="472" rx="8" fill="#e3e3e3"/>
+  <text x="133" y="42" fill="#222222" font-size="18" text-anchor="middle">業務</text>
+  <text x="495" y="42" fill="#222222" font-size="18" text-anchor="middle">コード</text>
   <text x="30" y="74" fill="#666666" font-size="14" text-anchor="start">業務フロー</text>
   <text x="300" y="74" fill="#666666" font-size="14" text-anchor="start">利用する側のクラス</text>
   <text x="500" y="74" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
-  <rect x="30" y="84" width="206" height="220" rx="6" fill="#ffffff"/>
-  <rect x="300" y="84" width="140" height="220" rx="6" fill="#ffffff"/>
-  <rect x="500" y="84" width="190" height="220" rx="6" fill="#ffffff"/>
+  <rect x="30" y="84" width="206" height="246" rx="6" fill="#ffffff"/>
+  <rect x="300" y="84" width="140" height="246" rx="6" fill="#ffffff"/>
+  <rect x="500" y="84" width="190" height="246" rx="6" fill="#ffffff"/>
   <text x="44" y="104" fill="#666666" font-size="12" text-anchor="start">与信見直し</text>
   <path d="M48,126 H218" fill="none" stroke="#666666" stroke-width="1.2"/>
   <circle cx="48" cy="126" r="4" fill="#666666"/>
@@ -67,15 +65,19 @@
   <rect x="598" y="230" width="80" height="44" rx="4" fill="#f3d3cc"/>
   <text x="638" y="249" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="638" y="266" fill="#666666" font-size="11" text-anchor="middle">集約</text>
-  <text x="30" y="357" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
-  <rect x="30" y="367" width="206" height="70" rx="6" fill="#ffffff"/>
-  <text x="133" y="397" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
-  <text x="133" y="419" fill="#222222" font-size="13" text-anchor="middle">与信限度額を超えたら受けない</text>
-  <path d="M236,402 H595 V314" fill="none" stroke="#c8361d" stroke-width="2.4"/>
-  <polygon points="589,314 595,304 601,314" fill="#c8361d"/>
-  <text x="415" y="392" fill="#c8361d" font-size="13" text-anchor="middle">型にしてコンパイルで検査</text>
-  <rect x="217" y="305" width="102" height="26" rx="13" fill="#666666"/>
-  <text x="268" y="323" fill="#ffffff" font-size="14" text-anchor="middle">柔軟に変更</text>
-  <rect x="328" y="437" width="64" height="26" rx="13" fill="#c8361d"/>
-  <text x="360" y="455" fill="#ffffff" font-size="14" text-anchor="middle">洗練</text>
+  <text x="30" y="362" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
+  <rect x="30" y="374" width="206" height="98" rx="6" fill="#ffffff"/>
+  <text x="133" y="400" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
+  <text x="133" y="422" fill="#222222" font-size="13" text-anchor="middle">与信限度額を超えたら受けない</text>
+  <path d="M236,423 H595 V340" fill="none" stroke="#c8361d" stroke-width="2.4"/>
+  <polygon points="589,340 595,330 601,340" fill="#c8361d"/>
+  <text x="440" y="412" fill="#c8361d" font-size="13" text-anchor="middle">型にしてコンパイルで検査</text>
+  <rect x="93" y="300" width="80" height="20" rx="10" fill="#666666"/>
+  <text x="133" y="314" fill="#ffffff" font-size="12" text-anchor="middle">柔軟に変更</text>
+  <rect x="330" y="300" width="80" height="20" rx="10" fill="#666666"/>
+  <text x="370" y="314" fill="#ffffff" font-size="12" text-anchor="middle">柔軟に変更</text>
+  <rect x="109" y="442" width="48" height="20" rx="10" fill="#c8361d"/>
+  <text x="133" y="456" fill="#ffffff" font-size="12" text-anchor="middle">洗練</text>
+  <rect x="571" y="300" width="48" height="20" rx="10" fill="#c8361d"/>
+  <text x="595" y="314" fill="#ffffff" font-size="12" text-anchor="middle">洗練</text>
 </svg>
