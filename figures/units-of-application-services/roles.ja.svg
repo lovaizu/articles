@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="720" height="330" fill="#f5f5f5"/>
+  <text x="90" y="42" fill="#666666" font-size="14" text-anchor="middle">入り口</text>
+  <rect x="30" y="60" width="120" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="90" y="85" font-size="14" text-anchor="middle">Web</text>
+  <rect x="30" y="112" width="120" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="90" y="137" font-size="14" text-anchor="middle">モバイル</text>
+  <rect x="30" y="164" width="120" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="90" y="189" font-size="14" text-anchor="middle">CLI</text>
+  <rect x="30" y="216" width="120" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="90" y="241" font-size="14" text-anchor="middle">AIエージェント</text>
+  <path d="M150,80 H180 V236 H150 M150,132 H180 M150,184 H180" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <line x1="180" y1="158" x2="208" y2="158" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="208,152 220,158 208,164" fill="#666666"/>
+  <text x="315" y="42" fill="#666666" font-size="14" text-anchor="middle">利用する側のクラス</text>
+  <rect x="220" y="60" width="190" height="196" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="315" y="154" font-size="14" text-anchor="middle">アプリケーション</text>
+  <text x="315" y="174" font-size="14" text-anchor="middle">サービスなど</text>
+  <line x1="410" y1="158" x2="458" y2="158" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="458,152 470,158 458,164" fill="#666666"/>
+  <text x="580" y="42" fill="#c8361d" font-size="14" text-anchor="middle">ドメインモデル</text>
+  <rect x="470" y="60" width="220" height="196" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="495" y="88" width="170" height="60" rx="6" fill="#f3d3cc"/>
+  <text x="580" y="123" text-anchor="middle">集約</text>
+  <rect x="495" y="168" width="170" height="60" rx="6" fill="#f3d3cc"/>
+  <text x="580" y="203" text-anchor="middle">ドメインサービス</text>
+  <text x="315" y="290" fill="#666666" font-size="13" text-anchor="middle">頼んで進める</text>
+  <text x="580" y="290" fill="#c8361d" font-size="13" text-anchor="middle">業務ルールを持つ</text>
+</svg>

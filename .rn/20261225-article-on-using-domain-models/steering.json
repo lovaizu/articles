@@ -35,7 +35,7 @@
         "Front matter: emoji 🍷, type idea, published false. The title says what the reader takes away, with no lead of a name and a colon."
       ],
       "stage": "development-and-tests",
-      "next": "generator",
+      "next": "evaluator",
       "entry": "01-content"
     },
     {
