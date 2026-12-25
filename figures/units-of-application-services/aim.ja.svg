@@ -40,7 +40,7 @@
   <text x="372" y="213" fill="#222222" font-size="14" text-anchor="middle">OrderService</text>
   <path d="M440,114 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
   <polygon points="520,114 512,109.5 512,118.5" fill="#666666"/>
-  <path d="M440,198 H480 V132 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <path d="M440,198 H466 V132 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
   <polygon points="520,132 512,127.5 512,136.5" fill="#666666"/>
   <path d="M440,218 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
   <polygon points="520,218 512,213.5 512,222.5" fill="#666666"/>
@@ -57,8 +57,9 @@
   <rect x="644" y="184" width="108" height="48" rx="6" fill="#f3d3cc"/>
   <text x="698" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="698" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
-  <rect x="304" y="262" width="256" height="32" rx="16" fill="#666666"/>
-  <text x="432" y="283" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">業務ルールと業務フローを切り離す</text>
+  <path d="M492,66 V262" fill="none" stroke="#666666" stroke-width="2.4"/>
+  <rect x="358" y="262" width="268" height="32" rx="16" fill="#666666"/>
+  <text x="492" y="283" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">利用形態とドメインモデルを切り離す</text>
   <text x="32" y="302" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="32" y="314" width="196" height="46" rx="6" fill="#f3d3cc"/>
   <text x="130" y="333" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
@@ -66,10 +67,10 @@
   <rect x="32" y="368" width="196" height="28" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="130" y="386" fill="#222222" font-size="12" text-anchor="middle" font-weight="bold">＋ 優良顧客は1割まで超過可</text>
   <path d="M520,240 V248 H752 V240" fill="none" stroke="#c8361d" stroke-width="1.4"/>
-  <path d="M238,337 H636 V258" fill="none" stroke="#c8361d" stroke-width="2.4"/>
+  <path d="M238,337 H698 V258" fill="none" stroke="#c8361d" stroke-width="2.4"/>
   <polygon points="228,337 240,330 240,344" fill="#c8361d"/>
-  <polygon points="636,248 629,260 643,260" fill="#c8361d"/>
-  <rect x="304" y="321" width="256" height="32" rx="16" fill="#c8361d"/>
-  <text x="432" y="342" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">業務ルールをそのままコードに表す</text>
-  <text x="432" y="376" fill="#222222" font-size="13" text-anchor="middle">トレーサビリティ</text>
+  <polygon points="698,248 691,260 705,260" fill="#c8361d"/>
+  <rect x="358" y="321" width="268" height="32" rx="16" fill="#c8361d"/>
+  <text x="492" y="342" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">業務ルールをそのままコードに表す</text>
+  <text x="492" y="376" fill="#222222" font-size="13" text-anchor="middle">トレーサビリティ</text>
 </svg>
