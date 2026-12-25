@@ -1,0 +1,5 @@
+The author otherwise spends the review on commas and wording, so mend the whole text of the Japanese article by each condition of rn's refactor-doc best practice, at /home/agent/.claude/plugins/cache/ccpm/rn/0.18.1/domain/best-practices/refactor-doc/best-practice.json: only the 読点 that a sentence needs, the words that its readers use, and sentences that read from the top with no going back. Keep each fact, link, code block, table row, the order of the parts, and the humble tone.
+
+Two places want their meaning mended too.
+1. The first paragraph of the last section no longer names the core domain. The author wants to say there that expressing the core domain, whose rules tend to grow complex, as it is in the source is where this helps most. Say it in a phrase, without saying that a core domain always takes a domain model.
+2. The part on the large scale says that the author picks one class with one method, as it leaves no doubt over which class a new operation goes to. Keep that, and make sure that it reads as the author's own choice among trade-offs, not as the right answer.
