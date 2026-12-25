@@ -24,22 +24,6 @@
   },
   "tasks": [
     {
-      "id": "001",
-      "task": "Write articles/units-of-application-services.md, the Japanese article, with its one figure figures/units-of-application-services/roles.ja.svg and the PNG file images/units-of-application-services/roles.ja.png made from it.",
-      "kind": "article",
-      "rests_on": [
-        "Write the body on the decisions of the steering, which hold the owner's thinking in their words, and the order that the user agreed to: the question of the unit; the premises of DDD, brief and accurate, a sentence or two each; the unit is free to decide, and why; the candidates of the unit by scale, the center of the article, with the trade-off of many classes against large ones, naming, and AI; the same talk for Transaction Scripts; the risks that come to mind and whether each is one; what it gives: the business easy to refine, and its way of working free to change.",
-        "The figure shows the roles of the using side and the domain model: the entrances such as Web, mobile, CLI, and an AI agent, the using class such as an application service that asks and proceeds, and the domain model, whose aggregates and domain services hold the rules. It follows the house style of figures/spot-claude-code-feedback and figures/right-now-ai-team: a light grey ground, plain boxes, one accent, short captions. Leave it plain, with nothing that the text tells as fast.",
-        "Check each statement on DDD at its source, and link the source where a reader would want it. Say of what only a secondary source gives, such as the three kinds of subdomains, no more than that source says. Quote nothing from a book that wasn't opened.",
-        "Write the text so that it meets refactor-doc's conditions from the first, at /home/agent/.claude/plugins/cache/ccpm/rn/0.18.1/domain/best-practices/refactor-doc/best-practice.json, with only the 読点 that a sentence needs, and in the voice of articles/development-built-for-ai.md: ですます調, plain, humble, with a humble close.",
-        "Front matter: emoji 🍷, type idea, published false. The title says what the reader takes away, with no lead of a name and a colon."
-      ],
-      "stage": "development-and-tests",
-      "evaluated": 1,
-      "next": "fixer",
-      "entry": "02-fix"
-    },
-    {
       "id": "004",
       "task": "Mend the text of articles/units-of-application-services.md to meet each necessary condition of rn's refactor-doc best practice, as CLAUDE.md asks before the user reviews it, keeping each of its facts and the thinking.",
       "kind": "article",
