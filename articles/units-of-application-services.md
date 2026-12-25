@@ -98,9 +98,9 @@ Webサイトの使いやすさの分野には[findability](https://www.nngroup.c
 
 | 規模 | 単位 | クラスとメソッドの例 |
 | --- | --- | --- |
-| 小さい | コンテキストごとに1クラス | `OrderingService.placeOrder`<br>`OrderingService.cancelOrder`<br>`OrderingService.checkCredit` |
-| 小さい | 主な集約やドメインサービスごとに1クラス | `OrderService.placeOrder`<br>`OrderService.cancel`<br>`CreditService.check` |
-| 大きい | サブドメインやコンテキストごとに1パッケージ、その中はユースケースごとに1クラス1メソッド | `ordering`パッケージの`PlaceOrder.execute`<br>`ordering`パッケージの`CancelOrder.execute` |
+| 小さい | コンテキスト | `OrderingService.placeOrder`<br>`OrderingService.cancelOrder`<br>`OrderingService.checkCredit` |
+| 小さい | 主な集約やドメインサービス | `OrderService.placeOrder`<br>`OrderService.cancel`<br>`CreditService.check` |
+| 大きい | ユースケース（サブドメインやコンテキストのパッケージに分ける） | `ordering`パッケージの`PlaceOrder.execute`<br>`ordering`パッケージの`CancelOrder.execute` |
 
 単位を選ぶ目安は、呼び出す開発者が使いたい操作をすぐ見つけられるかどうかだと考えています。操作が少ないうちは1クラスにまとまっているほうが見渡しやすくなります。操作が増えてメソッドの一覧から探すようになったら、パッケージで絞り込んでクラス名で見つけるほうが早くなります。
 
