@@ -76,8 +76,7 @@
   <rect x="598" y="262" width="80" height="44" rx="4" fill="#f3d3cc"/>
   <text x="638" y="281" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="638" y="298" fill="#666666" font-size="11" text-anchor="middle">集約</text>
-  <text x="235" y="400" fill="#222222" font-size="18" text-anchor="middle" font-weight="bold">業務の進め方を柔軟に変更できる</text>
-  <text x="235" y="422" fill="#222222" font-size="13" text-anchor="middle">業務ルールを変えずにフローとクラスを組み替えられる</text>
+  <text x="235" y="408" fill="#222222" font-size="16" text-anchor="middle" font-weight="bold">業務ルールを変えずに業務フローを柔軟に変更できる</text>
   <text x="30" y="478" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="30" y="488" width="206" height="96" rx="6" fill="#ffffff"/>
   <text x="133" y="509" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
@@ -88,6 +87,5 @@
   <polygon points="589,380 595,370 601,380" fill="#c8361d"/>
   <text x="432" y="526" fill="#c8361d" font-size="14" text-anchor="middle">型で業務ルールを表現</text>
   <text x="432" y="556" fill="#c8361d" font-size="13" text-anchor="middle">コンパイルで検査</text>
-  <text x="360" y="614" fill="#c8361d" font-size="18" text-anchor="middle" font-weight="bold">業務ルールを洗練できる</text>
-  <text x="360" y="636" fill="#222222" font-size="13" text-anchor="middle">フローとクラスを変えずにドメインモデルだけ直せばよい</text>
+  <text x="360" y="624" fill="#c8361d" font-size="16" text-anchor="middle" font-weight="bold">業務フローを変えずに業務ルールを洗練できる</text>
 </svg>
