@@ -57,8 +57,9 @@
   <rect x="644" y="184" width="108" height="48" rx="6" fill="#f3d3cc"/>
   <text x="698" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="698" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
-  <path d="M492,66 V252" fill="none" stroke="#999999" stroke-width="1.4"/>
-  <text x="304" y="272" fill="#666666" font-size="14" text-anchor="start">利用形態とドメインモデルを切り離す</text>
+  <path d="M492,66 V292" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="304" y="268" fill="#666666" font-size="14" text-anchor="start">利用形態と</text>
+  <text x="304" y="288" fill="#666666" font-size="14" text-anchor="start">ドメインモデルを切り離す</text>
   <text x="32" y="302" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="32" y="314" width="196" height="46" rx="6" fill="#f3d3cc"/>
   <text x="130" y="333" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
@@ -66,9 +67,8 @@
   <rect x="32" y="368" width="196" height="28" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="130" y="386" fill="#222222" font-size="12" text-anchor="middle" font-weight="bold">＋ 優良顧客は1割まで超過可</text>
   <path d="M520,240 V248 H752 V240" fill="none" stroke="#c8361d" stroke-width="1.4"/>
-  <path d="M234,337 H698 V254" fill="none" stroke="#c8361d" stroke-width="1.4"/>
+  <path d="M234,337 H636 V254" fill="none" stroke="#c8361d" stroke-width="1.4"/>
   <polygon points="228,337 236,332.5 236,341.5" fill="#c8361d"/>
-  <polygon points="698,248 693.5,256 702.5,256" fill="#c8361d"/>
-  <text x="686" y="326" fill="#c8361d" font-size="14" text-anchor="end">業務ルールをそのままコードに表す</text>
-  <text x="686" y="359" fill="#c8361d" font-size="12" text-anchor="end">トレーサビリティ</text>
+  <polygon points="636,248 631.5,256 640.5,256" fill="#c8361d"/>
+  <text x="636" y="361" fill="#c8361d" font-size="14" text-anchor="end">業務ルールをそのままコードに表す</text>
 </svg>
