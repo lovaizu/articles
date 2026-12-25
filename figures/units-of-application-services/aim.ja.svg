@@ -58,8 +58,8 @@
   <text x="698" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="698" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
   <path d="M492,66 V262" fill="none" stroke="#666666" stroke-width="2.4"/>
-  <rect x="358" y="262" width="268" height="32" rx="16" fill="#666666"/>
-  <text x="492" y="283" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">利用形態とドメインモデルを切り離す</text>
+  <rect x="304" y="262" width="268" height="32" rx="16" fill="#666666"/>
+  <text x="438" y="283" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">利用形態とドメインモデルを切り離す</text>
   <text x="32" y="302" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="32" y="314" width="196" height="46" rx="6" fill="#f3d3cc"/>
   <text x="130" y="333" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
@@ -70,7 +70,7 @@
   <path d="M238,337 H698 V258" fill="none" stroke="#c8361d" stroke-width="2.4"/>
   <polygon points="228,337 240,330 240,344" fill="#c8361d"/>
   <polygon points="698,248 691,260 705,260" fill="#c8361d"/>
-  <rect x="358" y="321" width="268" height="32" rx="16" fill="#c8361d"/>
-  <text x="492" y="342" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">業務ルールをそのままコードに表す</text>
-  <text x="492" y="376" fill="#222222" font-size="13" text-anchor="middle">トレーサビリティ</text>
+  <rect x="304" y="321" width="268" height="32" rx="16" fill="#c8361d"/>
+  <text x="438" y="342" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">業務ルールをそのままコードに表す</text>
+  <text x="438" y="376" fill="#222222" font-size="13" text-anchor="middle">トレーサビリティ</text>
 </svg>
