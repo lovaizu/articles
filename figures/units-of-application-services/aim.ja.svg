@@ -85,6 +85,6 @@
   <text x="133" y="563" fill="#222222" font-size="12" text-anchor="middle" font-weight="bold">＋ 優良顧客は1割まで超過可</text>
   <path d="M236,536 H595 V380" fill="none" stroke="#c8361d" stroke-width="2.4"/>
   <polygon points="589,380 595,370 601,380" fill="#c8361d"/>
-  <text x="432" y="526" fill="#c8361d" font-size="14" text-anchor="middle">型で業務ルールを表現</text>
+  <text x="432" y="526" fill="#c8361d" font-size="14" text-anchor="middle">型で表現</text>
   <text x="360" y="625" fill="#c8361d" font-size="19" text-anchor="middle" font-weight="bold">事業の競争力を高め続けられる</text>
 </svg>
