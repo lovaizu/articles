@@ -58,7 +58,7 @@
   <text x="674" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
   <text x="674" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
   <path d="M468,66 V280" fill="none" stroke="#999999" stroke-width="1.4"/>
-  <text x="416" y="272" fill="#666666" font-size="14" text-anchor="end">利用形態とドメインモデルを切り離す</text>
+  <text x="460" y="272" fill="#666666" font-size="14" text-anchor="end">利用形態とドメインモデルを切り離す</text>
   <text x="32" y="302" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="32" y="314" width="196" height="46" rx="6" fill="#f3d3cc"/>
   <text x="130" y="333" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
