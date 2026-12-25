@@ -1,0 +1,81 @@
+{
+ "goals": {
+  "article": {
+   "what": "A reader who meets the article in a feed, a search, or a post on social media sees from its title and the opening shown with it that its subject is one they care about and what the article gives them, and when they finish it, the author's thinking has reached them as the author means it, they want to try it in their own work if they agree with it, and they've learned what kind of person the author is and how the author works.",
+   "critical_success_factors": [
+    {
+     "what": "The reader sees from the title and the opening shown with it that the article's subject is one they care about and what the article gives them.",
+     "necessary_conditions": [
+      {
+       "id": "N1",
+       "about": "title, body",
+       "what": "Does the title state, in a short statement or noun phrase that reads naturally and one way only, what the article's subject is and what the readers who care about it take away from it, in the words that those readers search by, and do the title and the opening that a feed or a link preview shows with it, such as a description or the first lines of the body, make sense together on their own in a feed, a search, or a post on social media?"
+      }
+     ]
+    },
+    {
+     "what": "The reader reads the article to its end, and the author's thinking reaches them as the author means it.",
+     "necessary_conditions": [
+      {
+       "id": "N2",
+       "about": "title, body",
+       "what": "Does each part of the article serve one thinking of the author's, which the title leads into and a reader who finishes can say back in a sentence or two, or show how the author works?"
+      },
+      {
+       "id": "N3",
+       "about": "title, body",
+       "what": "Does the article say each thing in words that its intended reader knows, with each term that they don't know explained in a few words at its first use?"
+      }
+     ]
+    },
+    {
+     "what": "The reader can weigh the author's thinking and its reasons, and, if they agree with it, wants to try it in their own work.",
+     "necessary_conditions": [
+      {
+       "id": "N4",
+       "about": "body",
+       "what": "Does the author's thinking come from what the author thinks and feels about the subject, drawn out of the author and put into words that the author confirmed, and from an understanding of the subject as a whole, of how its parts connect, what each aims at and why, and what they make up for in each other, built on the best practices of its field and on the known ideas and facts that fit it, used as they are, so that the article tells the reader what a description of the parts doesn't?"
+      },
+      {
+       "id": "N5",
+       "about": "body",
+       "what": "Does the article give the intended reader something to take away into their own work that they don't already have from the known ideas it uses, such as known ideas put together into a new whole, put to work in a new kind of work, or tried in the author's own work, and does it hold a comparison with another tool, method, or article only where it takes on a head-on rival, saying there where the subject differs and why?"
+      },
+      {
+       "id": "N6",
+       "about": "body",
+       "what": "Does each claim that the thinking rests on come with a reason that the reader can see or weigh, such as a case from the author's work, an excerpt, a run, or a source, or read as the author's judgment where it rests on nothing else?"
+      },
+      {
+       "id": "N7",
+       "about": "body",
+       "what": "Is each fact that the article states, such as a date, a name, a number, or what a source says, true as its source or the author's own records show it?"
+      },
+      {
+       "id": "N8",
+       "about": "body",
+       "what": "Does each source and each common idea that the article leans on, such as a law, a principle, or a known study, read as its field reads it, or does the article say where it departs from that reading and why?"
+      }
+     ]
+    },
+    {
+     "what": "The reader learns what kind of person the author is and how the author works.",
+     "necessary_conditions": [
+      {
+       "id": "N9",
+       "about": "body",
+       "what": "Can the reader tell from the article what the author values in their work and how they work, from what the author decided and why, told in the author's first person, with a case of the author's own where the owner wants one?"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "outcome": "Developers who work with DDD choose the unit of the classes that use a domain model by a rule that suits their scale, without spending their time wondering over it, and come to know the owner as one to trust with design.",
+ "solution": "An article in Japanese on Zenn and in English on dev.to that gives the premises of DDD briefly and accurately, then says that the unit is free to decide once one rule is chosen by scale and kept, shows the candidates of the unit by scale, and answers the risks that come to mind, with posts on X and LinkedIn that lead to it.",
+ "assumptions": [
+  "A reader finds in the candidates the unit that suits their own scale.",
+  "A reader who knows DDD finds no term used wrongly.",
+  "A reader takes it as one way of thinking offered with respect, not as a rule laid on them."
+ ]
+}
