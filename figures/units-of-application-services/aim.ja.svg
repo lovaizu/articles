@@ -1,25 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="Noto Sans JP" font-size="16" fill="#222222">
-  <rect width="720" height="290" fill="#f5f5f5"/>
-  <text x="360" y="42" fill="#c8361d" font-size="16" text-anchor="middle">DDDで目指すもの</text>
-  <rect x="24" y="70" width="200" height="80" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="124" y="104" text-anchor="middle">ドメインモデル</text>
-  <text x="124" y="128" fill="#666666" font-size="13" text-anchor="middle">業務ルールをありのまま表す</text>
-  <line x1="224" y1="110" x2="252" y2="110" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="252,104 264,110 252,116" fill="#666666"/>
-  <rect x="264" y="70" width="170" height="80" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="349" y="104" text-anchor="middle">業務そのものを</text>
-  <text x="349" y="128" text-anchor="middle">洗練しやすい</text>
-  <rect x="24" y="170" width="200" height="80" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="124" y="204" text-anchor="middle">利用する側のクラス</text>
-  <text x="124" y="228" fill="#666666" font-size="13" text-anchor="middle">業務の進め方を受け持つ</text>
-  <line x1="224" y1="210" x2="252" y2="210" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="252,204 264,210 252,216" fill="#666666"/>
-  <rect x="264" y="170" width="170" height="80" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="349" y="204" text-anchor="middle">業務の進め方を</text>
-  <text x="349" y="228" text-anchor="middle">自由に変えられる</text>
-  <path d="M434,110 H464 V210 H434 M464,160 H484" fill="none" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="484,154 496,160 484,166" fill="#666666"/>
-  <rect x="496" y="110" width="200" height="100" rx="6" fill="#f3d3cc" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="596" y="154" text-anchor="middle">システムが業務を</text>
-  <text x="596" y="178" text-anchor="middle">前に進める力になる</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Noto Sans JP" font-size="16" fill="#222222">
+  <rect width="720" height="330" fill="#f5f5f5"/>
+  <text x="180" y="42" fill="#666666" font-size="16" text-anchor="middle">業務の足かせになるシステム</text>
+  <text x="530" y="42" fill="#c8361d" font-size="16" text-anchor="middle">業務を前に進める力になるシステム</text>
+  <rect x="30" y="64" width="300" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="105" y="96" font-size="14" text-anchor="middle">画面</text>
+  <rect x="200" y="74" width="115" height="34" rx="6" fill="#f3d3cc"/>
+  <text x="257.5" y="96.0" font-size="14" text-anchor="middle">業務ルール</text>
+  <rect x="370" y="64" width="130" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="435" y="96" font-size="14" text-anchor="middle">画面</text>
+  <rect x="30" y="132" width="300" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="105" y="164" font-size="14" text-anchor="middle">モバイル</text>
+  <rect x="200" y="142" width="115" height="34" rx="6" fill="#f3d3cc"/>
+  <text x="257.5" y="164.0" font-size="14" text-anchor="middle">業務ルール</text>
+  <rect x="370" y="132" width="130" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="435" y="164" font-size="14" text-anchor="middle">モバイル</text>
+  <rect x="30" y="200" width="300" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="105" y="232" font-size="14" text-anchor="middle">AIエージェント</text>
+  <rect x="200" y="210" width="115" height="34" rx="6" fill="#f3d3cc"/>
+  <text x="257.5" y="232.0" font-size="14" text-anchor="middle">業務ルール</text>
+  <rect x="370" y="200" width="130" height="54" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="435" y="232" font-size="14" text-anchor="middle">AIエージェント</text>
+  <path d="M500,91 H526 V227 H500 M500,159 H538" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="538,153 550,159 538,165" fill="#666666"/>
+  <rect x="550" y="64" width="140" height="190" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <text x="620" y="98" fill="#c8361d" font-size="14" text-anchor="middle">ドメインモデル</text>
+  <rect x="562" y="142" width="116" height="34" rx="6" fill="#f3d3cc"/>
+  <text x="620.0" y="164.0" font-size="14" text-anchor="middle">業務ルール</text>
+  <text x="180" y="290" fill="#666666" font-size="14" text-anchor="middle">新しい進め方を足すたびにルールも書く</text>
+  <text x="530" y="290" fill="#c8361d" font-size="14" text-anchor="middle">新しい進め方だけを足せる</text>
 </svg>
