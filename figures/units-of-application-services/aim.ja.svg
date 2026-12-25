@@ -1,67 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="720" height="560" fill="#f5f5f5"/>
-  <text x="30.0" y="40" fill="#666666" font-size="14" text-anchor="start">業務の言葉</text>
-  <rect x="30" y="52" width="660" height="46" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <rect x="165.5" y="64" width="83.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="169.5" y="81" fill="#222222" font-size="15" text-anchor="start">注文の合計</text>
-  <text x="250.5" y="81" fill="#222222" font-size="15" text-anchor="start">が</text>
-  <rect x="267.5" y="64" width="128.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="271.5" y="81" fill="#222222" font-size="15" text-anchor="start">顧客の与信限度額</text>
-  <text x="397.5" y="81" fill="#222222" font-size="15" text-anchor="start">を</text>
-  <rect x="414.5" y="64" width="68.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="418.5" y="81" fill="#222222" font-size="15" text-anchor="start">超えたら</text>
-  <rect x="484.5" y="64" width="68.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="488.5" y="81" fill="#222222" font-size="15" text-anchor="start">受けない</text>
-  <text x="30.0" y="150" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
-  <rect x="30" y="162" width="660" height="88" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="112.9" y="192" fill="#222222" font-size="14" text-anchor="start">if (</text>
-  <rect x="131.1" y="175" width="77.4" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="135.1" y="192" fill="#222222" font-size="14" text-anchor="start">注文.合計()</text>
-  <text x="210.5" y="192" fill="#222222" font-size="14" text-anchor="start">.</text>
-  <rect x="216.4" y="175" width="50.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="220.4" y="192" fill="#222222" font-size="14" text-anchor="start">超える</text>
-  <text x="268.4" y="192" fill="#222222" font-size="14" text-anchor="start">(</text>
-  <rect x="275.1" y="175" width="119.4" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="279.1" y="192" fill="#222222" font-size="14" text-anchor="start">顧客.与信限度額()</text>
-  <text x="396.5" y="192" fill="#222222" font-size="14" text-anchor="start">)) throw new </text>
-  <rect x="483.8" y="175" width="106.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="487.8" y="192" fill="#222222" font-size="14" text-anchor="start">与信限度額超過</text>
-  <text x="591.8" y="192" fill="#222222" font-size="14" text-anchor="start">();</text>
-  <path d="M207.0,88 V104 L169.8,160 V175" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <path d="M331.5,88 V104 L334.8,160 V175" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <path d="M448.5,88 V104 L241.4,160 V175" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <path d="M518.5,88 V104 L536.8,160 V175" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <text x="112.9" y="230" fill="#222222" font-size="14" text-anchor="start">return new </text>
-  <rect x="189.6" y="213" width="92.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="193.6" y="230" fill="#222222" font-size="14" text-anchor="start">与信済み注文</text>
-  <text x="283.6" y="230" fill="#222222" font-size="14" text-anchor="start">(注文);</text>
-  <text x="674.0" y="230" fill="#c8361d" font-size="13" text-anchor="end">業務が変わったら直すコードを言葉からたどれる</text>
-  <text x="30.0" y="302" fill="#666666" font-size="14" text-anchor="start">利用する側のクラス</text>
-  <rect x="30" y="314" width="320" height="46" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <rect x="370" y="314" width="320" height="46" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="66.0" y="342" fill="#222222" font-size="14" text-anchor="start">注文リポジトリ.追加する(</text>
-  <rect x="230.6" y="325" width="92.0" height="24" rx="4" fill="#f3d3cc"/>
-  <text x="234.6" y="342" fill="#222222" font-size="14" text-anchor="start">与信済み注文</text>
-  <text x="324.6" y="342" fill="#222222" font-size="14" text-anchor="start">);</text>
-  <text x="406.0" y="342" fill="#222222" font-size="14" text-anchor="start">注文リポジトリ.追加する(注文);</text>
-  <path d="M42,337 L48,344 L58,330" fill="none" stroke="#666666" stroke-width="3"/>
-  <path d="M382,331 L394,343 M394,331 L382,343" stroke="#c8361d" stroke-width="3"/>
-  <path d="M235.6,237 V262 L276.6,290 V313" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <polygon points="270.6,314 276.6,324 282.6,314" fill="#c8361d"/>
-  <text x="530.0" y="382" fill="#c8361d" font-size="13" text-anchor="middle">与信判定を忘れるとコンパイルが通らない</text>
-  <rect x="30" y="410" width="100" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="80.0" y="435" fill="#222222" font-size="13" text-anchor="middle">画面</text>
-  <line x1="80.0" y1="410" x2="80.0" y2="370" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="74.0,371 80.0,361 86.0,371" fill="#666666"/>
-  <rect x="140" y="410" width="100" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="190.0" y="435" fill="#222222" font-size="13" text-anchor="middle">モバイル</text>
-  <line x1="190.0" y1="410" x2="190.0" y2="370" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="184.0,371 190.0,361 196.0,371" fill="#666666"/>
-  <rect x="250" y="410" width="100" height="40" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="300.0" y="435" fill="#222222" font-size="13" text-anchor="middle">AIエージェント</text>
-  <line x1="300.0" y1="410" x2="300.0" y2="370" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="294.0,371 300.0,361 306.0,371" fill="#666666"/>
-  <text x="370.0" y="435" fill="#c8361d" font-size="13" text-anchor="start">新しい進め方を足してもルールはそのまま</text>
-  <rect x="30" y="482" width="660" height="50" rx="6" fill="#c8361d"/>
-  <text x="360.0" y="513" fill="#ffffff" font-size="16" text-anchor="middle">業務も進め方もすぐ変えられるから、システムが事業の推進役になる</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="720" height="460" fill="#f5f5f5"/>
+  <text x="100" y="42" fill="#666666" font-size="14" text-anchor="middle">ドメインの用語</text>
+  <text x="355" y="42" fill="#c8361d" font-size="14" text-anchor="middle">コード（ドメインモデル）</text>
+  <text x="615" y="42" fill="#666666" font-size="14" text-anchor="middle">業務の進め方</text>
+  <rect x="30" y="58" width="140" height="164" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <rect x="270" y="58" width="170" height="164" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="50" y="72" width="100" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="100.0" y="95" fill="#222222" font-size="14" text-anchor="middle">顧客</text>
+  <rect x="290" y="72" width="130" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="355.0" y="95" fill="#222222" font-size="14" text-anchor="middle">class 顧客</text>
+  <path d="M150,90 H290" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <rect x="50" y="122" width="100" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="100.0" y="145" fill="#222222" font-size="14" text-anchor="middle">注文</text>
+  <rect x="290" y="122" width="130" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="355.0" y="145" fill="#222222" font-size="14" text-anchor="middle">class 注文</text>
+  <path d="M150,140 H290" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <rect x="50" y="172" width="100" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="100.0" y="195" fill="#222222" font-size="14" text-anchor="middle">出荷</text>
+  <rect x="290" y="172" width="130" height="36" rx="4" fill="#f3d3cc"/>
+  <text x="355.0" y="195" fill="#222222" font-size="14" text-anchor="middle">class 出荷</text>
+  <path d="M150,190 H290" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <rect x="174" y="102" width="92" height="26" fill="#f5f5f5"/>
+  <text x="220" y="120" fill="#c8361d" font-size="11" text-anchor="middle">トレーサビリティ</text>
+  <rect x="540" y="58" width="150" height="48" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="615" y="87" fill="#222222" font-size="14" text-anchor="middle">画面</text>
+  <path d="M540,82 H452" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="452,76 442,82 452,88" fill="#666666"/>
+  <rect x="540" y="116" width="150" height="48" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="615" y="145" fill="#222222" font-size="14" text-anchor="middle">モバイル</text>
+  <path d="M540,140 H452" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="452,134 442,140 452,146" fill="#666666"/>
+  <rect x="540" y="174" width="150" height="48" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="615" y="203" fill="#222222" font-size="14" text-anchor="middle">AIエージェント</text>
+  <path d="M540,198 H452" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="452,192 442,198 452,204" fill="#666666"/>
+  <path d="M355,222 V250" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="349,252 355,262 361,252" fill="#c8361d"/>
+  <rect x="270" y="262" width="170" height="52" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <path d="M286,288 L293,296 L306,278" fill="none" stroke="#c8361d" stroke-width="3"/>
+  <text x="368" y="293" fill="#222222" font-size="13" text-anchor="middle">コンパイルで検査</text>
+  <text x="367" y="244" fill="#c8361d" font-size="12" text-anchor="start">業務ルールは型</text>
+  <path d="M355,314 V334 H100 V234" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="94,234 100,224 106,234" fill="#c8361d"/>
+  <rect x="146" y="322" width="108" height="24" fill="#f5f5f5"/>
+  <text x="200" y="340" fill="#c8361d" font-size="16" text-anchor="middle">業務を洗練</text>
+  <text x="615" y="254" fill="#c8361d" font-size="16" text-anchor="middle">最新技術に合わせて</text>
+  <text x="615" y="278" fill="#c8361d" font-size="16" text-anchor="middle">柔軟に変更</text>
+  <rect x="150" y="384" width="140" height="48" rx="6" fill="#e4e4e4" stroke="#666666" stroke-width="1.2"/>
+  <text x="220" y="414" fill="#666666" font-size="18" text-anchor="middle">足かせ</text>
+  <path d="M306,408 H416" fill="none" stroke="#c8361d" stroke-width="4"/>
+  <polygon points="412,396 434,408 412,420" fill="#c8361d"/>
+  <rect x="450" y="384" width="140" height="48" rx="6" fill="#c8361d"/>
+  <text x="520" y="414" fill="#ffffff" font-size="18" text-anchor="middle">推進役</text>
+  <text x="360" y="398" fill="#222222" font-size="13" text-anchor="middle">システム</text>
 </svg>
