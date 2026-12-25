@@ -14,6 +14,8 @@ DDD（ドメイン駆動設計）のアプリケーションサービスとは�
 
 ## 業務ルールはドメインモデルが持つ
 
+![DDDの全体像の図。戦略的設計はサブドメインとコンテキストを決め、コンテキストどうしの関係をコンテキストマップに表す。戦術的設計は1つのコンテキストの中に集約とドメインサービスを作る](/images/units-of-application-services/design.ja.png)
+
 まず前提になるDDDの考え方を短くまとめます。DDDには戦略的設計と戦術的設計があります。[Microsoftのガイド](https://learn.microsoft.com/ja-jp/azure/architecture/microservices/model/domain-analysis)によると、戦略的設計ではシステムの大きな構造を決め、戦術的設計ではドメインモデルを作ります。
 
 戦略的設計には次のような考え方があります。
