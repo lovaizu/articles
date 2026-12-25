@@ -1,82 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="356" viewBox="0 0 720 356" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="720" height="356" fill="#f5f5f5"/>
-  <text x="108.0" y="34" fill="#222222" font-size="18" text-anchor="middle">業務</text>
-  <path d="M20,46 H196" fill="none" stroke="#222222" stroke-width="1.2"/>
-  <text x="406.0" y="34" fill="#222222" font-size="18" text-anchor="middle">コード</text>
-  <path d="M236,46 H576" fill="none" stroke="#222222" stroke-width="1.2"/>
-  <text x="653.0" y="34" fill="#222222" font-size="18" text-anchor="middle">業務</text>
-  <path d="M606,46 H700" fill="none" stroke="#222222" stroke-width="1.2"/>
-  <text x="108.0" y="72" fill="#666666" font-size="14" text-anchor="middle">業務の進め方</text>
-  <rect x="20" y="84" width="176" height="220" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="301.0" y="72" fill="#666666" font-size="14" text-anchor="middle">利用する側のクラス</text>
-  <rect x="236" y="84" width="130" height="220" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
-  <text x="486.0" y="72" fill="#c8361d" font-size="14" text-anchor="middle">ドメインモデル</text>
-  <rect x="396" y="84" width="180" height="220" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="653.0" y="72" fill="#c8361d" font-size="14" text-anchor="middle">業務ルール</text>
-  <rect x="606" y="84" width="94" height="220" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="32" y="104" fill="#666666" font-size="12" text-anchor="start">与信見直し</text>
-  <path d="M36,126 H184" fill="none" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="36" cy="126" r="4" fill="#666666"/>
-  <rect x="48" y="118" width="26" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <rect x="106" y="118" width="26" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <rect x="148" y="118" width="26" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
-  <polygon points="81,126 90,117 99,126 90,135" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="184" cy="126" r="4" fill="#ffffff" stroke="#666666" stroke-width="2"/>
-  <text x="32" y="172" fill="#666666" font-size="12" text-anchor="start">注文変更</text>
-  <path d="M36,194 H184" fill="none" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="36" cy="194" r="4" fill="#666666"/>
-  <rect x="48" y="186" width="26" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
-  <rect x="106" y="186" width="26" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
-  <rect x="148" y="186" width="26" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="81,194 90,185 99,194 90,203" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="184" cy="194" r="4" fill="#ffffff" stroke="#666666" stroke-width="2"/>
-  <text x="32" y="240" fill="#666666" font-size="12" text-anchor="start">受注</text>
-  <path d="M36,262 H184" fill="none" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="36" cy="262" r="4" fill="#666666"/>
-  <rect x="48" y="254" width="26" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <rect x="106" y="254" width="26" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
-  <rect x="148" y="254" width="26" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <polygon points="81,262 90,253 99,262 90,271" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
-  <circle cx="184" cy="262" r="4" fill="#ffffff" stroke="#666666" stroke-width="2"/>
-  <path d="M161,118 V110 H196 C222,110 212,134 236,134" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <polygon points="236,128 246,134 236,140" fill="#c8361d"/>
-  <path d="M61,186 V178 H196 C222,178 212,150 236,150" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <polygon points="236,144 246,150 236,156" fill="#c8361d"/>
-  <path d="M119,202 V212 H196 C222,212 212,244 236,244" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <polygon points="236,238 246,244 236,250" fill="#c8361d"/>
-  <path d="M119,270 V282 H196 C222,282 212,260 236,260" fill="none" stroke="#c8361d" stroke-width="1.6"/>
-  <polygon points="236,254 246,260 236,266" fill="#c8361d"/>
-  <rect x="246" y="120" width="110" height="44" rx="4" fill="#eeeeee"/>
-  <text x="301.0" y="147" fill="#222222" font-size="14" text-anchor="middle">CreditService</text>
-  <rect x="246" y="230" width="110" height="44" rx="4" fill="#eeeeee"/>
-  <text x="301.0" y="257" fill="#222222" font-size="14" text-anchor="middle">OrderService</text>
-  <path d="M356,142 H411" fill="none" stroke="#666666" stroke-width="1.6"/>
-  <polygon points="411,136 421,142 411,148" fill="#666666"/>
-  <path d="M356,242 H381 V156 H411" fill="none" stroke="#666666" stroke-width="1.6"/>
-  <polygon points="411,150 421,156 411,162" fill="#666666"/>
-  <path d="M356,258 H396" fill="none" stroke="#666666" stroke-width="1.6"/>
-  <polygon points="396,252 406,258 396,264" fill="#666666"/>
-  <rect x="421" y="120" width="130" height="44" rx="4" fill="#f3d3cc"/>
-  <text x="486.0" y="139" fill="#222222" font-size="14" text-anchor="middle">CreditCheck</text>
-  <text x="486.0" y="156" fill="#666666" font-size="11" text-anchor="middle">ドメインサービス</text>
-  <path d="M446,164 V220" fill="none" stroke="#666666" stroke-width="1.6"/>
-  <polygon points="440,220 446,230 452,220" fill="#666666"/>
-  <path d="M528,164 V220" fill="none" stroke="#666666" stroke-width="1.6"/>
-  <polygon points="522,220 528,230 534,220" fill="#666666"/>
-  <rect x="406" y="230" width="76" height="44" rx="4" fill="#f3d3cc"/>
-  <text x="444.0" y="249" fill="#222222" font-size="14" text-anchor="middle">Order</text>
-  <text x="444.0" y="266" fill="#666666" font-size="11" text-anchor="middle">集約</text>
-  <rect x="490" y="230" width="76" height="44" rx="4" fill="#f3d3cc"/>
-  <text x="528.0" y="249" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
-  <text x="528.0" y="266" fill="#666666" font-size="11" text-anchor="middle">集約</text>
-  <text x="653" y="154" fill="#222222" font-size="13" text-anchor="middle">注文の合計が</text>
-  <text x="653" y="176" fill="#222222" font-size="13" text-anchor="middle">顧客の</text>
-  <text x="653" y="198" fill="#222222" font-size="13" text-anchor="middle">与信限度額を</text>
-  <text x="653" y="220" fill="#222222" font-size="13" text-anchor="middle">超えたら</text>
-  <text x="653" y="242" fill="#222222" font-size="13" text-anchor="middle">受けない</text>
-  <path d="M606,194 H588" fill="none" stroke="#c8361d" stroke-width="2.4"/>
-  <polygon points="586,188 576,194 586,200" fill="#c8361d"/>
-  <text x="108" y="330" fill="#c8361d" font-size="14" text-anchor="middle">柔軟に変更</text>
-  <text x="486" y="330" fill="#c8361d" font-size="14" text-anchor="middle">型にしてコンパイルで検査</text>
-  <text x="653" y="330" fill="#c8361d" font-size="14" text-anchor="middle">洗練</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="472" viewBox="0 0 720 472" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="720" height="472" fill="#f5f5f5"/>
+  <text x="173" y="36" fill="#222222" font-size="18" text-anchor="middle">業務</text>
+  <text x="550" y="36" fill="#222222" font-size="18" text-anchor="middle">コード</text>
+  <text x="30" y="74" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
+  <text x="316" y="74" fill="#c8361d" font-size="12" text-anchor="end">洗練</text>
+  <text x="410" y="74" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
+  <text x="690" y="74" fill="#c8361d" font-size="12" text-anchor="end">型にしてコンパイルで検査</text>
+  <rect x="30" y="84" width="286" height="146" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="410" y="84" width="280" height="146" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
+  <text x="173" y="151" fill="#222222" font-size="14" text-anchor="middle">注文の合計が顧客の与信限度額を</text>
+  <text x="173" y="175" fill="#222222" font-size="14" text-anchor="middle">超えたら受けない</text>
+  <path d="M316,157 H400" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="400,151 410,157 400,163" fill="#c8361d"/>
+  <rect x="469" y="96" width="150" height="44" rx="4" fill="#f3d3cc"/>
+  <text x="544.0" y="115" fill="#222222" font-size="14" text-anchor="middle">CreditCheck</text>
+  <text x="544.0" y="132" fill="#666666" font-size="11" text-anchor="middle">ドメインサービス</text>
+  <rect x="424" y="172" width="104" height="44" rx="4" fill="#f3d3cc"/>
+  <text x="476.0" y="191" fill="#222222" font-size="14" text-anchor="middle">Order</text>
+  <text x="476.0" y="208" fill="#666666" font-size="11" text-anchor="middle">集約</text>
+  <rect x="560" y="172" width="104" height="44" rx="4" fill="#f3d3cc"/>
+  <text x="612.0" y="191" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
+  <text x="612.0" y="208" fill="#666666" font-size="11" text-anchor="middle">集約</text>
+  <path d="M500,140 V162" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="494,162 500,172 506,162" fill="#666666"/>
+  <path d="M588,140 V162" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="582,162 588,172 594,162" fill="#666666"/>
+  <rect x="30" y="262" width="286" height="164" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <rect x="410" y="262" width="280" height="164" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+  <text x="30" y="448" fill="#666666" font-size="14" text-anchor="start">業務の進め方</text>
+  <text x="316" y="448" fill="#c8361d" font-size="12" text-anchor="end">柔軟に変更</text>
+  <text x="410" y="448" fill="#666666" font-size="14" text-anchor="start">利用する側のクラス</text>
+  <text x="42" y="294" fill="#666666" font-size="12" text-anchor="start">受注</text>
+  <path d="M122,290 H298" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="122" cy="290" r="5" fill="#666666"/>
+  <rect x="138" y="282" width="28" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <rect x="206" y="282" width="28" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <rect x="250" y="282" width="28" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
+  <polygon points="177,290 186,281 195,290 186,299" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="298" cy="290" r="5" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <text x="42" y="346" fill="#666666" font-size="12" text-anchor="start">注文変更</text>
+  <path d="M122,342 H298" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="122" cy="342" r="5" fill="#666666"/>
+  <rect x="138" y="334" width="28" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="206" y="334" width="28" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="250" y="334" width="28" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="177,342 186,333 195,342 186,351" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="298" cy="342" r="5" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <text x="42" y="398" fill="#666666" font-size="12" text-anchor="start">与信見直し</text>
+  <path d="M122,394 H298" fill="none" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="122" cy="394" r="5" fill="#666666"/>
+  <rect x="138" y="386" width="28" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <rect x="206" y="386" width="28" height="16" rx="3" fill="#c8361d" stroke="#c8361d" stroke-width="1.2"/>
+  <rect x="250" y="386" width="28" height="16" rx="3" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <polygon points="177,394 186,385 195,394 186,403" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+  <circle cx="298" cy="394" r="5" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <path d="M264,282 V274 H330 C380,274 390,294 444,294" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="444,288 454,294 444,300" fill="#c8361d"/>
+  <path d="M220,334 V318 H330 C380,318 390,312 444,312" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="444,306 454,312 444,318" fill="#c8361d"/>
+  <path d="M152,350 V366 H330 C380,366 390,372 444,372" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="444,366 454,372 444,378" fill="#c8361d"/>
+  <path d="M220,402 V412 H330 C380,412 390,390 444,390" fill="none" stroke="#c8361d" stroke-width="1.6"/>
+  <polygon points="444,384 454,390 444,396" fill="#c8361d"/>
+  <rect x="454" y="281" width="180" height="44" rx="4" fill="#eeeeee"/>
+  <text x="544.0" y="308" fill="#222222" font-size="14" text-anchor="middle">OrderService</text>
+  <rect x="454" y="359" width="180" height="44" rx="4" fill="#eeeeee"/>
+  <text x="544.0" y="386" fill="#222222" font-size="14" text-anchor="middle">CreditService</text>
+  <path d="M476,281 V226" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="470,226 476,216 482,226" fill="#666666"/>
+  <path d="M544,281 V150" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="538,150 544,140 550,150" fill="#666666"/>
+  <path d="M634,381 H677 V118 H629" fill="none" stroke="#666666" stroke-width="1.6"/>
+  <polygon points="629,112 619,118 629,124" fill="#666666"/>
 </svg>
