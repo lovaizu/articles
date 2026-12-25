@@ -26,7 +26,7 @@ DDDの設計は、システムの大きな構造を決める戦略的設計と�
   - コア（コアドメイン）：競争力になる領域
   - 支援：マスタメンテナンスのように、事業に必要でも他社との差にはならない領域
   - 汎用：業界ですでに解決されている領域
-- 境界づけられたコンテキスト：1つのモデルが通用する範囲。Eric Evansの[DDD Reference](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)では、チームの体制やアプリケーションでの使われ方、コードベースなどで境界を決める
+- 境界づけられたコンテキスト：1つのモデルが通用する範囲。Eric Evansの[DDD Reference](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)では、どのチームが作るか、アプリケーションのどの部分で使うか、コードベースをどう分けるかなどで境界を決める
 
 業務ルールの実装方法はルールの複雑さで選ぶものと理解しています。複雑なら[ドメインモデル](https://martinfowler.com/eaaCatalog/domainModel.html)が向いています。単純ならリクエスト1つを手続き1つで処理する[Transaction Script](https://martinfowler.com/eaaCatalog/transactionScript.html)でも十分です。コアドメインだからといって必ずドメインモデルで作るわけではありません。
 
