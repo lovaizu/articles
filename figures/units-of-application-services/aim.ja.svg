@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="668" viewBox="0 0 720 668" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="720" height="668" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="720" height="620" fill="#f5f5f5"/>
   <rect x="18" y="56" width="434" height="378" rx="8" fill="#e2e2e2"/>
-  <path d="M492,60 H698 V646 H22 V458 H492 Z" fill="#f9ddd6" stroke="#f9ddd6" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M268,14 V378 M268,434 V592" fill="none" stroke="#222222" stroke-width="2"/>
+  <path d="M492,60 H698 V598 H22 V458 H492 Z" fill="#f9ddd6" stroke="#f9ddd6" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M268,14 V378 M268,434 V612" fill="none" stroke="#222222" stroke-width="2"/>
   <text x="252" y="38" fill="#222222" font-size="20" text-anchor="end">業務</text>
   <text x="284" y="38" fill="#222222" font-size="20" text-anchor="start">コード</text>
   <text x="30" y="74" fill="#666666" font-size="14" text-anchor="start">業務フロー</text>
@@ -86,6 +86,6 @@
   <path d="M246,536 H595 V380" fill="none" stroke="#c8361d" stroke-width="2.4"/>
   <polygon points="589,380 595,370 601,380" fill="#c8361d"/>
   <text x="432" y="526" fill="#c8361d" font-size="14" text-anchor="middle">トレーサビリティ</text>
-  <text x="360" y="625" fill="#c8361d" font-size="19" text-anchor="middle" font-weight="bold">事業の競争力を高め続けられる</text>
+  <text x="480" y="576" fill="#c8361d" font-size="19" text-anchor="middle" font-weight="bold">事業の競争力を高め続けられる</text>
   <polygon points="246,530 236,536 246,542" fill="#c8361d"/>
 </svg>
