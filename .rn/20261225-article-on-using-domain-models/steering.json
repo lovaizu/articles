@@ -1,0 +1,26 @@
+{
+  "tasks": [],
+  "decisions": [
+    "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are localized in the model, with each term of DDD used correctly. The issue holds the owner's thinking and the points on terms.",
+    "The user and rn talk in Japanese; the Japanese and the English article are each written natively in its language, the English one and the posts only after the user agrees to the Japanese article, and the work's records in English, as CLAUDE.md sets.",
+    "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review each deliverable through a spot URL. Only they mark the pull request ready and merge it."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "awaited"
+      }
+    ],
+    "at": "hearing",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発・テスト",
+      "refactoring": "リファクタリング",
+      "inspection": "最終確認"
+    }
+  },
+  "rn": "0.18.1"
+}
