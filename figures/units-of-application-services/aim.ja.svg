@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="784" height="426" viewBox="0 0 784 426" font-family="Noto Sans JP" font-size="14" fill="#222222">
-  <rect width="784" height="426" fill="#f5f5f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="426" viewBox="0 0 812 426" font-family="Noto Sans JP" font-size="14" fill="#222222">
+  <rect width="812" height="426" fill="#f5f5f5"/>
   <rect x="16" y="16" width="228" height="394" rx="10" fill="#ffffff"/>
-  <rect x="284" y="16" width="484" height="394" rx="10" fill="#ffffff"/>
+  <rect x="284" y="16" width="512" height="394" rx="10" fill="#ffffff"/>
   <text x="130" y="44" fill="#222222" font-size="18" text-anchor="middle">業務</text>
-  <text x="526" y="44" fill="#222222" font-size="18" text-anchor="middle">コード</text>
+  <text x="540" y="44" fill="#222222" font-size="18" text-anchor="middle">コード</text>
   <text x="32" y="78" fill="#666666" font-size="14" text-anchor="start">業務フロー</text>
   <text x="304" y="78" fill="#666666" font-size="14" text-anchor="start">利用する側のクラス</text>
-  <text x="520" y="78" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
+  <text x="568" y="78" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
   <text x="32" y="103" fill="#666666" font-size="12" text-anchor="start">与信見直し</text>
   <path d="M38,118 H212" fill="none" stroke="#666666" stroke-width="1.2"/>
   <circle cx="38" cy="118" r="4" fill="#666666"/>
@@ -38,37 +38,36 @@
   <text x="372" y="127" fill="#222222" font-size="14" text-anchor="middle">CreditService</text>
   <rect x="304" y="184" width="136" height="48" rx="6" fill="#eeeeee"/>
   <text x="372" y="213" fill="#222222" font-size="14" text-anchor="middle">OrderService</text>
-  <path d="M440,114 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
-  <polygon points="520,114 512,109.5 512,118.5" fill="#666666"/>
-  <path d="M440,198 H466 V132 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
-  <polygon points="520,132 512,127.5 512,136.5" fill="#666666"/>
-  <path d="M440,218 H514" fill="none" stroke="#666666" stroke-width="1.4"/>
-  <polygon points="520,218 512,213.5 512,222.5" fill="#666666"/>
-  <rect x="520" y="98" width="232" height="48" rx="6" fill="#f3d3cc" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <text x="636" y="119" fill="#222222" font-size="14" text-anchor="middle">CreditCheck</text>
-  <text x="636" y="136" fill="#222222" font-size="12" text-anchor="middle">ドメインサービス</text>
-  <path d="M574,146 V178" fill="none" stroke="#666666" stroke-width="1.4"/>
-  <polygon points="574,184 569.5,176 578.5,176" fill="#666666"/>
-  <path d="M698,146 V178" fill="none" stroke="#666666" stroke-width="1.4"/>
-  <polygon points="698,184 693.5,176 702.5,176" fill="#666666"/>
-  <rect x="520" y="184" width="108" height="48" rx="6" fill="#f3d3cc"/>
-  <text x="574" y="205" fill="#222222" font-size="14" text-anchor="middle">Order</text>
-  <text x="574" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
-  <rect x="644" y="184" width="108" height="48" rx="6" fill="#f3d3cc"/>
-  <text x="698" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
-  <text x="698" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
-  <path d="M492,66 V292" fill="none" stroke="#999999" stroke-width="1.4"/>
-  <text x="304" y="268" fill="#666666" font-size="14" text-anchor="start">利用形態と</text>
-  <text x="304" y="288" fill="#666666" font-size="14" text-anchor="start">ドメインモデルを切り離す</text>
+  <path d="M440,114 H562" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <polygon points="568,114 560,109.5 560,118.5" fill="#666666"/>
+  <path d="M440,198 H490 V132 H562" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <polygon points="568,132 560,127.5 560,136.5" fill="#666666"/>
+  <path d="M440,218 H562" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <polygon points="568,218 560,213.5 560,222.5" fill="#666666"/>
+  <rect x="568" y="98" width="212" height="48" rx="6" fill="#f3d3cc" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="674" y="119" fill="#222222" font-size="14" text-anchor="middle">CreditCheck</text>
+  <text x="674" y="136" fill="#222222" font-size="12" text-anchor="middle">ドメインサービス</text>
+  <path d="M617,146 V178" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <polygon points="617,184 612.5,176 621.5,176" fill="#666666"/>
+  <path d="M731,146 V178" fill="none" stroke="#666666" stroke-width="1.4"/>
+  <polygon points="731,184 726.5,176 735.5,176" fill="#666666"/>
+  <rect x="568" y="184" width="98" height="48" rx="6" fill="#f3d3cc"/>
+  <text x="617" y="205" fill="#222222" font-size="14" text-anchor="middle">Order</text>
+  <text x="617" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
+  <rect x="682" y="184" width="98" height="48" rx="6" fill="#f3d3cc"/>
+  <text x="731" y="205" fill="#222222" font-size="14" text-anchor="middle">Customer</text>
+  <text x="731" y="222" fill="#222222" font-size="12" text-anchor="middle">集約</text>
+  <path d="M550,66 V280" fill="none" stroke="#999999" stroke-width="1.4"/>
+  <text x="304" y="272" fill="#666666" font-size="14" text-anchor="start">利用形態とドメインモデルを切り離す</text>
   <text x="32" y="302" fill="#c8361d" font-size="14" text-anchor="start">業務ルール</text>
   <rect x="32" y="314" width="196" height="46" rx="6" fill="#f3d3cc"/>
   <text x="130" y="333" fill="#222222" font-size="13" text-anchor="middle">注文の合計が顧客の</text>
   <text x="130" y="351" fill="#222222" font-size="13" text-anchor="middle">与信限度額を超えたら受けない</text>
   <rect x="32" y="368" width="196" height="28" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="130" y="386" fill="#222222" font-size="12" text-anchor="middle" font-weight="bold">＋ 優良顧客は1割まで超過可</text>
-  <path d="M520,240 V248 H752 V240" fill="none" stroke="#c8361d" stroke-width="1.4"/>
-  <path d="M234,337 H636 V254" fill="none" stroke="#c8361d" stroke-width="1.4"/>
+  <path d="M568,240 V248 H780 V240" fill="none" stroke="#c8361d" stroke-width="1.4"/>
+  <path d="M234,337 H674 V254" fill="none" stroke="#c8361d" stroke-width="1.4"/>
   <polygon points="228,337 236,332.5 236,341.5" fill="#c8361d"/>
-  <polygon points="636,248 631.5,256 640.5,256" fill="#c8361d"/>
-  <text x="636" y="361" fill="#c8361d" font-size="14" text-anchor="end">業務ルールをそのままコードに表す</text>
+  <polygon points="674,248 669.5,256 678.5,256" fill="#c8361d"/>
+  <text x="674" y="361" fill="#c8361d" font-size="14" text-anchor="end">業務ルールをそのままコードに表す</text>
 </svg>
