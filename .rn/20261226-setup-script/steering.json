@@ -22,26 +22,7 @@
     "what": "Set up the environment of lovaizu/articles by one run of a setup.sh in the repository.",
     "why": "Sandboxes are made again and each worktree is then set up again, so the work should start at once with no one looking up or guessing what to install."
   },
-  "tasks": [
-    {
-      "id": "001",
-      "task": "Make setup.sh at the root of the repository, executable, and add to CLAUDE.md the short instruction to run it first in a new worktree.",
-      "kind": "code",
-      "rests_on": [
-        "One rule holds for every tool: install it where it's missing, and leave it alone where it's there. This covers mise itself, node and lefthook at the versions that mise.toml and .config/mise/conf.d/repofiles.toml pin, the npm packages of package-lock.json, the git hooks of lefthook, and the tools of the prose checks of lovaizu/repofiles, which its install.sh installs and lefthook otherwise downloads at the first commit.",
-        "No version is written a second time where a file of the repository already pins it.",
-        "mise's official installer is https://mise.run, reachable from the sandbox; it puts mise in ~/.local/bin, takes MISE_VERSION, and checks the download by its checksum. setup.sh must go on in the same run where ~/.local/bin isn't on PATH.",
-        "With an empty mise state, `mise trust --show` says that this worktree is untrusted, so whether an install then works without a prompt has to be tried.",
-        "The script ends with an error that names the cause where a step fails.",
-        "No test file is added, as the user agreed. The behavior is shown by real runs, each with a new empty HOME in the scratchpad and PATH without mise, never by removing or changing the tools of this machine. In a trial, use a clone of the repository in the scratchpad, as the git hooks of this worktree are shared with the owner's own checkout.",
-        "The user asked that no tool be installed in this worktree by any way but setup.sh.",
-        "README.md stays as it is. CLAUDE.md is where the sessions read, so the instruction goes there, once, with no list of what setup.sh installs, as the script shows it."
-      ],
-      "stage": "development-and-tests",
-      "next": "evaluator",
-      "entry": "01-content"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The user and rn talk in Japanese; the script, its comments, the documents, and the work's records are in English, as CLAUDE.md sets. The user doesn't read English.",
     "This work is the part of lovaizu/articles; lovaizu/ccpm has its own work.",
@@ -56,7 +37,7 @@
       },
       {
         "stage": "development-and-tests",
-        "word": "awaited"
+        "word": "handed"
       },
       {
         "stage": "inspection",
