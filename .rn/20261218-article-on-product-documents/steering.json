@@ -23,6 +23,20 @@
   },
   "tasks": [
     {
+      "id": "029",
+      "task": "Bring articles/docs-for-software-others-use.md and its figure whole.ja, SVG and PNG, in step with the documents as rn 0.19.0 makes them, and have the whole text read as natural Japanese, before the user reads it.",
+      "kind": "article",
+      "rests_on": [
+        "What the user edited with rn on the page keeps its content and its words: the title, the opening with its three results, the three points with the section headings that repeat them, the look of the figure whole.ja, and the text between that figure and the first section. There, only a fact that rn 0.19.0 made untrue changes.",
+        "The thinking, the order, and the three facts of the sections (lovaizu/ccpm issues #23, #230, and #240) stay, and no claim grows beyond its source.",
+        "In the figure, the headings under どう作るか follow the architecture strategy's template: ユーザーストーリー, then ソリューション戦略 with 基本方針 (Core strategy), 概念モデル, コンポーネント, フロー (Flows), デプロイ, and ディレクトリ構成 under it, then テスト戦略.",
+        "The user found the Japanese of another article of theirs stiff on 2026-12-26."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix"
+    },
+    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
@@ -38,7 +52,6 @@
     }
   ],
   "decisions": [
-    "Each role runs on Sonnet, as the user asked: the orchestrator starts each with model \"sonnet\" on the Agent tool.",
     "The user and rn talk in Japanese; each article is written natively in its language, and the work's records in English.",
     "The title is settled, 「何かを作るときに大事なのはユーザーの目的達成に近づいたか」. The English article and the posts wait on the user's agreement to the finished Japanese article.",
     "The article tells the thinking and the best practices within rn from three viewpoints, the agreed points as the user worded them: 「ユーザーが目的を達成した状態を常に目指す」「決めたことはすべて仮なので早く作って自分で使ってみる」「公開するかどうかは目標値ではなく手応えで判断する」. The user's own claim, said on 2026-12-23: all three are well known, yet their opposites still happen on site, and rn leads the work to where it should be by its mechanisms and structure. Not reasons that anyone could give, which the user refused as not worth writing.",
@@ -46,7 +59,7 @@
     "The article tells how the user thinks and what they care about, never how to fill in a document. An example stands only as a fact that backs a claim, and only where the claim needs it, with rn as the one example in place of spot, and no tour of its features. Each claim carries a reason that the reader can weigh, a source, or the first person as the author's own judgment.",
     "The tone is that of one who shares the way they use in their own work: no lesson from above, no praise of oneself, no remark that the reader can't place from what stands above it.",
     "The three results in the article's opening stand as the user edited them on the page and aren't reworded. They are results, not the state that the reader starts from, and a cause that the user didn't name is not told as theirs. The article says アプリやツール of what the reader builds, and doesn't use プロダクトアウト, which the user finds grand.",
-    "The article is on the way of proceeding, 進め方 and never プロセス, not on documents. Of all that a README or a design document holds, the four headings 役割と目的, 主要な成果, ソリューション戦略, and テスト戦略 affect the users' objective most, and the article says what they are and why they matter. Neglecting the last two keeps one from improving fast, above all where AI builds as it likes: the code turns to spaghetti, and no one notices what broke. The third document is called アーキテクチャ文書, never 設計書.",
+    "The article is on the way of proceeding, 進め方 and never プロセス, not on documents. Of all that a README or a design document holds, the four headings 役割と目的, 主要な成果, ソリューション戦略, and テスト戦略 affect the users' objective most, and the article says what they are and why they matter. Neglecting the last two keeps one from improving fast, above all where AI builds as it likes: the code turns to spaghetti, and no one notices what broke. The third document is the architecture strategy, アーキテクチャ方針 in Japanese, never アーキテクチャ文書 or 設計書.",
     "The text says 仮決め and 試す, not 仮説 and 検証, and restates no figure. The best practices that the article draws on stand together at its end, as ones it refers to, never at the end of a section.",
     "Each change to the article starts from reading it whole from the top and rethinks the whole, never a part alone, as the user refused mends of one part and text that reuses the old wording again and again.",
     "The user reviews the Japanese article on spot's page by a URL that rn gives with each request; rn settles every other detail.",
@@ -58,7 +71,8 @@
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
     "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up コマンド\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\" Pull request lovaizu/ccpm#313 merges together with the article, once it is checked against the settled article and brought in step with it.",
-    "The Japanese article is finished and waits on the user's agreement to its text. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking, and they read the text on spot's page once they're back. Tasks 003 and 004 start only on that agreement. The text between the figure whole.ja and the first section was edited with them that day, who had 仕事 taken out of what the maker does."
+    "The Japanese article waits on the user's agreement to its text, which they read on spot's page once it is in step with the documents as rn 0.19.0 makes them and reads as natural Japanese from top to end. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking. Tasks 003 and 004 start only on that agreement.",
+    "The article describes the three documents as rn 0.19.0 makes them: the product vision, the architecture strategy, which holds only how the whole product is built and tested, and the README. Their headings are those of the templates in plugins/rn/domain/best-practices/ of lovaizu/ccpm, and the real ones are in its dev/rn/ and dev/spot/."
   ],
   "flow": {
     "stages": [
@@ -88,5 +102,5 @@
       "inspection": "インスペクション"
     }
   },
-  "rn": "0.18.1"
+  "rn": "0.19.0"
 }
