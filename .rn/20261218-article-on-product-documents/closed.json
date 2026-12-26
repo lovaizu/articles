@@ -300,6 +300,19 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "032",
+      "task": "Bring three sentences of articles/docs-for-software-others-use.md back to what their sources show.",
+      "kind": "article",
+      "rests_on": [
+        "The title, the opening, the three points, and the section headings are the user's own and stay as they are.",
+        "The article grows no longer by this mend."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
