@@ -7,7 +7,7 @@
 <rect x="90" y="89" width="290" height="33" rx="8" fill="#fddcb5"/>
 <text x="235" y="111" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">役割と目的・主要な成果</text>
 <rect x="420" y="89" width="290" height="33" rx="8" fill="#ffffff"/>
-<text x="565" y="111" text-anchor="middle" font-size="15">ソリューション戦略・テスト戦略</text>
+<text x="565" y="111" text-anchor="middle" font-size="15">ソリューション方針・テスト方針</text>
 <text x="179" y="30" text-anchor="middle" font-size="15">作る</text>
 <text x="439" y="30" text-anchor="middle" font-size="15">試す</text>
 <text x="659" y="30" text-anchor="middle" font-size="15">公開する</text>

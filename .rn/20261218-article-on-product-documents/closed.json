@@ -269,6 +269,19 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "030",
+      "task": "Name the two sections of the architecture strategy ソリューション方針 and テスト方針 throughout articles/docs-for-software-others-use.md, its alt texts, and its four figures, SVG and PNG.",
+      "kind": "article",
+      "rests_on": [
+        "What the user edited stays as it is but for these two names: the title, the opening, the three points with the section headings that repeat them, and the text up to the first section.",
+        "The link to arc42's Solution Strategy keeps its own name."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
