@@ -1,0 +1,26 @@
+{
+  "tasks": [],
+  "decisions": [
+    "The user and rn talk in Japanese; the script, its comments, the documents, and the work's records are in English, as CLAUDE.md sets. The user doesn't read English.",
+    "The user asked for a setup.sh for each repository, so that running it sets up the environment; this work is the part of lovaizu/articles, and lovaizu/ccpm has its own work. The environment is set up again in each worktree when a sandbox is made again.",
+    "No tool is installed in this worktree by any way but setup.sh, as the user asked."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "awaited"
+      }
+    ],
+    "at": "hearing",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.18.1"
+}
