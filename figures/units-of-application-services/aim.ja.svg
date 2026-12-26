@@ -5,7 +5,7 @@
   <text x="130" y="44" fill="#222222" font-size="18" text-anchor="middle">業務</text>
   <text x="502" y="44" fill="#222222" font-size="18" text-anchor="middle">コード</text>
   <text x="32" y="78" fill="#666666" font-size="14" text-anchor="start">業務フロー</text>
-  <text x="280" y="78" fill="#666666" font-size="14" text-anchor="start">利用する側のクラス</text>
+  <text x="280" y="78" fill="#666666" font-size="14" text-anchor="start">アプリケーションサービス</text>
   <text x="496" y="78" fill="#c8361d" font-size="14" text-anchor="start">ドメインモデル</text>
   <text x="32" y="103" fill="#666666" font-size="12" text-anchor="start">与信見直し</text>
   <path d="M38,118 H212" fill="none" stroke="#666666" stroke-width="1.2"/>
