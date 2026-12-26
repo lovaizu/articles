@@ -2,6 +2,10 @@
 
 This file records the operating conventions for this repository. Follow it when creating, editing, or organizing content here.
 
+## Setting up a worktree
+
+Run `./setup.sh` first in a new worktree, so that the work starts with the tools that it needs.
+
 ## Project positioning
 
 This repository is a publishing base for the owner's personal output, and its scope is small-scale outputs such as articles. Larger deliverables, such as applications, belong in their own separate projects, not in this repository.
