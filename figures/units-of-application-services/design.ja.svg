@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Noto Sans JP" font-size="16" fill="#222222">
   <rect width="720" height="380" fill="#f5f5f5"/>
-  <text x="30" y="42" fill="#666666" font-size="16">戦略的設計：システムの大きな構造を決める</text>
+  <text x="30" y="42" font-size="16" font-weight="700">戦略的設計：システムの大きな構造を決める</text>
   <rect x="30" y="60" width="430" height="290" rx="6" fill="#eeeeee"/>
   <text x="50" y="87" font-size="14">サブドメイン（コア）</text>
   <rect x="50" y="100" width="390" height="230" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
   <text x="70" y="126" font-size="14">境界づけられたコンテキスト</text>
   <rect x="70" y="140" width="350" height="170" rx="6" fill="#ffffff" stroke="#c8361d" stroke-width="1.2"/>
-  <text x="245" y="173" fill="#c8361d" font-size="16" text-anchor="middle">戦術的設計：ドメインモデルを作る</text>
+  <text x="245" y="173" fill="#c8361d" font-size="16" font-weight="700" text-anchor="middle">戦術的設計：ドメインモデルを作る</text>
   <rect x="86" y="205" width="136" height="70" rx="6" fill="#f3d3cc"/>
   <text x="154" y="245" font-size="14" text-anchor="middle">ドメインサービス</text>
   <line x1="222" y1="240" x2="268" y2="240" stroke="#666666" stroke-width="1.2"/>
