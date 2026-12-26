@@ -38,7 +38,8 @@
         "README.md stays as it is. CLAUDE.md is where the sessions read, so the instruction goes there, once, with no list of what setup.sh installs, as the script shows it."
       ],
       "stage": "development-and-tests",
-      "next": "generator"
+      "next": "evaluator",
+      "entry": "01-content"
     }
   ],
   "decisions": [
