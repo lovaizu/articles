@@ -39,14 +39,14 @@
 <text x="288" y="318" text-anchor="start">ライセンス</text>
 <rect x="560" y="14" width="228" height="358" rx="16" fill="#ffffff"/>
 <text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
-<text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ文書</text>
+<text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ方針</text>
 <text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
 <rect x="572" y="119" width="174" height="206" rx="6" fill="#c5e8d6"/>
 <text x="580" y="138" text-anchor="start">ソリューション戦略</text>
-<text x="602" y="168" text-anchor="start">原則</text>
+<text x="602" y="168" text-anchor="start">基本方針</text>
 <text x="602" y="198" text-anchor="start">概念モデル</text>
 <text x="602" y="228" text-anchor="start">コンポーネント</text>
-<text x="602" y="258" text-anchor="start">シーケンス</text>
+<text x="602" y="258" text-anchor="start">フロー</text>
 <text x="602" y="288" text-anchor="start">デプロイ</text>
 <text x="602" y="318" text-anchor="start">ディレクトリ構成</text>
 <rect x="572" y="329" width="96" height="26" rx="6" fill="#c5e8d6"/>

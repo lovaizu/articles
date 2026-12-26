@@ -23,20 +23,6 @@
   },
   "tasks": [
     {
-      "id": "029",
-      "task": "Bring articles/docs-for-software-others-use.md and its figure whole.ja, SVG and PNG, in step with the documents as rn 0.19.0 makes them, and have the whole text read as natural Japanese, before the user reads it.",
-      "kind": "article",
-      "rests_on": [
-        "What the user edited with rn on the page keeps its content and its words: the title, the opening with its three results, the three points with the section headings that repeat them, the look of the figure whole.ja, and the text between that figure and the first section. There, only a fact that rn 0.19.0 made untrue changes.",
-        "The thinking, the order, and the three facts of the sections (lovaizu/ccpm issues #23, #230, and #240) stay, and no claim grows beyond its source.",
-        "In the figure, the headings under どう作るか follow the architecture strategy's template: ユーザーストーリー, then ソリューション戦略 with 基本方針 (Core strategy), 概念モデル, コンポーネント, フロー (Flows), デプロイ, and ディレクトリ構成 under it, then テスト戦略.",
-        "The user found the Japanese of another article of theirs stiff on 2026-12-26."
-      ],
-      "stage": "development-and-tests",
-      "next": "fixer",
-      "entry": "01-fix"
-    },
-    {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
