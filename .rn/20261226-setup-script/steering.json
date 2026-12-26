@@ -1,0 +1,59 @@
+{
+  "ost": {
+    "outcome": "Whoever works on lovaizu/articles, the owner or a Claude session, starts work in any worktree of any sandbox, a new one included, after one run of ./setup.sh.",
+    "opportunities": [
+      {
+        "opportunity": "A sandbox that is made again loses the tools, and nothing in the repository says what to install or how, so each worktree is set up again by guesswork.",
+        "solutions": [
+          {
+            "solution": "One run of ./setup.sh installs whatever the repository's work needs and the machine or the worktree lacks, and leaves alone what is there already; CLAUDE.md tells each session to run it first in a new worktree.",
+            "target": true,
+            "assumptions": [
+              "On a machine with no mise and no tools, one run of ./setup.sh ends with success, and the tests, the making of a PNG file from an SVG file, and the checks before a commit then work.",
+              "A second run ends with success and installs nothing again.",
+              "A Claude session that starts in a new worktree reads in CLAUDE.md to run ./setup.sh, and needs nothing more to set it up."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "Set up the environment of lovaizu/articles by one run of a setup.sh in the repository.",
+    "why": "Sandboxes are made again and each worktree is then set up again, so the work should start at once with no one looking up or guessing what to install."
+  },
+  "tasks": [],
+  "decisions": [
+    "The user and rn talk in Japanese; the script, its comments, the documents, and the work's records are in English, as CLAUDE.md sets. The user doesn't read English.",
+    "This work is the part of lovaizu/articles; lovaizu/ccpm has its own work.",
+    "setup.sh installs each thing that is missing, mise and the tools of the prose checks included, and leaves alone each one that is there.",
+    "The flow is development and tests, then the inspection. rn shows the behavior by real runs from a state with no tools, and no test file is added.",
+    "mise.toml pins each tool that the work in this repository uses, Bun for spot's page among them, so that setup.sh installs it with no change of its own."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "handed"
+      },
+      {
+        "stage": "inspection",
+        "word": "awaited"
+      }
+    ],
+    "at": "development-and-tests",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.18.1"
+}

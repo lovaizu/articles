@@ -1,2 +1,4 @@
 [tools]
 node = "26.13.0"
+# spot, on whose page the owner reviews each deliverable, runs on Bun.
+bun = "1.4.5"
