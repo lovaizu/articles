@@ -27,7 +27,8 @@
     "The user and rn talk in Japanese; the script, its comments, the documents, and the work's records are in English, as CLAUDE.md sets. The user doesn't read English.",
     "This work is the part of lovaizu/articles; lovaizu/ccpm has its own work.",
     "setup.sh installs each thing that is missing, mise and the tools of the prose checks included, and leaves alone each one that is there.",
-    "The flow is development and tests, then the inspection. rn shows the behavior by real runs from a state with no tools, and no test file is added."
+    "The flow is development and tests, then the inspection. rn shows the behavior by real runs from a state with no tools, and no test file is added.",
+    "mise.toml pins each tool that the work in this repository uses, Bun for spot's page among them, so that setup.sh installs it with no change of its own."
   ],
   "flow": {
     "stages": [
