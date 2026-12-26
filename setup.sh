@@ -16,7 +16,8 @@ if ! command -v mise >/dev/null; then
 fi
 
 step="installing the tools that mise pins"
-mise install
+# A newer mise would otherwise rewrite mise.lock in each worktree.
+mise install --locked
 
 step="installing the npm packages of package-lock.json"
 mise exec node -- npm ls >/dev/null 2>&1 || mise exec node -- npm ci
