@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="558" viewBox="-8 -34 816 558" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<rect x="-8" y="-34" width="816" height="558" fill="#f5f5f5"/>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
+<marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#888888"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8361d"/></marker>
+</defs>
+<text x="121" y="34" text-anchor="middle" font-size="20" font-weight="bold">作る</text>
+<text x="387" y="34" text-anchor="middle" font-size="20" font-weight="bold">試す</text>
+<text x="674" y="34" text-anchor="middle" font-size="20" font-weight="bold">公開する</text>
+<path d="M160 27 L347 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M427 27 L620 27" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M121 120 L121 48" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M387 48 L387 118" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="399" y="88" text-anchor="start" font-size="14" fill="#777777">手応えなし（見直す）</text>
+<text x="523" y="17" text-anchor="middle" font-size="14" fill="#777777">手応えあり</text>
+<g transform="translate(0 122)">
+<rect x="2" y="4" width="796" height="382" rx="24" fill="#e6e6e6"/>
+<rect x="12" y="14" width="218" height="358" rx="16" fill="#ffffff"/>
+<text x="32" y="46" text-anchor="start" font-size="18" font-weight="bold">誰が何を達成できるか</text>
+<text x="32" y="70" text-anchor="start" font-size="14" fill="#777777">プロダクトビジョン</text>
+<rect x="24" y="89" width="96" height="26" rx="6" fill="#cbe2f6"/>
+<path d="M80 89 H114 a6 6 0 0 1 6 6 V109 a6 6 0 0 1 -6 6 H64 z" fill="#fddcb5"/>
+<text x="32" y="108" text-anchor="start">役割と目的</text>
+<rect x="24" y="119" width="96" height="26" rx="6" fill="#cbe2f6"/>
+<path d="M80 119 H114 a6 6 0 0 1 6 6 V139 a6 6 0 0 1 -6 6 H64 z" fill="#fddcb5"/>
+<text x="32" y="138" text-anchor="start">主要な成果</text>
+<text x="32" y="168" text-anchor="start">コンセプト</text>
+<rect x="268" y="14" width="238" height="358" rx="16" fill="#ffffff"/>
+<text x="288" y="46" text-anchor="start" font-size="18" font-weight="bold">ユーザーが知りたいこと</text>
+<text x="288" y="70" text-anchor="start" font-size="14" fill="#777777">README</text>
+<text x="288" y="108" text-anchor="start">紹介</text>
+<text x="288" y="138" text-anchor="start">目標としないこと</text>
+<text x="288" y="168" text-anchor="start">動作要件</text>
+<text x="288" y="198" text-anchor="start">インストール</text>
+<text x="288" y="228" text-anchor="start">使い方の流れ</text>
+<text x="288" y="258" text-anchor="start">仕組み</text>
+<text x="288" y="288" text-anchor="start">ドキュメント</text>
+<text x="288" y="318" text-anchor="start">ライセンス</text>
+<rect x="560" y="14" width="228" height="358" rx="16" fill="#ffffff"/>
+<text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
+<text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ方針</text>
+<text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
+<rect x="572" y="119" width="174" height="206" rx="6" fill="#c5e8d6"/>
+<text x="580" y="138" text-anchor="start">ソリューション方針</text>
+<text x="602" y="168" text-anchor="start">基本方針</text>
+<text x="602" y="198" text-anchor="start">概念モデル</text>
+<text x="602" y="228" text-anchor="start">コンポーネント</text>
+<text x="602" y="258" text-anchor="start">フロー</text>
+<text x="602" y="288" text-anchor="start">デプロイ</text>
+<text x="602" y="318" text-anchor="start">ディレクトリ構成</text>
+<rect x="572" y="329" width="96" height="26" rx="6" fill="#c5e8d6"/>
+<text x="580" y="348" text-anchor="start">テスト方針</text>
+<rect x="32" y="277" width="24" height="16" rx="4" fill="#cbe2f6"/>
+<text x="66" y="290" text-anchor="start" font-size="14" fill="#777777">1. 目的達成を目指す</text>
+<rect x="32" y="305" width="24" height="16" rx="4" fill="#c5e8d6"/>
+<text x="66" y="318" text-anchor="start" font-size="14" fill="#777777">2. 早く自分で使う</text>
+<rect x="32" y="333" width="24" height="16" rx="4" fill="#fddcb5"/>
+<text x="66" y="346" text-anchor="start" font-size="14" fill="#777777">3. 手応えで判断する</text>
+</g>
+</svg>

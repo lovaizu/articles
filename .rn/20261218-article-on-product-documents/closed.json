@@ -1,0 +1,318 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Make the article's title and story: put articles/product-docs-why-to-how.md in place with its front matter, title, and each heading as the point of its part, each part's body a TODO(rn@ccpm) mark naming what it says and the figure it takes, and en/product-docs-why-to-how.md and social/product-docs-why-to-how.md in place as marks alone.",
+      "kind": "article",
+      "stage": "design",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write the Japanese article articles/product-docs-why-to-how.md on the story the user accepted, with each figure as an SVG in figures/product-docs-why-to-how/ and its PNG in images/product-docs-why-to-how/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Mend the title and the slug to the user's choice: the Japanese title becomes 「新しいプロダクトをぶれずに作るための3つの文書」 and the English title \"Three documents that keep a new product on course\"; the slug becomes three-docs-new-product, so articles/, en/, and social/ product-docs-why-to-how.md move to three-docs-new-product.md, keeping en/'s dev.to id; and the marks name the article on rn by its new title 「AIをチームに迎えるにあたって私が求める5つのこと」.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "008",
+      "task": "Design the article anew, its title and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on what rn grasped of the elements and their links and on the comparison with the field's best practices and similar articles, as the decisions say.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "009",
+      "task": "Design the article's middle anew by its links, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks: one part for each thread, the one way, the objectives with their key results, the non-goals, and the makers' own needs joining in the architecture, each telling what the thread carries, what it prevents, and what each document adds to the one before, with each document described only as far as its thread needs; and give the title's candidates again for the story as it then stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "evaluator",
+      "entry": "02-content",
+      "closed": "completed"
+    },
+    {
+      "id": "007",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the story the user accepted, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "completed"
+    },
+    {
+      "id": "011",
+      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, from the article's aim as the user restated it on 2026-12-19: that the users of what's built reach their goals, the least elements and their links serving that, and the architecture's four views told each with what it's for, what it traces back to, and what the views make up for in each other.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "012",
+      "task": "Design the article anew, its title candidates and story, in articles/three-docs-new-product.md as headings and TODO(rn@ccpm) marks, on the understanding of the subject that the user set on 2026-12-19.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 1,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "013",
+      "task": "Mend the design in articles/three-docs-new-product.md by the user's policy of 2026-12-19 on comparisons: drop from the marks each comparison that only compares, keep the one difference from usual OKR target values, and use known ideas as they are; keep the title and the headings.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "010",
+      "task": "Write the Japanese article articles/three-docs-new-product.md on the design the user accepts, with each figure as an SVG in figures/three-docs-new-product/ and its PNG in images/three-docs-new-product/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator",
+      "closed": "canceled"
+    },
+    {
+      "id": "014",
+      "task": "Write the Japanese article body at articles/docs-for-software-others-use.md (moved from articles/three-docs-new-product.md, whose design marks it writes out), with the title the user chose, the naming 誰かに使ってもらうソフトウェア throughout, the opening answering the title's question, the user's thought on rn's vital few restored, and each figure as an SVG in figures/docs-for-software-others-use/ (*.ja.svg) with its PNG in images/docs-for-software-others-use/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "015",
+      "task": "Mend the Japanese article's title in articles/docs-for-software-others-use.md to 「誰かに使ってもらうソフトウェアを作るときに書いてる文書、何をどこまで書くか」, as the user chose とき over 時.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "017",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: the non-goals heading, the opening's definition of 目標 and its stray sentence, rn as the plugin the author made with links to its three documents, the Goodhart passage as far as a checkable source shows, and the text around figure 1 in step with the mended figure.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "016",
+      "task": "Mend figure 1 (figures/docs-for-software-others-use/tree.ja.svg and its PNG) to show what the article's text says: the concept leading to the principles, the stories tracing to the objectives, the makers' own needs leading into the deployment and the test strategy, no term the text defines after the figure (方針), 構成要素 as the text says, and the non-goals box saying the one list prevents misreading and draws the line of what isn't built.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "018",
+      "task": "Mend figure 1 (tree.ja.svg and its PNG) so that each element's own arrow shows what it traces back to, as the text says each element does: the objectives to the non-goals and to the user stories, the key results to the walkthrough, the concept to How it works and to the principles, the user stories and the principles together to the views, and the makers' own needs to the deployment and the test strategy; with 構成要素 in place of 部品 in its boxes.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "019",
+      "task": "Mend both figures (tree.ja and views.ja, SVG and PNG) as the user read them on 2026-12-20: 構成要素 in place of every 部品, no arrow crossing a heading's text, and each term as the text uses it.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "020",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it on 2026-12-20: 方針 and 目標 each in one meaning, the walkthrough as rn's README tells it, the part after figure 1 as examples with the arrow from the objectives to the user stories, the floating sentence on どれか1つ, and the sentence on what each later view names.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "021",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it a third time on 2026-12-20: the sentence that restates figure 2, and the first mention of rn's guide for the vision with what its one run is.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "022",
+      "task": "Mend the text of articles/docs-for-software-others-use.md as the user read it a fourth time on 2026-12-20: the vision guide said as its text says, with the author's leading-indicator reading in the first person; rn's deployment example [P7.1]; and every quotation and rn example checked against its source.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "023",
+      "task": "Mend articles/docs-for-software-others-use.md and both figures (tree.ja, views.ja, SVG and PNG) by the weighed review against the article and refactor-doc best practices, as the problem given lists it, leaving what the deployment traces to as it stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "024",
+      "task": "Rewrite articles/docs-for-software-others-use.md and both figures (tree.ja, views.ja, SVG and PNG) in the words and phrasing that a general engineer in Japan knows, by the term list in the decisions, keeping each fact and leaving what the deployment traces to as it stands.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "025",
+      "task": "Write the body of articles/docs-for-software-others-use.md around its one figure, the tree of the elements from the users' goal, as the user settled it, telling what each element is for and only what the figure doesn't, in the words that a general engineer in Japan knows, with real topics in place of TODO.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "orchestrator",
+      "entry": "01-content",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "026",
+      "task": "Refactor the whole text of articles/docs-for-software-others-use.md by rn's refactor-doc before the user reads it, as CLAUDE.md asks of every article before the owner's review: only the commas a sentence needs, each sentence worded as a general engineer in Japan says it, read from the top with no going back; the title, the figure, the facts, and the quotations stay as they are.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "027",
+      "task": "Write the Japanese article natively for Zenn in articles/docs-for-software-others-use.md on the title and story that the user agreed to, around the one figure it already holds, figures/docs-for-software-others-use/flow.ja.svg, and refactor its text by rn's refactor-doc before the user reads it.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "evaluator",
+      "entry": "01-content",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "028",
+      "task": "Rewrite articles/docs-for-software-others-use.md from zero below the figure whole.ja and the paragraph under it, on the thinking of the three sections that the user settled, with rn as the example in place of spot, whose introduction and GIF leave, and refactor its text by rn's refactor-doc before the user reads it.",
+      "kind": "article",
+      "rests_on": [
+        "The title, the opening, the three points, the figure whole.ja, and the paragraph under it were edited with the user on the page and stay as they are. That paragraph's promise, what the four colored headings are and why they matter for coming closer to the users' objective, is what the sections answer. The headings of the three sections are the three points word for word.",
+        "rn is introduced in a sentence or two where the reader first needs it, as the author's own Claude Code plugin that makes what one asks for, with a link to https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md; the article on it is articles/right-now-ai-team.md, whose content isn't told again.",
+        "Section 1: the headings 役割と目的 and 主要な成果 say who achieves what and what shows that they came closer, and everything else, from a user story to a principle and a part, traces to them, so that what traces to nothing isn't made, however right it is. On site, each feature or finding is right, so it goes in. Fact: lovaizu/ccpm issue #23, where 12 review agents on a setup script of about 200 lines, run a few times a year by one user, gave findings that were true but irrelevant to the goal, and each fix fed the next finding. In rn each principle, story, and part traces to what the product promises its users (dev/rn/architecture.md).",
+        "Section 2: the headings ソリューション戦略 and テスト戦略 are what lets one improve fast. On site, what is made for speed is mended on and on. Fact: lovaizu/ccpm #216 was built prototype first and mended again and again, and before its merge the author found many trivial parts in its design and tests, as code made for speed never went through a design (issues #220 and #230); rn then took a design after the prototype and a refactoring before the end into its basic flow.",
+        "Section 3: 主要な成果 has a direction and no target value, by Goodhart's law, and the maker's own sense, from using it, decides the release. On site, meeting the criteria becomes being done. Fact: lovaizu/ccpm issue #240, where rn's evaluation judged the condition on sequences met by a diagram of 160 lines, though not every condition of that design, and the author found it hard to use on reading it. The section comes to the question who would use what its own maker has no confidence in.",
+        "Each fact is checked at its source, by gh or in the file, before it goes in, and the text claims no more than the source says. An issue is in English, so the text tells it in Japanese.",
+        "The figures map-axis.ja, map-try.ja, and map-judge.ja show which headings each section is on. readme-flow.ja and architecture-flow.ja stay only where a section's claim needs them; a figure that leaves the article leaves figures/ and images/ too.",
+        "Short sections: a reader takes in each claim at once, with one fact for each, and no list of rn's parts.",
+        "Remedies for the second Round, weighed from the trial and the orchestrator's own reading. Keep what the first Round's text does well: its order from what happens on site to the structure, its three facts, its length, and its voice.",
+        "Lead-in: say how headings can be a structure, such as that each thing made has to answer to what stands under them, so the work can't go on past them, and that rn is where the author does this.",
+        "Section 1: say what 役割と目的 and 主要な成果 are at once, by rn's own: the one who asks for a deliverable gets one that the people it's for can use for what they're after, shown by a lower share of deliverables they couldn't use (dev/rn/product-vision.md). Say what the script was for as far as #23 tells it, or why the finding didn't matter to its one user, who sees a failure at once. Then the author's thinking: everything traces back to these two, a part to a user story and a user story to the objective, and that trace is what decides, each time, whether to make it or not. That's why the state is aimed at always, not once.",
+        "Section 2 answers its heading in this order: whether a decision was right shows only in use, so all are provisional and one makes it early and uses it oneself; going round that fast needs engineering as its ground; on site speed is taken as a reason to skip it, as in #230. Say what each heading is: ソリューション戦略, the few decisions on how to reach the objective, which keep the code from turning to spaghetti as it's mended; テスト戦略, what to confirm and how far, without which what breaks goes unnoticed and breaks more and more. No sentence says that the architecture is settled first or for good, as it's provisional too, and a prototype may come before it.",
+        "Section 3: tie the case to the heading: criteria that were met didn't tell that it was usable, and a target value does the same. Give one line of 主要な成果 with its direction, the one of section 1, in place of an abstract 向き. Say the author's thinking in so many words: to listen to one's own voice, such as the sense that something is hard to use though it passed. The judge is one throughout, the maker who used it, so the sentence on rn waiting for the one who asked goes, or says that this one is the maker. It ends on who would use what its own maker has no confidence in.",
+        "The text between the figure whole.ja and the first section was edited with the user on spot's page on 2026-12-23 and stays as it is. There the user had 仕事 taken out of what the maker does, as the article is on 進め方, not on work."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "evaluated": 2,
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "029",
+      "task": "Bring articles/docs-for-software-others-use.md and its figure whole.ja, SVG and PNG, in step with the documents as rn 0.19.0 makes them, and have the whole text read as natural Japanese, before the user reads it.",
+      "kind": "article",
+      "rests_on": [
+        "What the user edited with rn on the page keeps its content and its words: the title, the opening with its three results, the three points with the section headings that repeat them, the look of the figure whole.ja, and the text between that figure and the first section. There, only a fact that rn 0.19.0 made untrue changes.",
+        "The thinking, the order, and the three facts of the sections (lovaizu/ccpm issues #23, #230, and #240) stay, and no claim grows beyond its source.",
+        "In the figure, the headings under どう作るか follow the architecture strategy's template: ユーザーストーリー, then ソリューション戦略 with 基本方針 (Core strategy), 概念モデル, コンポーネント, フロー (Flows), デプロイ, and ディレクトリ構成 under it, then テスト戦略.",
+        "The user found the Japanese of another article of theirs stiff on 2026-12-26."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "030",
+      "task": "Name the two sections of the architecture strategy ソリューション方針 and テスト方針 throughout articles/docs-for-software-others-use.md, its alt texts, and its four figures, SVG and PNG.",
+      "kind": "article",
+      "rests_on": [
+        "What the user edited stays as it is but for these two names: the title, the opening, the three points with the section headings that repeat them, and the text up to the first section.",
+        "The link to arc42's Solution Strategy keeps its own name."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "031",
+      "task": "Tell in each section of articles/docs-for-software-others-use.md what came of the way after it changed, give ソリューション方針 and テスト方針 a real example each, and bring the legend of the figure whole.ja, SVG and PNG, in step with the three points.",
+      "kind": "article",
+      "rests_on": [
+        "The title, the opening, the three points, and the section headings are the user's own and stay as they are.",
+        "Section 1, after #23. The rule that a line stays only where it serves a user story was applied to rn's own architecture document, whose lines were each right and had piled up: 10,242 words on 2026-12-24 (wc -w of dev/rn/architecture.md before that change) became an architecture strategy of 1,801 (wc -w of dev/rn/architecture-strategy.md on main, 2026-12-26). It was merged on 2026-12-26, so whether its readers decide better by it isn't known yet, and the text says so.",
+        "Section 2. In another app built through rn, no one had decided which part holds a value read from GitHub, or for how long. One page request ran gh 105 times, 97 of them for that one value, and took about 60 seconds. It was then rebuilt: among other changes, the architecture names which component holds each value, and a test counts the calls to outside services. The same page opens in about 1.6 seconds. Several changes were made at once, so the text gives the speed to the rebuilding as a whole. The app is neither named nor linked to. No record shows what the flow that #230 brought in led to, so the text claims nothing of it.",
+        "Section 3, after #240. The user threw that design away and had it written anew from a blank page, agreed to it, and it was merged in lovaizu/ccpm#231: its longest sequence diagram has 46 lines, where the one judged good had 160.",
+        "The examples, from dev/rn/architecture-strategy.md on lovaizu/ccpm's main. ソリューション方針: scripts do each step that has one right result and an AI makes each judgment, so that the work goes on the same way in any conversation. テスト方針: rn reads, without loss, each kind of record that each earlier version of rn wrote, checked during the work. Each is put so that a reader who doesn't know rn gets it.",
+        "The article was about as long as it should be before this mend, so what the new facts make needless goes.",
+        "The Japanese names of the architecture strategy's sections are ソリューション方針, 基本方針, and テスト方針."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "032",
+      "task": "Bring three sentences of articles/docs-for-software-others-use.md back to what their sources show.",
+      "kind": "article",
+      "rests_on": [
+        "The title, the opening, the three points, and the section headings are the user's own and stay as they are.",
+        "The article grows no longer by this mend."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}

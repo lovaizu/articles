@@ -1,0 +1,94 @@
+{
+  "ost": {
+    "outcome": "Engineers who build software for others to use, from a plugin to an app, judge for themselves whether it brings its users closer to their objective, and release it with a sense that it works.",
+    "opportunities": [
+      {
+        "opportunity": "As an engineer building software for others to use, I end up with something that seems able to do anything but has no scene where it helps, spend most of my time on performance and bug fixes rather than on the users' objective, or chase target values with no sense of my own that the users reach it.",
+        "solutions": [
+          {
+            "solution": "An article by the owner, in Japanese on Zenn and in English on dev.to, on one way of proceeding shown in one figure: settle provisionally, going back and forth, who achieves what, what users want to know to decide to use it, and how to build it for their objective; then build it, use it, and judge whether it came closer to that objective; and release it with a sense that it works.",
+            "target": true,
+            "assumptions": [
+              "An engineer who builds software for others recognizes at least one of the three results as their own, and reads on.",
+              "The way of proceeding in the figure reads as one that they can take into their own work, however small what they build is."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "Engineers who build software for others to use come to judge for themselves whether it brings its users closer to their objective, and release it with a sense that it works (手応えを持って公開できる).",
+    "why": "The user wants fewer builds to end up in these three results, in the user's own words: 「何でもできそうだけど役に立つ場面が思い浮かばない」「ユーザーの目的達成より性能向上や不具合の解消に大半の時間を費やす」「目標値だけを追いかけユーザーの目的達成に自分が手応えを感じていない」."
+  },
+  "tasks": [
+    {
+      "id": "003",
+      "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
+      "kind": "article",
+      "stage": "development-and-tests",
+      "next": "generator"
+    },
+    {
+      "id": "004",
+      "task": "Write the social posts by the rules on posts in CLAUDE.md, X in Japanese in social/docs-for-software-others-use.ja.md and LinkedIn in English in social/docs-for-software-others-use.en.md, in place of social/three-docs-new-product.md, which goes.",
+      "kind": "general",
+      "stage": "development-and-tests",
+      "next": "generator"
+    }
+  ],
+  "decisions": [
+    "The user and rn talk in Japanese; each article is written natively in its language, and the work's records in English.",
+    "The title is settled, 「何かを作るときに大事なのはユーザーの目的達成に近づいたか」. The English article and the posts wait on the user's agreement to the finished Japanese article.",
+    "The article tells the thinking and the best practices within rn from three viewpoints, the agreed points as the user worded them: 「ユーザーが目的を達成した状態を常に目指す」「決めたことはすべて仮なので早く作って自分で使ってみる」「公開するかどうかは目標値ではなく手応えで判断する」. The user's own claim, said on 2026-12-23: all three are well known, yet their opposites still happen on site, and rn leads the work to where it should be by its mechanisms and structure. Not reasons that anyone could give, which the user refused as not worth writing.",
+    "The thinking of the three sections, as the user settled it on 2026-12-23. (1) Everything made traces to the users' objective, and one decides by that trace what to make and what not to. (2) Engineering is the ground: improving fast takes an architecture, as without one the code turns to spaghetti, and what breaks unnoticed breaks more and more. (3) Set no target values and listen to one's own voice, the sense that it works: who would use what its own maker has no confidence in? Each section goes from what everyone knows, through what still happens on site, to the structure that leads away from it. The four colored headings are that structure.",
+    "The article tells how the user thinks and what they care about, never how to fill in a document. An example stands only as a fact that backs a claim, and only where the claim needs it, with rn as the one example in place of spot, and no tour of its features. Each claim carries a reason that the reader can weigh, a source, or the first person as the author's own judgment.",
+    "The tone is that of one who shares the way they use in their own work: no lesson from above, no praise of oneself, no remark that the reader can't place from what stands above it.",
+    "The three results in the article's opening stand as the user edited them on the page and aren't reworded. They are results, not the state that the reader starts from, and a cause that the user didn't name is not told as theirs. The article says アプリやツール of what the reader builds, and doesn't use プロダクトアウト, which the user finds grand.",
+    "The article is on the way of proceeding, 進め方 and never プロセス, not on documents. Of all that a README or a design document holds, the four headings 役割と目的, 主要な成果, ソリューション方針, and テスト方針 affect the users' objective most, and the article says what they are and why they matter. Neglecting the last two keeps one from improving fast, above all where AI builds as it likes: the code turns to spaghetti, and no one notices what broke. The third document is the architecture strategy, アーキテクチャ方針 in Japanese, never アーキテクチャ文書 or 設計書.",
+    "The text says 仮決め and 試す, not 仮説 and 検証, and restates no figure. The best practices that the article draws on stand together at its end, as ones it refers to, never at the end of a section.",
+    "Each change to the article starts from reading it whole from the top and rethinks the whole, never a part alone, as the user refused mends of one part and text that reuses the old wording again and again.",
+    "The user reviews the Japanese article on spot's page by a URL that rn gives with each request; rn settles every other detail.",
+    "What gets built is only what traces to the users' objective, performance and fixes included only so far as they serve it. The judgment before release is how close it came to that objective, with no target values, Goodhart's law giving the reason.",
+    "The value over the many articles that warn of these results or tell readers to confirm demand first is the whole way in one: what to settle provisionally before building, and what to judge by after using it. The searches of 2026-12-22 found no article that joins them. The article compares itself with none; it names a known practice only where it uses it, with a link and a few words, each saying only what its source says.",
+    "The text uses the words of a general engineer in Japan and keeps one meaning for each term, with the fewest commas (読点) that each sentence needs, the sentence recast rather than split by them.",
+    "Getting work or clients is no aim of the article and is mentioned nowhere, as the user had it removed from the records, the rules, and the best practice.",
+    "The slug docs-for-software-others-use stays.",
+    "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
+    "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
+    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up コマンド\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
+    "The Japanese article waits on the user's agreement to its text, which they read on spot's page once it is in step with the documents as rn 0.19.0 makes them and reads as natural Japanese from top to end. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking. Tasks 003 and 004 start only on that agreement.",
+    "The article describes the three documents as rn 0.19.0 makes them: the product vision, the architecture strategy, which holds only how the whole product is built and tested, and the README. The Japanese names ソリューション方針, 基本方針, and テスト方針 are those the user settled for rn's documents, as the name itself then says that it holds only the direction chosen. Their headings are those of the templates in plugins/rn/domain/best-practices/ of lovaizu/ccpm, and the real ones are in its dev/rn/ and dev/spot/.",
+    "Each of the three sections also says what came of the way after it changed, by a fact that a link shows, and says frankly what isn't known yet, so that a reader believes the way by what came of it. ソリューション方針 and テスト方針 each have one real, short example, so that a reader can write their own. The article stays about as short as it was. The user asked for these on 2026-12-26, through dog, before they read the text, and dog reads the mended text before them.",
+    "The app in section 2's case stays unknown to readers, by the user's word of 2026-12-26: the articles and the posts give no name, no company, and no link that leads to one, and neither do the work's records, commit messages, and pull request, as this repository is public. So that case alone stands without a link."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "design"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "awaited"
+      },
+      {
+        "stage": "inspection",
+        "word": "awaited"
+      }
+    ],
+    "at": "development-and-tests",
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "開発とテスト",
+      "refactoring": "リファクタリング",
+      "inspection": "インスペクション"
+    }
+  },
+  "rn": "0.19.0"
+}
