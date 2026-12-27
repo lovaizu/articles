@@ -4,3 +4,6 @@
 vital few
 # The Claude Code plugin of lovaizu/ccpm, which its author spells in lowercase.
 spot
+# The name of domain-driven design for the classes that carry a use case through.
+application service
+application services
