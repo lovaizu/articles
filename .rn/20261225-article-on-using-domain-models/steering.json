@@ -22,39 +22,7 @@
     "what": "Tell, in an article that uses DDD's terms correctly, the owner's thinking that the unit of the classes that use a domain model is free to decide once a rule is chosen by scale and kept, and show the candidates of that unit.",
     "why": "The owner wants to put this thinking, which they find seldom written, into words, and to be known by it as one to trust with design, so that work comes under their own name."
   },
-  "tasks": [
-    {
-      "id": "002",
-      "task": "Write en/units-of-application-services.md natively in English on the same thinking and facts as the settled Japanese article, with the English SVG file of each of its three figures, figures/units-of-application-services/{design,aim,roles}.en.svg, and their PNG files en/images/units-of-application-services/{design,aim,roles}.en.png.",
-      "kind": "article",
-      "rests_on": [
-        "The Japanese article articles/units-of-application-services.md as the user settled it on 2026-12-27 is the source of the thinking, the facts, the order of the story, and what's left out. Add no point that it doesn't hold, and drop none. Write each sentence as an English original for developers around the world, never as a translation.",
-        "What the user settled while reviewing the Japanese article holds in English too: the aim of DDD is told as the owner's own reading, never as DDD's official aim; `scale` is the scale of the system; the two ways are splitting classes by use case or grouping use cases in one class, with no talk of the number of methods; nothing self-evident is written; the same point isn't said twice; Transaction Script isn't taken up; and the article invites readers to share their own rule.",
-        "The tone follows CLAUDE.md for English: plain and confident, with no self-deprecation and no hype, while the thinking stays offered as the owner's own way, with respect for teams that do otherwise, and not as the one right answer.",
-        "Each term of DDD is the one that its sources use in English, such as subdomain, core, supporting, and generic, bounded context, aggregate, domain service, and application service, checked in Evans's DDD Reference (https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf). The book that the Japanese article recommends is the Japanese edition of an English book, so link the original after checking which one it is.",
-        "The closing link leads to the English article on dev.to, https://dev.to/kiyohome/a-software-development-process-that-might-work-well-with-ai-390l, not to Zenn.",
-        "Each English figure keeps the layout, the colors, and the class names of its Japanese SVG file, with its text in English that fits its boxes, and its PNG file is made by scripts/png.mjs. Look at each PNG file once made.",
-        "The front matter follows the published articles in en/: title, published: false, description, and up to four tags, with no id, which the workflow dev.to adds."
-      ],
-      "stage": "development-and-tests",
-      "next": "generator",
-      "entry": "01-content"
-    },
-    {
-      "id": "003",
-      "task": "Write the posts social/units-of-application-services.ja.md for X and social/units-of-application-services.en.md for LinkedIn by the rules of CLAUDE.md, in the form of social/development-built-for-ai.ja.md and social/development-built-for-ai.en.md.",
-      "kind": "general",
-      "rests_on": [
-        "The posts carry the thinking of the Japanese article articles/units-of-application-services.md as the user settled it on 2026-12-27, and no other claim. They speak to the moment when a developer who works with DDD wonders in which unit to make application services, and give the conclusion for it with no how.",
-        "Each post is short and speaks to its readers, offers the thinking as the owner's own and not as the right answer, and tells no case of the owner's own that the article doesn't tell.",
-        "The post on X attaches a figure from images/units-of-application-services/, one of design.ja.png, aim.ja.png, and roles.ja.png. The post on LinkedIn attaches the English file of a figure, one of en/images/units-of-application-services/{design,aim,roles}.en.png, which the task of the English article makes at the same time.",
-        "The post on X fits in 280 by X's count, where a Japanese character counts as 2 and the URL as 23, with its hashtags in the count. The URL of each article stays a placeholder, as in the earlier posts."
-      ],
-      "stage": "development-and-tests",
-      "next": "generator",
-      "entry": "01-content"
-    }
-  ],
+  "tasks": [],
   "decisions": [
     "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are gathered in the model, with each term of DDD used correctly.",
     "The user settled the Japanese article, articles/units-of-application-services.md at 99bb82b, on 2026-12-27, after they reviewed it line by line on spot's page. It holds the thinking as they mean it and takes the place of every earlier wording of it, the issue's among them. No role changes it.",
