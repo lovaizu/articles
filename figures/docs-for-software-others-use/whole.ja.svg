@@ -25,7 +25,8 @@
 <rect x="24" y="119" width="96" height="26" rx="6" fill="#cbe2f6"/>
 <path d="M80 119 H114 a6 6 0 0 1 6 6 V139 a6 6 0 0 1 -6 6 H64 z" fill="#fddcb5"/>
 <text x="32" y="138" text-anchor="start">主要な成果</text>
-<text x="32" y="168" text-anchor="start">コンセプト</text>
+<text x="32" y="168" text-anchor="start">ユーザーストーリー</text>
+<text x="32" y="198" text-anchor="start">コンセプト</text>
 <rect x="268" y="14" width="238" height="358" rx="16" fill="#ffffff"/>
 <text x="288" y="46" text-anchor="start" font-size="18" font-weight="bold">ユーザーが知りたいこと</text>
 <text x="288" y="70" text-anchor="start" font-size="14" fill="#777777">README</text>
@@ -40,17 +41,16 @@
 <rect x="560" y="14" width="228" height="358" rx="16" fill="#ffffff"/>
 <text x="580" y="46" text-anchor="start" font-size="18" font-weight="bold">どう作るか</text>
 <text x="580" y="70" text-anchor="start" font-size="14" fill="#777777">アーキテクチャ方針</text>
-<text x="580" y="108" text-anchor="start">ユーザーストーリー</text>
-<rect x="572" y="119" width="174" height="206" rx="6" fill="#c5e8d6"/>
-<text x="580" y="138" text-anchor="start">ソリューション方針</text>
-<text x="602" y="168" text-anchor="start">基本方針</text>
-<text x="602" y="198" text-anchor="start">概念モデル</text>
-<text x="602" y="228" text-anchor="start">コンポーネント</text>
-<text x="602" y="258" text-anchor="start">フロー</text>
-<text x="602" y="288" text-anchor="start">デプロイ</text>
-<text x="602" y="318" text-anchor="start">ディレクトリ構成</text>
-<rect x="572" y="329" width="96" height="26" rx="6" fill="#c5e8d6"/>
-<text x="580" y="348" text-anchor="start">テスト方針</text>
+<rect x="572" y="89" width="174" height="206" rx="6" fill="#c5e8d6"/>
+<text x="580" y="108" text-anchor="start">ソリューション方針</text>
+<text x="602" y="138" text-anchor="start">基本方針</text>
+<text x="602" y="168" text-anchor="start">概念モデル</text>
+<text x="602" y="198" text-anchor="start">コンポーネント</text>
+<text x="602" y="228" text-anchor="start">フロー</text>
+<text x="602" y="258" text-anchor="start">デプロイ</text>
+<text x="602" y="288" text-anchor="start">ディレクトリ構成</text>
+<rect x="572" y="299" width="96" height="26" rx="6" fill="#c5e8d6"/>
+<text x="580" y="318" text-anchor="start">テスト方針</text>
 <rect x="32" y="277" width="24" height="16" rx="4" fill="#cbe2f6"/>
 <text x="66" y="290" text-anchor="start" font-size="14" fill="#777777">1. 目的達成を目指す</text>
 <rect x="32" y="305" width="24" height="16" rx="4" fill="#c5e8d6"/>

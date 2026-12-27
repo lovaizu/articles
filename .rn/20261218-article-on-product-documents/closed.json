@@ -313,6 +313,19 @@
       "next": "fixer",
       "entry": "01-fix",
       "closed": "completed"
+    },
+    {
+      "id": "033",
+      "task": "Put the user stories in the product document in articles/docs-for-software-others-use.md and its figure whole.ja, SVG and PNG, wherever they say that the architecture strategy holds them.",
+      "kind": "article",
+      "rests_on": [
+        "The user is yet to read the article, so each sentence and each part of a figure that doesn't say where the user stories stand stays as it is, the title, the opening, the three points, and the section headings among them.",
+        "The article names neither lovaizu/ccpm#344 nor a file name of the new form, and doesn't say that rn's own files already have it."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
