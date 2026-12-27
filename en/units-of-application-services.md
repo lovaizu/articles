@@ -1,4 +1,5 @@
 ---
+id: 5382932
 title: "A way to stop overthinking how to split application services in DDD"
 published: false
 description: "One class for each use case, or several use cases in one class? My answer: either works, as long as the domain model holds the business rules. Here's how I'd choose a rule for grouping use cases into classes."
