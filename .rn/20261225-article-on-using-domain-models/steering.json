@@ -22,7 +22,24 @@
     "what": "Tell, in an article that uses DDD's terms correctly, the owner's thinking that the unit of the classes that use a domain model is free to decide once a rule is chosen by scale and kept, and show the candidates of that unit.",
     "why": "The owner wants to put this thinking, which they find seldom written, into words, and to be known by it as one to trust with design, so that work comes under their own name."
   },
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "005",
+      "task": "Correct what CLAUDE.md says of the shape of the social posts, in its section Per-article deliverable set, and rewrite social/units-of-application-services.ja.md for X and social/units-of-application-services.en.md for LinkedIn by the corrected shape.",
+      "kind": "general",
+      "rests_on": [
+        "The new shape on X: say that the owner wrote the article, give its gist in a sentence or two, ask readers something they can answer from their own work, then the link in the body and 1-2 hashtags, with a figure attached. The whole fits in 280 by X's count, where a Japanese character counts as 2 and a URL as 23.",
+        "The new shape on LinkedIn: open with the trouble that its readers know, give the main points of the article so that the post is of use to one who never opens it, ask readers something, then the link in the body of the post and 1-2 hashtags, with a figure attached. No link goes in a comment, so the file has no Comment section, and the link is a placeholder such as (the URL of the article on dev.to).",
+        "The grounds, each to be stated in CLAUDE.md as no more than it is, briefly, with its link, and only where it gives the reason for a rule: MinoDriven, an author on DDD, advises saying that you wrote the article and giving its gist, as readers don't open each link in a feed (https://qiita.com/MinoDriven/items/6718b5e70e3fb321ff9b). The code that X publishes weighs a predicted reply at 5 and a quote at 7 against 0.708 for a like (https://github.com/xai-org/x-algorithm, home-mixer/params/param.rs, read on 2026-12-29). MagicPost, a vendor, measured no difference in reach on LinkedIn between a link in the first comment and one in the post, about 3% less reach for a URL in a post with an image or text, and 35% less where the link's preview card is the only visual (https://magicpost.in/blog/linkedin-external-links-reach). No official source of LinkedIn gives such figures. That a post should be of use by itself is common advice with no data found behind it.",
+        "In CLAUDE.md, replace what the new shape contradicts, such as the numbered shape, the rule that a post holds only the conclusion with no how and never explains the article, and the link in a comment, each wherever the file says it. Keep what still holds, such as the platforms and languages, the length, the tone, and the choice of GIF or figure. Add no rule beyond the new shape, and leave the file no longer than it needs to be. The posts of earlier articles in social/ stay unchanged.",
+        "The posts carry only the thinking of the settled articles, articles/units-of-application-services.md and en/units-of-application-services.md, neither of which changes: any way of splitting application services works as long as the business rules are gathered in the domain model; a rule set by the scale of the system ends the wondering; what needs more care is business rules leaking into application services. They offer it as the owner's own thinking, never as the right answer, and tell no experience of the owner that the articles don't tell.",
+        "The Japanese post is plain and casual with no needless 読点 and nothing self-evident. The English post names application services and says split as the English article does, plain and confident with no hype. Each attaches the figure that shows its point, from images/units-of-application-services/ or en/images/units-of-application-services/, as now."
+      ],
+      "stage": "development-and-tests",
+      "next": "generator",
+      "entry": "01-content"
+    }
+  ],
   "decisions": [
     "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are gathered in the model, with each term of DDD used correctly.",
     "The user settled the Japanese article, articles/units-of-application-services.md at 99bb82b, on 2026-12-27, after they reviewed it line by line on spot's page. It holds the thinking as they mean it and takes the place of every earlier wording of it, the issue's among them. No role changes it.",
@@ -30,7 +47,8 @@
     "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review the Japanese post through a spot URL. Only they mark the pull request ready and merge it.",
     "The article offers a way of thinking as the owner's own, by HRT (humility, respect, trust): it never tells readers what to do or claims to be the right answer.",
     "The work divides into the English article with its figures and the two posts, made at the same time, as they share no file and both rest on the settled Japanese article. The posts name an English figure by the path that the English article's task makes.",
-    "The flow takes no refactoring stage: the Japanese article went through refactor-doc while the user reviewed it, and the English article is written to meet refactor-doc's conditions from the first, as CLAUDE.md asks."
+    "The flow takes no refactoring stage: the Japanese article went through refactor-doc while the user reviewed it, and the English article is written to meet refactor-doc's conditions from the first, as CLAUDE.md asks.",
+    "On 2026-12-29 the user chose to rewrite both posts and to correct the shape of posts in CLAUDE.md, after research showed that the old shape, a conclusion alone with the link in a comment on LinkedIn, wasn't backed by what's known. The post on X says that the owner wrote the article, gives its gist, and asks its readers something. The post on LinkedIn gives the main points so that it's of use by itself, with an image and the link in its body. The posts of the earlier articles stay as they are."
   ],
   "flow": {
     "stages": [
