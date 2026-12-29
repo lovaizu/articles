@@ -18,8 +18,6 @@ To stop puzzling over the split, set one rule that suits the scale of your syste
 
 What I'd watch far more closely is business rules leaking into application services. Say you write a credit check inside the operation that places an order. The operation that changes an order needs it too, and a later fix to only one of them leaves the two enforcing different rules. No way of splitting prevents that, so see whether the rule can go in an aggregate or a domain service.
 
-What rule does your team use to split application services?
-
 The article: (the URL of the article on dev.to)
 
 #DomainDrivenDesign #SoftwareDesign
