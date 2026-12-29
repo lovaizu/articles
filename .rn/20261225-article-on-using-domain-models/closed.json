@@ -87,6 +87,24 @@
       "entry": "01-content",
       "evaluated": 1,
       "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Mend CLAUDE.md's section Per-article deliverable set, social/units-of-application-services.ja.md, and social/units-of-application-services.en.md so that a post attaches no image and lets the article's card show.",
+      "kind": "general",
+      "rests_on": [
+        "The new shape on X: say that the owner wrote the article, give its gist in a sentence or two, ask readers something they can answer from their own work, then the link in the body and 1-2 hashtags. The whole fits in 280 by X's count, where a Japanese character counts as 2 and a URL as 23.",
+        "The new shape on LinkedIn: open with the trouble that its readers know, give the main points of the article so that the post is of use to one who never opens it, ask readers something, then the link in the body of the post and 1-2 hashtags. No link goes in a comment, so the file has no Comment section, and the link is a placeholder such as (the URL of the article on dev.to).",
+        "The grounds, each to be stated in CLAUDE.md as no more than it is, briefly, with its link, and only where it gives the reason for a rule: MinoDriven, an author on DDD, advises saying that you wrote the article and giving its gist, as readers don't open each link in a feed (https://qiita.com/MinoDriven/items/6718b5e70e3fb321ff9b). The code that X publishes weighs a predicted reply at 5 and a quote at 7 against 0.708 for a like (https://github.com/xai-org/x-algorithm, home-mixer/params/param.rs, read on 2026-12-29). MagicPost, a vendor, measured no difference in reach on LinkedIn between a link in the first comment and one in the post, about 3% less reach for a URL in a post with an image or text, and 35% less where the link's preview card is the only visual (https://magicpost.in/blog/linkedin-external-links-reach). No official source of LinkedIn gives such figures. That a post should be of use by itself is common advice with no data found behind it.",
+        "In CLAUDE.md, replace what the new shape contradicts, such as the numbered shape, the rule that a post holds only the conclusion with no how and never explains the article, and the link in a comment, each wherever the file says it. Keep what still holds, such as the platforms and languages, the length, the tone. Add no rule beyond the new shape, and leave the file no longer than it needs to be. The posts of earlier articles in social/ stay unchanged.",
+        "The posts carry only the thinking of the settled articles, articles/units-of-application-services.md and en/units-of-application-services.md, neither of which changes: any way of splitting application services works as long as the business rules are gathered in the domain model; a rule set by the scale of the system ends the wondering; what needs more care is business rules leaking into application services. They offer it as the owner's own thinking, never as the right answer, and tell no experience of the owner that the articles don't tell.",
+        "The Japanese post is plain and casual with no needless 読点 and nothing self-evident. The English post names application services and says split as the English article does, plain and confident with no hype.",
+        "The user chose that a post attaches no image, so that the card that the platform makes from the article's link shows, on X and LinkedIn alike. The one exception is an image with great impact. This holds over MagicPost's measure of the preview card on LinkedIn, which the user knew of."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
     }
   ]
 }
