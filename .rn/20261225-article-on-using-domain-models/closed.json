@@ -1,0 +1,110 @@
+{
+  "tasks": [
+    {
+      "id": "001",
+      "task": "Write articles/units-of-application-services.md, the Japanese article, with its one figure figures/units-of-application-services/roles.ja.svg and the PNG file images/units-of-application-services/roles.ja.png made from it.",
+      "kind": "article",
+      "rests_on": [
+        "Write the body on the decisions of the steering, which hold the owner's thinking in their words, and the order that the user agreed to: the question of the unit; the premises of DDD, brief and accurate, a sentence or two each; the unit is free to decide, and why; the candidates of the unit by scale, the center of the article, with the trade-off of many classes against large ones, naming, and AI; the same talk for Transaction Scripts; the risks that come to mind and whether each is one; what it gives: the business easy to refine, and its way of working free to change.",
+        "The figure shows the roles of the using side and the domain model: the entrances such as Web, mobile, CLI, and an AI agent, the using class such as an application service that asks and proceeds, and the domain model, whose aggregates and domain services hold the rules. It follows the house style of figures/spot-claude-code-feedback and figures/right-now-ai-team: a light grey ground, plain boxes, one accent, short captions. Leave it plain, with nothing that the text tells as fast.",
+        "Check each statement on DDD at its source, and link the source where a reader would want it. Say of what only a secondary source gives, such as the three kinds of subdomains, no more than that source says. Quote nothing from a book that wasn't opened.",
+        "Write the text so that it meets refactor-doc's conditions from the first, at /home/agent/.claude/plugins/cache/ccpm/rn/0.18.1/domain/best-practices/refactor-doc/best-practice.json, with only the 読点 that a sentence needs, and in the voice of articles/development-built-for-ai.md: ですます調, plain, humble, with a humble close.",
+        "Front matter: emoji 🍷, type idea, published false. The title says what the reader takes away, with no lead of a name and a colon."
+      ],
+      "stage": "development-and-tests",
+      "evaluated": 1,
+      "next": "fixer",
+      "entry": "02-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "004",
+      "task": "Mend the text of articles/units-of-application-services.md to meet each necessary condition of rn's refactor-doc best practice, as CLAUDE.md asks before the user reviews it, keeping each of its facts and the thinking.",
+      "kind": "article",
+      "rests_on": [
+        "Write the body on the decisions of the steering, which hold the owner's thinking in their words, and the order that the user agreed to: the question of the unit; the premises of DDD, brief and accurate, a sentence or two each; the unit is free to decide, and why; the candidates of the unit by scale, the center of the article, with the trade-off of many classes against large ones, naming, and AI; the same talk for Transaction Scripts; the risks that come to mind and whether each is one; what it gives: the business easy to refine, and its way of working free to change.",
+        "The figure shows the roles of the using side and the domain model: the entrances such as Web, mobile, CLI, and an AI agent, the using class such as an application service that asks and proceeds, and the domain model, whose aggregates and domain services hold the rules. It follows the house style of figures/spot-claude-code-feedback and figures/right-now-ai-team: a light grey ground, plain boxes, one accent, short captions. Leave it plain, with nothing that the text tells as fast.",
+        "Check each statement on DDD at its source, and link the source where a reader would want it. Say of what only a secondary source gives, such as the three kinds of subdomains, no more than that source says. Quote nothing from a book that wasn't opened.",
+        "Write the text so that it meets refactor-doc's conditions from the first, at /home/agent/.claude/plugins/cache/ccpm/rn/0.18.1/domain/best-practices/refactor-doc/best-practice.json, with only the 読点 that a sentence needs, and in the voice of articles/development-built-for-ai.md: ですます調, plain, humble, with a humble close.",
+        "Front matter: emoji 🍷, type idea, published false. The title says what the reader takes away, with no lead of a name and a colon."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "003",
+      "task": "Write the posts social/units-of-application-services.ja.md for X and social/units-of-application-services.en.md for LinkedIn by the rules of CLAUDE.md, in the form of social/development-built-for-ai.ja.md and social/development-built-for-ai.en.md.",
+      "kind": "general",
+      "rests_on": [
+        "The posts carry the thinking of the Japanese article articles/units-of-application-services.md as the user settled it on 2026-12-27, and no other claim. They speak to the moment when a developer who works with DDD wonders in which unit to make application services, and give the conclusion for it with no how.",
+        "Each post is short and speaks to its readers, offers the thinking as the owner's own and not as the right answer, and tells no case of the owner's own that the article doesn't tell.",
+        "The post on X attaches a figure from images/units-of-application-services/, one of design.ja.png, aim.ja.png, and roles.ja.png. The post on LinkedIn attaches the English file of a figure, one of en/images/units-of-application-services/{design,aim,roles}.en.png, which the task of the English article makes at the same time.",
+        "The post on X fits in 280 by X's count, where a Japanese character counts as 2 and the URL as 23, with its hashtags in the count. The URL of each article stays a placeholder, as in the earlier posts."
+      ],
+      "stage": "development-and-tests",
+      "evaluated": 1,
+      "next": "fixer",
+      "entry": "02-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "002",
+      "task": "Write en/units-of-application-services.md natively in English on the same thinking and facts as the settled Japanese article, with the English SVG file of each of its three figures, figures/units-of-application-services/{design,aim,roles}.en.svg, and their PNG files en/images/units-of-application-services/{design,aim,roles}.en.png.",
+      "kind": "article",
+      "rests_on": [
+        "The Japanese article articles/units-of-application-services.md as the user settled it on 2026-12-27 is the source of the thinking, the facts, the order of the story, and what's left out. Add no point that it doesn't hold, and drop none. Write each sentence as an English original for developers around the world, never as a translation.",
+        "What the user settled while reviewing the Japanese article holds in English too: the aim of DDD is told as the owner's own reading, never as DDD's official aim; `scale` is the scale of the system; the two ways are splitting classes by use case or grouping use cases in one class, with no talk of the number of methods; nothing self-evident is written; the same point isn't said twice; Transaction Script isn't taken up; and the article invites readers to share their own rule.",
+        "The tone follows CLAUDE.md for English: plain and confident, with no self-deprecation and no hype, while the thinking stays offered as the owner's own way, with respect for teams that do otherwise, and not as the one right answer.",
+        "Each term of DDD is the one that its sources use in English, such as subdomain, core, supporting, and generic, bounded context, aggregate, domain service, and application service, checked in Evans's DDD Reference (https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf). The book that the Japanese article recommends is the Japanese edition of an English book, so link the original after checking which one it is.",
+        "The closing link leads to the English article on dev.to, https://dev.to/kiyohome/a-software-development-process-that-might-work-well-with-ai-390l, not to Zenn.",
+        "Each English figure keeps the layout, the colors, and the class names of its Japanese SVG file, with its text in English that fits its boxes, and its PNG file is made by scripts/png.mjs. Look at each PNG file once made.",
+        "The front matter follows the published articles in en/: title, published: false, description, and up to four tags, with no id, which the workflow dev.to adds.",
+        "What the first Round's evaluator found in the wording holds for the whole article, not only for the lines it names, as nobody corrects the English after rn. Among it, 単位 isn't carried over as `unit` where a native developer would say it another way, such as how to split or group application services, while the title, the headings, the tables, and the text still say it one way throughout.",
+        "In the figures, each text keeps clear space to the edges of its box and band, in design.en.svg (Supporting subdomain, Products (supporting)) and in aim.en.svg (+ Top customers: up to 10% over) alike."
+      ],
+      "stage": "development-and-tests",
+      "evaluated": 2,
+      "next": "fixer",
+      "entry": "03-fix",
+      "closed": "completed"
+    },
+    {
+      "id": "005",
+      "task": "Correct what CLAUDE.md says of the shape of the social posts, in its section Per-article deliverable set, and rewrite social/units-of-application-services.ja.md for X and social/units-of-application-services.en.md for LinkedIn by the corrected shape.",
+      "kind": "general",
+      "rests_on": [
+        "The new shape on X: say that the owner wrote the article, give its gist in a sentence or two, ask readers something they can answer from their own work, then the link in the body and 1-2 hashtags, with a figure attached. The whole fits in 280 by X's count, where a Japanese character counts as 2 and a URL as 23.",
+        "The new shape on LinkedIn: open with the trouble that its readers know, give the main points of the article so that the post is of use to one who never opens it, ask readers something, then the link in the body of the post and 1-2 hashtags, with a figure attached. No link goes in a comment, so the file has no Comment section, and the link is a placeholder such as (the URL of the article on dev.to).",
+        "The grounds, each to be stated in CLAUDE.md as no more than it is, briefly, with its link, and only where it gives the reason for a rule: MinoDriven, an author on DDD, advises saying that you wrote the article and giving its gist, as readers don't open each link in a feed (https://qiita.com/MinoDriven/items/6718b5e70e3fb321ff9b). The code that X publishes weighs a predicted reply at 5 and a quote at 7 against 0.708 for a like (https://github.com/xai-org/x-algorithm, home-mixer/params/param.rs, read on 2026-12-29). MagicPost, a vendor, measured no difference in reach on LinkedIn between a link in the first comment and one in the post, about 3% less reach for a URL in a post with an image or text, and 35% less where the link's preview card is the only visual (https://magicpost.in/blog/linkedin-external-links-reach). No official source of LinkedIn gives such figures. That a post should be of use by itself is common advice with no data found behind it.",
+        "In CLAUDE.md, replace what the new shape contradicts, such as the numbered shape, the rule that a post holds only the conclusion with no how and never explains the article, and the link in a comment, each wherever the file says it. Keep what still holds, such as the platforms and languages, the length, the tone, and the choice of GIF or figure. Add no rule beyond the new shape, and leave the file no longer than it needs to be. The posts of earlier articles in social/ stay unchanged.",
+        "The posts carry only the thinking of the settled articles, articles/units-of-application-services.md and en/units-of-application-services.md, neither of which changes: any way of splitting application services works as long as the business rules are gathered in the domain model; a rule set by the scale of the system ends the wondering; what needs more care is business rules leaking into application services. They offer it as the owner's own thinking, never as the right answer, and tell no experience of the owner that the articles don't tell.",
+        "The Japanese post is plain and casual with no needless 読点 and nothing self-evident. The English post names application services and says split as the English article does, plain and confident with no hype. Each attaches the figure that shows its point, from images/units-of-application-services/ or en/images/units-of-application-services/, as now."
+      ],
+      "stage": "development-and-tests",
+      "next": "evaluator",
+      "entry": "01-content",
+      "evaluated": 1,
+      "closed": "completed"
+    },
+    {
+      "id": "006",
+      "task": "Mend CLAUDE.md's section Per-article deliverable set, social/units-of-application-services.ja.md, and social/units-of-application-services.en.md so that a post attaches no image and lets the article's card show.",
+      "kind": "general",
+      "rests_on": [
+        "The new shape on X: say that the owner wrote the article, give its gist in a sentence or two, ask readers something they can answer from their own work, then the link in the body and 1-2 hashtags. The whole fits in 280 by X's count, where a Japanese character counts as 2 and a URL as 23.",
+        "The new shape on LinkedIn: open with the trouble that its readers know, give the main points of the article so that the post is of use to one who never opens it, ask readers something, then the link in the body of the post and 1-2 hashtags. No link goes in a comment, so the file has no Comment section, and the link is a placeholder such as (the URL of the article on dev.to).",
+        "The grounds, each to be stated in CLAUDE.md as no more than it is, briefly, with its link, and only where it gives the reason for a rule: MinoDriven, an author on DDD, advises saying that you wrote the article and giving its gist, as readers don't open each link in a feed (https://qiita.com/MinoDriven/items/6718b5e70e3fb321ff9b). The code that X publishes weighs a predicted reply at 5 and a quote at 7 against 0.708 for a like (https://github.com/xai-org/x-algorithm, home-mixer/params/param.rs, read on 2026-12-29). MagicPost, a vendor, measured no difference in reach on LinkedIn between a link in the first comment and one in the post, about 3% less reach for a URL in a post with an image or text, and 35% less where the link's preview card is the only visual (https://magicpost.in/blog/linkedin-external-links-reach). No official source of LinkedIn gives such figures. That a post should be of use by itself is common advice with no data found behind it.",
+        "In CLAUDE.md, replace what the new shape contradicts, such as the numbered shape, the rule that a post holds only the conclusion with no how and never explains the article, and the link in a comment, each wherever the file says it. Keep what still holds, such as the platforms and languages, the length, the tone. Add no rule beyond the new shape, and leave the file no longer than it needs to be. The posts of earlier articles in social/ stay unchanged.",
+        "The posts carry only the thinking of the settled articles, articles/units-of-application-services.md and en/units-of-application-services.md, neither of which changes: any way of splitting application services works as long as the business rules are gathered in the domain model; a rule set by the scale of the system ends the wondering; what needs more care is business rules leaking into application services. They offer it as the owner's own thinking, never as the right answer, and tell no experience of the owner that the articles don't tell.",
+        "The Japanese post is plain and casual with no needless 読点 and nothing self-evident. The English post names application services and says split as the English article does, plain and confident with no hype.",
+        "The user chose that a post attaches no image, so that the card that the platform makes from the article's link shows, on X and LinkedIn alike. The one exception is an image with great impact. This holds over MagicPost's measure of the preview card on LinkedIn, which the user knew of."
+      ],
+      "stage": "development-and-tests",
+      "next": "fixer",
+      "entry": "01-fix",
+      "closed": "completed"
+    }
+  ]
+}

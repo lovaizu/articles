@@ -18,23 +18,23 @@
     ]
   },
   "purpose": {
-    "what": "Engineers who build software for others to use come to judge for themselves whether it brings its users closer to their objective, and release it with a sense that it works (手応えを持って公開できる).",
-    "why": "The user wants fewer builds to end up in these three results, in the user's own words: 「何でもできそうだけど役に立つ場面が思い浮かばない」「ユーザーの目的達成より性能向上や不具合の解消に大半の時間を費やす」「目標値だけを追いかけユーザーの目的達成に自分が手応えを感じていない」."
+    "what": "誰かに使ってもらうアプリやツールを作るエンジニアが、ユーザーの目的達成に近づいたかを自分で判断し、手応えを持って公開できるようになる。",
+    "why": "ユーザーは、作ったものが次の結果に終わることを減らしたい。「何でもできそうだけど役に立つ場面が思い浮かばない」「ユーザーの目的達成より性能向上や不具合の解消に大半の時間を費やす」「目標値だけを追いかけユーザーの目的達成に自分が手応えを感じていない」."
   },
   "tasks": [
     {
       "id": "003",
       "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
       "kind": "article",
-      "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "phase": "construction"
     },
     {
       "id": "004",
       "task": "Write the social posts by the rules on posts in CLAUDE.md, X in Japanese in social/docs-for-software-others-use.ja.md and LinkedIn in English in social/docs-for-software-others-use.en.md, in place of social/three-docs-new-product.md, which goes.",
       "kind": "general",
-      "stage": "development-and-tests",
-      "next": "generator"
+      "next": "generator",
+      "phase": "construction"
     }
   ],
   "decisions": [
@@ -56,40 +56,44 @@
     "The slug docs-for-software-others-use stays.",
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
-    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session, named \"/dog:up コマンド\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
-    "The work is pending until lovaizu/ccpm#344 is merged, on the user's word of 2026-12-27, through dog, which sends word of the merge. Until then nothing more starts, and the user isn't asked to read. After the merge, the Japanese article is checked whole against the merged documents: its text, its figures, its word counts, its links such as 「書き直した文書」, and the Japanese name of the product document. Only then does the user read it on spot's page and agree to its text, and tasks 003 and 004 start only on that agreement. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking.",
+    "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session once, when the work is finished and CI passes,, named \"/dog:up worktree restoration\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
+    "lovaizu/ccpm#344 was merged on 2026-12-29 as its pull request #351, which ended the wait. The Japanese article was then checked whole against the merged documents: its figures, names, links, and examples hold, and two places changed, the word count of rn's architecture document, now 3,212 words by wc -w at 0411763, and the evaluation by yes or no, now told as what rn did before. The user reads the article on spot's page and agrees to its text, and tasks 003 and 004 start only on that agreement. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking.",
     "The article describes three documents: the product document, the architecture strategy, and the README. Their headings are those of rn 0.19.0's templates in plugins/rn/domain/best-practices/ of lovaizu/ccpm, but for the user stories, which the user moved on 2026-12-27, through dog, from the architecture strategy into the product document, beside the objectives and key results, as each story is a shot at one of them. The architecture strategy keeps only the frame and the choices that hold for the whole product. The Japanese names ソリューション方針, 基本方針, and テスト方針 are those the user settled for rn's documents, as the name itself then says that it holds only the direction chosen.",
-    "The files of the two documents are PRODUCT.md and ARCHITECTURE.md, beside README.md, and the title inside ARCHITECTURE.md stays アーキテクチャ方針. What must hold for a story to count as met, its specification, stands in the Given, When, and Then of the tests and in no document. ccpm's own files take this form with lovaizu/ccpm#344, still open, so neither article nor post says that they already have it.",
+    "The files of the two documents are PRODUCT.md and ARCHITECTURE.md, beside README.md, and the title inside ARCHITECTURE.md stays アーキテクチャ方針. What must hold for a story to count as met, its specification, stands in the Given, When, and Then of the tests and in no document. ccpm's own files have this form since 2026-12-29.",
     "Each of the three sections also says what came of the way after it changed, by a fact that a link shows, and says frankly what isn't known yet, so that a reader believes the way by what came of it. ソリューション方針 and テスト方針 each have one real, short example, so that a reader can write their own. The article stays about as short as it was. The user asked for these on 2026-12-26, through dog, before they read the text, and dog reads the mended text before them.",
-    "The app in section 2's case stays unknown to readers, by the user's word of 2026-12-26: the articles and the posts give no name, no company, and no link that leads to one, and neither do the work's records, commit messages, and pull request, as this repository is public. So that case alone stands without a link."
+    "The app in section 2's case stays unknown to readers, by the user's word of 2026-12-26: the articles and the posts give no name, no company, and no link that leads to one, and neither do the work's records, commit messages, and pull request, as this repository is public. So that case alone stands without a link.",
+    "The posts follow the shape of posts that the user chose on 2026-12-29 in lovaizu/articles#40, as CLAUDE.md holds it, without its mentions of getting work, as the user had these dropped from the rules.",
+    "The user talks only in dog's session, \"/dog:up worktree restoration\": rn sends it each question, report, and hand-over whole, in Japanese, one decision at a time, and each stop with what was finished, what it waits for, and who can move it on. An answer that it marks as the user's is the user's own word, and nothing else from it is."
   ],
   "flow": {
-    "stages": [
+    "at": "construction",
+    "phases": [
       {
-        "stage": "hearing",
-        "word": "given"
+        "word": "given",
+        "phase": "inception"
       },
       {
-        "stage": "design"
+        "phase": "architecture"
       },
       {
-        "stage": "development-and-tests",
-        "word": "awaited"
+        "phase": "construction"
       },
       {
-        "stage": "inspection",
-        "word": "awaited"
+        "word": "awaited",
+        "phase": "inspection"
       }
     ],
-    "at": "development-and-tests",
-    "names": {
-      "hearing": "ヒアリング",
-      "requirements": "要件定義",
-      "design": "設計",
-      "development-and-tests": "開発とテスト",
-      "refactoring": "リファクタリング",
-      "inspection": "インスペクション"
-    }
+    "language": "ja"
   },
-  "rn": "0.19.0"
+  "facts": [
+    "some tasks name no needs yet"
+  ],
+  "redesign": {
+    "facts": [
+      "the work has no design yet",
+      "an aim changed the purpose"
+    ]
+  },
+  "untold": true,
+  "rn": "0.20.0"
 }

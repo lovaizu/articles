@@ -1,0 +1,61 @@
+{
+  "ost": {
+    "outcome": "Developers who work with DDD choose the unit of the classes that use a domain model by a rule that suits their scale, without spending their time wondering over it, and come to know the owner as one to trust with design.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who works with DDD, I stop at the unit in which to make application services: articles argue for one class for each use case or for one class with several methods, and I can't tell which is right for mine.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn and in English on dev.to that gives the premises of DDD briefly and accurately, then says that any unit will do as long as the business rules are gathered in the domain model and one rule for the unit is set by the scale of the system, shows the units to choose from, and names business rules leaking into application services as what to watch for, with posts on X and LinkedIn that lead to it.",
+            "target": true,
+            "assumptions": [
+              "A reader finds in the candidates the unit that suits their own scale.",
+              "A reader who knows DDD finds no term used wrongly.",
+              "A reader takes it as one way of thinking offered with respect, not as a rule laid on them."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "Tell, in an article that uses DDD's terms correctly, the owner's thinking that the unit of the classes that use a domain model is free to decide once a rule is chosen by scale and kept, and show the candidates of that unit.",
+    "why": "The owner wants to put this thinking, which they find seldom written, into words, and to be known by it as one to trust with design, so that work comes under their own name."
+  },
+  "tasks": [],
+  "decisions": [
+    "The request is Issue #39: an article of the owner's thinking that how to divide the classes that use a domain model needs no worry, as the business rules are gathered in the model, with each term of DDD used correctly.",
+    "The user settled the Japanese article, articles/units-of-application-services.md at 99bb82b, on 2026-12-27, after they reviewed it line by line on spot's page. It holds the thinking as they mean it and takes the place of every earlier wording of it, the issue's among them. No role changes it.",
+    "The user and rn talk in Japanese; each article is written natively in its language, and the work's records in English, as CLAUDE.md sets.",
+    "The user reads no English, so rn judges each English deliverable itself and brings them only what needs them, in Japanese. They review the Japanese post through a spot URL. Only they mark the pull request ready and merge it.",
+    "The article offers a way of thinking as the owner's own, by HRT (humility, respect, trust): it never tells readers what to do or claims to be the right answer.",
+    "The work divides into the English article with its figures and the two posts, made at the same time, as they share no file and both rest on the settled Japanese article. The posts name an English figure by the path that the English article's task makes.",
+    "The flow takes no refactoring stage: the Japanese article went through refactor-doc while the user reviewed it, and the English article is written to meet refactor-doc's conditions from the first, as CLAUDE.md asks.",
+    "On 2026-12-29 the user chose to rewrite both posts and to correct the shape of posts in CLAUDE.md, after research showed that the old shape, a conclusion alone with the link in a comment on LinkedIn, wasn't backed by what's known. The post on X says that the owner wrote the article, gives its gist, and asks its readers something. The post on LinkedIn gives the main points so that it's of use by itself, with the link in its body. The posts of the earlier articles stay as they are. On 2026-12-29 the user also chose that a post attaches no image, so that the article's own card shows, except an image with great impact."
+  ],
+  "flow": {
+    "stages": [
+      {
+        "stage": "hearing",
+        "word": "given"
+      },
+      {
+        "stage": "development-and-tests",
+        "word": "given"
+      },
+      {
+        "stage": "inspection",
+        "word": "given"
+      }
+    ],
+    "names": {
+      "hearing": "ヒアリング",
+      "requirements": "要件定義",
+      "design": "設計",
+      "development-and-tests": "記事作成",
+      "refactoring": "リファクタリング",
+      "inspection": "最終確認"
+    }
+  },
+  "rn": "0.19.0"
+}
