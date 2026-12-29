@@ -6,8 +6,6 @@ published: false
 
 ## Post
 
-![The figure to attach](../en/images/units-of-application-services/roles.en.png)
-
 In domain-driven design, how do you split your application services? One class per use case, or several use cases in one class?
 
 My take is that either way works, as long as the business rules are gathered in the domain model.
