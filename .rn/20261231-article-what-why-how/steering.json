@@ -18,8 +18,8 @@
     ]
   },
   "purpose": {
-    "what": "記事を読んだ開発者が、利用者が目的の達成に近づくものを作れるようになる。",
-    "why": "動くものができても、利用者が目的に近づくとは限らないから。"
+    "what": "記事を読んだ開発者が、利用者が目的の達成に近づくものを作り、改善を速く重ねて、さらに近づけていけるようになる。",
+    "why": "動くものができても、利用者が目的に近づくとは限らず、改善が遅くなったり、目標値を追うだけになったりすると、目的から外れていくから。"
   },
   "tasks": [],
   "decisions": [
@@ -30,7 +30,8 @@
     "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
     "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
     "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
-    "How the two parts serve the one end, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: the end is that the users come closer to their purpose, never the implementation or the focus on it, which the user refused as the article's purpose. The traceability keeps what's made tied to the users' purpose. The solution strategy and the test strategy settle the overall direction first, so that the makers' effort goes to the part that brings that about, not to wavering over each choice."
+    "How the parts serve the one end, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: what to make, and why, is traced from the users' purpose, and the policy for how to bring that about and how to check it is settled first, for the few choices that reach the whole, with the rest left to the makers.",
+    "The user said on 2026-12-31 that as a result improvements turn round sooner and bring the users closer to their purpose sooner, that these two are the two wheels that matter, and that the article wants a few key ideas, such as Goodhart's law, that keep the work from leaving the purpose. They named three states to avoid: chasing only the target values over the users' purpose, improvements that take longer and changes that feel larger than in past experience, and neglecting what the makers themselves feel of the work."
   ],
   "flow": {
     "phases": [
@@ -54,6 +55,6 @@
       "an aim changed the purpose"
     ]
   },
-  "asks": "この目的と意図でよいか、違うところはどこかを答えてください。",
+  "asks": "3つの状態を実際に経験した場面があれば教えてください。",
   "rn": "0.21.0"
 }
