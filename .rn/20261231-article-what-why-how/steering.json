@@ -30,32 +30,58 @@
     "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
     "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
     "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
-    "How the parts serve the one end, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: what to make, and why, is traced from the users' purpose, and the policy for how to bring that about and how to check it is settled first, for the few choices that reach the whole, with the rest left to the makers.",
     "The user said on 2026-12-31 that as a result improvements turn round sooner and bring the users closer to their purpose sooner, that these two are the two wheels that matter, and that the article wants a few key ideas, such as Goodhart's law, that keep the work from leaving the purpose. They named three states to avoid: chasing only the target values over the users' purpose, improvements that take longer and changes that feel larger than in past experience, and neglecting what the makers themselves feel of the work.",
-    "The user said on 2026-12-31 that by neglecting what the makers feel they mean this: what its own makers don't feel is good won't be used. It's neither leaders who ignore developers' views nor makers who lose the joy of making. They also said that the first two states are what comes of having AI make things."
+    "The user said on 2026-12-31 that by neglecting what the makers feel they mean this: what its own makers don't feel is good won't be used. It's neither leaders who ignore developers' views nor makers who lose the joy of making. They also said that the first two states are what comes of having AI make things.",
+    "The user agreed on 2026-12-31 to the whole of the article's thinking, and to a one-page outline of the Japanese article shown first. What matters is that the users come closer to their purpose. Two wheels bring that about: the direction, as what to make, and why, is traced from the users' purpose, and the speed, as the policy for how to bring it about and how to check it is settled first, so that improvements turn round soon. Three signs tell that the work is leaving the purpose: it chases only target values (Goodhart's law), improvements get slower and changes larger than before (Martin Fowler's design stamina hypothesis), and the makers themselves don't feel that it's good (dogfooding, as the maker is the first user, though the users still decide). The first two come easily where AI makes things. The product vision, the README, and the architecture strategy with their formats are the means by which the owner keeps to this thinking."
   ],
   "flow": {
     "phases": [
       {
         "phase": "inception",
+        "word": "given"
+      },
+      {
+        "phase": "architecture"
+      },
+      {
+        "phase": "construction"
+      },
+      {
+        "phase": "refactoring"
+      },
+      {
+        "phase": "inspection",
         "word": "awaited"
       }
     ],
-    "at": "inception",
-    "language": "ja",
+    "at": "architecture",
     "way": {
       "what": "まず日本語記事の流れと、考え方を見せる例を1ページほどの骨子にして見ていただきます。考え方が伝わると確かめられたら、本文と図を仕上げ、合意のあとに英語版と投稿を作ります。",
-      "why": "考え方ではなく文書の紹介に見えてしまうことが一番の心配で、本文まで書いてから分かると全部書き直しになるからです。"
-    }
+      "why": "考え方ではなく文書の紹介に見えてしまうことが一番の心配で、本文まで書いてから分かると全部書き直しになるからです。",
+      "begun": true
+    },
+    "language": "ja"
   },
   "facts": [
-    "an aim changed the tree"
+    "an aim changed the tree",
+    "an aim changed the flow's phases"
   ],
   "redesign": {
     "facts": [
       "an aim changed the purpose"
     ]
   },
-  "asks": "記事の考え方の全体がこれでよいか、違うところはどこかを答えてください。",
-  "rn": "0.21.0"
+  "rn": "0.21.0",
+  "running": [
+    {
+      "part": "outline",
+      "name": "骨子の作成",
+      "for": "考え方が伝わるかを、本文を書く前に1ページで確かめるため",
+      "phase": "construction"
+    }
+  ],
+  "made": [
+    "article"
+  ],
+  "asks": "骨子（outline.md）を読んで、考え方が伝わるか、違うところはどこかを答えてください。"
 }
