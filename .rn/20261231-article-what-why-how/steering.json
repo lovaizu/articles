@@ -72,14 +72,6 @@
     ]
   },
   "rn": "0.21.0",
-  "running": [
-    {
-      "part": "outline",
-      "name": "骨子の作成",
-      "for": "考え方が伝わるかを、本文を書く前に1ページで確かめるため",
-      "phase": "construction"
-    }
-  ],
   "made": [
     "article"
   ],
