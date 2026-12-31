@@ -12,7 +12,7 @@ This repository is a publishing base for the owner's personal output, and its sc
 
 ## Purpose
 
-This repository exists to help the owner get freelance work under their own name ("ByName"). It serves as the publishing/output base for that goal:
+This repository exists to share the owner's thinking and way of working with engineers through articles:
 
 - Content is published in **English** to reach a global audience.
 - Content is published in **Japanese** to reach a domestic audience in Japan.
@@ -89,9 +89,9 @@ Each article has these files:
   - X (Twitter) gets a Japanese post in `social/<slug>.ja.md`, which links to the Zenn article. It holds the post, the link, and 1–2 hashtags. Many engineers in Japan read X, and one language for each platform keeps each post whole for its readers.
   - LinkedIn gets, in `social/<slug>.en.md`, an English-language post, a link, and 1–2 hashtags. LinkedIn says that hashtags help viewers see what a post is about, not that they widen its reach, so only the hashtags that name the subject go in.
 
-  A post exists so that people who don't know the owner come to trust their thinking, enough to read the article, reply, or bring them work. They meet the post among many in a feed, give it a glance, and open few of the links there. The maker judges the wording, the order, and the length of each post from what its readers should get:
+  A post exists so that people who don't know the owner trust their thinking enough to open the article or answer the post. They meet the post among many in a feed, give it a glance, and open few of the links there. The maker judges the wording, the order, and the length of each post from what its readers should get:
 
-  - They see at once that the post is for them, as they decide from its first words whether to read on. So it opens with a moment, a trouble, or a gain that they know from their own work. On X they're engineers in Japan who use what the article is about. On LinkedIn they're engineers around the world and the people who hire them, who judge the owner's work by the post, and they see only the first lines of a long post until they open the rest.
+  - They see at once that the post is for them, as they decide from its first words whether to read on. So it opens with a moment, a trouble, or a gain that they know from their own work. On X they're engineers in Japan who use what the article is about. On LinkedIn they're engineers around the world, and they see only the first lines of a long post until they open the rest.
   - They take the thinking of the article with them even if they never open it, for no more reading than they'd give a post on that platform. What supports a point without adding one, such as an example, is for the article.
     - On X they read at a glance, so the post tells them that the owner wrote an article and what its gist is, as [MinoDriven](https://qiita.com/MinoDriven/items/6718b5e70e3fb321ff9b), an author on DDD, advises. A post there holds 280 characters, where [X counts](https://docs.x.com/fundamentals/counting-characters) each Japanese character as 2, and each URL as 23.
     - On LinkedIn they read longer posts too, so the post gives them the main points. [MagicPost](https://magicpost.in/blog/how-long-should-a-linkedin-post-be), a vendor, counted more likes and comments on longer posts, which doesn't show that the length brought them.
