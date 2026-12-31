@@ -112,7 +112,7 @@
     "The article is on the way of proceeding, 進め方 and never プロセス, not on documents. Of all that a README or a design document holds, the four headings 役割と目的, 主要な成果, ソリューション方針, and テスト方針 affect the users' objective most, and the article says what they are and why they matter. Neglecting the last two keeps one from improving fast, above all where AI builds as it likes: the code turns to spaghetti, and no one notices what broke. The third document is the architecture strategy, アーキテクチャ方針 in Japanese, never アーキテクチャ文書 or 設計書.",
     "The text says 仮決め and 試す, not 仮説 and 検証, and restates no figure. The best practices that the article draws on stand together at its end, as ones it refers to, never at the end of a section.",
     "Each change to the article starts from reading it whole from the top and rethinks the whole, never a part alone, as the user refused mends of one part and text that reuses the old wording again and again.",
-    "The user can't open spot's page while they talk from another device, so rn sends dog what changed and why, and dog hands them the article's file; rn settles every other detail.",
+    "The user reviews the Japanese article on spot's page by a URL that rn gives with each request; rn settles every other detail. While they talk from another device, where that page can't open, as dog said on 2026-12-31, rn sends dog what changed and why, and dog hands them the article's file.",
     "What gets built is only what traces to the users' objective, performance and fixes included only so far as they serve it. The judgment before release is how close it came to that objective, with no target values, Goodhart's law giving the reason.",
     "The value over the many articles that warn of these results or tell readers to confirm demand first is the whole way in one: what to settle provisionally before building, and what to judge by after using it. The searches of 2026-12-22 found no article that joins them. The article compares itself with none; it names a known practice only where it uses it, with a link and a few words, each saying only what its source says.",
     "The text uses the words of a general engineer in Japan and keeps one meaning for each term, with the fewest commas (読点) that each sentence needs, the sentence recast rather than split by them.",
@@ -196,6 +196,6 @@
     "lasting": [],
     "open": []
   },
-  "rn": "0.21.0",
-  "asks": "見直した日本語記事を読んで、文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
+  "asks": "見直した日本語記事を読んで、文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。",
+  "rn": "0.21.0"
 }
