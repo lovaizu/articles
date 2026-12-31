@@ -122,16 +122,17 @@
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
     "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session once, when the work is finished and CI passes,, named \"/dog:up worktree restoration\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
     "lovaizu/ccpm#344 was merged on 2026-12-29 as its pull request #351, which ended the wait. The Japanese article was then checked whole against the merged documents: its figures, names, links, and examples hold, and two places changed, the word count of rn's architecture document, now 3,212 words by wc -w at 0411763, and the evaluation by yes or no, now told as what rn did before. The user reads the article and agrees to its text, and tasks 003 and 004 start only on that agreement. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking.",
-    "The article describes three documents: the product document, the architecture strategy, and the README. Their headings are those of rn 0.19.0's templates in plugins/rn/domain/best-practices/ of lovaizu/ccpm, but for the user stories, which the user moved on 2026-12-27, through dog, from the architecture strategy into the product document, beside the objectives and key results, as each story is a shot at one of them. The architecture strategy keeps only the frame and the choices that hold for the whole product. The Japanese names ソリューション方針, 基本方針, and テスト方針 are those the user settled for rn's documents, as the name itself then says that it holds only the direction chosen.",
+    "The article names no document: its one figure shows the four things settled provisionally before building, 役割と目的, 主要な成果, ソリューション方針, and テスト方針, each with the question it answers, and the way from building through using it oneself to releasing. The three documents with their about twenty headings went on 2026-12-31, when the user asked 「これって読者の立場で読んでるの？ 目的達成してるの？」, as readers had to take in the documents before the thinking. The Japanese names are those the user settled for rn's documents.",
     "The files of the two documents are PRODUCT.md and ARCHITECTURE.md, beside README.md, and the title inside ARCHITECTURE.md stays アーキテクチャ方針. What must hold for a story to count as met, its specification, stands in the Given, When, and Then of the tests and in no document. ccpm's own files have this form since 2026-12-29.",
-    "ソリューション方針 and テスト方針 each have one real, short example, so that a reader can write their own, as the user asked on 2026-12-26. The article stays about as short as it was then. The links that back its cases stand with the mention of rn at the end, as a link to rn's records in the body brings rn back into it.",
+    "ソリューション方針 and テスト方針 each have one real, short example, so that a reader can write their own, as the user asked on 2026-12-26. The article stays about as short as it was then. Its cases stand in the first person with no link, as the records are rn's.",
     "The app in section 2's case stays unknown to readers, by the user's word of 2026-12-26: the articles and the posts give no name, no company, and no link that leads to one, and neither do the work's records, commit messages, and pull request, as this repository is public. So that case alone stands without a link.",
     "The posts follow the shape of posts that the user chose on 2026-12-29 in lovaizu/articles#40, as CLAUDE.md holds it, without its mentions of getting work, as the user had these dropped from the rules.",
     "The user talks only in dog's session, \"/dog:up worktree restoration\": rn sends it each question, report, and hand-over whole, in Japanese, one decision at a time, and each stop with what was finished, what it waits for, and who can move it on. An answer that it marks as the user's is the user's own word, and nothing else from it is.",
     "Left as it is from that review: the title and the opening, the user's own words, though two readers found that the title doesn't say what the reader gains and that it reads as cut off without かどうか. No article to come is mentioned, as lovaizu/articles#42 links back to this one.",
-    "The user, asked on 2026-12-31 to agree to the text reviewed with rn 0.21.0, didn't: 「なんかrnの紹介になってない？ 伝えたいのはこんな話だっけ？ この記事は誰が嬉しいの？」 and 「rnの仕組み？ほんとうなの？ rn関係なく語って、最後にこの考え方を取り入れてるとか、かな」. So the article tells the thinking with no mention of rn, and says once, at its end, that rn takes this thinking in. It makes no claim that rn's mechanism holds a work back, as a script checks only that the judgment was made, and what follows from it is an instruction to an AI.",
+    "The user, asked on 2026-12-31 to agree to the text reviewed with rn 0.21.0, didn't: 「なんかrnの紹介になってない？ 伝えたいのはこんな話だっけ？ この記事は誰が嬉しいの？」 and 「rnの仕組み？ほんとうなの？ rn関係なく語って、最後にこの考え方を取り入れてるとか、かな」. So the article tells the thinking with no mention of rn. It said once at its end that rn takes this thinking in, which went too, as the user asked of it 「終わりの内容、微妙かと rnのリンクいる？内容もなんか変だよね？」. It makes no claim that rn's mechanism holds a work back, as a script checks only that the judgment was made, and what follows from it is an instruction to an AI.",
     "dog's proposal, which the user hasn't answered: the reader is one who works hard on what they make and has no sense that it helps its users, and each section goes from a scene common on site, through how to think of it, to what to do tomorrow, with one case at most.",
-    "The user said of the real cases on 2026-12-31, not agreeing to the text yet: 「実際の話が初見だとわかりにくいかも」. So each case first says what was being made and who uses it, then what happened and why that was a trouble, in words that need no knowledge of the owner's tools. The English article and the posts tell the cases in the same way."
+    "The user said of the real cases on 2026-12-31, not agreeing to the text yet: 「実際の話が初見だとわかりにくいかも」. So each case first says what was being made and who uses it, then what happened and why that was a trouble, in words that need no knowledge of the owner's tools. The English article and the posts tell the cases in the same way.",
+    "The user said 「なんか上からだよね」 on 2026-12-31 of a close that dog had shown them, which told the reader what to do. So the whole article says what the author does and thinks, in the first person, and tells the reader to do nothing. The English article keeps this too, in its own plain way."
   ],
   "flow": {
     "at": "construction",
@@ -198,9 +199,16 @@
     "lasting": [],
     "open": []
   },
+  "running": [
+    {
+      "part": "ja-reader",
+      "name": "日本語記事の読者目線での見直し",
+      "for": "読んだ人が、自分の作っているもので明日やることを1つ決められるようにするため",
+      "phase": "construction"
+    }
+  ],
   "made": [
     "article"
   ],
-  "rn": "0.21.0",
-  "asks": "参考の段落を外した日本語記事の文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
+  "rn": "0.21.0"
 }

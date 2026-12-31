@@ -9,11 +9,11 @@
 <rect x="420" y="89" width="290" height="33" rx="8" fill="#ffffff"/>
 <text x="565" y="111" text-anchor="middle" font-size="15">ソリューション方針・テスト方針</text>
 <text x="179" y="30" text-anchor="middle" font-size="15">作る</text>
-<text x="439" y="30" text-anchor="middle" font-size="15">試す</text>
+<text x="439" y="30" text-anchor="middle" font-size="15">使ってみる</text>
 <text x="659" y="30" text-anchor="middle" font-size="15">公開する</text>
-<path d="M214 25 L400 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<path d="M478 25 L606 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M214 25 L392 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M486 25 L606 25" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M179 77 L179 42" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
 <path d="M439 44 L439 76" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
-<text x="449" y="66" text-anchor="start" font-size="14">見直す</text>
+<text x="449" y="66" text-anchor="start" font-size="14">決め直す</text>
 </svg>
