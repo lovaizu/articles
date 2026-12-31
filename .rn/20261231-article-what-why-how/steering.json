@@ -32,7 +32,9 @@
     "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
     "The user said on 2026-12-31 that as a result improvements turn round sooner and bring the users closer to their purpose sooner, that these two are the two wheels that matter, and that the article wants a few key ideas, such as Goodhart's law, that keep the work from leaving the purpose. They named three states to avoid: chasing only the target values over the users' purpose, improvements that take longer and changes that feel larger than in past experience, and neglecting what the makers themselves feel of the work.",
     "The user said on 2026-12-31 that by neglecting what the makers feel they mean this: what its own makers don't feel is good won't be used. It's neither leaders who ignore developers' views nor makers who lose the joy of making. They also said that the first two states are what comes of having AI make things.",
-    "The user agreed on 2026-12-31 to the whole of the article's thinking, and to a one-page outline of the Japanese article shown first. What matters is that the users come closer to their purpose. Two wheels bring that about: the direction, as what to make, and why, is traced from the users' purpose, and the speed, as the policy for how to bring it about and how to check it is settled first, so that improvements turn round soon. Three signs tell that the work is leaving the purpose: it chases only target values (Goodhart's law), improvements get slower and changes larger than before (Martin Fowler's design stamina hypothesis), and the makers themselves don't feel that it's good (dogfooding, as the maker is the first user, though the users still decide). The first two come easily where AI makes things. The product vision, the README, and the architecture strategy with their formats are the means by which the owner keeps to this thinking."
+    "The user agreed on 2026-12-31 to the whole of the article's thinking, and to a one-page outline of the Japanese article shown first. What matters is that the users come closer to their purpose. Two wheels bring that about: the direction, as what to make, and why, is traced from the users' purpose, and the speed, as the policy for how to bring it about and how to check it is settled first, so that improvements turn round soon. Three signs tell that the work is leaving the purpose: it chases only target values (Goodhart's law), improvements get slower and changes larger than before (Martin Fowler's design stamina hypothesis), and the makers themselves don't feel that it's good (dogfooding, as the maker is the first user, though the users still decide). The first two come easily where AI makes things. The product vision, the README, and the architecture strategy with their formats are the means by which the owner keeps to this thinking.",
+    "The user said on 2026-12-31 that the second sign is about pull requests that change code for a bug or an improvement: they take longer and change more than past experience says. The outline takes its case from lovaizu/ccpm#329, where a fix to spot spread over many places and broke others.",
+    "The user pointed out on 2026-12-31 that the part on the three documents gives the reader no hint unless it tells their items in concrete terms, so it names each item by the question that it answers and by what goes wrong without it."
   ],
   "flow": {
     "phases": [
@@ -71,9 +73,9 @@
       "an aim changed the purpose"
     ]
   },
-  "rn": "0.21.0",
+  "asks": "直した骨子の4の2つ目と、5の表を見て、読者のヒントになるか、違うところはどこかを答えてください。",
   "made": [
     "article"
   ],
-  "asks": "直した骨子の4の2つ目と、5の表を見て、読者のヒントになるか、違うところはどこかを答えてください。"
+  "rn": "0.21.0"
 }
