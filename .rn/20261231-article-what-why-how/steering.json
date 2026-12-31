@@ -1,6 +1,6 @@
 {
   "ost": {
-    "outcome": "Developers who make something that others use decide what to make, and how, by what brings those users closer to their purpose, and build the essential part without wavering.",
+    "outcome": "Developers who make something that others use make what brings those users closer to their purpose.",
     "opportunities": [
       {
         "opportunity": "As a developer who makes something that others use, I can't tell which of the things I could build matter to its users, and I stop at each choice of how to build and test it.",
@@ -18,8 +18,8 @@
     ]
   },
   "purpose": {
-    "what": "記事を読んだ開発者が、利用者を目的に近づける実装に、迷わず力を集中できるようになる。",
-    "why": "何が利用者のためになるのかがあいまいなまま作ったり、作り方や確かめ方にその都度迷ったりすると、力が散って、肝心の利用者が目的に近づかないから。"
+    "what": "記事を読んだ開発者が、利用者が目的の達成に近づくものを作れるようになる。",
+    "why": "動くものができても、利用者が目的に近づくとは限らないから。"
   },
   "tasks": [],
   "decisions": [
@@ -30,7 +30,7 @@
     "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
     "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
     "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
-    "How the two parts join, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: the traceability settles what to focus on, and the solution strategy and the test strategy take away the wavering that breaks the focus, so both serve one thing, focus on the implementation that brings the users closer to their purpose."
+    "How the two parts serve the one end, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: the end is that the users come closer to their purpose, never the implementation or the focus on it, which the user refused as the article's purpose. The traceability keeps what's made tied to the users' purpose. The solution strategy and the test strategy settle the overall direction first, so that the makers' effort goes to the part that brings that about, not to wavering over each choice."
   ],
   "flow": {
     "phases": [
