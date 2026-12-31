@@ -1,0 +1,58 @@
+{
+  "ost": {
+    "outcome": "Developers who make something that others use decide what to make, and how, by what brings those users closer to their purpose, and build the essential part without wavering.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who makes something that others use, I can't tell which of the things I could build matter to its users, and I stop at each choice of how to build and test it.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn, then in English on dev.to with posts on X and LinkedIn, that gives the owner's way of thinking: trace what to make, and why, from the users' purpose, and settle the solution strategy and the test strategy for the whole first, so that the makers focus on the essential implementation. Documents and their formats appear only as the means.",
+            "target": true,
+            "assumptions": [
+              "A reader says back the way of thinking, not a list of documents or sections.",
+              "A reader who uses none of the owner's documents or tools can try it in their own work."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "使う人がいるものを作る開発者が、何をなぜ作るかを利用者の目的からたどって決め、どう作り、どう確かめるかの全体方針を先に決めておくことで、本質的な実装に迷わず集中できる、という考え方を記事から持ち帰り、自分の仕事で試せる。",
+    "why": "大事なのは利用者が目的の達成に近づくことなのに、文書やフォーマットの話になるとこの考え方が埋もれる。一つ一つは目新しくなくても、枠組みとしてまとめたノウハウには価値があると考えている。"
+  },
+  "tasks": [],
+  "decisions": [
+    "The request is Issue #22 of lovaizu/articles, begun again from the start. Pull request #27, its commits, and its records are neither read nor built on, by the user's word. The mention of #22's article in Issue #42 may come from that work, so it isn't a source either.",
+    "The user said on 2026-12-31 that the axis of the article is the way of thinking, not the documents or their formats, which are its means.",
+    "The user said on 2026-12-31 that what matters in making anything is to bring its users closer to their purpose, and that the way of thinking has two parts: the traceability of what to make and why, and the solution strategy and the test strategy for how to make it, as an overall direction settled first lets the makers build without wavering and focus on the essential implementation.",
+    "The user holds that each part is nothing new, and that the value lies in the framework, the traceability, and the thinking put together. The article follows articles/right-now-ai-team.md.",
+    "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
+    "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
+    "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets."
+  ],
+  "flow": {
+    "phases": [
+      {
+        "phase": "inception",
+        "word": "awaited"
+      }
+    ],
+    "at": "inception",
+    "language": "ja",
+    "way": {
+      "what": "まず日本語記事の流れと、考え方を見せる例を1ページほどの骨子にして見ていただきます。考え方が伝わると確かめられたら、本文と図を仕上げ、合意のあとに英語版と投稿を作ります。",
+      "why": "考え方ではなく文書の紹介に見えてしまうことが一番の心配で、本文まで書いてから分かると全部書き直しになるからです。"
+    }
+  },
+  "redesign": {
+    "facts": [
+      "an aim changed the purpose"
+    ]
+  },
+  "facts": [
+    "an aim changed the tree"
+  ],
+  "rn": "0.21.0",
+  "asks": "上に書いた目的と意図、進め方でよいかを答えてください。言い足りないことや、しっくりこない言葉があれば、そのまま書いてください。"
+}
