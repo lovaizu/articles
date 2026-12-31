@@ -1,0 +1,82 @@
+{
+  "ost": {
+    "outcome": "Developers who make something that others use make what brings those users closer to their purpose.",
+    "opportunities": [
+      {
+        "opportunity": "As a developer who makes something that others use, I can't tell which of the things I could build matter to its users, and I stop at each choice of how to build and test it.",
+        "solutions": [
+          {
+            "solution": "An article in Japanese on Zenn, then in English on dev.to with posts on X and LinkedIn, that gives the owner's way of thinking: trace what to make, and why, from the users' purpose, and settle the solution strategy and the test strategy for the whole first, so that the makers focus on the essential implementation. Documents and their formats appear only as the means.",
+            "target": true,
+            "assumptions": [
+              "A reader says back the way of thinking, not a list of documents or sections.",
+              "A reader who uses none of the owner's documents or tools can try it in their own work."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purpose": {
+    "what": "記事を読んだ開発者が、利用者が目的の達成に近づくものを作り、改善を速く重ねて、さらに近づけていけるようになる。",
+    "why": "動くものができても、利用者が目的に近づくとは限らず、改善が遅くなったり、目標値を追うだけになったりすると、目的から外れていくから。"
+  },
+  "tasks": [],
+  "decisions": [
+    "The request is Issue #22 of lovaizu/articles, begun again from the start. Pull request #27, its commits, and its records are neither read nor built on, by the user's word. The mention of #22's article in Issue #42 may come from that work, so it isn't a source either.",
+    "The user said on 2026-12-31 that the axis of the article is the way of thinking, not the documents or their formats, which are its means.",
+    "The user said on 2026-12-31 that what matters in making anything is to bring its users closer to their purpose, and that the way of thinking has two parts: the traceability of what to make and why, and the solution strategy and the test strategy for how to make it, as an overall direction settled first lets the makers build without wavering and focus on the essential implementation.",
+    "The user holds that each part is nothing new, and that the value lies in the framework, the traceability, and the thinking put together. The article follows articles/right-now-ai-team.md.",
+    "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
+    "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
+    "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
+    "The user said on 2026-12-31 that as a result improvements turn round sooner and bring the users closer to their purpose sooner, that these two are the two wheels that matter, and that the article wants a few key ideas, such as Goodhart's law, that keep the work from leaving the purpose. They named three states to avoid: chasing only the target values over the users' purpose, improvements that take longer and changes that feel larger than in past experience, and neglecting what the makers themselves feel of the work.",
+    "The user said on 2026-12-31 that by neglecting what the makers feel they mean this: what its own makers don't feel is good won't be used. It's neither leaders who ignore developers' views nor makers who lose the joy of making. They also said that the first two states are what comes of having AI make things.",
+    "The user agreed on 2026-12-31 to the whole of the article's thinking, and to a one-page outline of the Japanese article shown first. What matters is that the users come closer to their purpose. Two wheels bring that about: the direction, as what to make, and why, is traced from the users' purpose, and the speed, as the policy for how to bring it about and how to check it is settled first, so that improvements turn round soon. Three signs tell that the work is leaving the purpose: it chases only target values (Goodhart's law), improvements get slower and changes larger than before (Martin Fowler's design stamina hypothesis), and the makers themselves don't feel that it's good (dogfooding, as the maker is the first user, though the users still decide). The first two come easily where AI makes things. The product vision, the README, and the architecture strategy with their formats are the means by which the owner keeps to this thinking.",
+    "The user said on 2026-12-31 that the second sign is about pull requests that change code for a bug or an improvement: they take longer and change more than past experience says. The outline takes its case from lovaizu/ccpm#329, where a fix to spot spread over many places and broke others.",
+    "The user pointed out on 2026-12-31 that the part on the three documents gives the reader no hint unless it tells their items in concrete terms, so it names each item by the question that it answers and by what goes wrong without it.",
+    "The user said on 2026-12-31 that giving feedback is hard without spot, and stopped the work with outline.md, as mended, still waiting for their review. As the work goes on, rn starts spot's page and gives them the URL of outline.md there, where they can open it. The body of the article waits for that review."
+  ],
+  "flow": {
+    "phases": [
+      {
+        "phase": "inception",
+        "word": "given"
+      },
+      {
+        "phase": "architecture"
+      },
+      {
+        "phase": "construction"
+      },
+      {
+        "phase": "refactoring"
+      },
+      {
+        "phase": "inspection",
+        "word": "awaited"
+      }
+    ],
+    "at": "architecture",
+    "way": {
+      "what": "まず日本語記事の流れと、考え方を見せる例を1ページほどの骨子にして見ていただきます。考え方が伝わると確かめられたら、本文と図を仕上げ、合意のあとに英語版と投稿を作ります。",
+      "why": "考え方ではなく文書の紹介に見えてしまうことが一番の心配で、本文まで書いてから分かると全部書き直しになるからです。",
+      "begun": true
+    },
+    "language": "ja"
+  },
+  "facts": [
+    "an aim changed the tree",
+    "an aim changed the flow's phases"
+  ],
+  "redesign": {
+    "facts": [
+      "an aim changed the purpose"
+    ]
+  },
+  "asks": "再開したら、骨子（outline.md）をspotのページで読み、考え方が読者に伝わるか、違うところはどこかをコメントしてください。",
+  "made": [
+    "article"
+  ],
+  "rn": "0.21.0"
+}
