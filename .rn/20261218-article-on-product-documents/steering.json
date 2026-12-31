@@ -130,7 +130,8 @@
     "The user talks only in dog's session, \"/dog:up worktree restoration\": rn sends it each question, report, and hand-over whole, in Japanese, one decision at a time, and each stop with what was finished, what it waits for, and who can move it on. An answer that it marks as the user's is the user's own word, and nothing else from it is.",
     "Left as it is from that review: the title and the opening, the user's own words, though two readers found that the title doesn't say what the reader gains and that it reads as cut off without かどうか. No article to come is mentioned, as lovaizu/articles#42 links back to this one.",
     "The user, asked on 2026-12-31 to agree to the text reviewed with rn 0.21.0, didn't: 「なんかrnの紹介になってない？ 伝えたいのはこんな話だっけ？ この記事は誰が嬉しいの？」 and 「rnの仕組み？ほんとうなの？ rn関係なく語って、最後にこの考え方を取り入れてるとか、かな」. So the article tells the thinking with no mention of rn, and says once, at its end, that rn takes this thinking in. It makes no claim that rn's mechanism holds a work back, as a script checks only that the judgment was made, and what follows from it is an instruction to an AI.",
-    "dog's proposal, which the user hasn't answered: the reader is one who works hard on what they make and has no sense that it helps its users, and each section goes from a scene common on site, through how to think of it, to what to do tomorrow, with one case at most."
+    "dog's proposal, which the user hasn't answered: the reader is one who works hard on what they make and has no sense that it helps its users, and each section goes from a scene common on site, through how to think of it, to what to do tomorrow, with one case at most.",
+    "The user said of the real cases on 2026-12-31, not agreeing to the text yet: 「実際の話が初見だとわかりにくいかも」. So each case first says what was being made and who uses it, then what happened and why that was a trouble, in words that need no knowledge of the owner's tools. The English article and the posts tell the cases in the same way."
   ],
   "flow": {
     "at": "construction",
@@ -197,9 +198,9 @@
     "lasting": [],
     "open": []
   },
-  "rn": "0.21.0",
   "made": [
     "article"
   ],
-  "asks": "書き直した日本語記事を読んで、文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
+  "rn": "0.21.0",
+  "asks": "実例を書き直した日本語記事を読んで、文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
 }
