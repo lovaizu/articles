@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Noto Sans JP" font-size="16" fill="#222222">
+<rect width="800" height="560" fill="#f5f5f5"/>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888888"/></marker>
+</defs>
+<rect x="20" y="20" width="660" height="80" rx="10" fill="#cbe2f6"/>
+<text x="36" y="66" font-size="17" font-weight="bold">役割と目的</text>
+<text x="212" y="54" font-size="16">AIに文書を書いてもらった人が、</text>
+<text x="212" y="80" font-size="16">気になったところを伝えるだけで思いどおりの文書にできる</text>
+<path d="M110 102 L110 132" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="124" y="123" font-size="14" fill="#666666">何が変われば近づいたと言えるか</text>
+<rect x="20" y="136" width="660" height="80" rx="10" fill="#cbe2f6"/>
+<text x="36" y="182" font-size="17" font-weight="bold">主要な成果</text>
+<text x="212" y="170" font-size="16">続けて送ったコメントのうち、思ったとおりに直った割合。</text>
+<text x="212" y="196" font-size="16">その次に、見直しにかかる時間</text>
+<path d="M110 218 L110 248" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="124" y="239" font-size="14" fill="#666666">そのためにどう作るか</text>
+<rect x="20" y="252" width="660" height="80" rx="10" fill="#c5e8d6"/>
+<text x="36" y="298" font-size="17" font-weight="bold">ソリューション方針</text>
+<text x="212" y="286" font-size="16">コメントごとに別のAIが直し、次を待たせず時間を縮める。</text>
+<text x="212" y="312" font-size="16">同じファイルは一度に1つずつ直し、直した内容を守る</text>
+<path d="M110 334 L110 364" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="124" y="355" font-size="14" fill="#666666">そのとおりになったかをどう確かめるか</text>
+<rect x="20" y="368" width="660" height="80" rx="10" fill="#c5e8d6"/>
+<text x="36" y="414" font-size="17" font-weight="bold">テスト方針</text>
+<text x="212" y="402" font-size="16">決めたとおりに動くかは、基準を決めてAIが確かめる。</text>
+<text x="212" y="428" font-size="16">割合と時間は、基準を置かずに見て人が判断する</text>
+<path d="M110 450 L110 480" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="124" y="471" font-size="14" fill="#666666">使ってみる</text>
+<rect x="20" y="484" width="660" height="56" rx="10" fill="#fddcb5"/>
+<text x="36" y="518" font-size="17" font-weight="bold">手応え</text>
+<text x="212" y="518" font-size="16">前より近づいたと感じられれば公開する</text>
+<path d="M682 512 H728 V60 H686" stroke="#888888" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<text x="738" y="280" font-size="14" fill="#666666">なければ</text>
+<text x="738" y="300" font-size="14" fill="#666666">決め直す</text>
+</svg>
