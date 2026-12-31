@@ -132,7 +132,8 @@
     "The user, asked on 2026-12-31 to agree to the text reviewed with rn 0.21.0, didn't: 「なんかrnの紹介になってない？ 伝えたいのはこんな話だっけ？ この記事は誰が嬉しいの？」 and 「rnの仕組み？ほんとうなの？ rn関係なく語って、最後にこの考え方を取り入れてるとか、かな」. So the article tells the thinking with no mention of rn. It said once at its end that rn takes this thinking in, which went too, as the user asked of it 「終わりの内容、微妙かと rnのリンクいる？内容もなんか変だよね？」. It makes no claim that rn's mechanism holds a work back, as a script checks only that the judgment was made, and what follows from it is an instruction to an AI.",
     "dog's proposal, which the user hasn't answered: the reader is one who works hard on what they make and has no sense that it helps its users, and each section goes from a scene common on site, through how to think of it, to what to do tomorrow, with one case at most.",
     "The user said of the real cases on 2026-12-31, not agreeing to the text yet: 「実際の話が初見だとわかりにくいかも」. So each case first says what was being made and who uses it, then what happened and why that was a trouble, in words that need no knowledge of the owner's tools. The English article and the posts tell the cases in the same way.",
-    "The user said 「なんか上からだよね」 on 2026-12-31 of a close that dog had shown them, which told the reader what to do. So the whole article says what the author does and thinks, in the first person, and tells the reader to do nothing. The English article keeps this too, in its own plain way."
+    "The user said 「なんか上からだよね」 on 2026-12-31 of a close that dog had shown them, which told the reader what to do. So the whole article says what the author does and thinks, in the first person, and tells the reader to do nothing. The English article keeps this too, in its own plain way.",
+    "The article has one figure, whole.ja. The three small ones went on 2026-12-31, as a reader got nothing from them but where they were. Four readers in a row, each played by an AI, found that the article says how to tell only for a maker who can play the user, and not for software that others alone use, which the opening's third result, on a team, promises. The author's own way there isn't known, so the user is asked for it."
   ],
   "flow": {
     "at": "construction",
@@ -199,16 +200,9 @@
     "lasting": [],
     "open": []
   },
-  "running": [
-    {
-      "part": "ja-reader",
-      "name": "日本語記事の読者目線での見直し",
-      "for": "読んだ人が、自分の作っているもので明日やることを1つ決められるようにするため",
-      "phase": "construction"
-    }
-  ],
   "made": [
     "article"
   ],
-  "rn": "0.21.0"
+  "rn": "0.21.0",
+  "asks": "使う人が自分ではないアプリのとき、手応えをどう確かめているか教えてください。\n記事には「使う人になりきって自分で使う」しか書けておらず、他の人だけが使うものを作る読者には足りません。\n1. 実際にしていることを一言で教えてもらい、記事に足す（おすすめ）\n2. 「自分でも使えるものの話」だと、記事に一言ことわる\n3. このままにする"
 }
