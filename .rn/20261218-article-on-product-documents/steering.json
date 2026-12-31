@@ -23,18 +23,98 @@
   },
   "tasks": [
     {
-      "id": "003",
-      "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with the figure's English SVG and its PNG in en/images/docs-for-software-others-use/.",
+      "id": "034",
+      "name": "日本語記事の全体見直し",
+      "for": "初めて読むエンジニアに考えが一本で伝わり、あなたが合意するかを判断できる本文にするため",
+      "task": "Review the whole Japanese article articles/docs-for-software-others-use.md by the article best practice and make it what it should be, recasting what loses a first-time reader, with figures/docs-for-software-others-use/*.ja.svg and images/docs-for-software-others-use/*.ja.png changed only where the text comes to contradict them, and leaving the user's own words as they are (the title, the opening down to the first heading, the three points, and the headings that repeat them).",
       "kind": "article",
-      "next": "generator",
-      "phase": "construction"
+      "needs": [],
+      "rests_on": [
+        "The user's whole answer on 2026-12-31, asked whether to agree to the text as it stands or have it reviewed first: 「あるべき姿にして」. They haven't agreed to the text yet, and they read it only after this review.",
+        "dog's proposal, not the user's words: see whether the article reads as one of a story that goes on to lovaizu/articles#42 and then #23. The order is the user's decision of 2026-12-31. This article is on what to decide, #42 on who decides it, and #42 links back to this one. The design rules out any mention of the articles to come.",
+        "dog's proposal, not the user's words: see whether the opening has the reader feel that it's about them. The opening is the user's own words.",
+        "The user can't open spot's page now and reads only dog's conversation from another device, so dog hands them the file. Return what changed and why, and each fault found in the user's own words as a proposal, for rn to send to dog."
+      ],
+      "phase": "construction",
+      "next": "generator"
+    },
+    {
+      "id": "003",
+      "name": "英語記事の執筆",
+      "for": "dev.toの読者にも、日本語記事と同じ考えと事実が伝わるようにするため",
+      "task": "Write the English article natively for dev.to readers, on the Japanese article the user accepted, moving en/three-docs-new-product.md to en/docs-for-software-others-use.md and keeping its dev.to id, with each of the Japanese article's figures as an English SVG in figures/docs-for-software-others-use/ (*.en.svg) and its PNG in en/images/docs-for-software-others-use/.",
+      "kind": "article",
+      "needs": [
+        {
+          "what": "The reviewed Japanese article and its figures",
+          "task": "034"
+        },
+        {
+          "what": "見直した日本語記事の本文に合意しますか"
+        }
+      ],
+      "phase": "construction",
+      "next": "generator"
     },
     {
       "id": "004",
+      "name": "投稿文の作成",
+      "for": "あなたを知らない人が、記事を開くか返信したくなるようにするため",
       "task": "Write the social posts by the rules on posts in CLAUDE.md, X in Japanese in social/docs-for-software-others-use.ja.md and LinkedIn in English in social/docs-for-software-others-use.en.md, in place of social/three-docs-new-product.md, which goes.",
       "kind": "general",
-      "next": "generator",
-      "phase": "construction"
+      "needs": [
+        {
+          "what": "The reviewed Japanese article, which settles each fact of the posts",
+          "task": "034"
+        },
+        {
+          "what": "見直した日本語記事の本文に合意しますか"
+        }
+      ],
+      "phase": "construction",
+      "next": "generator"
+    },
+    {
+      "id": "035",
+      "name": "投稿から記事までの通読",
+      "for": "投稿を見た読者が、記事まで迷わず進んで考えを持ち帰れるようにするため",
+      "task": "As an engineer who builds software for others, I want to go from a post in my feed to the article and take its way of proceeding into my own work, so that I can judge whether what I build came closer to its users' objective. The parts: in Japanese, social/docs-for-software-others-use.ja.md and articles/docs-for-software-others-use.md with images/docs-for-software-others-use/; in English, social/docs-for-software-others-use.en.md and en/docs-for-software-others-use.md with en/images/docs-for-software-others-use/.",
+      "kind": "general",
+      "needs": [
+        {
+          "what": "The English article and its figures",
+          "task": "003"
+        },
+        {
+          "what": "The Japanese and English posts",
+          "task": "004"
+        }
+      ],
+      "phase": "construction",
+      "next": "evaluator"
+    },
+    {
+      "id": "036",
+      "name": "プルリクエスト説明の書き直し",
+      "for": "マージする前に、このプルリクエストで何が公開されるかがわかるようにするため",
+      "task": "Write anew the description of the pull request #27 of lovaizu/articles so that it tells what the pull request brings as its texts now stand, in the headings and shape of the repository's recent pull requests, changing no file.",
+      "kind": "general",
+      "needs": [
+        {
+          "what": "The final English article",
+          "task": "003"
+        },
+        {
+          "what": "The final posts",
+          "task": "004"
+        }
+      ],
+      "rests_on": [
+        "The description still tells of an article on three documents and of a single file of posts.",
+        "The app in the case of section 2 stays unnamed and unlinked, as the repository is public."
+      ],
+      "phase": "construction",
+      "next": "generator"
     }
   ],
   "decisions": [
@@ -85,15 +165,57 @@
     ],
     "language": "ja"
   },
-  "facts": [
-    "some tasks name no needs yet"
-  ],
-  "redesign": {
-    "facts": [
-      "the work has no design yet",
-      "an aim changed the purpose"
-    ]
-  },
   "rn": "0.20.0",
-  "asks": "日本語の記事を読んで、文章に合意できるか教えてください。直したいところは、ページのその行にコメントできます。\nspotのページ（URLはメッセージで送ります）で articles/docs-for-software-others-use.md を開きます。\n\nlovaizu/ccpm の文書が新しくなったので、記事と図とリンクをすべて照らし合わせ、2か所だけ直しました。\n- rnの設計文書の語数：1,801語に書き直したあと3,212語に増えていたので、そのことと今の文書へのリンクを足しました（元は10,242語）。\n- 「はい」か「いいえ」でAIに成果物を評価させる話：今のrnはやり方を変えたので、以前の話として書きました。\n\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
+  "design": {
+    "purposes": [
+      "An engineer who builds software for others judges for themselves whether it came closer to its users' objective, and releases it with a sense that it works (steering, purpose). The Japanese article answers for it. What it seems to lack: section 2 is headed by building early and using it oneself, but its body tells only of the engineering behind that, and its one case ends in a page that opens faster, which the opening counts among the things that take time from the users' objective. The article never says how the case bears on using what one built. A trial by a reader who doesn't know the work has yet to confirm this.",
+      "The reader meets the owner's thinking and way of working in the owner's own voice (CLAUDE.md, Purpose, and the decisions). The title, the opening, the three points, and the headings that repeat them answer for it, as the owner wrote or edited them, so the review leaves their words and brings the rest in step with them.",
+      "The reader believes the way by what came of it, told as facts that a link shows, with what isn't known yet said frankly (the user, 2026-12-26). The case of each section answers for it. What it seems to lack: in section 1 the count of words was mended on top, so the reader now follows three counts and three links to reach one point.",
+      "The reader sees at a glance how the three documents, the four headings, and the three points go together (the decisions, and CLAUDE.md, Figures). whole.ja and the three small maps answer for it. Nothing lacking was found, and they change only where the text changes what they show.",
+      "The English article and the posts carry the same thinking and facts to readers on dev.to, X, and LinkedIn (CLAUDE.md). Both are still placeholders, and they start only once the user agrees to the Japanese text, so that no change to it is made three times.",
+      "The article stands beside the owner's others: lovaizu/articles#42 comes next and links back to this one, then #23 (the user, 2026-12-31). This article answers for what to decide, and #42 for who decides it. Neither is out yet, so nothing is lacking here."
+    ],
+    "direction": "The article carries one thinking from its title to its end: what matters is whether the users came closer to their objective, and everything else, engineering and speed included, is a means to that. Every section, case, and number stays only if it brings the reader to that thinking or lets them believe it, and says so where the reader meets it. So the review reads the whole as a reader who meets it for the first time, and recasts a paragraph whole where that reader would lose the thread, never adding a line on top. It rules out new claims without a fact, polishing sentences that already work, and any mention of the articles to come. It gives up telling the reader that a series follows, whom #42 brings back by its own link.",
+    "parts": [
+      {
+        "part": "articles/docs-for-software-others-use.md",
+        "answers_for": "The thinking and its facts, in Japanese, which every other text of the work follows. The review may recast any of its text but the owner's own: the title, the opening down to the first heading, the three points, and the headings that repeat them. A fault found in those goes to the user as a proposal, with the text left as it is."
+      },
+      {
+        "part": "figures/docs-for-software-others-use/*.ja.svg and images/docs-for-software-others-use/*.ja.png",
+        "answers_for": "How the documents, the headings, and the points go together, which the text doesn't tell again. They stay as they are unless the text comes to contradict them."
+      },
+      {
+        "part": "en/docs-for-software-others-use.md with its figures",
+        "answers_for": "The same thinking and facts, written natively for readers of dev.to, once the user agrees to the Japanese text."
+      },
+      {
+        "part": "social/docs-for-software-others-use.ja.md and social/docs-for-software-others-use.en.md",
+        "answers_for": "Bringing people who don't know the owner to the article, or to an answer, once the user agrees to the Japanese text."
+      },
+      {
+        "part": "The description of the pull request #27",
+        "answers_for": "What the pull request brings. It still tells of an article on three documents and of a single file of posts, so it's written anew once the texts are final."
+      }
+    ],
+    "between": [
+      "The Japanese article alone settles each fact and number. The English article, the posts, and the pull request take them from it.",
+      "The Japanese figures and the text use the same names: 役割と目的, 主要な成果, ソリューション方針, テスト方針, プロダクトビジョン, and アーキテクチャ方針.",
+      "The app in the case of section 2 stays unnamed and unlinked in every part, records and commit messages included."
+    ],
+    "lasting": [],
+    "open": []
+  },
+  "end": "日本語記事の見直しと、その本文への合意を待っています",
+  "planned": {
+    "completed": 30,
+    "decisions": 26
+  },
+  "running": [
+    {
+      "part": "reader-role-play",
+      "name": "日本語記事の読者役",
+      "for": "記事を初めて読むエンジニアとして、役に立たないところや引っかかるところを探す"
+    }
+  ]
 }
