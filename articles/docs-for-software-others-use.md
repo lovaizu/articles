@@ -87,8 +87,6 @@ published: false
 
 ## おわりに
 
-この進め方は先人の知恵を組み合わせたものです。図の「プロダクトビジョン」は、人は製品が欲しいのではなく、ある状況で前に進むために製品を「雇う」と捉える[ジョブ理論（Jobs to Be Done）](https://www.christenseninstitute.org/theory/jobs-to-be-done/)を参考にしています。「アーキテクチャ方針」は、全体を形づくる決定を短くまとめて説明する[arc42のSolution Strategy](https://docs.arc42.org/section-4/)を参考にしています。
-
 この考え方は自作のClaude Codeプラグイン[rn](https://github.com/lovaizu/ccpm/blob/main/plugins/rn/README.md)にも取り入れています。記事で紹介した出来事の多くはrnの開発や、rnを使った開発で起きたことです（[レビューの指摘](https://github.com/lovaizu/ccpm/issues/23)、[画面が動く不具合](https://github.com/lovaizu/ccpm/issues/348)、[設計書の図](https://github.com/lovaizu/ccpm/issues/240)）。
 
 この記事が何かを作る人の参考になれば幸いです。
