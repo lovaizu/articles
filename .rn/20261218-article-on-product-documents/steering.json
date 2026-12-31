@@ -133,7 +133,7 @@
     "dog's proposal, which the user hasn't answered: the reader is one who works hard on what they make and has no sense that it helps its users, and each section goes from a scene common on site, through how to think of it, to what to do tomorrow, with one case at most.",
     "The user said of the real cases on 2026-12-31, not agreeing to the text yet: 「実際の話が初見だとわかりにくいかも」. So each case first says what was being made and who uses it, then what happened and why that was a trouble, in words that need no knowledge of the owner's tools. The English article and the posts tell the cases in the same way.",
     "The user said 「なんか上からだよね」 on 2026-12-31 of a close that dog had shown them, which told the reader what to do. So the whole article says what the author does and thinks, in the first person, and tells the reader to do nothing. The English article keeps this too, in its own plain way.",
-    "The article has one figure, whole.ja. The three small ones went on 2026-12-31, as a reader got nothing from them but where they were. Four readers in a row, each played by an AI, found that the article says how to tell only for a maker who can play the user, and not for software that others alone use, which the opening's third result, on a team, promises. The author's own way there isn't known, so the user is asked for it."
+    "The article has one figure, whole.ja. The three small ones went on 2026-12-31, as a reader got nothing from them but where they were. Four readers in a row, each played by an AI, found that the article says how to tell only for a maker who can play the user, and not for software that others alone use, which the opening's third result, on a team, promises. Asked how they tell there, the user answered on 2026-12-31: 「よく分からない 手応えを判断できないなら、何で作ろうとしてるの？」. So the article adds no other way of telling: a maker who can't tell doesn't yet know who is to achieve what, and goes back to that. This reading is dog's and rn's, which the user hasn't confirmed, and the article says it of the author alone, as their words as they stand would sound like a lesson from above."
   ],
   "flow": {
     "at": "construction",
@@ -204,5 +204,5 @@
     "article"
   ],
   "rn": "0.21.0",
-  "asks": "使う人が自分ではないアプリのとき、手応えをどう確かめているか教えてください。\n記事には「使う人になりきって自分で使う」しか書けておらず、他の人だけが使うものを作る読者には足りません。\n1. 実際にしていることを一言で教えてもらい、記事に足す（おすすめ）\n2. 「自分でも使えるものの話」だと、記事に一言ことわる\n3. このままにする"
+  "asks": "手応えの段落を足した日本語記事の文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
 }
