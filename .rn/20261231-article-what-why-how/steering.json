@@ -18,8 +18,8 @@
     ]
   },
   "purpose": {
-    "what": "使う人がいるものを作る開発者が、何をなぜ作るかを利用者の目的からたどって決め、どう作り、どう確かめるかの全体方針を先に決めておくことで、本質的な実装に迷わず集中できる、という考え方を記事から持ち帰り、自分の仕事で試せる。",
-    "why": "大事なのは利用者が目的の達成に近づくことなのに、文書やフォーマットの話になるとこの考え方が埋もれる。一つ一つは目新しくなくても、枠組みとしてまとめたノウハウには価値があると考えている。"
+    "what": "記事を読んだ開発者が、利用者を目的に近づける実装に、迷わず力を集中できるようになる。",
+    "why": "何が利用者のためになるのかがあいまいなまま作ったり、作り方や確かめ方にその都度迷ったりすると、力が散って、肝心の利用者が目的に近づかないから。"
   },
   "tasks": [],
   "decisions": [
@@ -29,7 +29,8 @@
     "The user holds that each part is nothing new, and that the value lies in the framework, the traceability, and the thinking put together. The article follows articles/right-now-ai-team.md.",
     "The user pointed out that not only each document but each of its items has a purpose and an intent. rn's best practices for the product vision, the README, and the architecture strategy, in lovaizu/ccpm, show this and are the source for it.",
     "The user and rn talk in Japanese in this session, one decision at a time, and rn hands over files by SendUserFile while the user is on another device. The user reads no English, so rn judges each English deliverable itself. Only the user marks the pull request ready and merges it, on a weekday at 12:00.",
-    "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets."
+    "The English article, its figures, and the posts are made only after the user agrees to the finished Japanese article, as CLAUDE.md sets.",
+    "How the two parts join, as rn worded it on 2026-12-31 and the user hasn't agreed to yet: the traceability settles what to focus on, and the solution strategy and the test strategy take away the wavering that breaks the focus, so both serve one thing, focus on the implementation that brings the users closer to their purpose."
   ],
   "flow": {
     "phases": [
@@ -45,14 +46,14 @@
       "why": "考え方ではなく文書の紹介に見えてしまうことが一番の心配で、本文まで書いてから分かると全部書き直しになるからです。"
     }
   },
+  "facts": [
+    "an aim changed the tree"
+  ],
   "redesign": {
     "facts": [
       "an aim changed the purpose"
     ]
   },
-  "facts": [
-    "an aim changed the tree"
-  ],
-  "rn": "0.21.0",
-  "asks": "上に書いた目的と意図、進め方でよいかを答えてください。言い足りないことや、しっくりこない言葉があれば、そのまま書いてください。"
+  "asks": "この目的と意図でよいか、違うところはどこかを答えてください。",
+  "rn": "0.21.0"
 }
