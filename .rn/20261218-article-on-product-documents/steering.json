@@ -23,22 +23,6 @@
   },
   "tasks": [
     {
-      "id": "034",
-      "name": "日本語記事の全体見直し",
-      "for": "初めて読むエンジニアに考えが一本で伝わり、あなたが合意するかを判断できる本文にするため",
-      "task": "Review the whole Japanese article articles/docs-for-software-others-use.md by the article best practice and make it what it should be, recasting what loses a first-time reader, with figures/docs-for-software-others-use/*.ja.svg and images/docs-for-software-others-use/*.ja.png changed only where the text comes to contradict them, and leaving the user's own words as they are (the title, the opening down to the first heading, the three points, and the headings that repeat them).",
-      "kind": "article",
-      "needs": [],
-      "rests_on": [
-        "The user's whole answer on 2026-12-31, asked whether to agree to the text as it stands or have it reviewed first: 「あるべき姿にして」. They haven't agreed to the text yet, and they read it only after this review.",
-        "dog's proposal, not the user's words: see whether the article reads as one of a story that goes on to lovaizu/articles#42 and then #23. The order is the user's decision of 2026-12-31. This article is on what to decide, #42 on who decides it, and #42 links back to this one. The design rules out any mention of the articles to come.",
-        "dog's proposal, not the user's words: see whether the opening has the reader feel that it's about them. The opening is the user's own words.",
-        "The user can't open spot's page now and reads only dog's conversation from another device, so dog hands them the file. Return what changed and why, and each fault found in the user's own words as a proposal, for rn to send to dog."
-      ],
-      "phase": "construction",
-      "next": "generator"
-    },
-    {
       "id": "003",
       "name": "英語記事の執筆",
       "for": "dev.toの読者にも、日本語記事と同じ考えと事実が伝わるようにするため",
@@ -128,7 +112,7 @@
     "The article is on the way of proceeding, 進め方 and never プロセス, not on documents. Of all that a README or a design document holds, the four headings 役割と目的, 主要な成果, ソリューション方針, and テスト方針 affect the users' objective most, and the article says what they are and why they matter. Neglecting the last two keeps one from improving fast, above all where AI builds as it likes: the code turns to spaghetti, and no one notices what broke. The third document is the architecture strategy, アーキテクチャ方針 in Japanese, never アーキテクチャ文書 or 設計書.",
     "The text says 仮決め and 試す, not 仮説 and 検証, and restates no figure. The best practices that the article draws on stand together at its end, as ones it refers to, never at the end of a section.",
     "Each change to the article starts from reading it whole from the top and rethinks the whole, never a part alone, as the user refused mends of one part and text that reuses the old wording again and again.",
-    "The user reviews the Japanese article on spot's page by a URL that rn gives with each request; rn settles every other detail.",
+    "The user can't open spot's page while they talk from another device, so rn sends dog what changed and why, and dog hands them the article's file; rn settles every other detail.",
     "What gets built is only what traces to the users' objective, performance and fixes included only so far as they serve it. The judgment before release is how close it came to that objective, with no target values, Goodhart's law giving the reason.",
     "The value over the many articles that warn of these results or tell readers to confirm demand first is the whole way in one: what to settle provisionally before building, and what to judge by after using it. The searches of 2026-12-22 found no article that joins them. The article compares itself with none; it names a known practice only where it uses it, with a link and a few words, each saying only what its source says.",
     "The text uses the words of a general engineer in Japan and keeps one meaning for each term, with the fewest commas (読点) that each sentence needs, the sentence recast rather than split by them.",
@@ -137,13 +121,15 @@
     "The strength of a document is judged by reading what it says, never by counts, such as of its non-goals or questions.",
     "The user doesn't read English: rn reads each English deliverable itself, the English article and posts against the agreed Japanese one, judges it by the purpose, and brings the user only what needs them, in Japanese.",
     "Only the user marks a pull request ready and merges it, the article's on a weekday at 12:00, which publishes it. Where the user asks for a review before the merge, rn asks dog's session once, when the work is finished and CI passes,, named \"/dog:up worktree restoration\", by SendMessage: \"Review lovaizu/articles 22-article-on-product-documents.\"",
-    "lovaizu/ccpm#344 was merged on 2026-12-29 as its pull request #351, which ended the wait. The Japanese article was then checked whole against the merged documents: its figures, names, links, and examples hold, and two places changed, the word count of rn's architecture document, now 3,212 words by wc -w at 0411763, and the evaluation by yes or no, now told as what rn did before. The user reads the article on spot's page and agrees to its text, and tasks 003 and 004 start only on that agreement. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking.",
+    "lovaizu/ccpm#344 was merged on 2026-12-29 as its pull request #351, which ended the wait. The Japanese article was then checked whole against the merged documents: its figures, names, links, and examples hold, and two places changed, the word count of rn's architecture document, now 3,212 words by wc -w at 0411763, and the evaluation by yes or no, now told as what rn did before. The user reads the article and agrees to its text, and tasks 003 and 004 start only on that agreement. On 2026-12-23 they said, by a summary of its three sections alone, that these read as their own thinking.",
     "The article describes three documents: the product document, the architecture strategy, and the README. Their headings are those of rn 0.19.0's templates in plugins/rn/domain/best-practices/ of lovaizu/ccpm, but for the user stories, which the user moved on 2026-12-27, through dog, from the architecture strategy into the product document, beside the objectives and key results, as each story is a shot at one of them. The architecture strategy keeps only the frame and the choices that hold for the whole product. The Japanese names ソリューション方針, 基本方針, and テスト方針 are those the user settled for rn's documents, as the name itself then says that it holds only the direction chosen.",
     "The files of the two documents are PRODUCT.md and ARCHITECTURE.md, beside README.md, and the title inside ARCHITECTURE.md stays アーキテクチャ方針. What must hold for a story to count as met, its specification, stands in the Given, When, and Then of the tests and in no document. ccpm's own files have this form since 2026-12-29.",
     "Each of the three sections also says what came of the way after it changed, by a fact that a link shows, and says frankly what isn't known yet, so that a reader believes the way by what came of it. ソリューション方針 and テスト方針 each have one real, short example, so that a reader can write their own. The article stays about as short as it was. The user asked for these on 2026-12-26, through dog, before they read the text, and dog reads the mended text before them.",
     "The app in section 2's case stays unknown to readers, by the user's word of 2026-12-26: the articles and the posts give no name, no company, and no link that leads to one, and neither do the work's records, commit messages, and pull request, as this repository is public. So that case alone stands without a link.",
     "The posts follow the shape of posts that the user chose on 2026-12-29 in lovaizu/articles#40, as CLAUDE.md holds it, without its mentions of getting work, as the user had these dropped from the rules.",
-    "The user talks only in dog's session, \"/dog:up worktree restoration\": rn sends it each question, report, and hand-over whole, in Japanese, one decision at a time, and each stop with what was finished, what it waits for, and who can move it on. An answer that it marks as the user's is the user's own word, and nothing else from it is."
+    "The user talks only in dog's session, \"/dog:up worktree restoration\": rn sends it each question, report, and hand-over whole, in Japanese, one decision at a time, and each stop with what was finished, what it waits for, and who can move it on. An answer that it marks as the user's is the user's own word, and nothing else from it is.",
+    "The user, asked on 2026-12-31 whether to agree to the text or have it reviewed with rn 0.21.0 first, answered 「あるべき姿にして」. The review recast what kept a first-time reader from judging a release by themselves: section 3 now says how to try one's own product, playing the person that 役割と目的 names with only what they know, and that the maker decides, though rn's AI tries it first; the lead tells what rn really does; section 2 opens with the author's own use of spot, where the page jumped while every test passed (lovaizu/ccpm#348, #351, #352); the gh case says why its speed mattered. spot thus stands as a second product made with rn, beside the earlier decision that rn is the one example, which the user is told and hasn't agreed to yet.",
+    "Left as it is from that review: the title and the opening, the user's own words, though two readers found that the title doesn't say what the reader gains and that it reads as cut off without かどうか. No article to come is mentioned, as lovaizu/articles#42 links back to this one."
   ],
   "flow": {
     "at": "construction",
@@ -165,7 +151,11 @@
     ],
     "language": "ja"
   },
-  "rn": "0.20.0",
+  "end": "日本語記事の見直しと、その本文への合意を待っています",
+  "planned": {
+    "completed": 30,
+    "decisions": 26
+  },
   "design": {
     "purposes": [
       "An engineer who builds software for others judges for themselves whether it came closer to its users' objective, and releases it with a sense that it works (steering, purpose). The Japanese article answers for it. What it seems to lack: section 2 is headed by building early and using it oneself, but its body tells only of the engineering behind that, and its one case ends in a page that opens faster, which the opening counts among the things that take time from the users' objective. The article never says how the case bears on using what one built. A trial by a reader who doesn't know the work has yet to confirm this.",
@@ -206,16 +196,6 @@
     "lasting": [],
     "open": []
   },
-  "end": "日本語記事の見直しと、その本文への合意を待っています",
-  "planned": {
-    "completed": 30,
-    "decisions": 26
-  },
-  "running": [
-    {
-      "part": "reader-role-play",
-      "name": "日本語記事の読者役",
-      "for": "記事を初めて読むエンジニアとして、役に立たないところや引っかかるところを探す"
-    }
-  ]
+  "rn": "0.21.0",
+  "asks": "見直した日本語記事を読んで、文章に合意できるか教えてください。\n合意をもらったら、英語の記事と、XとLinkedInの投稿を作ります。"
 }
